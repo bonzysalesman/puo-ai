@@ -1,0 +1,1409 @@
+{
+  "batch": 1,
+  "range": [
+    1,
+    200
+  ],
+  "cleaned": [
+    {
+      "orig": "Absolve",
+      "headword_clean": "Absolve",
+      "filename": "absolve",
+      "pos": "v.",
+      "definition": "(to acquit) he latoléla molato."
+    },
+    {
+      "orig": "Absorb",
+      "headword_clean": "Absorb",
+      "filename": "absorb",
+      "pos": "v.",
+      "definition": "(to drink in) ho monya, méména; (to engross) ho hapa meho- polo."
+    },
+    {
+      "orig": "Abstaix",
+      "headword_clean": "Abstaix",
+      "filename": "abstaix",
+      "pos": "v.",
+      "definition": "ho itima, lesa, téla."
+    },
+    {
+      "orig": "Abstemions",
+      "headword_clean": "Abstemions",
+      "filename": "abstemions",
+      "pos": "adj.",
+      "definition": "@ itsnmrang, e sé nang mehard."
+    },
+    {
+      "orig": "Abstract",
+      "headword_clean": "Abstract",
+      "filename": "abstract",
+      "pos": "v.",
+      "definition": "(to purloin) ho nantia, loba."
+    },
+    {
+      "orig": "Absurd",
+      "headword_clean": "Absurd",
+      "filename": "absurd",
+      "pos": "unknown",
+      "definition": "adj @ sethoto, e sa tsebisnhaleng."
+    },
+    {
+      "orig": "Abundance",
+      "headword_clean": "Abundance",
+      "filename": "abundance",
+      "pos": "n",
+      "definition": "nala, khora, bongata, monono, moeno."
+    },
+    {
+      "orig": "Abundant",
+      "headword_clean": "Abundant",
+      "filename": "abundant",
+      "pos": "adj.",
+      "definition": "¢ atileng, e ngata, e lekaneng."
+    },
+    {
+      "orig": "Abuse",
+      "headword_clean": "Abuse",
+      "filename": "abuse",
+      "pos": "v.",
+      "definition": "(to misuse) ho senys ; (ty revile) ho omanya, hlapadla ; (fo violate) ho béta."
+    },
+    {
+      "orig": "Abyss",
+      "headword_clean": "Abyss",
+      "filename": "abyss",
+      "pos": "unknown",
+      "definition": "n- maleke-leke, boliba."
+    },
+    {
+      "orig": "Accede",
+      "headword_clean": "Accede",
+      "filename": "accede",
+      "pos": "v.",
+      "definition": "ho luméla."
+    },
+    {
+      "orig": "Accelerate",
+      "headword_clean": "Accelerate",
+      "filename": "accelerate",
+      "pos": "v.",
+      "definition": "ho akofisa, po- tlakisa."
+    },
+    {
+      "orig": "Accept",
+      "headword_clean": "Accept",
+      "filename": "accept",
+      "pos": "v.",
+      "definition": "(to take what is offered) ho amohéla, nka; (to agree to) ho lumbla."
+    },
+    {
+      "orig": "Acceptable",
+      "headword_clean": "Acceptable",
+      "filename": "acceptable",
+      "pos": "adj.",
+      "definition": "e lumele- hileng"
+    },
+    {
+      "orig": "Access",
+      "headword_clean": "Access",
+      "filename": "access",
+      "pos": "n.",
+      "definition": "katamélo."
+    },
+    {
+      "orig": "Accident",
+      "headword_clean": "Accident",
+      "filename": "accident",
+      "pos": "n.",
+      "definition": "seodlo, qama- qama,"
+    },
+    {
+      "orig": "Acclaim",
+      "headword_clean": "Acclaim",
+      "filename": "acclaim",
+      "pos": "v.",
+      "definition": "ho etsetsa mothd litlatse,"
+    },
+    {
+      "orig": "Accomodate",
+      "headword_clean": "Accomodate",
+      "filename": "accomodate",
+      "pos": "unknown",
+      "definition": "¥. (to. make fit) ho lokisa ; (to help) ho thnsa."
+    },
+    {
+      "orig": "Accompany",
+      "headword_clean": "Accompany",
+      "filename": "accompany",
+      "pos": "v.",
+      "definition": "ho felehetsa."
+    },
+    {
+      "orig": "Accomplice",
+      "headword_clean": "Accomplice",
+      "filename": "accomplice",
+      "pos": "n.",
+      "definition": "motlatsi ow mothd (bobeng)."
+    },
+    {
+      "orig": "Accomplish",
+      "headword_clean": "Accomplish",
+      "filename": "accomplish",
+      "pos": "v.",
+      "definition": "(to complete) ho phatha ; (to effect) ho etsehatsa ; to be accommpli- shed, ho pheththa,"
+    },
+    {
+      "orig": "Accord",
+      "headword_clean": "Accord",
+      "filename": "accord",
+      "pos": "v.",
+      "definition": "(to canse to agree) ho kopanya;, (to grant) ho sitsa, lamélla; to accord with, ho lumélla- na, utluana; n. (agree- ment) kutlnano, tume- lano."
+    },
+    {
+      "orig": "According",
+      "headword_clean": "According",
+      "filename": "according",
+      "pos": "unknown",
+      "definition": "to, prep. ka, ka ho éa ka, ka mokhoa oa,"
+    },
+    {
+      "orig": "Accost",
+      "headword_clean": "Accost",
+      "filename": "accost",
+      "pos": "v.",
+      "definition": "ho lumelisa mothd"
+    },
+    {
+      "orig": "Je",
+      "headword_clean": "Je",
+      "filename": "je",
+      "pos": "unknown",
+      "definition": "ho bua le eena."
+    },
+    {
+      "orig": "Account",
+      "headword_clean": "Account",
+      "filename": "account",
+      "pos": "n.",
+      "definition": "(a narrative) bla- (a bill) lengolo ta molata ; y. to account for, ho hlaldsa."
+    },
+    {
+      "orig": "Accumulate",
+      "headword_clean": "Accumulate",
+      "filename": "accumulate",
+      "pos": "v.",
+      "definition": "ho bokella, ho etsa qubu"
+    },
+    {
+      "orig": "Accuracy",
+      "headword_clean": "Accuracy",
+      "filename": "accuracy",
+      "pos": "unknown",
+      "definition": "». ho nepa"
+    },
+    {
+      "orig": "Accurate",
+      "headword_clean": "Accurate",
+      "filename": "accurate",
+      "pos": "adj.",
+      "definition": "e nepehileng."
+    },
+    {
+      "orig": "Aceursed",
+      "headword_clean": "Aceursed",
+      "filename": "aceursed",
+      "pos": "adj.",
+      "definition": "e rchakiloeng."
+    },
+    {
+      "orig": "Accusation",
+      "headword_clean": "Accusation",
+      "filename": "accusation",
+      "pos": "unknown",
+      "definition": "1 ng680, 980, tlaleho. hliso bl a"
+    },
+    {
+      "orig": "Aveuse",
+      "headword_clean": "Aveuse",
+      "filename": "aveuse",
+      "pos": "v.",
+      "definition": "ho ngdsa, yésn, taléha ; to acouse falsely, ho thima,"
+    },
+    {
+      "orig": "Avrnstuem",
+      "headword_clean": "Avrnstuem",
+      "filename": "avrnstuem",
+      "pos": "unknown",
+      "definition": "v ho tloacletsa, lemaletsa ; fo be acensto- mei, ho tloala, lemalla."
+    },
+    {
+      "orig": "Ache",
+      "headword_clean": "Ache",
+      "filename": "ache",
+      "pos": "n.",
+      "definition": "boloetse, bohloks ; ve ho yeoa ke; my var aches, ke yeoa ke tadbi."
+    },
+    {
+      "orig": "Achieve",
+      "headword_clean": "Achieve",
+      "filename": "achieve",
+      "pos": "v.",
+      "definition": "ho phatha. pheti- sisa, ata."
+    },
+    {
+      "orig": "Acidity",
+      "headword_clean": "Acidity",
+      "filename": "acidity",
+      "pos": "unknown",
+      "definition": "0. bolita, ho baba,"
+    },
+    {
+      "orig": "Acknowledge",
+      "headword_clean": "Acknowledge",
+      "filename": "acknowledge",
+      "pos": "unknown",
+      "definition": "¥. ho \\nméla."
+    },
+    {
+      "orig": "Acquaint",
+      "headword_clean": "Acquaint",
+      "filename": "acquaint",
+      "pos": "unknown",
+      "definition": "©. ho tsebisa, yue- tsa, bélella, béhéla: to be arquainted with, ho ‘tsebana le, ho tlonelann"
+    },
+    {
+      "orig": "Acquaintance",
+      "headword_clean": "Acquaintance",
+      "filename": "acquaintance",
+      "pos": "n.",
+      "definition": "motsualle, eo 0 tsebanang le eenn."
+    },
+    {
+      "orig": "Acqniesce",
+      "headword_clean": "Acqniesce",
+      "filename": "acqniesce",
+      "pos": "v.",
+      "definition": "ho Inméla."
+    },
+    {
+      "orig": "Aepuire",
+      "headword_clean": "Aepuire",
+      "filename": "aepuire",
+      "pos": "v.",
+      "definition": "ho ipatléla, veka, fihlela."
+    },
+    {
+      "orig": "Acquisition",
+      "headword_clean": "Acquisition",
+      "filename": "acquisition",
+      "pos": "unknown",
+      "definition": "vn. nthe e rai- loeng. e fihletsveng."
+    },
+    {
+      "orig": "Aegnit",
+      "headword_clean": "Aegnit",
+      "filename": "aegnit",
+      "pos": "unknown",
+      "definition": "v ho lokélla, ho Into. léla molats."
+    },
+    {
+      "orig": "Aequittal",
+      "headword_clean": "Aequittal",
+      "filename": "aequittal",
+      "pos": "n.",
+      "definition": "tokélle, ho Ine toleln molate."
+    },
+    {
+      "orig": "Acrawe",
+      "headword_clean": "Acrawe",
+      "filename": "acrawe",
+      "pos": "unknown",
+      "definition": "prep. and ade. (to place acres) Wo bia ntho hotim'a & ngne ka ho li fapmnyn ; fo come avraws, ho teana le,"
+    },
+    {
+      "orig": "Acrimony",
+      "headword_clean": "Acrimony",
+      "filename": "acrimony",
+      "pos": "unknown",
+      "definition": "to speak with acrimony, ho bua ka mo-"
+    },
+    {
+      "orig": "Khoa",
+      "headword_clean": "Khoa",
+      "filename": "khoa",
+      "pos": "unknown",
+      "definition": "v babang."
+    },
+    {
+      "orig": "Act",
+      "headword_clean": "Act",
+      "filename": "act",
+      "pos": "unknown",
+      "definition": "v ho etsa ; n. ketso."
+    },
+    {
+      "orig": "Active",
+      "headword_clean": "Active",
+      "filename": "active",
+      "pos": "adj.",
+      "definition": "e mafélé-fold, mahlaha-hlaha."
+    },
+    {
+      "orig": "Actual",
+      "headword_clean": "Actual",
+      "filename": "actual",
+      "pos": "adj.",
+      "definition": "en sebele, en *nete"
+    },
+    {
+      "orig": "Acuteness",
+      "headword_clean": "Acuteness",
+      "filename": "acuteness",
+      "pos": "n.",
+      "definition": "lethnethne."
+    },
+    {
+      "orig": "Adam's",
+      "headword_clean": "Adam's",
+      "filename": "adams",
+      "pos": "unknown",
+      "definition": "apple, n. qhoyon."
+    },
+    {
+      "orig": "Auld",
+      "headword_clean": "Auld",
+      "filename": "auld",
+      "pos": "unknown",
+      "definition": "¥. (to unite) ho kopanya : (to.add to) ho phaélia, eketsa, ekeletsn, kolo- petsa."
+    },
+    {
+      "orig": "Addict",
+      "headword_clean": "Addict",
+      "filename": "addict",
+      "pos": "v.",
+      "definition": "ho indéla, lemalla."
+    },
+    {
+      "orig": "Addition",
+      "headword_clean": "Addition",
+      "filename": "addition",
+      "pos": "n.",
+      "definition": "keketso, kekele- tao, phadile, setlatso,"
+    },
+    {
+      "orig": "Address",
+      "headword_clean": "Address",
+      "filename": "address",
+      "pos": "v.",
+      "definition": "(to speak to) ho bua le e mong ; (to write om an envelope) ho ngola lebitso mokotleng on borife; n. (a speech) kho- thatso, thuto ; (one's resi donee) Aebitse In moo mothé a ahileng teny."
+    },
+    {
+      "orig": "Adhere",
+      "headword_clean": "Adhere",
+      "filename": "adhere",
+      "pos": "unknown",
+      "definition": "vy. ho khdmaréia, lomahana, momahana"
+    },
+    {
+      "orig": "Adhenive",
+      "headword_clean": "Adhenive",
+      "filename": "adhenive",
+      "pos": "adj.",
+      "definition": "e khomarelang, lomahanang."
+    },
+    {
+      "orig": "Adjacent",
+      "headword_clean": "Adjacent",
+      "filename": "adjacent",
+      "pos": "adj.",
+      "definition": "© bapileng, © hanfi le."
+    },
+    {
+      "orig": "Adjourn",
+      "headword_clean": "Adjourn",
+      "filename": "adjourn",
+      "pos": "unknown",
+      "definition": "¥. Wo sothisxetsa na ko e ngne"
+    },
+    {
+      "orig": "Adjudge",
+      "headword_clean": "Adjudge",
+      "filename": "adjudge",
+      "pos": "unknown",
+      "definition": "©. ho abloila"
+    },
+    {
+      "orig": "Abie",
+      "headword_clean": "Abie",
+      "filename": "abie",
+      "pos": "unknown",
+      "definition": "setios"
+    },
+    {
+      "orig": "Adjunction",
+      "headword_clean": "Adjunction",
+      "filename": "adjunction",
+      "pos": "n.",
+      "definition": "kekeletso."
+    },
+    {
+      "orig": "Adjure",
+      "headword_clean": "Adjure",
+      "filename": "adjure",
+      "pos": "unknown",
+      "definition": "vy. ho hlapantéa, antsa, -ldminister, v ho lisa, tsa- maisn."
+    },
+    {
+      "orig": "Administration",
+      "headword_clean": "Administration",
+      "filename": "administration",
+      "pos": "unknown",
+      "definition": "n puso, tiso."
+    },
+    {
+      "orig": "Admire",
+      "headword_clean": "Admire",
+      "filename": "admire",
+      "pos": "v.",
+      "definition": "(to wonder at) ho makala ke, boha, tsota, babatsa ; (to joel respect) ho hlonepia"
+    },
+    {
+      "orig": "Admit",
+      "headword_clean": "Admit",
+      "filename": "admit",
+      "pos": "v.",
+      "definition": "(to permit to enter) ho amohéla, kenya; (t« receive ax true) ho Inmé- la, kholoa ke."
+    },
+    {
+      "orig": "Admonish",
+      "headword_clean": "Admonish",
+      "filename": "admonish",
+      "pos": "unknown",
+      "definition": "v ho lnéa."
+    },
+    {
+      "orig": "Adolescent",
+      "headword_clean": "Adolescent",
+      "filename": "adolescent",
+      "pos": "n.",
+      "definition": "mohlankana."
+    },
+    {
+      "orig": "Adopt",
+      "headword_clean": "Adopt",
+      "filename": "adopt",
+      "pos": "v.",
+      "definition": "(to adopt a child) ho thola (nguana)"
+    },
+    {
+      "orig": "Adoration",
+      "headword_clean": "Adoration",
+      "filename": "adoration",
+      "pos": "n.",
+      "definition": "ho khumaméle. ho sebeletsa Melimo,"
+    },
+    {
+      "orig": "Adorn",
+      "headword_clean": "Adorn",
+      "filename": "adorn",
+      "pos": "v.",
+      "definition": "ho khabisa, hilo: pha, hlophisa."
+    },
+    {
+      "orig": "Jdult",
+      "headword_clean": "Jdult",
+      "filename": "jdult",
+      "pos": "unknown",
+      "definition": "0. mothé ea tiileny."
+    },
+    {
+      "orig": "Aduiterate",
+      "headword_clean": "Aduiterate",
+      "filename": "aduiterate",
+      "pos": "v.",
+      "definition": "ho tsuebereny». senya. bolisa."
+    },
+    {
+      "orig": "Adultery",
+      "headword_clean": "Adultery",
+      "filename": "adultery",
+      "pos": "n.",
+      "definition": "bof&be."
+    },
+    {
+      "orig": "Advance",
+      "headword_clean": "Advance",
+      "filename": "advance",
+      "pos": "v.",
+      "definition": "(lit. and fig ) he tsnela pele."
+    },
+    {
+      "orig": "Advantage",
+      "headword_clean": "Advantage",
+      "filename": "advantage",
+      "pos": "n.",
+      "definition": "molemo."
+    },
+    {
+      "orig": "Adventure",
+      "headword_clean": "Adventure",
+      "filename": "adventure",
+      "pos": "unknown",
+      "definition": "u. ntho ¢ téohang e hlahéla mothé, tsietsi ngope-a-set8oha."
+    },
+    {
+      "orig": "Adversary",
+      "headword_clean": "Adversary",
+      "filename": "adversary",
+      "pos": "unknown",
+      "definition": "0. sera, moba- nyetsi."
+    },
+    {
+      "orig": "Adversity",
+      "headword_clean": "Adversity",
+      "filename": "adversity",
+      "pos": "unknown",
+      "definition": "1. bomalibe, bo- soto."
+    },
+    {
+      "orig": "Advice",
+      "headword_clean": "Advice",
+      "filename": "advice",
+      "pos": "unknown",
+      "definition": "». keletso, teméso."
+    },
+    {
+      "orig": "Advise",
+      "headword_clean": "Advise",
+      "filename": "advise",
+      "pos": "v.",
+      "definition": "ho lemésa, eletsa."
+    },
+    {
+      "orig": "Advocate",
+      "headword_clean": "Advocate",
+      "filename": "advocate",
+      "pos": "v.",
+      "definition": "ho buélla, eméla ; n. 'muelli, moemeli,"
+    },
+    {
+      "orig": "Afar",
+      "headword_clean": "Afar",
+      "filename": "afar",
+      "pos": "unknown",
+      "definition": "adv, hole. monamd."
+    },
+    {
+      "orig": "Affabitity",
+      "headword_clean": "Affabitity",
+      "filename": "affabitity",
+      "pos": "n.",
+      "definition": "mdsa, molemo."
+    },
+    {
+      "orig": "Affair",
+      "headword_clean": "Affair",
+      "filename": "affair",
+      "pos": "n.",
+      "definition": "taba, mosebetsi."
+    },
+    {
+      "orig": "Affect",
+      "headword_clean": "Affect",
+      "filename": "affect",
+      "pos": "v.",
+      "definition": "(to move or touch) ho ama _peld, sisimdsa ; (to be moved) ho perama, sisa pelo ; (to be affected, to make a show) ho ike= tsisa. lffection, n. levato."
+    },
+    {
+      "orig": "Affirm",
+      "headword_clean": "Affirm",
+      "filename": "affirm",
+      "pos": "unknown",
+      "definition": "v ho tiisa, oméla."
+    },
+    {
+      "orig": "Affirmation",
+      "headword_clean": "Affirmation",
+      "filename": "affirmation",
+      "pos": "n.",
+      "definition": "tiiso, -komblo."
+    },
+    {
+      "orig": "Afitict",
+      "headword_clean": "Afitict",
+      "filename": "afitict",
+      "pos": "v.",
+      "definition": "ho hldkofatsd; to be afflicted, ho hlombha, snaba."
+    },
+    {
+      "orig": "Afiliction",
+      "headword_clean": "Afiliction",
+      "filename": "afiliction",
+      "pos": "n.",
+      "definition": "masnabi, mahlé- mola"
+    },
+    {
+      "orig": "Affright",
+      "headword_clean": "Affright",
+      "filename": "affright",
+      "pos": "v.",
+      "definition": "ho t8osa, tSabisa"
+    },
+    {
+      "orig": "Affront",
+      "headword_clean": "Affront",
+      "filename": "affront",
+      "pos": "v.",
+      "definition": "ho fahla."
+    },
+    {
+      "orig": "Afoot",
+      "headword_clean": "Afoot",
+      "filename": "afoot",
+      "pos": "adv.",
+      "definition": "ka madto."
+    },
+    {
+      "orig": "Aforetime",
+      "headword_clean": "Aforetime",
+      "filename": "aforetime",
+      "pos": "adv.",
+      "definition": "pele. khale."
+    },
+    {
+      "orig": "Afraid",
+      "headword_clean": "Afraid",
+      "filename": "afraid",
+      "pos": "adj.",
+      "definition": "e téohileng, e tiohang; to be afraid, ho taba, tioha, quaéa, féha mahlo."
+    },
+    {
+      "orig": "Afresh",
+      "headword_clean": "Afresh",
+      "filename": "afresh",
+      "pos": "adv.",
+      "definition": "hape, bocha."
+    },
+    {
+      "orig": "After",
+      "headword_clean": "After",
+      "filename": "after",
+      "pos": "adv.",
+      "definition": "moray, kamorao ; prep. kamora’, kamorao,"
+    },
+    {
+      "orig": "Alter",
+      "headword_clean": "Alter",
+      "filename": "alter",
+      "pos": "unknown",
+      "definition": "conj. hobane, eitse ho- bane, etlare hobane."
+    },
+    {
+      "orig": "Afternoon",
+      "headword_clean": "Afternoon",
+      "filename": "afternoon",
+      "pos": "unknown",
+      "definition": "wv. moteare on mantsiboea"
+    },
+    {
+      "orig": "Afterwards",
+      "headword_clean": "Afterwards",
+      "filename": "afterwards",
+      "pos": "adv.",
+      "definition": "hamorao, ntano, ntoo."
+    },
+    {
+      "orig": "Again",
+      "headword_clean": "Again",
+      "filename": "again",
+      "pos": "adv.",
+      "definition": "hape, la bobeli, bocha."
+    },
+    {
+      "orig": "Against",
+      "headword_clean": "Against",
+      "filename": "against",
+      "pos": "unknown",
+      "definition": "prep. 16 be against ho loantia, ho hanyetsa ; ty lean or rest against, ho itetleha ka."
+    },
+    {
+      "orig": "Aye",
+      "headword_clean": "Aye",
+      "filename": "aye",
+      "pos": "n.",
+      "definition": "(time of"
+    },
+    {
+      "orig": "Agent",
+      "headword_clean": "Agent",
+      "filename": "agent",
+      "pos": "unknown",
+      "definition": "w. muelli, agente agility, u. bobebe, bobébo,"
+    },
+    {
+      "orig": "Agitate",
+      "headword_clean": "Agitate",
+      "filename": "agitate",
+      "pos": "unknown",
+      "definition": "©. (ts stir) ho tsuku- tla, fulua, tsdka, tsoko- tsa, kapeisa ; (to disturb) ho ferekanya, tiOs4; (fo fe mentally agitated) ho ferekana, hoerehana."
+    },
+    {
+      "orig": "Ayo",
+      "headword_clean": "Ayo",
+      "filename": "ayo",
+      "pos": "adv.",
+      "definition": "khale, pele; long ago, khale-khale"
+    },
+    {
+      "orig": "Agony",
+      "headword_clean": "Agony",
+      "filename": "agony",
+      "pos": "unknown",
+      "definition": "un. mabléméla a ho shua, bdhloké bo bohold."
+    },
+    {
+      "orig": "Agreeuble",
+      "headword_clean": "Agreeuble",
+      "filename": "agreeuble",
+      "pos": "adj.",
+      "definition": "(pleasing) © khahléhang, ¢ khahli- sang; te be ayreeuble, ho khobléha, ratéha, khn- lisa ee, Vv. ho lumélana, ho _—"
+    },
+    {
+      "orig": "ALiGHT",
+      "headword_clean": "Alight",
+      "filename": "alight",
+      "pos": "unknown",
+      "definition": "utlawna,"
+    },
+    {
+      "orig": "Agreement",
+      "headword_clean": "Agreement",
+      "filename": "agreement",
+      "pos": "n.",
+      "definition": "tumellano."
+    },
+    {
+      "orig": "Agriculture",
+      "headword_clean": "Agriculture",
+      "filename": "agriculture",
+      "pos": "n.",
+      "definition": "bolemi, temo."
+    },
+    {
+      "orig": "Ahead",
+      "headword_clean": "Ahead",
+      "filename": "ahead",
+      "pos": "adv.",
+      "definition": "kapele; to go a- head (lit. and fig.), ho tsuela pele."
+    },
+    {
+      "orig": "Aid",
+      "headword_clean": "Aid",
+      "filename": "aid",
+      "pos": "v.",
+      "definition": "ho thasa, tlatsa, tla- tsetsa; n thaso."
+    },
+    {
+      "orig": "Ail",
+      "headword_clean": "Ail",
+      "filename": "ail",
+      "pos": "v.",
+      "definition": "ho baba, kula, ba bo- hloko"
+    },
+    {
+      "orig": "Ailment",
+      "headword_clean": "Ailment",
+      "filename": "ailment",
+      "pos": "n.",
+      "definition": "bohlok6, boloetse, lef, pabo."
+    },
+    {
+      "orig": "Aim",
+      "headword_clean": "Aim",
+      "filename": "aim",
+      "pos": "v.",
+      "definition": "(to enieavour) ho phedlla, eka; (to level at) ho korola, eka; n. (intention) —_phihlélo, pheéllo."
+    },
+    {
+      "orig": "Aer",
+      "headword_clean": "Aer",
+      "filename": "aer",
+      "pos": "n.",
+      "definition": "(wind) mobs; (mu- uners) sebdpeho, motsa- mao; (lnney pina; v. ho bin moveng (hore e hloekisoe ke moén)."
+    },
+    {
+      "orig": "Alarm",
+      "headword_clean": "Alarm",
+      "filename": "alarm",
+      "pos": "v.",
+      "definition": "ho tiosa, ho hiaba mokhosi; n letsoso."
+    },
+    {
+      "orig": "Alas",
+      "headword_clean": "Alas",
+      "filename": "alas",
+      "pos": "unknown",
+      "definition": "! inter}."
+    },
+    {
+      "orig": "Albino",
+      "headword_clean": "Albino",
+      "filename": "albino",
+      "pos": "unknown",
+      "definition": "0. lesofe."
+    },
+    {
+      "orig": "Alert",
+      "headword_clean": "Alert",
+      "filename": "alert",
+      "pos": "unknown",
+      "definition": "adj-e phakisang, ite- mohelang."
+    },
+    {
+      "orig": "Alien",
+      "headword_clean": "Alien",
+      "filename": "alien",
+      "pos": "unknown",
+      "definition": "1 molichabu,"
+    },
+    {
+      "orig": "Alienate",
+      "headword_clean": "Alienate",
+      "filename": "alienate",
+      "pos": "unknown",
+      "definition": "¥. (to withdraw af. fection) ho selefaten ; (te transfer) ho non ntho ho o sele."
+    },
+    {
+      "orig": "AMlight",
+      "headword_clean": "Amlight",
+      "filename": "amlight",
+      "pos": "v.",
+      "definition": "(ae from a horse) ho"
+    },
+    {
+      "orig": "ALtkKE",
+      "headword_clean": "Altkke",
+      "filename": "altkke",
+      "pos": "unknown",
+      "definition": "thedha (pereng) ; (as « bird) ho lala,"
+    },
+    {
+      "orig": "Alike",
+      "headword_clean": "Alike",
+      "filename": "alike",
+      "pos": "adj.",
+      "definition": "and ady. ¢ tiua- nang, ka ho tsuana."
+    },
+    {
+      "orig": "Alive",
+      "headword_clean": "Alive",
+      "filename": "alive",
+      "pos": "adj.",
+      "definition": "¢ utluang, phe- lang; fo be alive, ho utlua, ho phela,"
+    },
+    {
+      "orig": "Ali",
+      "headword_clean": "Ali",
+      "filename": "ali",
+      "pos": "adj.",
+      "definition": "eohle, tsohle, boble, ete. ; n. kaofela ha."
+    },
+    {
+      "orig": "Allay",
+      "headword_clean": "Allay",
+      "filename": "allay",
+      "pos": "v.",
+      "definition": "(to make quiet) ho khutsisa; (to make less in pain) ho bebdla, ko- kobetsa (bohl6k6)."
+    },
+    {
+      "orig": "Alege",
+      "headword_clean": "Alege",
+      "filename": "alege",
+      "pos": "v.",
+      "definition": "ho hlahisa moita- tolo."
+    },
+    {
+      "orig": "Allegory",
+      "headword_clean": "Allegory",
+      "filename": "allegory",
+      "pos": "n.",
+      "definition": "set8uantéo, pa- piso"
+    },
+    {
+      "orig": "Alliance",
+      "headword_clean": "Alliance",
+      "filename": "alliance",
+      "pos": "n.",
+      "definition": "selekane."
+    },
+    {
+      "orig": "Allot",
+      "headword_clean": "Allot",
+      "filename": "allot",
+      "pos": "v.",
+      "definition": "ho abéla, ardléla."
+    },
+    {
+      "orig": "Allow",
+      "headword_clean": "Allow",
+      "filename": "allow",
+      "pos": "v.",
+      "definition": "ho luméllana."
+    },
+    {
+      "orig": "Allowance",
+      "headword_clean": "Allowance",
+      "filename": "allowance",
+      "pos": "n.",
+      "definition": "(a salary) mo- putso."
+    },
+    {
+      "orig": "Allure",
+      "headword_clean": "Allure",
+      "filename": "allure",
+      "pos": "v.",
+      "definition": "ho qka."
+    },
+    {
+      "orig": "Alms",
+      "headword_clean": "Alms",
+      "filename": "alms",
+      "pos": "n.",
+      "definition": "plur, phomosetso."
+    },
+    {
+      "orig": "Almigty",
+      "headword_clean": "Almigty",
+      "filename": "almigty",
+      "pos": "adj.",
+      "definition": "ea matla ‘ohle."
+    },
+    {
+      "orig": "Almost",
+      "headword_clean": "Almost",
+      "filename": "almost",
+      "pos": "adv.",
+      "definition": "e datlile ho, Je- khatheng la; they are almost here, ba se ba le lanti, ba se ba le Iekha- theng In ho fihla."
+    },
+    {
+      "orig": "Aloe",
+      "headword_clean": "Aloe",
+      "filename": "aloe",
+      "pos": "n.",
+      "definition": "lekhala."
+    },
+    {
+      "orig": "Alot",
+      "headword_clean": "Alot",
+      "filename": "alot",
+      "pos": "unknown",
+      "definition": "ady. phahameng, ho- limo, kuholimo."
+    },
+    {
+      "orig": "Alone",
+      "headword_clean": "Alone",
+      "filename": "alone",
+      "pos": "unknown",
+      "definition": "adj, ’notai ; to be alone,"
+    },
+    {
+      "orig": "AM",
+      "headword_clean": "Am",
+      "filename": "am",
+      "pos": "unknown",
+      "definition": "RASSADOR ho ba mong, ‘noti; 1 was ynite alone, en e-ba \"na qha."
+    },
+    {
+      "orig": "Along",
+      "headword_clean": "Along",
+      "filename": "along",
+      "pos": "adv.",
+      "definition": "pele, koo; preps ho ea Je, haufi_ le, ham- moho; go along! hlo a tsamaee /"
+    },
+    {
+      "orig": "Aloud",
+      "headword_clean": "Aloud",
+      "filename": "aloud",
+      "pos": "adv.",
+      "definition": "ka lentsue le pha- hamileng, ka ho hoa, ka lentsue le phepa."
+    },
+    {
+      "orig": "Alphabet",
+      "headword_clean": "Alphabet",
+      "filename": "alphabet",
+      "pos": "n.",
+      "definition": "nteteroane."
+    },
+    {
+      "orig": "Already",
+      "headword_clean": "Already",
+      "filename": "already",
+      "pos": "adv.",
+      "definition": "se; it is dark already, ho se ho phiri- mile."
+    },
+    {
+      "orig": "Also",
+      "headword_clean": "Also",
+      "filename": "also",
+      "pos": "unknown",
+      "definition": "ady. le, hape."
+    },
+    {
+      "orig": "Alter",
+      "headword_clean": "Alter",
+      "filename": "alter",
+      "pos": "unknown",
+      "definition": "y. ho fetéla ; to become altered, ho fetoha."
+    },
+    {
+      "orig": "Altercation",
+      "headword_clean": "Altercation",
+      "filename": "altercation",
+      "pos": "n.",
+      "definition": "phapang, khang, tséko -llternate, v (lo do by Imurus) ho fapana, ho phomd- tsana."
+    },
+    {
+      "orig": "Although",
+      "headword_clean": "Although",
+      "filename": "although",
+      "pos": "unknown",
+      "definition": "con}. leha."
+    },
+    {
+      "orig": "Altitude",
+      "headword_clean": "Altitude",
+      "filename": "altitude",
+      "pos": "unknown",
+      "definition": "u,_bolelele, bopha- hamo, bohdlo"
+    },
+    {
+      "orig": "Altogether",
+      "headword_clean": "Altogether",
+      "filename": "altogether",
+      "pos": "unknown",
+      "definition": "ady, hammoho, mahong, hong. cAlway, and always, adv Kae mehla, mehleng eohle. cbnass, v. ho bokella"
+    },
+    {
+      "orig": "Amoze",
+      "headword_clean": "Amoze",
+      "filename": "amoze",
+      "pos": "v.",
+      "definition": "ho makatsa ; to be umazed, ho babatsdba, make."
+    },
+    {
+      "orig": "Ambaseador",
+      "headword_clean": "Ambaseador",
+      "filename": "ambaseador",
+      "pos": "n.",
+      "definition": "lengosa, le-"
+    },
+    {
+      "orig": "Asumtries",
+      "headword_clean": "Asumtries",
+      "filename": "asumtries",
+      "pos": "unknown",
+      "definition": "yosa, morumuva, — mo- rougun."
+    },
+    {
+      "orig": "Ambition",
+      "headword_clean": "Ambition",
+      "filename": "ambition",
+      "pos": "unknown",
+      "definition": "u. takatso en bi- halo, takatso en bopha- hao."
+    },
+    {
+      "orig": "Amble",
+      "headword_clean": "Amble",
+      "filename": "amble",
+      "pos": "v.",
+      "definition": "ho théka, thabdka."
+    },
+    {
+      "orig": "Ambush",
+      "headword_clean": "Ambush",
+      "filename": "ambush",
+      "pos": "n.",
+      "definition": "setallo, seti, le- raba, mokhahlélo clmend, v. (to make better) ho bakisa ; (lo grow better) ho baka,"
+    },
+    {
+      "orig": "Amiable",
+      "headword_clean": "Amiable",
+      "filename": "amiable",
+      "pos": "unknown",
+      "definition": "wij. e ratdhang."
+    },
+    {
+      "orig": "Amidst",
+      "headword_clean": "Amidst",
+      "filename": "amidst",
+      "pos": "unknown",
+      "definition": "prep. har’a, mala- reng a, pakeng tsa."
+    },
+    {
+      "orig": "Ammunition",
+      "headword_clean": "Ammunition",
+      "filename": "ammunition",
+      "pos": "unknown",
+      "definition": "u. lintho tsa ntoa (likulo, mesili)."
+    },
+    {
+      "orig": "Amongst",
+      "headword_clean": "Amongst",
+      "filename": "amongst",
+      "pos": "unknown",
+      "definition": "prep. har'a, mahn- reng 4."
+    },
+    {
+      "orig": "Amount",
+      "headword_clean": "Amount",
+      "filename": "amount",
+      "pos": "v.",
+      "definition": "palo, bonzata."
+    },
+    {
+      "orig": "Imputate",
+      "headword_clean": "Imputate",
+      "filename": "imputate",
+      "pos": "unknown",
+      "definition": "v ho pow setho, ho khadla."
+    },
+    {
+      "orig": "Amulet",
+      "headword_clean": "Amulet",
+      "filename": "amulet",
+      "pos": "n.",
+      "definition": "thathd."
+    },
+    {
+      "orig": "Amuse",
+      "headword_clean": "Amuse",
+      "filename": "amuse",
+      "pos": "v.",
+      "definition": "ho bapalisa, thetsa."
+    },
+    {
+      "orig": "Ancestor",
+      "headword_clean": "Ancestor",
+      "filename": "ancestor",
+      "pos": "n.",
+      "definition": "utate-moholo- hOlo; ancestors, boutate- mohold"
+    },
+    {
+      "orig": "Ancient",
+      "headword_clean": "Ancient",
+      "filename": "ancient",
+      "pos": "unknown",
+      "definition": "wij ea khale, oa bobold, © tsdfetseng, &"
+    },
+    {
+      "orig": "Anger",
+      "headword_clean": "Anger",
+      "filename": "anger",
+      "pos": "unknown",
+      "definition": "1. khnlefa, Uohale, ho itsena, makuebeta; v ho halefisa, take"
+    },
+    {
+      "orig": "Angle",
+      "headword_clean": "Angle",
+      "filename": "angle",
+      "pos": "unknown",
+      "definition": "u. kon, sekhutto."
+    },
+    {
+      "orig": "Angry",
+      "headword_clean": "Angry",
+      "filename": "angry",
+      "pos": "adj.",
+      "definition": "© haletileng, © itSénang ; fo be angry. ho halefa, OkOma, itéena, tala peld; to be anyry against, ho haleféla, to- néla mahio."
+    },
+    {
+      "orig": "Animal",
+      "headword_clean": "Animal",
+      "filename": "animal",
+      "pos": "unknown",
+      "definition": "w. (a buily possessed of life) sebdpuon ; (a bea- ot) phoofolo ; @ wild ani mal,nyamatsane ; adj. en libopuoa."
+    },
+    {
+      "orig": "Animosity",
+      "headword_clean": "Animosity",
+      "filename": "animosity",
+      "pos": "unknown",
+      "definition": "0. hloname, hloéo."
+    },
+    {
+      "orig": "Ankle",
+      "headword_clean": "Ankle",
+      "filename": "ankle",
+      "pos": "unknown",
+      "definition": "» leyaqailane. -lnuihilate, ¥. ho timeletsn, felisa."
+    },
+    {
+      "orig": "Announce",
+      "headword_clean": "Announce",
+      "filename": "announce",
+      "pos": "v.",
+      "definition": "ho tsebise, bela, béhéla, tamisa."
+    },
+    {
+      "orig": "Annoy",
+      "headword_clean": "Annoy",
+      "filename": "annoy",
+      "pos": "v.",
+      "definition": "ho kKhethatsa, hlo- liéa, tovouiiia, hlopha, horeletsa, felisu pelo"
+    },
+    {
+      "orig": "Annoyance",
+      "headword_clean": "Annoyance",
+      "filename": "annoyance",
+      "pos": "unknown",
+      "definition": "1 khathatso. hldpho, khoreletso."
+    },
+    {
+      "orig": "Annually",
+      "headword_clean": "Annually",
+      "filename": "annually",
+      "pos": "adv.",
+      "definition": "ku selemo se seng le se seng, ka nguwha o mong le © moug."
+    },
+    {
+      "orig": "Anoint",
+      "headword_clean": "Anoint",
+      "filename": "anoint",
+      "pos": "unknown",
+      "definition": "¥. ho tlotsa."
+    },
+    {
+      "orig": "Another",
+      "headword_clean": "Another",
+      "filename": "another",
+      "pos": "unknown",
+      "definition": "aij, © mong, © ugue, e sele, o wele."
+    },
+    {
+      "orig": "Answer",
+      "headword_clean": "Answer",
+      "filename": "answer",
+      "pos": "unknown",
+      "definition": "y, bo arabs, arabéla, fotdlu ; a. karabo, phe- tolo"
+    },
+    {
+      "orig": "Ant",
+      "headword_clean": "Ant",
+      "filename": "ant",
+      "pos": "unknown",
+      "definition": "0 bobloa, leroana."
+    },
+    {
+      "orig": "Ay",
+      "headword_clean": "Ay",
+      "filename": "ay",
+      "pos": "unknown",
+      "definition": "wT -lntayonist, u. ea hanyetsang, sera."
+    },
+    {
+      "orig": "Antelope",
+      "headword_clean": "Antelope",
+      "filename": "antelope",
+      "pos": "v.",
+      "definition": "txephd, —letsa, khama."
+    },
+    {
+      "orig": "Ant-hill",
+      "headword_clean": "Ant-hill",
+      "filename": "ant-hill",
+      "pos": "unknown",
+      "definition": "nv. sedl6 -luvil, n. t8ehlo."
+    },
+    {
+      "orig": "Anwiety",
+      "headword_clean": "Anwiety",
+      "filename": "anwiety",
+      "pos": "n.",
+      "definition": "peladlo, tsiéleho."
+    },
+    {
+      "orig": "Anwious",
+      "headword_clean": "Anwious",
+      "filename": "anwious",
+      "pos": "adj.",
+      "definition": "(troubled) e be- laélang ; (eayerly desi- rous) e lakatsang ; l am anivious to see you, ke lu- katsa hahdldé ho u bona."
+    },
+    {
+      "orig": "Any",
+      "headword_clean": "Any",
+      "filename": "any",
+      "pos": "adj.",
+      "definition": "mang le mang, eng le eng, efe le efe."
+    },
+    {
+      "orig": "Anywhere",
+      "headword_clean": "Anywhere",
+      "filename": "anywhere",
+      "pos": "adv.",
+      "definition": "kae le kae."
+    },
+    {
+      "orig": "Apart",
+      "headword_clean": "Apart",
+      "filename": "apart",
+      "pos": "unknown",
+      "definition": "ady. kathoko. -Ape, n. ténene ; v. ho etsisa, lekisa."
+    },
+    {
+      "orig": "Aperture",
+      "headword_clean": "Aperture",
+      "filename": "aperture",
+      "pos": "n.",
+      "definition": "molomo, monya- ko, lesoba."
+    },
+    {
+      "orig": "Apologize",
+      "headword_clean": "Apologize",
+      "filename": "apologize",
+      "pos": "v.",
+      "definition": "ho inyatsa."
+    },
+    {
+      "orig": "Apologue",
+      "headword_clean": "Apologue",
+      "filename": "apologue",
+      "pos": "n.",
+      "definition": "t86mo, setiuan- to."
+    },
+    {
+      "orig": "Appall",
+      "headword_clean": "Appall",
+      "filename": "appall",
+      "pos": "v.",
+      "definition": "ho t86sa, tetemisu."
+    },
+    {
+      "orig": "Apparel",
+      "headword_clean": "Apparel",
+      "filename": "apparel",
+      "pos": "n.",
+      "definition": "liaparo."
+    },
+    {
+      "orig": "Apparent",
+      "headword_clean": "Apparent",
+      "filename": "apparent",
+      "pos": "unknown",
+      "definition": "adj, ¢ bonahalang."
+    },
+    {
+      "orig": "Apparition",
+      "headword_clean": "Apparition",
+      "filename": "apparition",
+      "pos": "n.",
+      "definition": "sethotsela, se- riti."
+    },
+    {
+      "orig": "Appeal",
+      "headword_clean": "Appeal",
+      "filename": "appeal",
+      "pos": "v.",
+      "definition": "ho ipiletsa."
+    }
+  ]
+}
