@@ -44,5 +44,4 @@ Proceeding to extract batch for letter: {target_letter.upper()}")
         # Now, call extract_batch with the identified letter and count=500
         # (Assuming extract_batch.py is available in the path or project root)
         # import subprocess
-        # subprocess.run(["python3", "pipeline/staging/extract_batch.py", "data/lexicon.json", f"data/{target_letter.lower()}_batch_500.json", target_letter])
-
+        # subprocess.run(["python3", "pipeline/historical/extract_batch.py", "data/lexicon.json", f"data/{target_letter.lower()}_batch_500.json", target_letter])

@@ -31,7 +31,7 @@ Output format (full schema, inject-ready):
   }
 
 Usage:
-    python3 pipeline/staging/stage_conversation_flat.py \
+    python3 pipeline/historical/stage_conversation_flat.py \
         --input reports/new_entries_from_conversation.json \
         --output historical/staged/staged_conversation_flat.json
 """

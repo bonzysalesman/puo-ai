@@ -4,7 +4,7 @@ import os
 
 # Add project root to path to allow importing from pipeline.core
 sys.path.append(os.getcwd())
-from pipeline.core.linguistics import LinguisticKernel
+from pipeline.linguistics.linguistics import LinguisticKernel
 
 def process_batch(lexicon_data, joined_data):
     # Initialize Kernel with taxonomy and orthography bridge

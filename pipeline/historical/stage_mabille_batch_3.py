@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+import hashlib
+import json
+from pathlib import Path
+
+POS_MAP = {
+    "n.": ("n.", "noun"),
+    "v.": ("v.", "verb"),
+    "v. n.": ("v. n.", "verb neuter"),
+    "v. t.": ("v. t.", "verb transitive"),
+    "adj.": ("adj.", "adjective"),
+    "adv.": ("adv.", "adverb"),
+    "v. i.": ("v. n.", "verb neuter"),
+}
+
+def map_pos(raw: str) -> list:
+    raw = raw.strip()
+    tag, full = POS_MAP.get(raw, (raw, "unknown"))
+    return [tag]
+
+def stable_hash(text: str, length: int = 8) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:length]
+
+def build_entry(flat: dict) -> dict:
+    hw_st = flat["headword"].strip()
+    pos_raw = flat.get("pos", "").strip()
+    def_en = flat.get("definition", "").strip()
+
+    uid = stable_hash(f"{hw_st}|{def_en}")
+    entry_id = f"st_MAB_B3_{uid}"
+    sense_id = f"{entry_id}_s1"
+
+    hw_sesotho = [{"orthographic": hw_st, "tone_marked": "", "ipa": "", "tone_pattern": ""}]
+    sense = {"sense_id": sense_id, "definition_en": def_en, "sesotho_term": [hw_st]}
+
+    return {
+        "entry_id": entry_id,
+        "headword_english": "",
+        "pos": map_pos(pos_raw),
+        "headword_sesotho": hw_sesotho,
+        "syllables": [],
+        "morphology": {"root": hw_st, "noun_class": None, "derivation": "Historical Entry (Mabille Batch 3)"},
+        "senses": [sense],
+        "thesaurus": {},
+    }
+
+def main():
+    input_file = Path("knowledge-work-plugins/linguistics/PUO-AI/historical/mabille/mabille_batch_3_raw.json")
+    output_file = Path("knowledge-work-plugins/linguistics/PUO-AI/historical/staged/staged_mabille_batch_3.json")
+    
+    with open(input_file, "r") as f:
+        data = json.load(f)
+    
+    flat_entries = []
+    for item in data:
+        for entry in item["entries"]:
+            flat_entries.append(entry)
+    
+    staged = [build_entry(e) for e in flat_entries if e.get("headword", "").strip()]
+    
+    with open(output_file, "w") as f:
+        json.dump(staged, f, indent=2)
+    print(f"Staged {len(staged)} entries to {output_file}")
+
+if __name__ == "__main__":
+    main()
