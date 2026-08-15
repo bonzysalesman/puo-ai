@@ -41,4 +41,4 @@ def generate_wordlist(dictionary_file, output_file):
             
     print(f"Wordlist generated with {len(entries)} entries at {output_file}")
 
-generate_wordlist("data/dictionary.json", "wordlist.md")
+generate_wordlist("data/dictionary.json", "reports/wordlist.md")

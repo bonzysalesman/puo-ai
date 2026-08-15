@@ -1,18 +1,18 @@
-PYTHON ?= python3
+PYTHON ?= $(shell [ -x .venv/bin/python3 ] && echo .venv/bin/python3 || echo python3)
 
-.PHONY: install test validate-schema validate-all normalize-lexicon prune-backups ci enrich-dry enrich-write enrich-stage review-stage wordlist split-datasets join-view inject-historical enrich-historical feynman-process feynman-explain whatsapp-status
+.PHONY: install test validate-schema validate-all normalize-lexicon prune-backups ci enrich-dry enrich-write review-stage wordlist split-datasets join-view inject-historical enrich-historical init-db warden-check agreement-check architect-check red-dog-test
 
 install:
 	$(PYTHON) -m pip install -r requirements.txt
 
 test:
-	$(PYTHON) -m unittest discover -s tests -t . -v
+	PYTHONPATH=. $(PYTHON) -m unittest discover -s tests -t . -v
 
 validate-schema:
-	$(PYTHON) -m unittest tests.test_dictionary_schema -v
+	$(PYTHON) -m unittest tests.schemas.test_dictionary_schema -v
 
 validate-all:
-	$(PYTHON) -m unittest tests.test_dictionary_schema tests.test_split_datasets tests.test_split_native_pipeline -v
+	$(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
 	@echo "Checking for lexicon normalization..."
 	@grep -q "usage_example" data/lexicon.json && (echo "Error: lexicon.json contains usage_example fields. Run 'make normalize-lexicon'." && exit 1) || echo "Lexicon is normalized."
 
@@ -30,14 +30,11 @@ enrich-dry:
 enrich-write:
 	$(PYTHON) pipeline/enrichment/enricher.py --mode split --source-label "JW Bible - Genesis 1"
 
-enrich-stage:
-	$(PYTHON) pipeline/enrichment/enricher.py --mode split --source-label "JW Bible - Genesis 1"
-
 review-stage:
 	$(PYTHON) pipeline/enrichment/review_enrichment_diff.py --base data/legacy/dictionary.json --candidate data/legacy/dictionary.enriched.json --output reports/enrichment_diff.md
 
 wordlist:
-	$(PYTHON) pipeline/export/extract_wordlist.py --dictionary data/lexicon.json --output wordlist.md
+	$(PYTHON) pipeline/export/extract_wordlist.py --dictionary data/lexicon.json --output reports/wordlist.md
 
 split-datasets:
 	$(PYTHON) pipeline/export/split_datasets.py --dictionary data/legacy/dictionary.json --lexicon-out data/lexicon.json --corpus-out data/corpus.json --attestations-out data/attestations.json
@@ -51,46 +48,6 @@ inject-historical:
 enrich-historical:
 	$(PYTHON) pipeline/enrichment/enrich_historical.py
 
-# New Feynman Technique targets
-feynman-process:
-	$(PYTHON) _agents/skills/feynman_document_processor/scripts/feynman_pipeline.py $(FILE) --output reports/feynman_$(shell basename $(FILE) .pdf).md
-
-feynman-explain:
-	$(PYTHON) _agents/skills/feynman_document_processor/scripts/feynman_pipeline.py --concept "$(CONCEPT)" --output reports/concept_$(CONCEPT).md
-
-feynman-weekly-review:
-	@echo "🧠 Running weekly Feynman review..."
-	$(PYTHON) _agents/skills/feynman_document_processor/scripts/feynman_pipeline.py data/lexicon.json --output reports/weekly_lexicon_review.md
-	@echo "📱 Sending WhatsApp notification..."
-	$(PYTHON) _agents/skills/whatsapp_integration/whatsapp_notifier.py --status weekly-review
-
-# WhatsApp integration targets  
-whatsapp-status:
-	$(PYTHON) _agents/skills/whatsapp_integration/whatsapp_notifier.py --command status
-
-whatsapp-notify:
-	$(PYTHON) _agents/skills/whatsapp_integration/whatsapp_notifier.py --message "$(MESSAGE)" --to "$(TO)"
-
-# Combined workflow targets
-process-and-notify:
-	make feynman-process FILE=$(FILE)
-	make whatsapp-notify MESSAGE="✅ Processed $(FILE) using Feynman technique. Check reports/ for results." TO=$(PHONE)
-
-inject-and-notify:
-	make inject-historical
-	make whatsapp-notify MESSAGE="💉 Injected historical entries. Lexicon updated." TO=$(PHONE)
-
-# Scheduled automation (add to crontab)
-daily-status:
-	@echo "📊 Daily status check..."
-	make validate-all
-	make whatsapp-status
-
-weekly-review:
-	@echo "📝 Weekly review process..."
-	make feynman-weekly-review
-	make prune-backups
-# Database & Seeding (Phase 1-3)
 init-db:
 	python3 pipeline/init/pems_init_db.py --output data/pems_core.db
 	python3 pipeline/init/seed_orthography.py
@@ -99,26 +56,42 @@ init-db:
 	python3 pipeline/init/seed_morphology.py
 	python3 pipeline/init/seed_noun_lexicon.py
 
-# Quality Assurance
-test:
-	PYTHONPATH=. python3 -m unittest discover tests
-
-# Phase 1: Smoke test for the Warden (Orthography Firewall)
 warden-check:
 	@echo "Verifying Warden: 'tjhuna ya me oena'..."
-	@PYTHONPATH=. python3 pipeline/warden/normalize_orthography.py --text "tjhuna ya me oena" | grep "chuna ea me oena"
+	@PYTHONPATH=. python3 pipeline/linguistics/normalize_orthography.py --text "tjhuna ya me oena" | grep "chuna ea me oena"
 
-# Phase 2: Agreement Engine smoke tests
 agreement-check:
 	@echo "Verifying Agreement Engine..."
-	@PYTHONPATH=. python3 -m unittest tests.test_agreement -v | grep -E "(possessive|adjective|agreement)" | head -5
+	@PYTHONPATH=. python3 -m unittest tests.linguistics.test_agreement -v | grep -E "(possessive|adjective|agreement)" | head -5
 
-# Phase 3: Morphological Architect tests
 architect-check:
 	@echo "Verifying Morphological Architect..."
-	@PYTHONPATH=. python3 -m unittest tests.test_architect tests.test_mutation_zones -v | tail -15
+	@PYTHONPATH=. python3 -m unittest tests.linguistics.test_architect tests.linguistics.test_mutation_zones -v | tail -15
 
-# Red Dog Test: Complete Phase 3 integration
 red-dog-test:
 	@echo "🐕 Running Red Dog Test: Ntja o fubelu -> Ntja e nkhubelu"
-	@PYTHONPATH=. python3 -m unittest tests.test_mutation_zones.TestMutationZones.test_red_dog_mutation_fubelu_to_khubelu -v
+	@PYTHONPATH=. python3 -m unittest tests.linguistics.test_mutation_zones.TestMutationZones.test_red_dog_mutation_fubelu_to_khubelu -v
+
+# Enhanced OCR Stack targets
+test-enhanced-ocr:
+	@echo "Testing Enhanced OCR Stack..."
+	PYTHONPATH=. $(PYTHON) pipeline/ocr/test_casalis_extraction.py
+
+ocr-casalis-batch:
+	@echo "Running enhanced OCR on Casalis OCR splits..."
+	PYTHONPATH=. $(PYTHON) pipeline/ocr/enhanced_ocr_stack.py ocr_splits/casalis_a/ -o historical/casalis/enhanced_ocr_results.json --engine tesseract --languages eng
+
+ocr-enhance-sesotho:
+	@echo "Applying Sesotho enhancements to OCR results..."
+	PYTHONPATH=. $(PYTHON) pipeline/ocr/sesotho_ocr_enhancer.py historical/casalis/enhanced_ocr_results.json -o historical/casalis/sesotho_enhanced_results.json
+
+install-surya:
+	@echo "Installing Surya OCR (requires network connectivity)..."
+	$(PYTHON) -m pip install surya-ocr
+
+list-ocr-engines:
+	@echo "Available OCR engines and capabilities:"
+	PYTHONPATH=. $(PYTHON) pipeline/ocr/enhanced_ocr_stack.py . --list-engines
+
+ocr-full-pipeline: ocr-casalis-batch ocr-enhance-sesotho
+	@echo "Full enhanced OCR pipeline completed"

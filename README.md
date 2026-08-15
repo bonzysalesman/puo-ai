@@ -1,6 +1,20 @@
 # PUO-AI
 
-Sesotho-English dictionary enrichment utilities using local parallel Bible HTML.
+PUO-AI is a Sesotho lexical data pipeline. It maintains a normalized lexicon,
+parallel corpus, and attestation layer, then enriches and extends those
+datasets from local Bible corpora and historical dictionary sources.
+
+## Scope
+
+The repo currently supports four primary subsystems:
+
+- **Enhanced OCR Stack** in `pipeline/ocr/` with multi-engine support (Tesseract + Surya OCR)
+- **Split-dataset enrichment** in `pipeline/enrichment/` with Sesotho linguistic optimization  
+- **Historical OCR and staging workflows** in `pipeline/historical/` and `pipeline/ocr/`
+- **Linguistic normalization** backed by `data/pems_core.db` in `pipeline/linguistics/`
+
+The source of truth is the split architecture in `data/`, not the older
+embedded `dictionary.json` model.
 
 ## Requirements
 
@@ -15,65 +29,84 @@ python3 -m pip install -r requirements.txt
 
 ## Core Commands
 
-### Validation & Testing
-Run all tests:
+Run the full test suite:
+
 ```bash
 make test
 ```
 
-Validate lexicon schema only:
+Validate split datasets and schema assumptions:
+
 ```bash
-python3 -m unittest tests.test_dictionary_schema -v
+make validate-all
 ```
 
-### Enrichment Pipeline
-Enrich the split datasets (lexicon, corpus, attestations) using local parallel Bible HTML.
+Dry-run split-dataset enrichment:
 
-**Dry-run enrichment:**
 ```bash
-python3 pipeline/enrichment/enricher.py --mode split --dry-run --source-label "JW Bible - Genesis 1"
+make enrich-dry
 ```
 
-**Write enrichment output:**
-```bash
-python3 pipeline/enrichment/enricher.py --mode split --source-label "JW Bible - Genesis 1"
-```
+Rebuild the joined compatibility view:
 
-**Options:**
-- `--stop-terms "le,ea,ho"`: Ignore generic terms during matching.
-- `--weight-term-count 1200`: Adjust scoring weights.
-
-### Data Management
-**Split legacy dictionary into datasets:**
-```bash
-make split-datasets
-```
-
-**Rebuild backward-compatible joined view:**
 ```bash
 make join-view
 ```
 
-**Generate word list:**
+Inject staged historical entries:
+
 ```bash
-make wordlist
+make inject-historical
 ```
 
-## Data Architecture
+**Enhanced OCR Processing:**
 
-The project uses a normalized "split" architecture:
-- `data/lexicon.json`: Headwords and senses (Source of Truth).
-- `data/corpus.json`: Parallel verse corpus.
-- `data/attestations.json`: Linkage table between lexicon senses and corpus verses.
-- `data/dictionary.joined.json`: Generated legacy-compatible view for external tools.
+Test OCR capabilities:
 
-Legacy files are stored in `data/legacy/`.
+```bash
+make test-enhanced-ocr
+```
 
-## Local Source Files
-- `sources/bible/`: Parallel HTML chapters (e.g., `st_gen1.html`, `en_gen1.html`).
-- `sources/nkjv_wordlist.txt`: Exhaustive English word list.
-- `schemas/`: JSON schemas for all datasets.
+Process historical documents with enhanced OCR:
+
+```bash
+make ocr-casalis-batch
+```
+
+Apply Sesotho linguistic enhancements:
+
+```bash
+make ocr-enhance-sesotho  
+```
+
+Run full OCR enhancement pipeline:
+
+```bash
+make ocr-full-pipeline
+```
+
+## Data Model
+
+- `data/lexicon.json`: headwords, senses, and lexical metadata
+- `data/corpus.json`: source-aligned Sesotho and English text rows
+- `data/attestations.json`: links from senses to corpus rows
+- `data/dictionary.joined.json`: generated compatibility view
+
+Legacy files remain in `data/legacy/`.
+
+## Repo Guides
+
+- `docs/architecture/overview.md`
+- `docs/architecture/data-model.md`
+- `docs/architecture/linguistic-layer.md`
+- `docs/architecture/historical-ingest.md`
+- `docs/workflows/enrichment.md`
+- `docs/workflows/dataset-maintenance.md`
+- `docs/operators/runbook.md`
+
+The lexicography wiki remains in `docs/wiki/`.
 
 ## Notes
-- `enricher.py` uses whole-term, case-insensitive matching to reduce false positives.
-- Always use `--dry-run` before writing changes to validate match quality.
+
+- Use `--dry-run` before writing enrichment output.
+- Historical staging workflows now live under `pipeline/historical/`.

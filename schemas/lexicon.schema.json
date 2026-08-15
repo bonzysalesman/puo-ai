@@ -25,7 +25,15 @@
       "pos": {
         "type": "array",
         "items": {
-          "type": "string"
+          "type": "object",
+          "properties": {
+            "tag": {
+              "type": "string"
+            },
+            "full": {
+              "type": "string"
+            }
+          }
         }
       },
       "headword_sesotho": {
@@ -76,6 +84,18 @@
             "type": "string"
           },
           "noun_class": {
+            "type": "string"
+          },
+          "plural": {
+            "type": "string"
+          },
+          "plural_only": {
+            "type": "boolean"
+          },
+          "loanword": {
+            "type": "boolean"
+          },
+          "feminine": {
             "type": "string"
           }
         },

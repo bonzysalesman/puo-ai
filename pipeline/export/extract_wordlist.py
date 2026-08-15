@@ -82,7 +82,7 @@ def write_wordlist(output_path, content):
 def parse_args():
     parser = argparse.ArgumentParser(description="Extract a deduplicated word list from dictionary.json.")
     parser.add_argument("--dictionary", default="data/dictionary.json")
-    parser.add_argument("--output", default="wordlist.md")
+    parser.add_argument("--output", default="reports/wordlist.md")
     return parser.parse_args()
 
 

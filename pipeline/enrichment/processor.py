@@ -1,6 +1,6 @@
-from pipeline.warden.protector import Protector
-from pipeline.warden.normalize_orthography import Warden
-from pipeline.warden.agreement import AgreementEngine
+from pipeline.linguistics.protector import Protector
+from pipeline.linguistics.normalize_orthography import Warden
+from pipeline.linguistics.agreement import AgreementEngine
 
 
 class EnricherProcessor:

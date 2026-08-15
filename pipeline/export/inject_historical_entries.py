@@ -35,12 +35,18 @@ def inject_staged_entries_split(
         _headword_key(entry) for entry in lexicon if isinstance(entry, dict)
     }
     existing_entry_by_en = {}
+    existing_entry_by_st = {}
     for entry in lexicon:
         if not isinstance(entry, dict):
             continue
         en = str(entry.get("headword_english", "")).strip().lower()
         if en and en not in existing_entry_by_en:
             existing_entry_by_en[en] = entry
+        st_list = entry.get("headword_sesotho", [])
+        if st_list and isinstance(st_list[0], dict):
+            st = str(st_list[0].get("orthographic", "")).strip().lower()
+            if st and st not in existing_entry_by_st:
+                existing_entry_by_st[st] = entry
     existing_corpus_ids = {
         row.get("corpus_id")
         for row in corpus
@@ -68,9 +74,15 @@ def inject_staged_entries_split(
             key = _headword_key(entry)
             en_key = str(entry.get("headword_english", "")).strip().lower()
             if key in existing_headword_keys:
-                if en_key and en_key in existing_entry_by_en:
-                    # Merge senses for same headword instead of dropping alternate POS/definitions.
-                    target = existing_entry_by_en[en_key]
+                # Resolve merge target by English key first, fall back to Sesotho orthographic
+                # (handles entries where headword_english is empty).
+                st_key = key[1]
+                target = (
+                    existing_entry_by_en.get(en_key) if en_key else None
+                ) or (
+                    existing_entry_by_st.get(st_key) if st_key else None
+                )
+                if target is not None:
                     target_senses = target.setdefault("senses", [])
                     existing_defs = {
                         str(s.get("definition_en", "")).strip().lower()
@@ -98,6 +110,8 @@ def inject_staged_entries_split(
             existing_headword_keys.add(key)
             if en_key:
                 existing_entry_by_en.setdefault(en_key, entry)
+            if key[1]:
+                existing_entry_by_st.setdefault(key[1], entry)
             injected_entries += 1
 
         accepted_sense_ids = {
@@ -153,7 +167,7 @@ def parse_args():
     parser.add_argument("--attestations", default="data/attestations.json")
     parser.add_argument(
         "--staged-files",
-        default="historical/staged/staged_casalis_a.json,historical/staged/staged_mabille_a.json",
+        default="historical/staged/staged_casalis_a.json,historical/staged/staged_mabille_a.json,historical/staged/staged_jacottet_final.json,historical/staged/staged_jacottet_exercises.json,historical/staged/staged_paroz_final.json",
         help="Comma-separated staged JSON files to inject.",
     )
     return parser.parse_args()

@@ -67,7 +67,12 @@ CREATE TABLE IF NOT EXISTS morphological_rules (
 CREATE TABLE IF NOT EXISTS noun_class_lexicon (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     term TEXT UNIQUE NOT NULL,
+    root TEXT,
     class_id INTEGER NOT NULL,
+    is_proper_noun BOOLEAN DEFAULT 0,
+    frequency_score REAL DEFAULT 1.0,
+    is_mutated BOOLEAN DEFAULT 0,
+    base_form TEXT,
     FOREIGN KEY (class_id) REFERENCES noun_class_concords(class_id)
 );
 
@@ -75,6 +80,8 @@ CREATE INDEX IF NOT EXISTS idx_noun_class_id ON noun_class_concords(class_id);
 CREATE INDEX IF NOT EXISTS idx_orthography_priority ON orthography_mappings(priority);
 CREATE INDEX IF NOT EXISTS idx_morphology_context ON morphological_rules(context);
 CREATE INDEX IF NOT EXISTS idx_noun_lexicon ON noun_class_lexicon(term);
+CREATE INDEX IF NOT EXISTS idx_noun_lexicon_class ON noun_class_lexicon(class_id);
+CREATE INDEX IF NOT EXISTS idx_noun_lexicon_freq ON noun_class_lexicon(frequency_score DESC);
 """
 
 SEED_NOUN_CLASSES = [

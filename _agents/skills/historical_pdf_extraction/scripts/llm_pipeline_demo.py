@@ -34,7 +34,7 @@ cleaned_entries = [
   {"headword_english": "Cup", "pos": "n.", "sesotho": "komiki, mohope, setsuelo, lefiso."}
 ]
 
-output_file = "test_casalis_cleaned.json"
+output_file = "tests/fixtures/test_casalis_cleaned.json"
 
 with open(output_file, "w", encoding="utf-8") as f:
     json.dump(cleaned_entries, f, indent=2, ensure_ascii=False)

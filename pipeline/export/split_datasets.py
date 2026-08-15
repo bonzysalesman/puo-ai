@@ -139,6 +139,30 @@ def normalize_sense(entry_id: str, sense: Dict, sense_index: int, hw_sesotho: Li
     return out
 
 
+def normalize_pos(value) -> List[Dict[str, str]]:
+    normalized = []
+    if isinstance(value, str):
+        value = [value]
+    if not isinstance(value, list):
+        return normalized
+
+    for item in value:
+        if isinstance(item, dict):
+            tag = str(item.get("tag", "")).strip()
+            full = str(item.get("full", "")).strip()
+            if tag:
+                normalized.append({"tag": tag, "full": full or tag.capitalize()})
+            continue
+        
+        if isinstance(item, str):
+            tag = item.strip().lower()
+            if tag:
+                normalized.append({"tag": tag, "full": tag.capitalize()})
+            continue
+            
+    return normalized
+
+
 def split_datasets(dictionary: List[Dict]) -> Tuple[List[Dict], List[Dict], List[Dict]]:
     lexicon = []
     corpus = []
@@ -152,7 +176,7 @@ def split_datasets(dictionary: List[Dict]) -> Tuple[List[Dict], List[Dict], List
         entry_id = ensure_entry_id(raw_entry, i)
         headword_en = normalize_headword_english(raw_entry.get("headword_english"))
         headword_st = normalize_headword_sesotho(raw_entry.get("headword_sesotho"))
-        pos = to_string_list(raw_entry.get("pos"))
+        pos = normalize_pos(raw_entry.get("pos"))
         syllables = to_string_list(raw_entry.get("syllables"))
         if not syllables and headword_st:
             syllables = [headword_st[0]["orthographic"]]

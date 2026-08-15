@@ -6,9 +6,9 @@ from pathlib import Path
 import sqlite3
 
 from bs4 import BeautifulSoup
-from pipeline.warden.normalize_orthography import Warden
-from pipeline.warden.protector import Protector
-from pipeline.warden.agreement import AgreementEngine
+from pipeline.linguistics.normalize_orthography import Warden
+from pipeline.linguistics.protector import Protector
+from pipeline.linguistics.agreement import AgreementEngine
 
 
 def stable_hash(parts, prefix, length=16):
@@ -449,7 +449,7 @@ def enrich_split_datasets(
                     "corpus_id": corpus_id,
                     "source": source_base,
                     "ref": verse_id,
-                    "sesotho_text": st_text_processed,
+                    "sesotho_text": st_text,
                     "english_text": en_text,
                 }
                 corpus.append(corpus_row)
