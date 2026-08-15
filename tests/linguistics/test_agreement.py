@@ -1,5 +1,5 @@
 import unittest
-from pipeline.warden.agreement import AgreementEngine
+from pipeline.linguistics.agreement import AgreementEngine
 
 
 class TestAgreementEngine(unittest.TestCase):

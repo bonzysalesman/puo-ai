@@ -1,5 +1,5 @@
 import unittest
-from pipeline.warden.normalize_orthography import Warden
+from pipeline.linguistics.normalize_orthography import Warden
 
 class TestWardenFirewall(unittest.TestCase):
     @classmethod

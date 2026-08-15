@@ -1,5 +1,5 @@
 import unittest
-from pipeline.core.architect import MorphologicalArchitect
+from pipeline.linguistics.architect import MorphologicalArchitect
 
 
 class TestMorphologicalArchitect(unittest.TestCase):

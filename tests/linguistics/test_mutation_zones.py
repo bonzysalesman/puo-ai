@@ -1,7 +1,7 @@
 import unittest
 import io
 import sys
-from pipeline.warden.agreement import AgreementEngine
+from pipeline.linguistics.agreement import AgreementEngine
 
 
 class TestMutationZones(unittest.TestCase):
