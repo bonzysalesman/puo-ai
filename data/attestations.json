@@ -14532,5 +14532,962 @@
     ],
     "score": 1000.0,
     "method": "dictionary_integration_v1"
+  },
+  {
+    "attestation_id": "att_70b88144b5be249f",
+    "sense_id": "entry_cefb836d86773a92.sense_1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "ka"
+    ],
+    "score": 1000.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_ce2043ad4e4734f9",
+    "sense_id": "entry_154299e1d4a09572.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_fc75ff8e87f36d31",
+    "sense_id": "entry_10fd16785886020b.sense_1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_88fec74113255a91",
+    "sense_id": "entry_678b451cbacd89c0.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_ea348a94cdf3d3e5",
+    "sense_id": "entry_c1f32d83f01756ef.sense_1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "ka"
+    ],
+    "score": 1000.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_ba9d3cbaec4cbafe",
+    "sense_id": "entry_d285fc304fa9a8ae.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "ea"
+    ],
+    "score": 1001.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_68f4a3d32378acbc",
+    "sense_id": "entry_ca7ae2b3259ae9c9.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_ef208074458e3a25",
+    "sense_id": "entry_dce87641c6829dcf.sense_1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_744d8c1b9e9b5486",
+    "sense_id": "entry_ef24faeb02591cd7.sense_1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "ka"
+    ],
+    "score": 1000.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_db7136ececc9240b",
+    "sense_id": "entry_3fc0d087d1a26947.sense_1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_f82ba16a010f37d1",
+    "sense_id": "entry_367af6fc20597050.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_d6051ef9882b81ff",
+    "sense_id": "entry_744bb380a980bf15.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_73f4b10b753bfb32",
+    "sense_id": "entry_f1690ae1a976b730.sense_1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_56557d3e6aa6a04b",
+    "sense_id": "entry_12199f18acdf045e.sense_1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "ka"
+    ],
+    "score": 1000.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_b480a1de7d11a852",
+    "sense_id": "entry_7d9d39ddf073a8d7.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "ea"
+    ],
+    "score": 1001.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_fe5fd7e056c7da8a",
+    "sense_id": "entry_5101d33cd63a4730.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_98bc8989a890e9fb",
+    "sense_id": "entry_cbabd0758652804b.sense_1",
+    "corpus_id": "corpus_69745ddfacf46bab",
+    "source_raw": "Historical Batch Enrichment (Verse v1001031)",
+    "match_terms": [
+      "ntho"
+    ],
+    "score": 1002.35,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_37b72f1f8870af12",
+    "sense_id": "entry_12613366839131fa.sense_1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "ka"
+    ],
+    "score": 1000.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_e798a195312f6ceb",
+    "sense_id": "entry_3427ba2ef5917632.sense_1",
+    "corpus_id": "corpus_3b67a01ea72369be",
+    "source_raw": "Historical Batch Enrichment (Verse v1001018)",
+    "match_terms": [
+      "motšehare"
+    ],
+    "score": 1007.85,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_4c15d51ab3e0ab66",
+    "sense_id": "entry_bb259bb2a94d5b9d.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_a63825d3d8c32cca",
+    "sense_id": "entry_e4b73a1dfd39f88c.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "ea"
+    ],
+    "score": 1001.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_5e2db15505574b32",
+    "sense_id": "entry_79a6ce0c47390a87.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_f6eb145b6eabb7b0",
+    "sense_id": "entry_a08687a275a5f3cc.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "ea"
+    ],
+    "score": 1001.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_41e63d30aabd4419",
+    "sense_id": "entry_420efd8d3ce49385.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_8a7b42680b2d730a",
+    "sense_id": "entry_606269b17223aa37.sense_1",
+    "corpus_id": "corpus_154f77b33ff7dec1",
+    "source_raw": "Historical Batch Enrichment (Verse v1001022)",
+    "match_terms": [
+      "oa"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_9f30b82d5ed0617b",
+    "sense_id": "entry_efaf1209957c6638.sense_1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "ka"
+    ],
+    "score": 1000.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_35b857ec05c61d07",
+    "sense_id": "entry_7fc38095c2c9bce9.sense_1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "ea"
+    ],
+    "score": 1001.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_e9296330ee7e11c2",
+    "sense_id": "st_JAC_959ab8ab_s1",
+    "corpus_id": "corpus_6457f9c0a24e6412",
+    "source_raw": "Historical Batch Enrichment (Verse v1001008)",
+    "match_terms": [
+      "bobeli"
+    ],
+    "score": 1005.06,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_5c62d21207873772",
+    "sense_id": "st_JAC_80b17a69_s1",
+    "corpus_id": "corpus_26de0258710b9252",
+    "source_raw": "Historical Batch Enrichment (Verse v1001023)",
+    "match_terms": [
+      "bohlano"
+    ],
+    "score": 1006.41,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_7ce4d28fdd6e5c8b",
+    "sense_id": "st_JAC_63404088_s1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "bone"
+    ],
+    "score": 1003.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_52829e4888657705",
+    "sense_id": "st_JAC_6747f30f_s1",
+    "corpus_id": "corpus_3fac19d9a3502dbe",
+    "source_raw": "Historical Batch Enrichment (Verse v1001027)",
+    "match_terms": [
+      "mo"
+    ],
+    "score": 1000.84,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_d75a633e6fd2f576",
+    "sense_id": "st_JAC_848ce45a_s1",
+    "corpus_id": "corpus_5269fbca25c8460a",
+    "source_raw": "Historical Batch Enrichment (Verse v1001013)",
+    "match_terms": [
+      "boraro"
+    ],
+    "score": 1005.42,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_6855a57a106438ed",
+    "sense_id": "st_JAC_9c0e2cbe_s1",
+    "corpus_id": "corpus_3b67a01ea72369be",
+    "source_raw": "Historical Batch Enrichment (Verse v1001018)",
+    "match_terms": [
+      "bosiu"
+    ],
+    "score": 1003.85,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_c6879e870ea361fc",
+    "sense_id": "st_JAC_641ac3c5_s1",
+    "corpus_id": "corpus_69745ddfacf46bab",
+    "source_raw": "Historical Batch Enrichment (Verse v1001031)",
+    "match_terms": [
+      "ne"
+    ],
+    "score": 1000.35,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_ef6d7662beba4e16",
+    "sense_id": "st_JAC_ad7f8b79_s1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "e"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_e9430308ed3e7890",
+    "sense_id": "st_JAC_7236b41b_s1",
+    "corpus_id": "corpus_f9d3f88d73645070",
+    "source_raw": "Historical Batch Enrichment (Verse v1001002)",
+    "match_terms": [
+      "na"
+    ],
+    "score": 1000.34,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_fe6d357243f14770",
+    "sense_id": "st_JAC_28df8c88_s1",
+    "corpus_id": "corpus_64c5a98a3cb3cbdd",
+    "source_raw": "Historical Batch Enrichment (Verse v1001015)",
+    "match_terms": [
+      "ha"
+    ],
+    "score": 1000.98,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_f3291e75a0ee398a",
+    "sense_id": "st_JAC_2a993412_s1",
+    "corpus_id": "corpus_3fac19d9a3502dbe",
+    "source_raw": "Historical Batch Enrichment (Verse v1001027)",
+    "match_terms": [
+      "hae"
+    ],
+    "score": 1001.84,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_686c403f4419864e",
+    "sense_id": "st_JAC_551d056f_s1",
+    "corpus_id": "corpus_69745ddfacf46bab",
+    "source_raw": "Historical Batch Enrichment (Verse v1001031)",
+    "match_terms": [
+      "haholo"
+    ],
+    "score": 1004.35,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_1178337a1052e02f",
+    "sense_id": "st_JAC_a7a68235_s1",
+    "corpus_id": "corpus_3b67a01ea72369be",
+    "source_raw": "Historical Batch Enrichment (Verse v1001018)",
+    "match_terms": [
+      "ho"
+    ],
+    "score": 1000.85,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_941e3d064370af92",
+    "sense_id": "st_JAC_71840703_s1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_5fc62596e6c0d33d",
+    "sense_id": "st_JAC_360f4c7a_s1",
+    "corpus_id": "corpus_017f9ea7986c0c3e",
+    "source_raw": "Historical Batch Enrichment (Verse v1001003)",
+    "match_terms": [
+      "ke"
+    ],
+    "score": 1001.34,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_148220bed9adf456",
+    "sense_id": "st_JAC_e06a97d2_s1",
+    "corpus_id": "corpus_11ef69ee79b08406",
+    "source_raw": "Historical Batch Enrichment (Verse v1001017)",
+    "match_terms": [
+      "hore"
+    ],
+    "score": 1003.23,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_e5d8b3644e7fcc19",
+    "sense_id": "st_JAC_2cfebe8d_s1",
+    "corpus_id": "corpus_017f9ea7986c0c3e",
+    "source_raw": "Historical Batch Enrichment (Verse v1001003)",
+    "match_terms": [
+      "joale"
+    ],
+    "score": 1004.34,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_75ee552362187504",
+    "sense_id": "st_JAC_921a9cf8_s1",
+    "corpus_id": "corpus_64c5a98a3cb3cbdd",
+    "source_raw": "Historical Batch Enrichment (Verse v1001015)",
+    "match_terms": [
+      "joalo"
+    ],
+    "score": 1003.98,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_97197fa038ac92ce",
+    "sense_id": "st_JAC_b93b29f0_s1",
+    "corpus_id": "corpus_c155daede6685c46",
+    "source_raw": "Historical Batch Enrichment (Verse v1001012)",
+    "match_terms": [
+      "joang"
+    ],
+    "score": 1002.91,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_a97ace76956f72e9",
+    "sense_id": "st_JAC_b7dd93d5_s1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "ka"
+    ],
+    "score": 1000.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_235ac5a851c7a317",
+    "sense_id": "st_JAC_1b5ede68_s1",
+    "corpus_id": "corpus_f9d3f88d73645070",
+    "source_raw": "Historical Batch Enrichment (Verse v1001002)",
+    "match_terms": [
+      "koana"
+    ],
+    "score": 1003.34,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_5f1ded9592ad8e63",
+    "sense_id": "st_JAC_0006ef48_s1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "le"
+    ],
+    "score": 1001.48,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_f45f114dbaf5db2d",
+    "sense_id": "st_JAC_a0e7dfd0_s1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "lefifi"
+    ],
+    "score": 1004.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_9731ca3e2dfed0a0",
+    "sense_id": "st_JAC_b60fe209_s1",
+    "corpus_id": "corpus_f9d3f88d73645070",
+    "source_raw": "Historical Batch Enrichment (Verse v1001002)",
+    "match_terms": [
+      "letho"
+    ],
+    "score": 1003.34,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_53ed63102410296e",
+    "sense_id": "st_JAC_e1e99d6c_s1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "ba"
+    ],
+    "score": 1001.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_61e418bd1aa37e92",
+    "sense_id": "st_JAC_b6434010_s1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "mantsiboea"
+    ],
+    "score": 1009.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_d9dbd4e79e476fc1",
+    "sense_id": "st_JAC_ba8a80b2_s1",
+    "corpus_id": "corpus_f9d3f88d73645070",
+    "source_raw": "Historical Batch Enrichment (Verse v1001002)",
+    "match_terms": [
+      "matla"
+    ],
+    "score": 1003.34,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_ffba66a4aa586d54",
+    "sense_id": "st_JAC_0e09d837_s1",
+    "corpus_id": "corpus_b9f0ef5365000fac",
+    "source_raw": "Historical Batch Enrichment (Verse v1001006)",
+    "match_terms": [
+      "metsi"
+    ],
+    "score": 1003.73,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_1902e6f921cbd5b5",
+    "sense_id": "st_JAC_f5d48669_s1",
+    "corpus_id": "corpus_e2fb4ef551414b59",
+    "source_raw": "Historical Batch Enrichment (Verse v1001030)",
+    "match_terms": [
+      "moea"
+    ],
+    "score": 1001.46,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_1c79a33bc1107539",
+    "sense_id": "st_JAC_d7a30596_s1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "molemo"
+    ],
+    "score": 1004.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_81c06dcb6723078a",
+    "sense_id": "st_JAC_5b2da559_s1",
+    "corpus_id": "corpus_c29adeb43ce07a38",
+    "source_raw": "Historical Batch Enrichment (Verse v1001020)",
+    "match_terms": [
+      "li"
+    ],
+    "score": 1000.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_e35958048cc69b6c",
+    "sense_id": "st_JAC_88f2853b_s1",
+    "corpus_id": "corpus_db59bbc7caf37fe2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
+    "match_terms": [
+      "me"
+    ],
+    "score": 1001.44,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_ca237daac1c7811b",
+    "sense_id": "st_JAC_847ef9d3_s1",
+    "corpus_id": "corpus_e7089525520263d0",
+    "source_raw": "Historical Batch Enrichment (Verse v1001021)",
+    "match_terms": [
+      "mong"
+    ],
+    "score": 1001.1,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_1c525682bd7547d0",
+    "sense_id": "st_JAC_e1b497f4_s1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "moo"
+    ],
+    "score": 1001.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_d4ff4e1b1017d978",
+    "sense_id": "st_JAC_10232574_s1",
+    "corpus_id": "corpus_3fac19d9a3502dbe",
+    "source_raw": "Historical Batch Enrichment (Verse v1001027)",
+    "match_terms": [
+      "motho"
+    ],
+    "score": 1003.84,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_e3da070c014f5da2",
+    "sense_id": "st_JAC_7208374e_s1",
+    "corpus_id": "corpus_a07571e1478f5848",
+    "source_raw": "Historical Batch Enrichment (Verse v1001010)",
+    "match_terms": [
+      "naha"
+    ],
+    "score": 1002.73,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_fc8d89ec97ecf97c",
+    "sense_id": "st_JAC_7d2ad72a_s1",
+    "corpus_id": "corpus_f3b6bb2b139e577c",
+    "source_raw": "Historical Batch Enrichment (Verse v1001005)",
+    "match_terms": [
+      "pele"
+    ],
+    "score": 1002.81,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_7b6d20330008dbfa",
+    "sense_id": "st_JAC_e5086814_s1",
+    "corpus_id": "corpus_75247eaadbec8df2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001024)",
+    "match_terms": [
+      "sebata"
+    ],
+    "score": 1003.99,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_876e17e4697cc15e",
+    "sense_id": "st_JAC_0aa5c687_s1",
+    "corpus_id": "corpus_6f7e0eee0dc64e65",
+    "source_raw": "Historical Batch Enrichment (Verse v1001029)",
+    "match_terms": [
+      "sefate"
+    ],
+    "score": 1003.79,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_d33db5e21571395d",
+    "sense_id": "st_JAC_0fb4e4aa_s1",
+    "corpus_id": "corpus_b3f9c36d8d7a7d98",
+    "source_raw": "Historical Batch Enrichment (Verse v1001014)",
+    "match_terms": [
+      "selemo"
+    ],
+    "score": 1004.0,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_2ef0f830f38525a7",
+    "sense_id": "st_JAC_b224071a_s1",
+    "corpus_id": "corpus_8e3d5499d03cc1c0",
+    "source_raw": "Historical Batch Enrichment (Verse v1001009)",
+    "match_terms": [
+      "se"
+    ],
+    "score": 1000.54,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_5787cb5f216c0675",
+    "sense_id": "st_JAC_414b5a1a_s1",
+    "corpus_id": "corpus_e2fb4ef551414b59",
+    "source_raw": "Historical Batch Enrichment (Verse v1001030)",
+    "match_terms": [
+      "tala"
+    ],
+    "score": 1001.46,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_b647cf812feeba09",
+    "sense_id": "st_JAC_6260e994_s1",
+    "corpus_id": "corpus_017f9ea7986c0c3e",
+    "source_raw": "Historical Batch Enrichment (Verse v1001003)",
+    "match_terms": [
+      "teng"
+    ],
+    "score": 1003.34,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_e0f0287c050ceb25",
+    "sense_id": "st_JAC_55af0ef7_s1",
+    "corpus_id": "corpus_8e3d5499d03cc1c0",
+    "source_raw": "Historical Batch Enrichment (Verse v1001009)",
+    "match_terms": [
+      "tlas"
+    ],
+    "score": 1002.54,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_d191369e235a49db",
+    "sense_id": "st_JAC_b070ab4a_s1",
+    "corpus_id": "corpus_9eb72d8b7aa9d284",
+    "source_raw": "Historical Batch Enrichment (Verse v1001007)",
+    "match_terms": [
+      "ho ba"
+    ],
+    "score": 1003.27,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_f2dd8ae6b8f55d62",
+    "sense_id": "st_JAC_c40517b1_s1",
+    "corpus_id": "corpus_940243de89f44d89",
+    "source_raw": "Historical Batch Enrichment (Verse v1001028)",
+    "match_terms": [
+      "ho bona"
+    ],
+    "score": 1004.42,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_d8cd3e50a7e9e1a9",
+    "sense_id": "st_JAC_5986ce22_s1",
+    "corpus_id": "corpus_75247eaadbec8df2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001024)",
+    "match_terms": [
+      "ho ea"
+    ],
+    "score": 1002.99,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_d9fb4cc34ca081bc",
+    "sense_id": "st_JAC_a4504a52_s1",
+    "corpus_id": "corpus_3b67a01ea72369be",
+    "source_raw": "Historical Batch Enrichment (Verse v1001018)",
+    "match_terms": [
+      "ho etsa"
+    ],
+    "score": 1005.85,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_07abc9b18caf753c",
+    "sense_id": "st_PAR_3565338c_s1",
+    "corpus_id": "corpus_6457f9c0a24e6412",
+    "source_raw": "Historical Batch Enrichment (Verse v1001008)",
+    "match_terms": [
+      "bitsa"
+    ],
+    "score": 1004.06,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_7cc2701bc4c70898",
+    "sense_id": "st_PAR_20c463b7_s1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "bona"
+    ],
+    "score": 1002.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_0d0dfa4f3705a365",
+    "sense_id": "st_PAR_b8eac2f0_s1",
+    "corpus_id": "corpus_3b67a01ea72369be",
+    "source_raw": "Historical Batch Enrichment (Verse v1001018)",
+    "match_terms": [
+      "etsa"
+    ],
+    "score": 1002.85,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_84dc8f9954356cde",
+    "sense_id": "st_PAR_6f0ea476_s1",
+    "corpus_id": "corpus_3fac19d9a3502dbe",
+    "source_raw": "Historical Batch Enrichment (Verse v1001027)",
+    "match_terms": [
+      "hae,"
+    ],
+    "score": 1002.84,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_8b33d0306a457a19",
+    "sense_id": "st_PAR_1f4ba43f_s1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "hlahisa"
+    ],
+    "score": 1005.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_948d495f4e977933",
+    "sense_id": "st_PAR_27c9062c_s1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "tsa"
+    ],
+    "score": 1001.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_39ae43c92498a2c6",
+    "sense_id": "st_PAR_efe806f0_s1",
+    "corpus_id": "corpus_75247eaadbec8df2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001024)",
+    "match_terms": [
+      "mofuta"
+    ],
+    "score": 1003.99,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_110c787b84644b80",
+    "sense_id": "st_PAR_4b7af4b4_s1",
+    "corpus_id": "corpus_a07571e1478f5848",
+    "source_raw": "Historical Batch Enrichment (Verse v1001010)",
+    "match_terms": [
+      "moo,"
+    ],
+    "score": 1002.73,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_d0715dd374863c64",
+    "sense_id": "st_PAR_7a027b30_s1",
+    "corpus_id": "corpus_4cd6a6a657b9a5d2",
+    "source_raw": "Historical Batch Enrichment (Verse v1001004)",
+    "match_terms": [
+      "pakeng"
+    ],
+    "score": 1004.92,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_03abd991c3fb1e0b",
+    "sense_id": "st_PAR_21bb9050_s1",
+    "corpus_id": "corpus_c155daede6685c46",
+    "source_raw": "Historical Batch Enrichment (Verse v1001012)",
+    "match_terms": [
+      "qala"
+    ],
+    "score": 1001.91,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_e87c5fad9567deb8",
+    "sense_id": "st_PAR_b13dae6c_s1",
+    "corpus_id": "corpus_64c5a98a3cb3cbdd",
+    "source_raw": "Historical Batch Enrichment (Verse v1001015)",
+    "match_terms": [
+      "tla"
+    ],
+    "score": 1001.98,
+    "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_1f3a71bcff497b2d",
+    "sense_id": "st_PAR_4c25417a_s1",
+    "corpus_id": "corpus_017f9ea7986c0c3e",
+    "source_raw": "Historical Batch Enrichment (Verse v1001003)",
+    "match_terms": [
+      "be"
+    ],
+    "score": 1001.34,
+    "method": "enricher_split_v1"
   }
 ]
