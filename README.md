@@ -18,7 +18,7 @@ embedded `dictionary.json` model.
 
 ## Requirements
 
-- Python 3.9+
+- Python 3.10+
 - `pip`
 
 Install dependencies:
