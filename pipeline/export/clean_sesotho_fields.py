@@ -18,13 +18,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sesotho_clean import clean_sesotho, review_flags  # noqa: E402
 
 
-def clean_entry(entry, stats):
+def clean_entry(entry, stats, changes=None):
+    def log(field, old, new):
+        if changes is not None:
+            changes.append({"entry_id": entry.get("entry_id"), "field": field, "old": old, "new": new})
+
     heads = entry.get("headword_sesotho", [])
     old_first = heads[0].get("orthographic", "") if heads and isinstance(heads[0], dict) else None
     for h in heads:
         if isinstance(h, dict) and isinstance(h.get("orthographic"), str):
             new = clean_sesotho(h["orthographic"])
             if new != h["orthographic"]:
+                log("headword", h["orthographic"], new)
                 h["orthographic"] = new
                 stats["headwords_changed"] += 1
     # syllables that are just a copy of the headword follow it
@@ -42,6 +47,7 @@ def clean_entry(entry, stats):
             nt = clean_sesotho(t) if isinstance(t, str) else t
             if nt != t:
                 stats["terms_changed"] += 1
+                log("term", t, nt)
             if isinstance(nt, str) and (not nt or nt in seen):
                 stats["terms_dropped_empty_or_duplicate"] += 1
                 continue
@@ -71,15 +77,16 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--lexicon", default="data/lexicon.json")
     p.add_argument("--review-file", default="reports/sesotho_cleanup_review.json")
+    p.add_argument("--changes-file", default="reports/sesotho_cleanup_changes.json")
     p.add_argument("--backup-dir", default="backups")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
 
     with open(args.lexicon, encoding="utf-8") as f:
         lexicon = json.load(f)
-    stats = collections.Counter()
+    stats, changes = collections.Counter(), []
     for e in lexicon:
-        clean_entry(e, stats)
+        clean_entry(e, stats, changes)
     review = review_records(lexicon)
     keys = collections.Counter(
         (str(e.get("headword_english", "")).lower(),
@@ -103,7 +110,9 @@ def main():
     os.makedirs(os.path.dirname(args.review_file) or ".", exist_ok=True)
     with open(args.review_file, "w", encoding="utf-8") as f:
         json.dump(review, f, indent=2, ensure_ascii=False)
-    print(f"Backed up to {bdir}; wrote {args.lexicon} and {args.review_file}.")
+    with open(args.changes_file, "w", encoding="utf-8") as f:
+        json.dump(changes, f, indent=2, ensure_ascii=False)
+    print(f"Backed up to {bdir}; wrote {args.lexicon}, {args.review_file}, {args.changes_file}.")
 
 
 if __name__ == "__main__":

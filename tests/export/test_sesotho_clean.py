@@ -26,9 +26,26 @@ class CleanSesothoTests(unittest.TestCase):
         self.assertEqual(once, "adj. e tšesane")
         self.assertEqual(clean_sesotho(once), once)
 
+    def test_digit_misreads_restore_french_letterforms(self):
+        self.assertEqual(clean_sesotho("bohl6k6"), "bohlôkô")
+        self.assertEqual(clean_sesotho("t§im6"), "tšimô")
+        self.assertEqual(clean_sesotho("t§6ana"), "tšôana")
+        self.assertEqual(clean_sesotho("lét¥6l0"), "létšôlo")
+        self.assertEqual(clean_sesotho("m6s0"), "môso")
+        self.assertEqual(clean_sesotho("1é"), "lé")
+        self.assertEqual(clean_sesotho("e ntle haho-16"), "e ntle haho-lô")
+        self.assertEqual(clean_sesotho("mahôô-h66"), "mahôô-hôô")
+        self.assertEqual(clean_sesotho("khohlo e t3esane"), "khohlo e tšesane")
+        self.assertEqual(clean_sesotho("1 setšelo"), "setšelo")
+        self.assertEqual(clean_sesotho("e tlang e seng ka nako. 1"), "e tlang e seng ka nako")
+
+    def test_real_numbers_and_ambiguous_digits_are_kept(self):
+        for value in ("tekanyo ea bolelele ( yarede tse 1760 )", "chelete e etsang 2/",
+                      "Bo (1)", "6 gorofo", "ho 216", "e 1 tang ho loana"):
+            self.assertEqual(clean_sesotho(value), value)
+        self.assertEqual(review_flags("6 gorofo"), ["digit"])
+
     def test_uncertain_noise_is_flagged_not_changed(self):
-        self.assertEqual(clean_sesotho("bohl6k6"), "bohl6k6")
-        self.assertEqual(review_flags("bohl6k6"), ["digit"])
         self.assertIn("capital_inside_word", review_flags("tbathO"))
         self.assertIn("unbalanced_parenthesis", review_flags("mesili)"))
         self.assertEqual(review_flags("ho thibela (stop)"), [])
