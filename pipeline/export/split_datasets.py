@@ -5,6 +5,7 @@ import re
 from typing import Dict, Iterable, List, Tuple
 
 from pos import canonicalize_pos
+from sesotho_clean import clean_sesotho
 
 
 def stable_hash(parts: Iterable[str], prefix: str, length: int = 16) -> str:
@@ -49,7 +50,7 @@ def normalize_headword_sesotho(value) -> List[Dict[str, str]]:
 
     for item in value:
         if isinstance(item, str):
-            orth = item.strip()
+            orth = clean_sesotho(item)
             if not orth:
                 continue
             normalized.append(
@@ -65,7 +66,7 @@ def normalize_headword_sesotho(value) -> List[Dict[str, str]]:
         if not isinstance(item, dict):
             continue
 
-        orth = str(item.get("orthographic", "")).strip()
+        orth = clean_sesotho(str(item.get("orthographic", "")))
         if not orth:
             continue
         normalized.append(
@@ -129,7 +130,9 @@ def normalize_sense(entry_id: str, sense: Dict, sense_index: int, hw_sesotho: Li
     if not isinstance(definition, str):
         definition = ""
 
-    terms = to_string_list(sense.get("sesotho_term"))
+    terms = list(dict.fromkeys(
+        t for t in (clean_sesotho(x) for x in to_string_list(sense.get("sesotho_term"))) if t
+    ))
     if not terms and hw_sesotho:
         terms = [hw_sesotho[0]["orthographic"]]
 
