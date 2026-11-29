@@ -4,6 +4,8 @@ import json
 import re
 from typing import Dict, Iterable, List, Tuple
 
+from pos import canonicalize_pos
+
 
 def stable_hash(parts: Iterable[str], prefix: str, length: int = 16) -> str:
     joined = "|".join(parts)
@@ -139,28 +141,8 @@ def normalize_sense(entry_id: str, sense: Dict, sense_index: int, hw_sesotho: Li
     return out
 
 
-def normalize_pos(value) -> List[Dict[str, str]]:
-    normalized = []
-    if isinstance(value, str):
-        value = [value]
-    if not isinstance(value, list):
-        return normalized
-
-    for item in value:
-        if isinstance(item, dict):
-            tag = str(item.get("tag", "")).strip()
-            full = str(item.get("full", "")).strip()
-            if tag:
-                normalized.append({"tag": tag, "full": full or tag.capitalize()})
-            continue
-        
-        if isinstance(item, str):
-            tag = item.strip().lower()
-            if tag:
-                normalized.append({"tag": tag, "full": tag.capitalize()})
-            continue
-            
-    return normalized
+def normalize_pos(value) -> List[Dict]:
+    return canonicalize_pos(value)
 
 
 def split_datasets(dictionary: List[Dict]) -> Tuple[List[Dict], List[Dict], List[Dict]]:

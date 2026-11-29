@@ -26,12 +26,54 @@
         "type": "array",
         "items": {
           "type": "object",
+          "required": [
+            "tag",
+            "full"
+          ],
+          "additionalProperties": false,
           "properties": {
             "tag": {
-              "type": "string"
+              "enum": [
+                "noun",
+                "verb",
+                "adjective",
+                "adverb",
+                "pronoun",
+                "preposition",
+                "conjunction",
+                "interjection",
+                "particle",
+                "prefix",
+                "unknown"
+              ]
             },
             "full": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
+            },
+            "features": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "transitive",
+                  "intransitive",
+                  "reflexive",
+                  "passive",
+                  "perfect",
+                  "subjunctive",
+                  "proper",
+                  "phrase",
+                  "locative",
+                  "possessive",
+                  "negative"
+                ]
+              }
+            },
+            "source_tag": {
+              "type": "string",
+              "minLength": 1
             }
           }
         }

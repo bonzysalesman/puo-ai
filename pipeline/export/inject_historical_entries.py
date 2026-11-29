@@ -2,6 +2,7 @@ import argparse
 import json
 
 from integrity import make_unique_sense_id
+from pos import canonicalize_pos
 from split_datasets import split_datasets
 
 
@@ -123,11 +124,9 @@ def inject_staged_entries_split(
                             existing_defs.add(d)
                             merged_senses += 1
                     # Merge POS tags where useful.
-                    target_pos = target.setdefault("pos", [])
-                    incoming_pos = entry.get("pos", [])
-                    for p in incoming_pos:
-                        if p not in target_pos:
-                            target_pos.append(p)
+                    target["pos"] = canonicalize_pos(
+                        list(target.get("pos", [])) + list(entry.get("pos", []))
+                    )
                 continue
             for sense in entry.get("senses", []):
                 if isinstance(sense, dict):
