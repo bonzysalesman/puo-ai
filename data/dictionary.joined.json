@@ -136771,56 +136771,16 @@
     "senses": [
       {
         "sense_id": "st_JAC_63404088_s1",
-        "definition_en": ", sixth; Ja",
+        "definition_en": "fourth; la bone, Thursday",
         "sesotho_term": [
           "bone"
         ],
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.198: \"bone (6), sixth; la bone, Thursday\"; \"sixth\" struck out and \"fourth\" written in by hand",
         "usage_example": {
           "sesotho": "Ea e-ba mantsiboea 'me ea e-ba hoseng, letsatsi la bone.",
           "english": "And there was evening and there was morning, a fourth day.",
           "source": "Historical Batch Enrichment (Verse v1001019)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_17b26760",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "Thursda",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "Thursda"
-    ],
-    "morphology": {
-      "root": "Thursda",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_17b26760_s1",
-        "definition_en": "y",
-        "sesotho_term": [
-          "Thursda"
-        ]
       }
     ],
     "thesaurus": {
@@ -137413,10 +137373,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_9c0e2cbe_s1",
-        "definition_en": "uight; bo-",
+        "definition_en": "night; bosiu bo boholo, midnight",
         "sesotho_term": [
           "bosiu"
         ],
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.198: \"bosiu (6) masiu, night: bosiu bo boholo, midnight\"",
         "usage_example": {
           "sesotho": "le ho laola motšehare le bosiu le ho etsa karohano pakeng tsa leseli le lefifi. Joale Molimo a bona hore ho molemo.",
           "english": "and to dominate by day and by night and to make a division between the light and the darkness. Then God saw that it was good.",
@@ -138491,20 +138452,20 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "adverb",
+        "full": "Adverb"
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Jat",
+        "orthographic": "fatše",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Jat"
+      "fatše"
     ],
     "morphology": {
       "root": "Jat",
@@ -138514,10 +138475,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_53d15f88_s1",
-        "definition_en": "8e, adv., on",
+        "definition_en": "adv., on the ground, down",
         "sesotho_term": [
-          "Jat"
-        ]
+          "fatše"
+        ],
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.199: \"fatše, adv., on the ground, down\"; OCR read \"Jat 8e\" and wrapped the gloss after fariki"
       }
     ],
     "thesaurus": {
@@ -140449,6 +140411,10 @@
       {
         "tag": "verb",
         "full": "Verb"
+      },
+      {
+        "tag": "conjunction",
+        "full": "Conjunction"
       }
     ],
     "headword_sesotho": [
@@ -140470,10 +140436,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_4273fe63_s1",
-        "definition_en": ", conj., that (expressing |",
+        "definition_en": "conj., that (expressing a fact, see L. 41, §3)",
         "sesotho_term": [
           "hoba"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.200: \"hoba, conj., that (expressing a fact, see L. 41, §3)\""
       },
       {
         "sense_id": "st_MAB_B12_cd53154d_s1",
@@ -140927,8 +140894,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "adjective",
+        "full": "Adjective"
       }
     ],
     "headword_sesotho": [
@@ -140950,10 +140917,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_37bfb550_s1",
-        "definition_en": ", adj, great, big, old",
+        "definition_en": "adj., great, big, old",
         "sesotho_term": [
           "holo"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.200: \"—holo, adj., great, big, old\" (adjective root)"
       }
     ],
     "thesaurus": {
@@ -142941,14 +142909,14 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "katst",
+        "orthographic": "katse",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "katst"
+      "katse"
     ],
     "morphology": {
       "root": "katst",
@@ -142960,8 +142928,9 @@
         "sense_id": "st_JAC_a234106a_s1",
         "definition_en": "for., cat",
         "sesotho_term": [
-          "katst"
-        ]
+          "katse"
+        ],
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.201: \"katse (5) likatse, for., cat\""
       }
     ],
     "thesaurus": {
@@ -143122,92 +143091,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_a8cb37cc_s1",
-        "definition_en": "a fine",
+        "definition_en": "a fine person; adj., good, virtuous",
         "sesotho_term": [
           "khabane"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_ab4fdce3",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "person",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "person"
-    ],
-    "morphology": {
-      "root": "person",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_ab4fdce3_s1",
-        "definition_en": "; adj., good, vir-",
-        "sesotho_term": [
-          "person"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_3f0cc642",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "tuou",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "tuou"
-    ],
-    "morphology": {
-      "root": "tuou",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_3f0cc642_s1",
-        "definition_en": "s",
-        "sesotho_term": [
-          "tuou"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.202: \"khabane (5) likhabane, a fine person; adj., good, virtuous\""
       }
     ],
     "thesaurus": {
@@ -148209,14 +148097,14 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Ithlong",
+        "orthographic": "lihlong",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Ithlong"
+      "lihlong"
     ],
     "morphology": {
       "root": "Ithlong",
@@ -148226,92 +148114,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_3921f84a_s1",
-        "definition_en": ", no sing., shame,",
+        "definition_en": "no sing., shame, bashfulness; adj., shameful, bashful",
         "sesotho_term": [
-          "Ithlong"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_86cf615a",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "bashfulness",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bashfulness"
-    ],
-    "morphology": {
-      "root": "bashfulness",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "2"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_86cf615a_s1",
-        "definition_en": "; adj, sha-",
-        "sesotho_term": [
-          "bashfulness"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_75cf3e9d",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "mefnl",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mefnl"
-    ],
-    "morphology": {
-      "root": "mefnl",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_75cf3e9d_s1",
-        "definition_en": ", bashfal",
-        "sesotho_term": [
-          "mefnl"
-        ]
+          "lihlong"
+        ],
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.204: \"lihlong (5), no sing., shame, bashfulness; adj., sha-mefull, bashful\""
       }
     ],
     "thesaurus": {
@@ -158058,14 +157865,14 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ses",
+        "orthographic": "sesu",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ses"
+      "sesu"
     ],
     "morphology": {
       "root": "ses",
@@ -158077,9 +157884,9 @@
         "sense_id": "st_JAC_2eefd84b_s1",
         "definition_en": "dung used as fuel",
         "sesotho_term": [
-          "ses"
+          "sesu"
         ],
-        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: fuel"
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.209: \"sesu (4) lisu, dung used as fuel\""
       }
     ],
     "thesaurus": {
@@ -158244,47 +158051,6 @@
         "definition_en": "gun",
         "sesotho_term": [
           "sethunya"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_36e8b0a9",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "used",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "used"
-    ],
-    "morphology": {
-      "root": "used",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_36e8b0a9_s1",
-        "definition_en": "as",
-        "sesotho_term": [
-          "used"
         ]
       }
     ],

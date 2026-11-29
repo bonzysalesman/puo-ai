@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "pipeline" / "histo
 from fix_jacottet_lost_glosses import FIXES, apply_fixes  # noqa: E402
 import repair_jacottet_fragments as rjf  # noqa: E402
 import review_jacottet_fragments as review  # noqa: E402
+import fix_jacottet_headwords as hw  # noqa: E402
 
 
 def entry(eid, st, defn):
@@ -108,6 +109,42 @@ class ReviewedFragmentTests(unittest.TestCase):
         for eid, (_k, gloss) in review.DECISIONS.items():
             if gloss:
                 self.assertEqual(by_id[eid]["senses"][0]["definition_en"], gloss)
+
+
+class HeadwordFixTests(unittest.TestCase):
+    def test_renames_refixes_pos_and_folds(self):
+        lex = [entry("st_JAC_a", "Jat", "8e, adv., on"), entry("st_JAC_b", "khabane", "a fine"),
+               entry("st_JAC_c", "person", "; adj., good, vir-"), entry("st_JAC_d", "tuou", "s")]
+        lex[0]["pos"] = [{"tag": "noun", "full": "Noun"}]
+        fixes = {"st_JAC_a": dict(headword="fatše", gloss="adv., on the ground, down", pos="adverb", evidence="x"),
+                 "st_JAC_b": dict(gloss="a fine person; adj., good, virtuous", evidence="x"),
+                 "st_JAC_c": dict(fold_into="st_JAC_b", evidence="x")}
+        kept, removed, fixed, _ = hw.apply_fixes(lex, [], fixes, {"st_JAC_d": "tuou|s"})
+        a = kept[0]
+        self.assertEqual(a["headword_sesotho"][0]["orthographic"], "fatše")
+        self.assertEqual(a["senses"][0]["sesotho_term"], ["fatše"])
+        self.assertEqual([p["tag"] for p in a["pos"]], ["adverb"])
+        self.assertEqual({e["entry_id"]: e["removed_reason"] for e in removed},
+                         {"st_JAC_c": "jacottet_folded_into_st_JAC_b", "st_JAC_d": "jacottet_gloss_fragment"})
+
+    def test_attested_entries_are_not_removed(self):
+        lex = [entry("st_JAC_b", "khabane", "a fine"), entry("st_JAC_c", "person", "; adj.")]
+        atts = [{"attestation_id": "1", "sense_id": "st_JAC_c.s1", "corpus_id": "c"}]
+        _, removed, _, notes = hw.apply_fixes(lex, atts, {"st_JAC_c": dict(fold_into="st_JAC_b", evidence="x")}, {})
+        self.assertEqual(removed, [])
+        self.assertTrue(notes)
+
+    def test_committed_lexicon_has_fixed_headwords(self):
+        path = Path(__file__).resolve().parents[2] / "data" / "lexicon.json"
+        by_id = {e["entry_id"]: e for e in json.loads(path.read_text(encoding="utf-8"))}
+        for eid, fx in hw.FIXES.items():
+            if fx.get("fold_into"):
+                self.assertNotIn(eid, by_id)
+                continue
+            if fx.get("headword"):
+                self.assertEqual(by_id[eid]["headword_sesotho"][0]["orthographic"], fx["headword"])
+            if fx.get("gloss"):
+                self.assertEqual(by_id[eid]["senses"][0]["definition_en"], fx["gloss"])
 
 
 if __name__ == "__main__":
