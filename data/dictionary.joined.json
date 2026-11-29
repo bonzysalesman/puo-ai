@@ -141375,10 +141375,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_b562702f_s1",
-        "definition_en": ")",
+        "definition_en": "if, if only (variant of hoja)",
         "sesotho_term": [
           "hojane"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: hoja, hojane, conj., if, if only  [p.200]"
       }
     ],
     "thesaurus": {
@@ -148139,56 +148140,16 @@
     "morphology": {
       "root": "lentsoe",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
         "sense_id": "st_JAC_bed37609_s1",
-        "definition_en": "(3)",
+        "definition_en": "word",
         "sesotho_term": [
           "lentsoe"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_a374a6ea",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "wor",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "wor"
-    ],
-    "morphology": {
-      "root": "wor",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_a374a6ea_s1",
-        "definition_en": "d",
-        "sesotho_term": [
-          "wor"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: lentsoe (3) | wor | d  [p.203]"
       }
     ],
     "thesaurus": {
@@ -148590,56 +148551,16 @@
     "morphology": {
       "root": "lerapo",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
         "sense_id": "st_JAC_3c186f48_s1",
-        "definition_en": "(3)",
+        "definition_en": "thong",
         "sesotho_term": [
           "lerapo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_a84ca693",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "thon",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "thon"
-    ],
-    "morphology": {
-      "root": "thon",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_a84ca693_s1",
-        "definition_en": "g",
-        "sesotho_term": [
-          "thon"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: lerapo (3) | thon | g  [p.203]"
       }
     ],
     "thesaurus": {
@@ -150399,56 +150320,16 @@
     "morphology": {
       "root": "letsoho",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
         "sense_id": "st_JAC_005605db_s1",
-        "definition_en": "(8)",
+        "definition_en": "hand",
         "sesotho_term": [
           "letsoho"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_ed0f9cbb",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "han",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "han"
-    ],
-    "morphology": {
-      "root": "han",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_ed0f9cbb_s1",
-        "definition_en": "d",
-        "sesotho_term": [
-          "han"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: letsoho (8) | han | d  [p.204]; (8) is OCR for (3)"
       }
     ],
     "thesaurus": {
@@ -154143,68 +154024,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "mokotatste",
+        "orthographic": "mokotatsie",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "mokotatste"
+      "mokotatsie"
     ],
     "morphology": {
       "root": "mokotatste",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
         "sense_id": "st_JAC_4af18b2a_s1",
-        "definition_en": "(2)",
+        "definition_en": "stork",
         "sesotho_term": [
-          "mokotatste"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_4f65e14d",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "stor",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "stor"
-    ],
-    "morphology": {
-      "root": "stor",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_4f65e14d_s1",
-        "definition_en": "k",
-        "sesotho_term": [
-          "stor"
-        ]
+          "mokotatsie"
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: mokotatste (2) | stor | k | mekotatsie  [p.206]; headword matches plural"
       }
     ],
     "thesaurus": {
@@ -154319,15 +154160,16 @@
     "morphology": {
       "root": "mekotatsie",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
         "sense_id": "st_JAC_25ba52d8_s1",
-        "definition_en": ",",
+        "definition_en": "storks (plural of mokotatsie)",
         "sesotho_term": [
           "mekotatsie"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: mokotatsie (2), mekotatsie, stork  [p.206]"
       }
     ],
     "thesaurus": {
@@ -156271,56 +156113,16 @@
     "morphology": {
       "root": "moroetsana",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
         "sense_id": "st_JAC_bec36445_s1",
-        "definition_en": "(1)",
+        "definition_en": "girl",
         "sesotho_term": [
           "moroetsana"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_39934f44",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "gir",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "gir"
-    ],
-    "morphology": {
-      "root": "gir",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_39934f44_s1",
-        "definition_en": "l",
-        "sesotho_term": [
-          "gir"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: moroetsana (1) | gir | l  [p.206]"
       }
     ],
     "thesaurus": {
@@ -156353,15 +156155,16 @@
     "morphology": {
       "root": "baroetsana",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "2"
+      "noun_class": "1"
     },
     "senses": [
       {
         "sense_id": "st_JAC_0ec34e86_s1",
-        "definition_en": ",",
+        "definition_en": "girls (plural of moroetsana)",
         "sesotho_term": [
           "baroetsana"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: moroetsana (1), baroetsana, girl  [p.206]"
       }
     ],
     "thesaurus": {
@@ -157178,56 +156981,16 @@
     "morphology": {
       "root": "motsoala",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
         "sense_id": "st_JAC_8862597e_s1",
-        "definition_en": "(1)",
+        "definition_en": "cousin",
         "sesotho_term": [
           "motsoala"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_5ccec426",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "cousi",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "cousi"
-    ],
-    "morphology": {
-      "root": "cousi",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_5ccec426_s1",
-        "definition_en": "n",
-        "sesotho_term": [
-          "cousi"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: motsoala (1) | cousi | n  [p.207]"
       }
     ],
     "thesaurus": {
@@ -159479,15 +159242,16 @@
     "morphology": {
       "root": "matlung",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "5"
     },
     "senses": [
       {
         "sense_id": "st_JAC_77dc2aab_s1",
-        "definition_en": ")",
+        "definition_en": "in the huts (locative plural of ntlo)",
         "sesotho_term": [
           "matlung"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, recovered from split OCR: ntlo (5), matlo, hut (loc. ..., matlung)  [p.208]"
       }
     ],
     "thesaurus": {

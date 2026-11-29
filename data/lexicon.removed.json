@@ -2459,5 +2459,257 @@
       "antonyms_st": []
     },
     "removed_reason": "placeholder"
+  },
+  {
+    "entry_id": "st_JAC_a374a6ea",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "wor",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "wor"
+    ],
+    "morphology": {
+      "root": "wor",
+      "derivation": "Historical Entry (Jacottet 1906)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_JAC_a374a6ea_s1",
+        "definition_en": "d",
+        "sesotho_term": [
+          "wor"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "jacottet_gloss_fragment"
+  },
+  {
+    "entry_id": "st_JAC_a84ca693",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "thon",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "thon"
+    ],
+    "morphology": {
+      "root": "thon",
+      "derivation": "Historical Entry (Jacottet 1906)",
+      "noun_class": "9"
+    },
+    "senses": [
+      {
+        "sense_id": "st_JAC_a84ca693_s1",
+        "definition_en": "g",
+        "sesotho_term": [
+          "thon"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "jacottet_gloss_fragment"
+  },
+  {
+    "entry_id": "st_JAC_ed0f9cbb",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "han",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "han"
+    ],
+    "morphology": {
+      "root": "han",
+      "derivation": "Historical Entry (Jacottet 1906)",
+      "noun_class": "9"
+    },
+    "senses": [
+      {
+        "sense_id": "st_JAC_ed0f9cbb_s1",
+        "definition_en": "d",
+        "sesotho_term": [
+          "han"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "jacottet_gloss_fragment"
+  },
+  {
+    "entry_id": "st_JAC_4f65e14d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "stor",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "stor"
+    ],
+    "morphology": {
+      "root": "stor",
+      "derivation": "Historical Entry (Jacottet 1906)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_JAC_4f65e14d_s1",
+        "definition_en": "k",
+        "sesotho_term": [
+          "stor"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "jacottet_gloss_fragment"
+  },
+  {
+    "entry_id": "st_JAC_39934f44",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "gir",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "gir"
+    ],
+    "morphology": {
+      "root": "gir",
+      "derivation": "Historical Entry (Jacottet 1906)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_JAC_39934f44_s1",
+        "definition_en": "l",
+        "sesotho_term": [
+          "gir"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "jacottet_gloss_fragment"
+  },
+  {
+    "entry_id": "st_JAC_5ccec426",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "cousi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "cousi"
+    ],
+    "morphology": {
+      "root": "cousi",
+      "derivation": "Historical Entry (Jacottet 1906)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_JAC_5ccec426_s1",
+        "definition_en": "n",
+        "sesotho_term": [
+          "cousi"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "jacottet_gloss_fragment"
   }
 ]
