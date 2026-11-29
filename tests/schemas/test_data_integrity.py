@@ -40,6 +40,14 @@ class DataIntegrityTests(unittest.TestCase):
         self._assert_clean("dangling_sense_refs")
         self._assert_clean("dangling_corpus_refs")
 
+    def test_no_junk_entries(self):
+        # NKJV list only, so the result doesn't depend on the machine's /usr/share/dict.
+        from delete_junk_entries import classify
+        from headword_check import load_wordlist
+        words = load_wordlist(["sources/nkjv_wordlist.txt"])
+        junk = [e["entry_id"] for e in _load("lexicon.json") if classify(e, words)[0] == "junk"]
+        self.assertEqual(junk, [], f"{len(junk)} junk entries, e.g. {junk[:5]}")
+
     def test_no_duplicate_english_sesotho_headword_pairs(self):
         # Sesotho-only headwords may legitimately repeat (homographs).
         from merge_duplicate_entries import headword_key

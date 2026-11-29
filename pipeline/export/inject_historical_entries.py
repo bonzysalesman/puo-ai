@@ -2,6 +2,7 @@ import argparse
 import json
 import os
 
+from delete_junk_entries import classify as classify_junk
 from headword_check import DEFAULT_WORDLISTS, HeadwordChecker, load_wordlist
 from integrity import make_unique_sense_id
 from pos import canonicalize_pos
@@ -101,6 +102,7 @@ def inject_staged_entries_split(
         checker = HeadwordChecker(wordlist, existing_entry_by_en.keys())
     review = []
 
+    junk_skipped = 0
     injected_entries = 0
     injected_corpus = 0
     injected_attestations = 0
@@ -115,6 +117,9 @@ def inject_staged_entries_split(
         sense_remap = {}
         for entry in staged_lexicon:
             total_processed += 1
+            if classify_junk(entry, wordlist or set())[0] == "junk":
+                junk_skipped += 1
+                continue
             key = _headword_key(entry)
             en_key = str(entry.get("headword_english", "")).strip().lower()
             if key in existing_headword_keys:
@@ -224,6 +229,7 @@ def inject_staged_entries_split(
 
     print(f"Processed {total_processed} staged entries across files.")
     print(f"Injected entries: {injected_entries}")
+    print(f"Skipped as junk (placeholders, no content): {junk_skipped}")
     print(f"Merged senses into existing headwords: {merged_senses}")
     print(f"Injected corpus rows: {injected_corpus}")
     print(f"Injected attestations: {injected_attestations}")
