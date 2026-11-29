@@ -136174,51 +136174,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_6cf62d8b_s1",
-        "definition_en": ", lightness; adj.",
+        "definition_en": "lightness; adj. light",
         "sesotho_term": [
           "bobebe"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_53d5341f",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ligh",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ligh"
-    ],
-    "morphology": {
-      "root": "ligh",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_53d5341f_s1",
-        "definition_en": "t",
-        "sesotho_term": [
-          "ligh"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: light"
       }
     ],
     "thesaurus": {
@@ -137197,57 +137157,17 @@
     "senses": [
       {
         "sense_id": "st_JAC_e3a8ea57_s1",
-        "definition_en": "for., gimlet,",
+        "definition_en": "for., gimlet, auger",
         "sesotho_term": [
           "bere"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: auger"
       },
       {
         "sense_id": "st_MAB_DEMO_fa2a000a_s1",
         "definition_en": "Bear.",
         "sesotho_term": [
           "Bere"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_b11aaed7",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "auge",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "auge"
-    ],
-    "morphology": {
-      "root": "auge",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_b11aaed7_s1",
-        "definition_en": "r",
-        "sesotho_term": [
-          "auge"
         ]
       }
     ],
@@ -137327,51 +137247,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_e7a0aeba_s1",
-        "definition_en": "meno e le ‘melt (6),",
+        "definition_en": "meno e le ‘melt (6), eighth",
         "sesotho_term": [
           "boroba"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_b09613c0",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "eigt",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "eigt"
-    ],
-    "morphology": {
-      "root": "eigt",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_b09613c0_s1",
-        "definition_en": "h",
-        "sesotho_term": [
-          "eigt"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: eigth"
       }
     ],
     "thesaurus": {
@@ -137908,10 +137788,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_6640b67e_s1",
-        "definition_en": ", (fem., —chitjana)",
+        "definition_en": "(fem., —chitjana) adj.; round, hornless (ox)",
         "sesotho_term": [
           "chitja"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: adj.; round, — hornless"
       }
     ],
     "thesaurus": {
@@ -138296,51 +138177,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_c2762ad6_s1",
-        "definition_en": "tor., bu-",
+        "definition_en": "tor., bucket",
         "sesotho_term": [
           "emere"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_468e5982",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "cke",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "cke"
-    ],
-    "morphology": {
-      "root": "cke",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_468e5982_s1",
-        "definition_en": "t",
-        "sesotho_term": [
-          "cke"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: cket"
       }
     ],
     "thesaurus": {
@@ -138419,10 +138260,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_164fe789_s1",
-        "definition_en": ", adv. (with negative verb",
+        "definition_en": "adv. (with negative verb to be) not there (see L. 25, §4)",
         "sesotho_term": [
           "ev"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: to be) not there (see | L. 25, §4)"
       }
     ],
     "thesaurus": {
@@ -138754,51 +138596,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_72a2fac4_s1",
-        "definition_en": "for.. pig,",
+        "definition_en": "for.. pig, pork",
         "sesotho_term": [
           "fartki"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_e3ce9a5a",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "por",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "por"
-    ],
-    "morphology": {
-      "root": "por",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_e3ce9a5a_s1",
-        "definition_en": "k",
-        "sesotho_term": [
-          "por"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: pork"
       }
     ],
     "thesaurus": {
@@ -139406,51 +139208,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_4c8fa43d_s1",
-        "definition_en": "meno ele ’melt, adv.,",
+        "definition_en": "meno ele ’melt, adv., eight times",
         "sesotho_term": [
           "haboroba"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_49eb4850",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "cight",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "cight"
-    ],
-    "morphology": {
-      "root": "cight",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_49eb4850_s1",
-        "definition_en": "times",
-        "sesotho_term": [
-          "cight"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: cight times"
       }
     ],
     "thesaurus": {
@@ -139642,51 +139404,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_8a14e3ec_s1",
-        "definition_en": ", adv., so much, as",
+        "definition_en": "adv., so much, as much",
         "sesotho_term": [
           "hakalo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_812412ee",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "muc",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "muc"
-    ],
-    "morphology": {
-      "root": "muc",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_812412ee_s1",
-        "definition_en": "h",
-        "sesotho_term": [
-          "muc"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: much"
       }
     ],
     "thesaurus": {
@@ -140702,51 +140424,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_42598a52_s1",
-        "definition_en": ", adv., at my",
+        "definition_en": "adv., at my parents’ house",
         "sesotho_term": [
           "heso"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_e40d05d4",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "th",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "th"
-    ],
-    "morphology": {
-      "root": "th",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_e40d05d4_s1",
-        "definition_en": "e",
-        "sesotho_term": [
-          "th"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: the | parents ’ | house"
       }
     ],
     "thesaurus": {
@@ -141437,10 +141119,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_e06a97d2_s1",
-        "definition_en": ", conj., that (expressing",
+        "definition_en": "conj., that (expressing a fact, see L. 41, §3)",
         "sesotho_term": [
           "hore"
         ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: a see L. 41, §3)",
         "usage_example": {
           "sesotho": "Kahoo Molimo a e beha sepakapakeng sa maholimo hore e khanye holim'a lefatše,",
           "english": "Thus God put them in the expanse of the heavens to shine upon the earth",
@@ -141565,10 +141248,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_b84b1a8c_s1",
-        "definition_en": ", adv.,",
+        "definition_en": "adv., in the morning",
         "sesotho_term": [
           "hosasane"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: inorning ® . | in the"
       }
     ],
     "thesaurus": {
@@ -142155,56 +141839,16 @@
     "senses": [
       {
         "sense_id": "st_JAC_b7dd93d5_s1",
-        "definition_en": ", prep., by, with, in, accor-",
+        "definition_en": "prep., by, with, in, according to (see L. 21, §7; L. 22, §4)",
         "sesotho_term": [
           "ka"
         ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: ding to (see I. 21, §7; | L. 22, §+)",
         "usage_example": {
           "sesotho": "Ka mor'a moo Molimo a bona hore leseli le molemo, 'me Molimo a hlahisa karohano pakeng tsa leseli le lefifi.",
           "english": "After that God saw that the light was good, and God began to divide the light from the darkness.",
           "source": "Historical Batch Enrichment (Verse v1001004)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_6d0e2ce4",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ding",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ding"
-    ],
-    "morphology": {
-      "root": "ding",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_6d0e2ce4_s1",
-        "definition_en": "to (see I. 21, §7;",
-        "sesotho_term": [
-          "ding"
-        ]
       }
     ],
     "thesaurus": {
@@ -142242,51 +141886,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_67f72dd1_s1",
-        "definition_en": "? adj., how many P",
+        "definition_en": "? adj., how many ? with negat. verb to be: few (see L. 17, §3)",
         "sesotho_term": [
           "kae"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_daf061b7",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "few",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "few"
-    ],
-    "morphology": {
-      "root": "few",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_daf061b7_s1",
-        "definition_en": "(see L, 17 §3)",
-        "sesotho_term": [
-          "few"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: with negat. verb to be: | few (see L, 17 §3)"
       }
     ],
     "thesaurus": {
@@ -142324,51 +141928,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_ad0efe2c_s1",
-        "definition_en": "judg-",
+        "definition_en": "judgment",
         "sesotho_term": [
           "kahlolo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_fb283374",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "men",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "men"
-    ],
-    "morphology": {
-      "root": "men",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_fb283374_s1",
-        "definition_en": "t",
-        "sesotho_term": [
-          "men"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: ment"
       }
     ],
     "thesaurus": {
@@ -142529,51 +142093,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_5cf5622f_s1",
-        "definition_en": "for.,",
+        "definition_en": "for., turkey",
         "sesotho_term": [
           "kalakune"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_35f8fd12",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "turke",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "turke"
-    ],
-    "morphology": {
-      "root": "turke",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_35f8fd12_s1",
-        "definition_en": "y",
-        "sesotho_term": [
-          "turke"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: turkey"
       }
     ],
     "thesaurus": {
@@ -143186,51 +142710,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_fb842b0a_s1",
-        "definition_en": "likarik’, for., cart,",
+        "definition_en": "likarik’, for., cart, carriage",
         "sesotho_term": [
           "hartki"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_93696422",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "carriag",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "carriag"
-    ],
-    "morphology": {
-      "root": "carriag",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_93696422_s1",
-        "definition_en": "e",
-        "sesotho_term": [
-          "carriag"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: carriage"
       }
     ],
     "thesaurus": {
@@ -143391,51 +142875,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_f3c2ba25_s1",
-        "definition_en": ", adv, underneath,",
+        "definition_en": "adv, underneath, below",
         "sesotho_term": [
           "katlase"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_2a1ca8b3",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "belo",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "belo"
-    ],
-    "morphology": {
-      "root": "belo",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_2a1ca8b3_s1",
-        "definition_en": "w",
-        "sesotho_term": [
-          "belo"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: below"
       }
     ],
     "thesaurus": {
@@ -144008,51 +143452,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_d9623760_s1",
-        "definition_en": "for.,",
+        "definition_en": "for., spade",
         "sesotho_term": [
           "kharafu"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_5cb573f3",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "spad",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "spad"
-    ],
-    "morphology": {
-      "root": "spad",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_5cb573f3_s1",
-        "definition_en": "e",
-        "sesotho_term": [
-          "spad"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: spade"
       }
     ],
     "thesaurus": {
@@ -144505,51 +143909,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_f0c6f1dd_s1",
-        "definition_en": ", adj., short,",
+        "definition_en": "adj., short, little",
         "sesotho_term": [
           "hkhutšoanyane"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_d0e78a92",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "littl",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "littl"
-    ],
-    "morphology": {
-      "root": "littl",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_d0e78a92_s1",
-        "definition_en": "e",
-        "sesotho_term": [
-          "littl"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: little"
       }
     ],
     "thesaurus": {
@@ -144669,10 +144033,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_1b5ede68_s1",
-        "definition_en": ", adv., there yonder;",
+        "definition_en": "adv., there yonder; (ka) koana ho, prep., on the farther side of",
         "sesotho_term": [
           "koana"
         ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: the farther side of",
         "usage_example": {
           "sesotho": "Joale lefatše le ne le se na sebōpeho ebile le se na letho 'me lefifi le ne le le holim'a boliba; matla a sebetsang a Molimo a ne a e-ea koana le koana holim'a metsi.",
           "english": "Now the earth was formless and desolate, and there was darkness upon the surface of the watery deep, and God's active force was moving about over the surface of the waters.",
@@ -146209,51 +145574,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_4d67569c_s1",
-        "definition_en": "court,",
+        "definition_en": "court, tribunal",
         "sesotho_term": [
           "lekhotla"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_6ddb0e45",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "tribuna",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "tribuna"
-    ],
-    "morphology": {
-      "root": "tribuna",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_6ddb0e45_s1",
-        "definition_en": "l",
-        "sesotho_term": [
-          "tribuna"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: tribunal"
       }
     ],
     "thesaurus": {
@@ -146703,51 +146028,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_453ff27f_s1",
-        "definition_en": "manaka and lina-",
+        "definition_en": "manaka and linaka, horn",
         "sesotho_term": [
           "lenaka"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_dcc48dff",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "mamaty",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mamaty"
-    ],
-    "morphology": {
-      "root": "mamaty",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_dcc48dff_s1",
-        "definition_en": ",",
-        "sesotho_term": [
-          "mamaty"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: mamaty, | ka, horn"
       }
     ],
     "thesaurus": {
@@ -147406,51 +146691,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_e7f49c81_s1",
-        "definition_en": "last year's",
+        "definition_en": "last year's calf",
         "sesotho_term": [
           "lerole"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_0f5b8e8c",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "cal",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "cal"
-    ],
-    "morphology": {
-      "root": "cal",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_0f5b8e8c_s1",
-        "definition_en": "f",
-        "sesotho_term": [
-          "cal"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: calf"
       }
     ],
     "thesaurus": {
@@ -147488,51 +146733,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_c56d66a7_s1",
-        "definition_en": "maréle and lthile,",
+        "definition_en": "maréle and lthile, dust",
         "sesotho_term": [
           "lerdle"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_dab2bcd0",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "dus",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "dus"
-    ],
-    "morphology": {
-      "root": "dus",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_dab2bcd0_s1",
-        "definition_en": "t",
-        "sesotho_term": [
-          "dus"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: dust"
       }
     ],
     "thesaurus": {
@@ -147693,51 +146898,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_c1552042_s1",
-        "definition_en": "marumo,",
+        "definition_en": "marumo, assegai, spear",
         "sesotho_term": [
           "lernmo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_e0a37410",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "assega",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "assega"
-    ],
-    "morphology": {
-      "root": "assega",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_e0a37410_s1",
-        "definition_en": "i",
-        "sesotho_term": [
-          "assega"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: assegai | spear,"
       }
     ],
     "thesaurus": {
@@ -148269,51 +147434,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_177e4da2_s1",
-        "definition_en": "dran-",
+        "definition_en": "drunkard",
         "sesotho_term": [
           "letahoa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_6d05ddbc",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "kar",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "kar"
-    ],
-    "morphology": {
-      "root": "kar",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_6d05ddbc_s1",
-        "definition_en": "d",
-        "sesotho_term": [
-          "kar"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: kard"
       }
     ],
     "thesaurus": {
@@ -149018,51 +148143,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_937e7973_s1",
-        "definition_en": "for.,",
+        "definition_en": "for., shop, store",
         "sesotho_term": [
           "lerenkele"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_b77dd6f4",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "shop",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "shop"
-    ],
-    "morphology": {
-      "root": "shop",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_b77dd6f4_s1",
-        "definition_en": ", store",
-        "sesotho_term": [
-          "shop"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: shop, store"
       }
     ],
     "thesaurus": {
@@ -149552,51 +148637,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_f8110dbf_s1",
-        "definition_en": "bo-malame, ma-",
+        "definition_en": "bo-malame, maternal uncle",
         "sesotho_term": [
           "malome"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_819cd7e6",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ternal",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ternal"
-    ],
-    "morphology": {
-      "root": "ternal",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_819cd7e6_s1",
-        "definition_en": "uncle",
-        "sesotho_term": [
-          "ternal"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: ternal uncle"
       }
     ],
     "thesaurus": {
@@ -150016,51 +149061,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_28f5680d_s1",
-        "definition_en": ", loc. of maoba, adv.,",
+        "definition_en": "loc. of maoba, adv., some time ago",
         "sesotho_term": [
           "maobeng"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_d9437957",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "some",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "some"
-    ],
-    "morphology": {
-      "root": "some",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_d9437957_s1",
-        "definition_en": "time ago",
-        "sesotho_term": [
-          "some"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: some time ago"
       }
     ],
     "thesaurus": {
@@ -150221,10 +149226,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_ba8a80b2_s1",
-        "definition_en": ", no sing., strength ;",
+        "definition_en": "no sing., strength ; adj. strong",
         "sesotho_term": [
           "matla"
         ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: adj. strong",
         "usage_example": {
           "sesotho": "Joale lefatše le ne le se na sebōpeho ebile le se na letho 'me lefifi le ne le le holim'a boliba; matla a sebetsang a Molimo a ne a e-ea koana le koana holim'a metsi.",
           "english": "Now the earth was formless and desolate, and there was darkness upon the surface of the watery deep, and God's active force was moving about over the surface of the waters.",
@@ -150309,51 +149315,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_7883ac5c_s1",
-        "definition_en": ", pl. of moso, early",
+        "definition_en": "pl. of moso, early morning; ka meso, adv., in the early morning",
         "sesotho_term": [
           "meso"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_8bde05fa",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "morning",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "morning"
-    ],
-    "morphology": {
-      "root": "morning",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_8bde05fa_s1",
-        "definition_en": "; ka meso, adv.,",
-        "sesotho_term": [
-          "morning"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: morning; ka meso, adv., | in the early morning"
       }
     ],
     "thesaurus": {
@@ -150561,51 +149527,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_b716ec9c_s1",
-        "definition_en": "ne-",
+        "definition_en": "nephew, niece",
         "sesotho_term": [
           "mochana"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_5254f0b5",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "phew",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "phew"
-    ],
-    "morphology": {
-      "root": "phew",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_5254f0b5_s1",
-        "definition_en": ", niece",
-        "sesotho_term": [
-          "phew"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: phew, niece"
       }
     ],
     "thesaurus": {
@@ -151146,51 +150072,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_8b0d373f_s1",
-        "definition_en": "pick,",
+        "definition_en": "pick, plough",
         "sesotho_term": [
           "mohoma"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_694ffca7",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ploug",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ploug"
-    ],
-    "morphology": {
-      "root": "ploug",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_694ffca7_s1",
-        "definition_en": "h",
-        "sesotho_term": [
-          "ploug"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: plough"
       }
     ],
     "thesaurus": {
@@ -151353,10 +150239,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_a21f3879_s1",
-        "definition_en": "ser-",
+        "definition_en": "servant",
         "sesotho_term": [
           "mohlanka"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: vant."
       }
     ],
     "thesaurus": {
@@ -151687,51 +150574,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_f3652877_s1",
-        "definition_en": "out-",
+        "definition_en": "outhouse, kitchen",
         "sesotho_term": [
           "mokhoro"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_ebb73802",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "house",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "house"
-    ],
-    "morphology": {
-      "root": "house",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "15"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_ebb73802_s1",
-        "definition_en": ", kitchen",
-        "sesotho_term": [
-          "house"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: house, kitchen"
       }
     ],
     "thesaurus": {
@@ -152189,10 +151036,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_319ceb0d_s1",
-        "definition_en": "herd",
+        "definition_en": "herd boy",
         "sesotho_term": [
           "molisana"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: boy"
       }
     ],
     "thesaurus": {
@@ -152359,10 +151207,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_23f4b167_s1",
-        "definition_en": "vede-",
+        "definition_en": "redeemer",
         "sesotho_term": [
           "molopolli"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: mer"
       }
     ],
     "thesaurus": {
@@ -152446,51 +151295,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_94ae003c_s1",
-        "definition_en": "noise,",
+        "definition_en": "noise, sound",
         "sesotho_term": [
           "molumo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_df403fd2",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "soun",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "soun"
-    ],
-    "morphology": {
-      "root": "soun",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_df403fd2_s1",
-        "definition_en": "d",
-        "sesotho_term": [
-          "soun"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: sound"
       }
     ],
     "thesaurus": {
@@ -152528,51 +151337,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_59d09d70_s1",
-        "definition_en": "wil",
+        "definition_en": "willow tree",
         "sesotho_term": [
           "moluoane"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_b0886a11",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "low",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "low"
-    ],
-    "morphology": {
-      "root": "low",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_b0886a11_s1",
-        "definition_en": "tree",
-        "sesotho_term": [
-          "low"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: low tree"
       }
     ],
     "thesaurus": {
@@ -152945,51 +151714,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_0a627d73_s1",
-        "definition_en": "’ (2), wild rasp-",
+        "definition_en": "’ (2), wild raspberry",
         "sesotho_term": [
           "monokotgoa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_b231d332",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "berr",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "berr"
-    ],
-    "morphology": {
-      "root": "berr",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_b231d332_s1",
-        "definition_en": "y",
-        "sesotho_term": [
-          "berr"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: berry"
       }
     ],
     "thesaurus": {
@@ -153068,51 +151797,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_5b422159_s1",
-        "definition_en": "door",
+        "definition_en": "doorway",
         "sesotho_term": [
           "monyako"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_a5acdaea",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "wa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "wa"
-    ],
-    "morphology": {
-      "root": "wa",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_a5acdaea_s1",
-        "definition_en": "y",
-        "sesotho_term": [
-          "wa"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: way"
       }
     ],
     "thesaurus": {
@@ -153238,10 +151927,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_2b2f1bc8_s1",
-        "definition_en": "reward,",
+        "definition_en": "reward, payment",
         "sesotho_term": [
           "moputso"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: payment,"
       }
     ],
     "thesaurus": {
@@ -153612,51 +152302,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_807cfee7_s1",
-        "definition_en": ", (2) mertt?, shadow",
+        "definition_en": "(2) meriti, shadow (of a tree, a hut etc.), shade",
         "sesotho_term": [
           "moritt"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_c07b3f0e",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "shad",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "shad"
-    ],
-    "morphology": {
-      "root": "shad",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_c07b3f0e_s1",
-        "definition_en": "e",
-        "sesotho_term": [
-          "shad"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: shade"
       }
     ],
     "thesaurus": {
@@ -153901,51 +152551,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_47a152cc_s1",
-        "definition_en": "barut?, teacher,",
+        "definition_en": "barut?, teacher, missionary",
         "sesotho_term": [
           "morutt"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_05c2bc0c",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "missionar",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "missionar"
-    ],
-    "morphology": {
-      "root": "missionar",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_05c2bc0c_s1",
-        "definition_en": "y",
-        "sesotho_term": [
-          "missionar"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: missionary"
       }
     ],
     "thesaurus": {
@@ -155273,51 +153883,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_55e97403_s1",
-        "definition_en": "-kola, adv., the year",
+        "definition_en": "-kola, adv., the year before last",
         "sesotho_term": [
           "nyoahola"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_c8547fc6",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "before",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "before"
-    ],
-    "morphology": {
-      "root": "before",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_c8547fc6_s1",
-        "definition_en": "last",
-        "sesotho_term": [
-          "before"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: before last"
       }
     ],
     "thesaurus": {
@@ -156968,51 +155538,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_20a72861_s1",
-        "definition_en": ", adv., after",
+        "definition_en": "adv., after sunset",
         "sesotho_term": [
           "phirimana"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_f25ab37a",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "sun",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "sun"
-    ],
-    "morphology": {
-      "root": "sun",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_f25ab37a_s1",
-        "definition_en": "set",
-        "sesotho_term": [
-          "sun"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: sun set"
       }
     ],
     "thesaurus": {
@@ -157296,51 +155826,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_4a61d098_s1",
-        "definition_en": "a",
+        "definition_en": "a bird",
         "sesotho_term": [
           "piempjete"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_2d0876e8",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "bir",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bir"
-    ],
-    "morphology": {
-      "root": "bir",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_2d0876e8_s1",
-        "definition_en": "d",
-        "sesotho_term": [
-          "bir"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: bird"
       }
     ],
     "thesaurus": {
@@ -157748,10 +156238,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_a5720276_s1",
-        "definition_en": ", (fem., — puluteoa-",
+        "definition_en": "(fem., — puluteoana), adj., grey",
         "sesotho_term": [
           "putsoa"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: na), adj., grey"
       }
     ],
     "thesaurus": {
@@ -157830,10 +156321,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_8ce3155d_s1",
-        "definition_en": "-mohlankana (1), father of",
+        "definition_en": "-mohlankana (1), father of a young man",
         "sesotho_term": [
           "ra"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: a young man"
       }
     ],
     "thesaurus": {
@@ -158119,51 +156611,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_79c7b287_s1",
-        "definition_en": "dress,",
+        "definition_en": "dress, clothes",
         "sesotho_term": [
           "seaparo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_a948a875",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "clothe",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "clothe"
-    ],
-    "morphology": {
-      "root": "clothe",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_a948a875_s1",
-        "definition_en": "s",
-        "sesotho_term": [
-          "clothe"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: clothes"
       }
     ],
     "thesaurus": {
@@ -158247,51 +156699,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_ce409ae5_s1",
-        "definition_en": "— tribe,",
+        "definition_en": "— tribe, nation",
         "sesotho_term": [
           "sechaba"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_3b691a39",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "natio",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "natio"
-    ],
-    "morphology": {
-      "root": "natio",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_3b691a39_s1",
-        "definition_en": "n",
-        "sesotho_term": [
-          "natio"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: nation"
       }
     ],
     "thesaurus": {
@@ -158582,51 +156994,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_30a3fd17_s1",
-        "definition_en": "for.,",
+        "definition_en": "for., window",
         "sesotho_term": [
           "sefenstere"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_bfcdbf7b",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "windo",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "windo"
-    ],
-    "morphology": {
-      "root": "windo",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_bfcdbf7b_s1",
-        "definition_en": "w",
-        "sesotho_term": [
-          "windo"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: window"
       }
     ],
     "thesaurus": {
@@ -159035,51 +157407,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_6a8f738f_s1",
-        "definition_en": "for.,",
+        "definition_en": "for., screw",
         "sesotho_term": [
           "sekhurufu"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_c1fdacb6",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "scre",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "scre"
-    ],
-    "morphology": {
-      "root": "scre",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_c1fdacb6_s1",
-        "definition_en": "w",
-        "sesotho_term": [
-          "scre"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: screw"
       }
     ],
     "thesaurus": {
@@ -159743,51 +158075,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_2eefd84b_s1",
-        "definition_en": "dung",
+        "definition_en": "dung used as fuel",
         "sesotho_term": [
           "ses"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_65ac4cad",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "fue",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "fue"
-    ],
-    "morphology": {
-      "root": "fue",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_65ac4cad_s1",
-        "definition_en": "l",
-        "sesotho_term": [
-          "fue"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: fuel"
       }
     ],
     "thesaurus": {
@@ -160196,51 +158488,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_6706380e_s1",
-        "definition_en": ", (fem., — xwoana), adj.,",
+        "definition_en": "(fem., — xwoana), adj., white",
         "sesotho_term": [
           "soeu"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_391bc5e5",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "whit",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "whit"
-    ],
-    "morphology": {
-      "root": "whit",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_391bc5e5_s1",
-        "definition_en": "e",
-        "sesotho_term": [
-          "whit"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: white"
       }
     ],
     "thesaurus": {
@@ -160659,51 +158911,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_f9a6af2c_s1",
-        "definition_en": "for.,",
+        "definition_en": "for., prison",
         "sesotho_term": [
           "teronko"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_99b796d1",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "priso",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "priso"
-    ],
-    "morphology": {
-      "root": "priso",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_99b796d1_s1",
-        "definition_en": "n",
-        "sesotho_term": [
-          "priso"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: prison"
       }
     ],
     "thesaurus": {
@@ -161071,51 +159283,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_5b40ba41_s1",
-        "definition_en": "lesson, re-",
+        "definition_en": "lesson, religion",
         "sesotho_term": [
           "thauto"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_1239d316",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ligio",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ligio"
-    ],
-    "morphology": {
-      "root": "ligio",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_1239d316_s1",
-        "definition_en": "n",
-        "sesotho_term": [
-          "ligio"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: ligion"
       }
     ],
     "thesaurus": {
@@ -161815,51 +159987,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_3d4a5f83_s1",
-        "definition_en": "0o, (fem., -—oana) adj.,",
+        "definition_en": "0o, (fem., -—oana) adj., black",
         "sesotho_term": [
           "ts"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_7be3c793",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "blac",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "blac"
-    ],
-    "morphology": {
-      "root": "blac",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_7be3c793_s1",
-        "definition_en": "k",
-        "sesotho_term": [
-          "blac"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: black"
       }
     ],
     "thesaurus": {
@@ -161938,51 +160070,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_bc5e98f9_s1",
-        "definition_en": ", rhino-",
+        "definition_en": "rhinoceros",
         "sesotho_term": [
           "tšukulu"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_JAC_65ca489f",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "cero",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "cero"
-    ],
-    "morphology": {
-      "root": "cero",
-      "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_JAC_65ca489f_s1",
-        "definition_en": "s",
-        "sesotho_term": [
-          "cero"
-        ]
+        ],
+        "gloss_source": "Jacottet 1906, reviewed against column OCR; continuation lines re-attached: ceros"
       }
     ],
     "thesaurus": {

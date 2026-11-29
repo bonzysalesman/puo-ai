@@ -6,6 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "pipeline" / "historical"))
 from fix_jacottet_lost_glosses import FIXES, apply_fixes  # noqa: E402
 import repair_jacottet_fragments as rjf  # noqa: E402
+import review_jacottet_fragments as review  # noqa: E402
 
 
 def entry(eid, st, defn):
@@ -82,6 +83,31 @@ class FragmentRepairTests(unittest.TestCase):
         self.assertEqual([(u[0]["entry_id"], u[1]) for u in updates], [("st_JAC_a", "liar, deceiver")])
         self.assertEqual([e["entry_id"] for e in removals], ["st_JAC_b"])
         self.assertEqual([r[0]["entry_id"] for r in review], ["st_JAC_c"])
+
+
+class ReviewedFragmentTests(unittest.TestCase):
+    def test_takes_only_the_first_k_lines_and_override(self):
+        lex = [entry("st_JAC_a", "katlase", ", adv, underneath,"), entry("st_JAC_b", "belo", "w"),
+               entry("st_JAC_c", "ka tlase ho", ", ka tlas'a, prep.")]
+        rawrecs = [raw("katlase", ", adv, underneath,"), raw("belo", "w"), raw("ka tlase ho", ", ka tlas'a, prep.")]
+        kept, removed, fixed, missing, _ = review.apply_decisions(
+            lex, [], rawrecs, {"st_JAC_a": (1, None)})
+        self.assertEqual(fixed, ["st_JAC_a"])
+        self.assertEqual(kept[0]["senses"][0]["definition_en"], "adv, underneath, below")
+        self.assertEqual([e["entry_id"] for e in removed], ["st_JAC_b"])
+        self.assertIn("st_JAC_c", [e["entry_id"] for e in kept])
+
+        lex2 = [entry("st_JAC_a", "letahoa", "dran-"), entry("st_JAC_b", "kar", "d")]
+        kept, *_ = review.apply_decisions(lex2, [], [raw("letahoa", "dran-", "3"), raw("kar", "d")],
+                                          {"st_JAC_a": (1, "drunkard")})
+        self.assertEqual(kept[0]["senses"][0]["definition_en"], "drunkard")
+
+    def test_committed_lexicon_has_reviewed_glosses(self):
+        path = Path(__file__).resolve().parents[2] / "data" / "lexicon.json"
+        by_id = {e["entry_id"]: e for e in json.loads(path.read_text(encoding="utf-8"))}
+        for eid, (_k, gloss) in review.DECISIONS.items():
+            if gloss:
+                self.assertEqual(by_id[eid]["senses"][0]["definition_en"], gloss)
 
 
 if __name__ == "__main__":
