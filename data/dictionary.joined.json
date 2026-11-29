@@ -184,564 +184,6 @@
     }
   },
   {
-    "entry_id": "cb8e4558-0389-4d04-9215-73af4dad69e5",
-    "headword_english": "Adjunction",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "kekeletso",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "kekeletso"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "cb8e4558-0389-4d04-9215-73af4dad69e5.sense_1",
-        "definition_en": "kekeletso",
-        "sesotho_term": [
-          "kekeletso"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "b94bc8f7-28ee-4813-9a33-221511f5a2f0",
-    "headword_english": "Adjure",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho hlaponya",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho hlaponya"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "b94bc8f7-28ee-4813-9a33-221511f5a2f0.sense_1",
-        "definition_en": "ho hlaponya, antsa",
-        "sesotho_term": [
-          "ho hlaponya",
-          "antsa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "bda3a793-19c2-4f1a-b099-c0101a7dcc1e",
-    "headword_english": "Administer",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho lisa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho lisa"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "bda3a793-19c2-4f1a-b099-c0101a7dcc1e.sense_1",
-        "definition_en": "ho lisa, tsamaisa",
-        "sesotho_term": [
-          "ho lisa",
-          "tsamaisa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "a46eddbe-14e7-40c3-975e-5d1078dc8208",
-    "headword_english": "Administration",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "puso",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "puso"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "a46eddbe-14e7-40c3-975e-5d1078dc8208.sense_1",
-        "definition_en": "puso, tiso",
-        "sesotho_term": [
-          "puso",
-          "tiso"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_3a9cc5252c386ec2",
-    "headword_english": "Admire",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho makala ke",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho makala ke"
-    ],
-    "morphology": {
-      "root": "makala ke",
-      "derivation": "Historical Entry",
-      "noun_class": "15"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_3a9cc5252c386ec2.sense_1",
-        "definition_en": "(to wonder at) ho makala ke, bōha, tsota, babatsa; (to feel respect) ho hlompha",
-        "sesotho_term": [
-          "ho makala ke",
-          "ho bōha",
-          "ho tsota",
-          "ho babatsa",
-          "ho hlompha"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_a23868d046ddfd1e",
-    "headword_english": "Admit",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho amohela",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho amohela"
-    ],
-    "morphology": {
-      "root": "amoha",
-      "derivation": "Historical Entry",
-      "noun_class": "15"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_a23868d046ddfd1e.sense_1",
-        "definition_en": "(to permit to enter) ho amohela, kenya; (to receive as true) ho lumela, kholoa ke",
-        "sesotho_term": [
-          "ho amohela",
-          "ho kenya",
-          "ho lumela",
-          "ho kholoa ke"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "ad75ca9e-a032-4280-b7c6-a6724e17d2e6",
-    "headword_english": "Admonish",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho laea",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho laea"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "ad75ca9e-a032-4280-b7c6-a6724e17d2e6.sense_1",
-        "definition_en": "ho laea",
-        "sesotho_term": [
-          "ho laea"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "685322cf-105a-41dc-80fa-73d287233aa8",
-    "headword_english": "Adolescent",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "mohlankana",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mohlankana"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "685322cf-105a-41dc-80fa-73d287233aa8.sense_1",
-        "definition_en": "mohlankana",
-        "sesotho_term": [
-          "mohlankana"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_d10025a84028172e",
-    "headword_english": "Adopt",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho thola ngoana",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho thola ngoana"
-    ],
-    "morphology": {
-      "root": "thola ngwa",
-      "derivation": "Historical Entry",
-      "noun_class": "15"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_d10025a84028172e.sense_1",
-        "definition_en": "(to adopt a child) ho thola ngoana",
-        "sesotho_term": [
-          "ho thola ngoana"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "6b23c5a6-0f30-4ed9-b9e1-836b359eab1e",
-    "headword_english": "Adoration",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho khumamela",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho khumamela"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "6b23c5a6-0f30-4ed9-b9e1-836b359eab1e.sense_1",
-        "definition_en": "ho khumamela, ho sebeletsa Molimo",
-        "sesotho_term": [
-          "ho khumamela"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "841dac46-b708-4e21-adf8-d3c6221bf378",
-    "headword_english": "Adorn",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho khabisa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho khabisa"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "841dac46-b708-4e21-adf8-d3c6221bf378.sense_1",
-        "definition_en": "ho khabisa, lilopha, hlophisa",
-        "sesotho_term": [
-          "ho khabisa",
-          "lilopha"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_307ade636385a656",
-    "headword_english": "Adulterate",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho tsoberenya",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      },
-      {
-        "orthographic": "ho tsueberenya",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho tsoberenya",
-      "ho tsueberenya"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_307ade636385a656.sense_1",
-        "definition_en": "ho tsoberenya, senya bolisa",
-        "sesotho_term": [
-          "ho tsoberenya"
-        ]
-      },
-      {
-        "sense_id": "entry_307ade636385a656.sense_1_2",
-        "definition_en": "ho tsueberenya, senya bolisa",
-        "sesotho_term": [
-          "ho tsueberenya"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "3ae1994f-f03d-4ec2-ae59-e8b79e87d71a",
-    "headword_english": "Adultery",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "bofebe",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bofebe"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "3ae1994f-f03d-4ec2-ae59-e8b79e87d71a.sense_1",
-        "definition_en": "bofebe",
-        "sesotho_term": [
-          "bofebe"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_48f5f34ac91a66b8",
     "headword_english": "Advance",
     "pos": [
@@ -772,256 +214,6 @@
         "definition_en": "ho tsoela pele",
         "sesotho_term": [
           "ho tsoela"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "ade8abc1-63a9-471b-a3da-0fa6a66bee6e",
-    "headword_english": "Advantage",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "molemo",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "molemo"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "ade8abc1-63a9-471b-a3da-0fa6a66bee6e.sense_1",
-        "definition_en": "molemo",
-        "sesotho_term": [
-          "molemo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "76d8e4bf-681f-480d-9c96-4ca557b44879",
-    "headword_english": "Adventure",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ntho e tsohang e hlahela motho",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ntho e tsohang e hlahela motho"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "76d8e4bf-681f-480d-9c96-4ca557b44879.sense_1",
-        "definition_en": "ntho e tsohang e hlahela motho, tsietsi, ngope-a-sesoha",
-        "sesotho_term": [
-          "tsietsi"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "1af75f91-c8df-4beb-a54a-c5a571a43eb5",
-    "headword_english": "Adversary",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "sera",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "sera"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "1af75f91-c8df-4beb-a54a-c5a571a43eb5.sense_1",
-        "definition_en": "sera, mohanyetsi",
-        "sesotho_term": [
-          "sera",
-          "mohanyetsi"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "30414924-c070-4d2f-a882-de9127de432c",
-    "headword_english": "Adversity",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "bomalibe",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bomalibe"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "30414924-c070-4d2f-a882-de9127de432c.sense_1",
-        "definition_en": "bomalibe, bosoto",
-        "sesotho_term": [
-          "bomalibe",
-          "bosoto"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "98d960ab-2d1f-4bf2-8da4-43fa6564145d",
-    "headword_english": "Advice",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "keletso",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "keletso"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "98d960ab-2d1f-4bf2-8da4-43fa6564145d.sense_1",
-        "definition_en": "keletso, temoso",
-        "sesotho_term": [
-          "keletso",
-          "temoso"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "4d049a7d-e69d-4ebf-b7f0-485d964253b4",
-    "headword_english": "Advise",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho lemosa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho lemosa"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "4d049a7d-e69d-4ebf-b7f0-485d964253b4.sense_1",
-        "definition_en": "ho lemosa, elotsa",
-        "sesotho_term": [
-          "ho lemosa",
-          "elotsa"
         ]
       }
     ],
@@ -1088,90 +280,6 @@
     }
   },
   {
-    "entry_id": "d85f2a65-6069-4eb3-a1cd-20d92cbc7d9d",
-    "headword_english": "Afar",
-    "pos": [
-      {
-        "tag": "adverb",
-        "full": "Adverb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "hole",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "hole"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "d85f2a65-6069-4eb3-a1cd-20d92cbc7d9d.sense_1",
-        "definition_en": "hole, moniamo",
-        "sesotho_term": [
-          "hole",
-          "moniamo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "5611f09f-7806-49e0-8542-9672d98daaf3",
-    "headword_english": "Affability",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "mosa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mosa"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "5611f09f-7806-49e0-8542-9672d98daaf3.sense_1",
-        "definition_en": "mosa, molemo",
-        "sesotho_term": [
-          "mosa",
-          "molemo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_a9df3000f7475c96",
     "headword_english": "Affahility",
     "pos": [
@@ -1202,332 +310,6 @@
         "definition_en": "mosa, molemo.",
         "sesotho_term": [
           "mosa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "1e422f1c-12cb-40a1-aaef-0b3569d388af",
-    "headword_english": "Affair",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "taba",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "taba"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "1e422f1c-12cb-40a1-aaef-0b3569d388af.sense_1",
-        "definition_en": "taba, mosebetsi",
-        "sesotho_term": [
-          "taba",
-          "mosebetsi"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_6d51ba46220885c0",
-    "headword_english": "Affect",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho ama pelo",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho ama pelo"
-    ],
-    "morphology": {
-      "root": "ama pelo",
-      "derivation": "Historical Entry",
-      "noun_class": "15"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_6d51ba46220885c0.sense_1",
-        "definition_en": "(to move or touch) ho ama pelo, sisimosa; (to be moved) ho perama, sisa pelo; (to make a show) ho iketsisa",
-        "sesotho_term": [
-          "ho ama pelo",
-          "ho sisimosa",
-          "ho perama",
-          "ho sisa pelo",
-          "ho iketsisa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "8fa36761-b5fa-4d24-a3db-da5bf2a9fbd1",
-    "headword_english": "Affection",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "lerato",
-        "tone_marked": "lērātō",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-ra-to"
-    ],
-    "morphology": {
-      "root": "rata",
-      "derivation": "Noun from verb 'rata' (to love) + nominalizing prefix 'le-'",
-      "noun_class": "5"
-    },
-    "senses": [
-      {
-        "sense_id": "8fa36761-b5fa-4d24-a3db-da5bf2a9fbd1.emotion_01",
-        "definition_en": "A gentle feeling of fondness, care, or love toward another person; tender attachment or warm regard.",
-        "sesotho_term": [
-          "lerato"
-        ]
-      },
-      {
-        "sense_id": "entry_88f0ea97e0353c5f.sense_1",
-        "definition_en": "lerato",
-        "sesotho_term": [
-          "lerato"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "love",
-        "fondness",
-        "tenderness",
-        "care",
-        "devotion"
-      ],
-      "antonyms_en": [
-        "hatred",
-        "dislike",
-        "indifference"
-      ],
-      "synonyms_st": [
-        "lerato",
-        "thabelo",
-        "khothatso"
-      ],
-      "antonyms_st": [
-        "lehloyo",
-        "khalefo"
-      ]
-    }
-  },
-  {
-    "entry_id": "d5c93758-7377-474d-82aa-a4ee76cabe41",
-    "headword_english": "Affirm",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho tiisa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho tiisa"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "d5c93758-7377-474d-82aa-a4ee76cabe41.sense_1",
-        "definition_en": "ho tiisa, omela",
-        "sesotho_term": [
-          "ho tiisa",
-          "omela"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "d36a0734-74a9-4048-ab07-43907c77e8fb",
-    "headword_english": "Affirmation",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "tiiso",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "tiiso"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "d36a0734-74a9-4048-ab07-43907c77e8fb.sense_1",
-        "definition_en": "tiiso, komelo",
-        "sesotho_term": [
-          "tiiso",
-          "komelo"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "cf86e042-df8b-450f-8ef0-b137d927f8c0",
-    "headword_english": "Afflict",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho hlokofatsa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho hlokofatsa"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "cf86e042-df8b-450f-8ef0-b137d927f8c0.sense_1",
-        "definition_en": "ho hlokofatsa ; to be afflicted, ho hlomoha, siaba",
-        "sesotho_term": [
-          "ho hlomoha"
-        ]
-      },
-      {
-        "sense_id": "entry_177667c608784db4.sense_1",
-        "definition_en": "ho hlokofatsa; (to be afflicted) ho hlomoha, siaba",
-        "sesotho_term": [
-          "ho hlokofatsa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "836b65b0-6b7d-4756-ad78-fb99f0304011",
-    "headword_english": "Affliction",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "masuabi",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "masuabi"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "836b65b0-6b7d-4756-ad78-fb99f0304011.sense_1",
-        "definition_en": "masuabi, mahlomola",
-        "sesotho_term": [
-          "masuabi",
-          "mahlomola"
         ]
       }
     ],
@@ -1682,96 +464,6 @@
     }
   },
   {
-    "entry_id": "7e9fe426-3edf-4a83-883c-8834ad27308d",
-    "headword_english": "Affright",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho tsosa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho tsosa"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "7e9fe426-3edf-4a83-883c-8834ad27308d.sense_1",
-        "definition_en": "ho tsosa, tsabisa",
-        "sesotho_term": [
-          "ho tsosa",
-          "tsabisa"
-        ]
-      },
-      {
-        "sense_id": "entry_59fff580e581282b.sense_1",
-        "definition_en": "ho tsosa, tšabisa",
-        "sesotho_term": [
-          "ho tsosa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "82acca33-5c0f-4753-81bc-d125a7510209",
-    "headword_english": "Affront",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho fahla",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho fahla"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "82acca33-5c0f-4753-81bc-d125a7510209.sense_1",
-        "definition_en": "ho fahla",
-        "sesotho_term": [
-          "ho fahla"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_85d2f8916606f59c",
     "headword_english": "Afiencards",
     "pos": [
@@ -1802,89 +494,6 @@
         "definition_en": "Iihinorao,",
         "sesotho_term": [
           "Iihinorao"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "73e1600d-b61f-4c8f-b647-9c631c71f446",
-    "headword_english": "Afoot",
-    "pos": [
-      {
-        "tag": "adverb",
-        "full": "Adverb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ka maoto",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ka maoto"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "73e1600d-b61f-4c8f-b647-9c631c71f446.sense_1",
-        "definition_en": "ka maoto",
-        "sesotho_term": [
-          "ka maoto"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "bc893f37-a30a-4595-b2c5-a29e7fd9beed",
-    "headword_english": "Aforetime",
-    "pos": [
-      {
-        "tag": "adverb",
-        "full": "Adverb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "pele",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "pele"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "bc893f37-a30a-4595-b2c5-a29e7fd9beed.sense_1",
-        "definition_en": "pele, khale",
-        "sesotho_term": [
-          "pele",
-          "khale"
         ]
       }
     ],
@@ -1959,138 +568,6 @@
         "definition_en": "euphonic particle placed before monosyllabic verbs in certain tenses; ha e tsaba, they died.",
         "sesotho_term": [
           "E"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "b78f105a-c612-4f01-95cf-965bf728ea69",
-    "headword_english": "Afresh",
-    "pos": [
-      {
-        "tag": "adverb",
-        "full": "Adverb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "hape",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "hape"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "b78f105a-c612-4f01-95cf-965bf728ea69.sense_1",
-        "definition_en": "hape, bocha",
-        "sesotho_term": [
-          "hape",
-          "bocha"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "6bd308cc-376c-4280-9e9c-2e5754965a5a",
-    "headword_english": "After",
-    "pos": [
-      {
-        "tag": "adverb",
-        "full": "Adverb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "morao",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "morao"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "6bd308cc-376c-4280-9e9c-2e5754965a5a.sense_1",
-        "definition_en": "morao, ka morao ; prep. ka mora, ka morao",
-        "sesotho_term": [
-          "morao",
-          "ka morao ; prep. ka mora"
-        ]
-      },
-      {
-        "sense_id": "entry_bb2eaee4efe63c38.sense_1",
-        "definition_en": "morao, ka morao, ka mora",
-        "sesotho_term": [
-          "morao"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "5e46d991-4ffe-496f-8a2f-30cc05584437",
-    "headword_english": "Afternoon",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "motšehare oa mantsibōeng",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "motšehare oa mantsibōeng"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "5e46d991-4ffe-496f-8a2f-30cc05584437.sense_1",
-        "definition_en": "motšehare oa mantsibōeng",
-        "sesotho_term": [
-          "motšehare oa mantsibōeng"
         ]
       }
     ],
@@ -2295,144 +772,6 @@
     }
   },
   {
-    "entry_id": "entry_483d8836210996e3",
-    "headword_english": "Agility",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "bobebe",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      },
-      {
-        "orthographic": "l",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bobebe",
-      "l"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_483d8836210996e3.sense_1",
-        "definition_en": "bobebe, lebelo",
-        "sesotho_term": [
-          "bobebe"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_609b912e93f498c7",
-    "headword_english": "Agitate",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho tsukutla",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho tsukutla"
-    ],
-    "morphology": {
-      "root": "tsukutla",
-      "derivation": "Historical Entry",
-      "noun_class": "15"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_609b912e93f498c7.sense_1",
-        "definition_en": "(to stir) ho tsukutla, fulua, tsoka, tsokotsa; (to disturb) ho ferekanya, tsosa; (mentally) ho ferekana, ho erehana",
-        "sesotho_term": [
-          "ho tsukutla",
-          "ho fulua",
-          "ho tsoka",
-          "ho tsokotsa",
-          "ho ferekanya",
-          "ho tsosa",
-          "ho ferekana",
-          "ho ho erehana"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "5f9866a3-1954-4450-abc1-3aa9ecffe928",
-    "headword_english": "Ago",
-    "pos": [
-      {
-        "tag": "adverb",
-        "full": "Adverb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "khale",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "khale"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "5f9866a3-1954-4450-abc1-3aa9ecffe928.sense_1",
-        "definition_en": "khale, pele",
-        "sesotho_term": [
-          "khale",
-          "pele"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_be58e71253dc06a9",
     "headword_english": "Agony",
     "pos": [
@@ -2488,48 +827,6 @@
     }
   },
   {
-    "entry_id": "30e5f2b9-db8e-4b15-bd63-d0219ce757f2",
-    "headword_english": "Agree",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho lumellana",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho lumellana"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "30e5f2b9-db8e-4b15-bd63-d0219ce757f2.sense_1",
-        "definition_en": "ho lumellana, ho utloana",
-        "sesotho_term": [
-          "ho lumellana",
-          "ho utloana"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_4c35f9857853eab8",
     "headword_english": "Agreeable",
     "pos": [
@@ -2567,96 +864,6 @@
         "definition_en": "(pleasing) e khahlelang, e khahlisoang ; to be agreeable, ho khahliha, e tle",
         "sesotho_term": [
           "pleasing"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "29182606-f644-4e32-8099-e7e1c1e45efd",
-    "headword_english": "Agreement",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "tumellano",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "tumellano"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "29182606-f644-4e32-8099-e7e1c1e45efd.sense_1",
-        "definition_en": "tumellano",
-        "sesotho_term": [
-          "tumellano"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "a90f6b59-35c1-4a5a-bdc0-695fd1b160bb",
-    "headword_english": "Agriculture",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "bolemi",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      },
-      {
-        "orthographic": "temo",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bolemi",
-      "temo"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "a90f6b59-35c1-4a5a-bdc0-695fd1b160bb.sense_1",
-        "definition_en": "bolemi, temo",
-        "sesotho_term": [
-          "bolemi",
-          "temo"
         ]
       }
     ],
@@ -4637,43 +2844,7 @@
           "english": "Then Noah built an altar to the LORD.",
           "source": "Manual Entry (Verse Altar Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "st_G22_EX_04",
-    "headword_english": "Altar",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "aletare",
-        "tone_marked": "ālētārē",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "a-le-ta-re"
-    ],
-    "morphology": {
-      "root": "aletare",
-      "derivation": "Loanword (Latin/English 'altar')",
-      "noun_class": "9"
-    },
-    "senses": [
+      },
       {
         "sense_id": "st_G22_EX_04.rel_02",
         "definition_en": "A raised structure, often made of stone, used for sacrifice.",
@@ -4693,7 +2864,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "st_G22_EX_04"
+    ]
   },
   {
     "entry_id": "d0a3793d-65fe-4315-9b42-b9aa60cdaff9",
@@ -9181,54 +7355,6 @@
     "related_words": []
   },
   {
-    "entry_id": "f4f468a0-ccc6-4694-a015-9a6aa7352dda",
-    "headword_english": "Arm",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "letsoho",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "letsoho"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "f4f468a0-ccc6-4694-a015-9a6aa7352dda.sense_1",
-        "definition_en": "letsoho ; v. ho hlokoa oa",
-        "sesotho_term": [
-          "letsoho"
-        ]
-      },
-      {
-        "sense_id": "entry_6ea52840c73c3812.sense_1",
-        "definition_en": "letsoho; (v.) ho hlomela",
-        "sesotho_term": [
-          "letsoho"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_de1acfa8ab41af14",
     "headword_english": "Arm",
     "pos": [
@@ -9256,7 +7382,7 @@
     ],
     "morphology": {
       "root": "tsoho",
-      "derivation": "",
+      "derivation": "Historical Entry (Casalis)",
       "noun_class": "5, 6"
     },
     "senses": [
@@ -9272,6 +7398,20 @@
           "english": "He broke his arm when he fell from the chair.",
           "source": "Manual Entry (Verse Arm Ex 1)"
         }
+      },
+      {
+        "sense_id": "f4f468a0-ccc6-4694-a015-9a6aa7352dda.sense_1",
+        "definition_en": "letsoho ; v. ho hlokoa oa",
+        "sesotho_term": [
+          "letsoho"
+        ]
+      },
+      {
+        "sense_id": "entry_6ea52840c73c3812.sense_1",
+        "definition_en": "letsoho; (v.) ho hlomela",
+        "sesotho_term": [
+          "letsoho"
+        ]
       }
     ],
     "thesaurus": {
@@ -9293,6 +7433,9 @@
     "related_words": [
       "Armament",
       "Armpit"
+    ],
+    "merged_from": [
+      "f4f468a0-ccc6-4694-a015-9a6aa7352dda"
     ]
   },
   {
@@ -10073,48 +8216,6 @@
     ]
   },
   {
-    "entry_id": "a74b8a68-12d0-4c51-85da-082d7a4b62ed",
-    "headword_english": "Arrive",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ho fihla",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ho fihla"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "a74b8a68-12d0-4c51-85da-082d7a4b62ed.sense_1",
-        "definition_en": "ho fihla, ho re qi",
-        "sesotho_term": [
-          "ho fihla",
-          "ho re qi"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_252bd039ba4933c2",
     "headword_english": "Arrive",
     "pos": [
@@ -10137,7 +8238,7 @@
     ],
     "morphology": {
       "root": "fihla",
-      "derivation": "",
+      "derivation": "Historical Entry (Casalis)",
       "noun_class": "15"
     },
     "senses": [
@@ -10153,6 +8254,14 @@
           "english": "We arrived in Maseru in the evening.",
           "source": "Manual Entry (Verse Arrive Ex 1)"
         }
+      },
+      {
+        "sense_id": "a74b8a68-12d0-4c51-85da-082d7a4b62ed.sense_1",
+        "definition_en": "ho fihla, ho re qi",
+        "sesotho_term": [
+          "ho fihla",
+          "ho re qi"
+        ]
       }
     ],
     "thesaurus": {
@@ -10177,6 +8286,9 @@
     "related_words": [
       "Arrival",
       "Reach"
+    ],
+    "merged_from": [
+      "a74b8a68-12d0-4c51-85da-082d7a4b62ed"
     ]
   },
   {
@@ -10293,47 +8405,6 @@
     ]
   },
   {
-    "entry_id": "dbce59dd-fa8d-4b9d-ac00-ed2523b5142d",
-    "headword_english": "Arrow",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "motsu",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "motsu"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry (Casalis)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "dbce59dd-fa8d-4b9d-ac00-ed2523b5142d.sense_1",
-        "definition_en": "motsu",
-        "sesotho_term": [
-          "motsu"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_dd46dea5c772c5e9",
     "headword_english": "Arrow",
     "pos": [
@@ -10356,7 +8427,7 @@
     ],
     "morphology": {
       "root": "tsu",
-      "derivation": "",
+      "derivation": "Historical Entry (Casalis)",
       "noun_class": "3, 4"
     },
     "senses": [
@@ -10372,6 +8443,13 @@
           "english": "The arrow hit the eland perfectly.",
           "source": "Manual Entry (Verse Arrow Ex 1)"
         }
+      },
+      {
+        "sense_id": "dbce59dd-fa8d-4b9d-ac00-ed2523b5142d.sense_1",
+        "definition_en": "motsu",
+        "sesotho_term": [
+          "motsu"
+        ]
       }
     ],
     "thesaurus": {
@@ -10389,6 +8467,9 @@
     "related_words": [
       "Bow",
       "Archery"
+    ],
+    "merged_from": [
+      "dbce59dd-fa8d-4b9d-ac00-ed2523b5142d"
     ]
   },
   {
@@ -15493,47 +13574,6 @@
     }
   },
   {
-    "entry_id": "entry_c9a4b0157cb5d3ba",
-    "headword_english": "Baptism",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "kolobetso",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "kolobetso"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_c9a4b0157cb5d3ba.sense_1",
-        "definition_en": "kolobetso.",
-        "sesotho_term": [
-          "kolobetso"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_4bd74c0d5722d54a",
     "headword_english": "Baptism",
     "pos": [
@@ -15571,6 +13611,13 @@
           "english": "Baptism is a way of entering the church.",
           "source": "Manual Entry (Verse Baptism Ex 1)"
         }
+      },
+      {
+        "sense_id": "entry_c9a4b0157cb5d3ba.sense_1",
+        "definition_en": "kolobetso.",
+        "sesotho_term": [
+          "kolobetso"
+        ]
       }
     ],
     "thesaurus": {
@@ -15586,6 +13633,9 @@
     "related_words": [
       "Baptize",
       "Church"
+    ],
+    "merged_from": [
+      "entry_c9a4b0157cb5d3ba"
     ]
   },
   {
@@ -16346,6 +14396,12 @@
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
+      },
+      {
+        "orthographic": "lopo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
       }
     ],
     "syllables": [
@@ -16381,70 +14437,6 @@
           "english": "The barrel of this gun is long.",
           "source": "Manual Entry (Verse Barrel Ex 2)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "cask",
-        "drum",
-        "tube"
-      ],
-      "synonyms_st": [
-        "bekere"
-      ],
-      "antonyms_en": [],
-      "antonyms_st": []
-    },
-    "related_words": [
-      "Gun",
-      "Container"
-    ]
-  },
-  {
-    "entry_id": "entry_f720ddc47f17325d",
-    "headword_english": "Barrel",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "faki",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      },
-      {
-        "orthographic": "lopo",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "fa-ki",
-      "lo-po"
-    ],
-    "morphology": {
-      "root": "faki",
-      "derivation": "",
-      "noun_class": "9, 10"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_f720ddc47f17325d.sense_1",
-        "definition_en": "a cylindrical container bulging out in the middle, traditionally made of wooden staves",
-        "sesotho_term": [
-          "faki"
-        ],
-        "usage_example": {
-          "sesotho": "Faki e ne e tletse ka joala.",
-          "english": "The barrel was full of beer.",
-          "source": "Manual Entry (Verse Barrel Ex 1)"
-        }
       },
       {
         "sense_id": "entry_f720ddc47f17325d.sense_2",
@@ -16463,15 +14455,21 @@
       "synonyms_en": [
         "cask",
         "drum",
+        "tube",
         "cylinder"
       ],
-      "synonyms_st": [],
+      "synonyms_st": [
+        "bekere"
+      ],
       "antonyms_en": [],
       "antonyms_st": []
     },
     "related_words": [
       "Gun",
       "Container"
+    ],
+    "merged_from": [
+      "entry_f720ddc47f17325d"
     ]
   },
   {
@@ -17169,54 +15167,6 @@
     }
   },
   {
-    "entry_id": "entry_9615d713177527f8",
-    "headword_english": "Basket",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "seroto",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "seroto"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_9615d713177527f8.sense_1",
-        "definition_en": "seroto, setlatla; (a large basket) sesiu; (a basket with a lid) sethala.",
-        "sesotho_term": [
-          "seroto"
-        ]
-      },
-      {
-        "sense_id": "entry_3a437a73b77af026.sense_1",
-        "definition_en": "seroto, setlatla; (large) sesiu; (with lid) sethala.",
-        "sesotho_term": [
-          "seroto"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_f32ebe1a14769e35",
     "headword_english": "Basket",
     "pos": [
@@ -17246,7 +15196,7 @@
     ],
     "morphology": {
       "root": "roto",
-      "derivation": "",
+      "derivation": "Historical Entry",
       "noun_class": "7, 8"
     },
     "senses": [
@@ -17262,6 +15212,20 @@
           "english": "She was carrying a basket on her head.",
           "source": "Manual Entry (Verse Basket Ex 1)"
         }
+      },
+      {
+        "sense_id": "entry_9615d713177527f8.sense_1",
+        "definition_en": "seroto, setlatla; (a large basket) sesiu; (a basket with a lid) sethala.",
+        "sesotho_term": [
+          "seroto"
+        ]
+      },
+      {
+        "sense_id": "entry_3a437a73b77af026.sense_1",
+        "definition_en": "seroto, setlatla; (large) sesiu; (with lid) sethala.",
+        "sesotho_term": [
+          "seroto"
+        ]
       }
     ],
     "thesaurus": {
@@ -17278,6 +15242,9 @@
     },
     "related_words": [
       "Weave"
+    ],
+    "merged_from": [
+      "entry_9615d713177527f8"
     ]
   },
   {
@@ -17606,47 +15573,6 @@
     }
   },
   {
-    "entry_id": "entry_71c31dd4ba338f97",
-    "headword_english": "Battle",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ntoa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ntoa"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_71c31dd4ba338f97.sense_1",
-        "definition_en": "ntoa, phapang, qabang.",
-        "sesotho_term": [
-          "ntoa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_91114c78c61ab962",
     "headword_english": "Battle",
     "pos": [
@@ -17674,7 +15600,7 @@
     ],
     "morphology": {
       "root": "ntoa",
-      "derivation": "",
+      "derivation": "Historical Entry",
       "noun_class": "9, 10"
     },
     "senses": [
@@ -17690,6 +15616,13 @@
           "english": "The battle was very terrifying.",
           "source": "Manual Entry (Verse Battle Ex 1)"
         }
+      },
+      {
+        "sense_id": "entry_71c31dd4ba338f97.sense_1",
+        "definition_en": "ntoa, phapang, qabang.",
+        "sesotho_term": [
+          "ntoa"
+        ]
       }
     ],
     "thesaurus": {
@@ -17712,6 +15645,9 @@
     "related_words": [
       "War",
       "Soldier"
+    ],
+    "merged_from": [
+      "entry_71c31dd4ba338f97"
     ]
   },
   {
@@ -23810,7 +21746,7 @@
       }
     ],
     "syllables": [
-      "lesapo"
+      "le-sa-po"
     ],
     "morphology": {
       "root": "sapo",
@@ -23841,45 +21777,7 @@
           "english": "Then the man said: “This is at last bone of my bonesAnd flesh of my flesh. This one will be called Woman,Because from man she was taken.”",
           "source": "JW Bible - Gen2 (Verse v1002023)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "skeleton",
-        "frame"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_3973162b490aac19",
-    "headword_english": "Bone",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "lesapo",
-        "tone_marked": "lesapo",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-sa-po"
-    ],
-    "morphology": {
-      "root": "sapo",
-      "derivation": "",
-      "noun_class": "5"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_3973162b490aac19.sense_1",
         "definition_en": "any of the pieces of hard whitish tissue making up the skeleton",
@@ -23891,43 +21789,7 @@
           "english": "This is now bone of my bones.",
           "source": "Manual Entry (Verse Bone Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "st_G2_015",
-    "headword_english": "Bone",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "lesapo",
-        "tone_marked": "lēshāpō",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-sa-po"
-    ],
-    "morphology": {
-      "root": "sapo",
-      "derivation": "",
-      "noun_class": "5"
-    },
-    "senses": [
+      },
       {
         "sense_id": "st_G2_015.sense_1",
         "definition_en": "Any of the pieces of hard, whitish tissue making up the skeleton.",
@@ -23942,12 +21804,18 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [],
+      "synonyms_en": [
+        "skeleton",
+        "frame"
+      ],
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_3973162b490aac19",
+      "st_G2_015"
+    ]
   },
   {
     "entry_id": "entry_439f89b8de8d3cca",
@@ -25773,49 +23641,6 @@
     "related_words": []
   },
   {
-    "entry_id": "entry_e2d481d29ebfa253",
-    "headword_english": "Breath",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "phefumoloho",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "phe-fu-mo-lo-ho"
-    ],
-    "morphology": {
-      "root": "phefumola",
-      "derivation": "Deverbative noun from '-phefumola' (to breathe).",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_e2d481d29ebfa253.sense_1",
-        "definition_en": "the air taken into or expelled from the lungs",
-        "sesotho_term": [
-          "phefumoloho"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
     "entry_id": "entry_e5aabe95b04f6c87",
     "headword_english": "Breath",
     "pos": [
@@ -25861,7 +23686,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_e2d481d29ebfa253"
+    ]
   },
   {
     "entry_id": "entry_faf360791c8226f0",
@@ -26974,54 +24802,6 @@
     }
   },
   {
-    "entry_id": "entry_e5ddc7d4c3decb14",
-    "headword_english": "Brother",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "moena",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "moena"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_e5ddc7d4c3decb14.sense_1",
-        "definition_en": "moena, moholo; (of a girl) khaitseli.",
-        "sesotho_term": [
-          "moena"
-        ]
-      },
-      {
-        "sense_id": "entry_0029f99e059912e5.sense_1",
-        "definition_en": "moena, moholo (of the same sex); kgaitseli (of the opposite sex).",
-        "sesotho_term": [
-          "moena"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "st_G4_008",
     "headword_english": "Brother",
     "pos": [
@@ -27060,6 +24840,20 @@
           "english": "Abel his brother.",
           "source": "Manual Entry (Verse Brother (younger) Ex 1)"
         }
+      },
+      {
+        "sense_id": "entry_e5ddc7d4c3decb14.sense_1",
+        "definition_en": "moena, moholo; (of a girl) khaitseli.",
+        "sesotho_term": [
+          "moena"
+        ]
+      },
+      {
+        "sense_id": "entry_0029f99e059912e5.sense_1",
+        "definition_en": "moena, moholo (of the same sex); kgaitseli (of the opposite sex).",
+        "sesotho_term": [
+          "moena"
+        ]
       }
     ],
     "thesaurus": {
@@ -27068,7 +24862,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_e5ddc7d4c3decb14"
+    ]
   },
   {
     "entry_id": "st_G13_017",
@@ -37436,47 +35233,6 @@
     }
   },
   {
-    "entry_id": "entry_ddef66ca9c508d81",
-    "headword_english": "City",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "motse",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "motse"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_ddef66ca9c508d81.sense_1",
-        "definition_en": "motse o moholo",
-        "sesotho_term": [
-          "motse"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "st_G4_006",
     "headword_english": "City",
     "pos": [
@@ -37499,7 +35255,7 @@
     ],
     "morphology": {
       "root": "motse",
-      "derivation": "",
+      "derivation": "Historical Entry",
       "noun_class": "3"
     },
     "senses": [
@@ -37514,6 +35270,13 @@
           "english": "Cain rose up against Abel his brother and killed him.",
           "source": "Manual Entry (Verse To attack Ex 1)"
         }
+      },
+      {
+        "sense_id": "entry_ddef66ca9c508d81.sense_1",
+        "definition_en": "motse o moholo",
+        "sesotho_term": [
+          "motse"
+        ]
       }
     ],
     "thesaurus": {
@@ -37522,7 +35285,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_ddef66ca9c508d81"
+    ]
   },
   {
     "entry_id": "st_G19_EX_01",
@@ -51181,49 +48947,6 @@
     }
   },
   {
-    "entry_id": "st_G26_EX_05",
-    "headword_english": "Covenant",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "selekane",
-        "tone_marked": "sēlēkānē",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "se-le-ka-ne"
-    ],
-    "morphology": {
-      "root": "lekana",
-      "derivation": "From 'lekana' (to be equal/sufficient)",
-      "noun_class": "7"
-    },
-    "senses": [
-      {
-        "sense_id": "st_G26_EX_05.leg_01",
-        "definition_en": "A formal and solemn agreement; a treaty of peace between two nations or leaders.",
-        "sesotho_term": [
-          "selekane"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
     "entry_id": "st_G15_EX_027",
     "headword_english": "Covenant",
     "pos": [
@@ -51261,6 +48984,13 @@
           "english": "...from the river of Egypt to the great river...",
           "source": "Manual Entry (Verse River Ex 1)"
         }
+      },
+      {
+        "sense_id": "st_G26_EX_05.leg_01",
+        "definition_en": "A formal and solemn agreement; a treaty of peace between two nations or leaders.",
+        "sesotho_term": [
+          "selekane"
+        ]
       }
     ],
     "thesaurus": {
@@ -51269,7 +48999,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "st_G26_EX_05"
+    ]
   },
   {
     "entry_id": "st_G14_EX_002",
@@ -51951,56 +49684,6 @@
       }
     ],
     "syllables": [
-      "sehahabi"
-    ],
-    "morphology": {
-      "root": "hahaba",
-      "derivation": "Deverbative noun from 'hahaba' (to crawl/creep)",
-      "noun_class": "7"
-    },
-    "senses": [
-      {
-        "sense_id": "reptile_01",
-        "definition_en": "an animal that moves by crawling or creeping close to the ground",
-        "sesotho_term": [
-          "phoofolo e hahabang"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a tsoela pele ho re: “Lefatše le ke le hlahise meea e phelang ho ea ka mefuta ea eona, phoofolo e ruuoang le phoofolo e hahabang le sebata sa lefatše ho ea ka mofuta oa sona.” ’Me ha e-ba joalo.",
-          "english": "Then God said: “Let the earth bring forth living creatures according to their kinds, domestic animals and creeping animals and wild animals of the earth according to their kinds.” And it was so.",
-          "source": "JW Bible - Genesis 1 (Verse v1001024)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "reptile",
-        "crawler"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_688020ee65163b2b",
-    "headword_english": "Creeping thing",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "sehahabi",
-        "tone_marked": "sehahabi",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
       "se-ha-ha-bi"
     ],
     "morphology": {
@@ -52010,7 +49693,7 @@
     },
     "senses": [
       {
-        "sense_id": "entry_688020ee65163b2b.sense_1",
+        "sense_id": "reptile_01",
         "definition_en": "an animal that moves by crawling or creeping close to the ground",
         "sesotho_term": [
           "phoofolo e hahabang"
@@ -52027,11 +49710,13 @@
         "reptile",
         "crawler"
       ],
-      "synonyms_st": [],
       "antonyms_en": [],
+      "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_688020ee65163b2b"
+    ]
   },
   {
     "entry_id": "st_G6_004",
@@ -55555,12 +53240,17 @@
       {
         "tag": "adjective",
         "full": "Adjective"
+      },
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
         "orthographic": "boliba",
-        "tone_marked": "",
+        "tone_marked": "boliba",
         "ipa": "",
         "tone_pattern": ""
       },
@@ -55576,7 +53266,7 @@
       "e"
     ],
     "morphology": {
-      "root": "",
+      "root": "liba",
       "derivation": "Historical Entry",
       "noun_class": "unknown"
     },
@@ -55592,42 +53282,7 @@
           "english": "And there was evening and there was morning, a fourth day.",
           "source": "JW Bible - Gen1 (Verse v1001019)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_dc1992ecf9d43782",
-    "headword_english": "Deep",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "boliba",
-        "tone_marked": "boliba",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bo-li-ba"
-    ],
-    "morphology": {
-      "root": "liba",
-      "derivation": "Noun formed with prefix 'bo-'",
-      "noun_class": "14"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_dc1992ecf9d43782.sense_1",
         "definition_en": "a deep body of water; an abyss",
@@ -55646,65 +53301,20 @@
         "abyss",
         "chasm"
       ],
-      "synonyms_st": [
-        "bodiba"
-      ],
       "antonyms_en": [
         "shallow"
+      ],
+      "synonyms_st": [
+        "bodiba"
       ],
       "antonyms_st": [
         "matsatse"
       ]
     },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_3e85d814a2581342",
-    "headword_english": "Deep",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "boliba",
-        "tone_marked": "boliba",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bo-li-ba"
-    ],
-    "morphology": {
-      "root": "liba",
-      "derivation": "",
-      "noun_class": "14"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_3e85d814a2581342.sense_1",
-        "definition_en": "a deep body of water; an abyss",
-        "sesotho_term": [
-          "boliba"
-        ],
-        "usage_example": {
-          "sesotho": "Lefifi le ne le le holim ’a boliba.",
-          "english": "Darkness was on the face of the deep.",
-          "source": "Manual Entry (Verse Deep Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
+    "merged_from": [
+      "entry_dc1992ecf9d43782",
+      "entry_3e85d814a2581342"
+    ]
   },
   {
     "entry_id": "st_G7_003",
@@ -68745,47 +66355,6 @@
     }
   },
   {
-    "entry_id": "entry_726772e6d18638fb",
-    "headword_english": "Dream",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "toro",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "toro"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_726772e6d18638fb.sense_1",
-        "definition_en": "toro; v. ho lora",
-        "sesotho_term": [
-          "toro"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "entry_46041d317d9d4a3f",
     "headword_english": "Dreamy",
     "pos": [
@@ -72230,16 +69799,16 @@
     "headword_sesotho": [
       {
         "orthographic": "lefatše",
-        "tone_marked": "",
+        "tone_marked": "lefatše",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lefatše"
+      "le-fa-tše"
     ],
     "morphology": {
-      "root": "",
+      "root": "fatše",
       "derivation": "Historical Entry",
       "noun_class": "unknown"
     },
@@ -72255,42 +69824,7 @@
           "english": "In the beginning God created the heavens and the earth.",
           "source": "JW Bible - Gen1 (Verse v1001001)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_df9098425e46b4a2",
-    "headword_english": "Earth",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "lefatše",
-        "tone_marked": "lefatše",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-fa-tše"
-    ],
-    "morphology": {
-      "root": "fatše",
-      "derivation": "Derived from 'fatše' (down/on the ground)",
-      "noun_class": "5"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_df9098425e46b4a2.sense_1",
         "definition_en": "the planet world; dry land",
@@ -72309,66 +69843,21 @@
         "world",
         "ground"
       ],
+      "antonyms_en": [
+        "heaven"
+      ],
       "synonyms_st": [
         "lefats'e",
         "naha"
-      ],
-      "antonyms_en": [
-        "heaven"
       ],
       "antonyms_st": [
         "leholimo"
       ]
     },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_ac7d37db27700b72",
-    "headword_english": "Earth",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "lefatše",
-        "tone_marked": "lefatše",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-fa-tše"
-    ],
-    "morphology": {
-      "root": "fatše",
-      "derivation": "From 'fatše' (down/ground)",
-      "noun_class": "5"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_ac7d37db27700b72.sense_1",
-        "definition_en": "the planet world; dry land",
-        "sesotho_term": [
-          "lefatše"
-        ],
-        "usage_example": {
-          "sesotho": "Joale lefatše le ne le se na sebōpeho ebile le se na letho.",
-          "english": "The earth was without form, and void.",
-          "source": "Manual Entry (Verse Earth Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
+    "merged_from": [
+      "entry_df9098425e46b4a2",
+      "entry_ac7d37db27700b72"
+    ]
   },
   {
     "entry_id": "st_G13_019",
@@ -72664,7 +70153,7 @@
     "headword_sesotho": [
       {
         "orthographic": "bochabela",
-        "tone_marked": "",
+        "tone_marked": "bōchābēlā",
         "ipa": "",
         "tone_pattern": ""
       }
@@ -72696,43 +70185,7 @@
         "sesotho_term": [
           "bochabela"
         ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_dc512dde19aed93e",
-    "headword_english": "East",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "bochabela",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bo-cha-be-la"
-    ],
-    "morphology": {
-      "root": "chaba",
-      "derivation": "Direction where the sun rises (chaba).",
-      "noun_class": "14"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_dc512dde19aed93e.sense_1",
         "definition_en": "the direction toward the point of the horizon where the sun rises",
@@ -72744,43 +70197,7 @@
           "english": "The LORD God planted a garden eastward in Eden.",
           "source": "Manual Entry (Verse East Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "st_G13_011",
-    "headword_english": "East",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "bochabela",
-        "tone_marked": "bōchābēlā",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bo-cha-be-la"
-    ],
-    "morphology": {
-      "root": "chaba",
-      "derivation": "From 'chaba' (to rise/sun rise).",
-      "noun_class": "14"
-    },
-    "senses": [
+      },
       {
         "sense_id": "st_G13_011.sense_1",
         "definition_en": "The direction where the sun rises.",
@@ -72800,7 +70217,11 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_dc512dde19aed93e",
+      "st_G13_011"
+    ]
   },
   {
     "entry_id": "st_G2_006",
@@ -84940,7 +82361,7 @@
       }
     ],
     "syllables": [
-      "sepakapaka"
+      "se-pa-ka-pa-ka"
     ],
     "morphology": {
       "root": "pakapaka",
@@ -84955,106 +82376,11 @@
           "sepakapaka"
         ],
         "usage_example": {
-          "sesotho": "Molimo a tsoela pele ho re: “Ho ke ho be le sepakapaka pakeng tsa metsi ’me ho ke ho be le karohano pakeng tsa metsi le metsi.”",
-          "english": "Then God said: “Let there be an expanse between the waters, and let there be a division between the waters and the waters.”",
-          "source": "JW Bible - Genesis 1 (Verse v1001006)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "firmament",
-        "sky",
-        "expanse"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [
-        "leholimo"
-      ],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_fac68b34c5e2e4dc",
-    "headword_english": "Expansion",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "sepakapaka",
-        "tone_marked": "sepakapaka",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "se-pa-ka-pa-ka"
-    ],
-    "morphology": {
-      "root": "pakapaka",
-      "derivation": "Reduplicated form suggesting vastness or repetition",
-      "noun_class": "7"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_fac68b34c5e2e4dc.sense_1",
-        "definition_en": "the firmament; the atmosphere or space above the earth",
-        "sesotho_term": [
-          "sepakapaka"
-        ],
-        "usage_example": {
           "sesotho": "Ho ke ho be le sepakapaka pakeng tsa metsi.",
           "english": "Let there be a firmament in the midst of the waters.",
           "source": "Manual Entry (Verse Expansion Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "firmament",
-        "sky",
-        "expanse"
-      ],
-      "synonyms_st": [
-        "leholimo"
-      ],
-      "antonyms_en": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_9ffaa61a4dddda2d",
-    "headword_english": "Expansion",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "sepakapaka",
-        "tone_marked": "sepakapaka",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "se-pa-ka-pa-ka"
-    ],
-    "morphology": {
-      "root": "pakapaka",
-      "derivation": "Reduplicated form",
-      "noun_class": "7"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_9ffaa61a4dddda2d.sense_1",
         "definition_en": "the firmament; the atmosphere",
@@ -85069,12 +82395,21 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [],
+      "synonyms_en": [
+        "firmament",
+        "sky",
+        "expanse"
+      ],
       "antonyms_en": [],
-      "synonyms_st": [],
+      "synonyms_st": [
+        "leholimo"
+      ],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_fac68b34c5e2e4dc",
+      "entry_9ffaa61a4dddda2d"
+    ]
   },
   {
     "entry_id": "entry_d433474841da4284",
@@ -90695,7 +88030,7 @@
       }
     ],
     "syllables": [
-      "e motšehali"
+      "mo-tše-ha-li"
     ],
     "morphology": {
       "root": "tšehali",
@@ -90710,9 +88045,9 @@
           "e motšehali"
         ],
         "usage_example": {
-          "sesotho": "Molimo a bōpa motho ka setšoantšo sa hae, a mo bōpa ka setšoantšo sa Molimo; a ba bōpa e le e motona le e motšehali.",
-          "english": "And God went on to create the man in his image, in God’s image he created him; male and female he created them.",
-          "source": "JW Bible - Genesis 1 (Verse v1001027)"
+          "sesotho": "A ba bōpa e le e motona le e motšehali.",
+          "english": "Male and female He created them.",
+          "source": "Manual Entry (Verse Female Ex 1)"
         }
       },
       {
@@ -90736,7 +88071,10 @@
       "antonyms_st": [
         "e motona"
       ]
-    }
+    },
+    "merged_from": [
+      "entry_b6cda96addc45b6e"
+    ]
   },
   {
     "entry_id": "entry_5a7874e3da647119",
@@ -90778,62 +88116,6 @@
       "synonyms_st": [],
       "antonyms_st": []
     }
-  },
-  {
-    "entry_id": "entry_b6cda96addc45b6e",
-    "headword_english": "Female",
-    "pos": [
-      {
-        "tag": "adjective",
-        "full": "Adjective",
-        "source_tag": "adj."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "e motšehali",
-        "tone_marked": "e motšehali",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mo-tše-ha-li"
-    ],
-    "morphology": {
-      "root": "tšehali",
-      "derivation": "Adjectival stem '-tšehali' indicating feminine gender",
-      "noun_class": "1"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_b6cda96addc45b6e.sense_1",
-        "definition_en": "of or denoting the sex that can bear offspring or produce eggs",
-        "sesotho_term": [
-          "e motšehali"
-        ],
-        "usage_example": {
-          "sesotho": "A ba bōpa e le e motona le e motšehali.",
-          "english": "Male and female He created them.",
-          "source": "Manual Entry (Verse Female Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "feminine"
-      ],
-      "synonyms_st": [
-        "mosali"
-      ],
-      "antonyms_en": [
-        "male"
-      ],
-      "antonyms_st": [
-        "e motona"
-      ]
-    },
-    "related_words": []
   },
   {
     "entry_id": "entry_b7e4f19146aef7bd",
@@ -95160,7 +92442,7 @@
     "headword_sesotho": [
       {
         "orthographic": "nama",
-        "tone_marked": "",
+        "tone_marked": "nāmā",
         "ipa": "",
         "tone_pattern": ""
       }
@@ -95201,55 +92483,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
-  },
-  {
-    "entry_id": "st_G2_021",
-    "headword_english": "Flesh",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "nama",
-        "tone_marked": "nāmā",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "na-ma"
-    ],
-    "morphology": {
-      "root": "nama",
-      "derivation": "",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_G2_021.sense_1",
-        "definition_en": "The soft substance consisting of muscle and fat that is found between the skin and bones of an animal or a human.",
-        "sesotho_term": [
-          "nama"
-        ],
-        "usage_example": {
-          "sesotho": "Eaba o koala nama sebakeng sa eona.",
-          "english": "And closed up the flesh in its place.",
-          "source": "Manual Entry (Verse Flesh Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "st_G2_021"
+    ]
   },
   {
     "entry_id": "st_G9_006",
@@ -96474,58 +93711,6 @@
       }
     ],
     "syllables": [
-      "sebōpuoa se fofang"
-    ],
-    "morphology": {
-      "root": "bōpa",
-      "derivation": "From 'bōpa' (to create) + 'fofa' (to fly)",
-      "noun_class": "7"
-    },
-    "senses": [
-      {
-        "sense_id": "bird_01",
-        "definition_en": "any animal capable of flight, typically a bird",
-        "sesotho_term": [
-          "sebōpuoa se fofang"
-        ],
-        "usage_example": {
-          "sesotho": "Libōpuoa tse fofang li ke li fofe holim 'a lefatše.",
-          "english": "Let birds fly above the earth.",
-          "source": "JW Bible - Genesis 1 (Verse v1001020)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "bird",
-        "fowl"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [
-        "nonyana"
-      ],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_dd772377cf71eda6",
-    "headword_english": "Flying creature",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "sebōpuoa se fofang",
-        "tone_marked": "sebōpuoa se fofang",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
       "se-bō-pu-oa"
     ],
     "morphology": {
@@ -96535,7 +93720,7 @@
     },
     "senses": [
       {
-        "sense_id": "entry_dd772377cf71eda6.sense_1",
+        "sense_id": "bird_01",
         "definition_en": "any animal capable of flight, typically a bird",
         "sesotho_term": [
           "sebōpuoa se fofang"
@@ -96552,13 +93737,15 @@
         "bird",
         "fowl"
       ],
+      "antonyms_en": [],
       "synonyms_st": [
         "nonyana"
       ],
-      "antonyms_en": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_dd772377cf71eda6"
+    ]
   },
   {
     "entry_id": "entry_ebceac2440ad269f",
@@ -104848,7 +102035,7 @@
     "headword_sesotho": [
       {
         "orthographic": "serapa",
-        "tone_marked": "",
+        "tone_marked": "serapa",
         "ipa": "",
         "tone_pattern": ""
       }
@@ -104873,43 +102060,7 @@
           "english": "Further, Jehovah God planted a garden in Eʹden, toward the east; and there he put the man whom he had formed.",
           "source": "JW Bible - Gen2 (Verse v1002008)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_4e52e05216ae450f",
-    "headword_english": "Garden",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "serapa",
-        "tone_marked": "serapa",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "se-ra-pa"
-    ],
-    "morphology": {
-      "root": "rapa",
-      "derivation": "Class 7 noun",
-      "noun_class": "7"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_4e52e05216ae450f.sense_1",
         "definition_en": "a piece of ground used for growing flowers, fruit, or vegetables",
@@ -104929,55 +102080,11 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_634bf1f5fb2792ee",
-    "headword_english": "Garden",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "serapa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "se-ra-pa"
-    ],
-    "morphology": {
-      "root": "rapa",
-      "derivation": "Cultivated plot of land (pl. lirapa).",
-      "noun_class": "7"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_634bf1f5fb2792ee.sense_1",
-        "definition_en": "a piece of ground, adjoining a house, used for growing flowers, fruit, or vegetables",
-        "sesotho_term": [
-          "serapa"
-        ],
-        "usage_example": {
-          "sesotho": "Jehova Molimo a lema serapa Edene, ka nģ’a bochabela.",
-          "english": "The LORD God planted a garden eastward in Eden.",
-          "source": "Manual Entry (Verse Garden Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_4e52e05216ae450f",
+      "entry_634bf1f5fb2792ee"
+    ]
   },
   {
     "entry_id": "st_G_02",
@@ -105858,43 +102965,7 @@
           "english": "The gold of that land is good. Bdellium gum and onyx stone are also there.",
           "source": "JW Bible - Gen2 (Verse v1002012)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_7548da6072d1c9bd",
-    "headword_english": "Gold",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "khauta",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "khau-ta"
-    ],
-    "morphology": {
-      "root": "khauta",
-      "derivation": "Loanword from \"Gold\" (Class 9)",
-      "noun_class": "9"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_7548da6072d1c9bd.sense_1",
         "definition_en": "a yellow precious metal",
@@ -105914,7 +102985,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_7548da6072d1c9bd"
+    ]
   },
   {
     "entry_id": "st_EX28_02",
@@ -105969,6 +103043,11 @@
       {
         "tag": "noun",
         "full": "Noun"
+      },
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -105980,7 +103059,7 @@
       }
     ],
     "syllables": [
-      "molemo"
+      "mo-le-mo"
     ],
     "morphology": {
       "root": "lemo",
@@ -105995,116 +103074,11 @@
           "molemo"
         ],
         "usage_example": {
-          "sesotho": "Ka mor’a moo Molimo a bona hore leseli le molemo, ’me Molimo a hlahisa karohano pakeng tsa leseli le lefifi.",
-          "english": "After that God saw that the light was good, and God began to divide the light from the darkness.",
-          "source": "JW Bible - Genesis 1 (Verse v1001004)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "excellent",
-        "fine",
-        "virtuous"
-      ],
-      "antonyms_en": [
-        "bad",
-        "evil"
-      ],
-      "synonyms_st": [
-        "hantle"
-      ],
-      "antonyms_st": [
-        "mpe"
-      ]
-    }
-  },
-  {
-    "entry_id": "entry_35042cf0a228a427",
-    "headword_english": "Good",
-    "pos": [
-      {
-        "tag": "adjective",
-        "full": "Adjective",
-        "source_tag": "adj."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "molemo",
-        "tone_marked": "molemo",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mo-le-mo"
-    ],
-    "morphology": {
-      "root": "lemo",
-      "derivation": "",
-      "noun_class": "3"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_35042cf0a228a427.sense_1",
-        "definition_en": "to be desired or approved of; having the required qualities",
-        "sesotho_term": [
-          "molemo"
-        ],
-        "usage_example": {
           "sesotho": "Molimo a bona ntho e ’ngoe le e ’ngoe eo a e entseng ’me... e ne e le molemo haholo.",
           "english": "God saw everything that He had made, and indeed it was very good.",
           "source": "Manual Entry (Verse Good Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "excellent",
-        "fine",
-        "virtuous"
-      ],
-      "synonyms_st": [
-        "hantle"
-      ],
-      "antonyms_en": [
-        "bad",
-        "evil"
-      ],
-      "antonyms_st": [
-        "mpe"
-      ]
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_c716b6608e051969",
-    "headword_english": "Good",
-    "pos": [
-      {
-        "tag": "adjective",
-        "full": "Adjective",
-        "source_tag": "adj."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "molemo",
-        "tone_marked": "molemo",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mo-le-mo"
-    ],
-    "morphology": {
-      "root": "lemo",
-      "derivation": "",
-      "noun_class": "3"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_c716b6608e051969.sense_1",
         "definition_en": "having the required qualities; desired",
@@ -106119,12 +103093,26 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
+      "synonyms_en": [
+        "excellent",
+        "fine",
+        "virtuous"
+      ],
+      "antonyms_en": [
+        "bad",
+        "evil"
+      ],
+      "synonyms_st": [
+        "hantle"
+      ],
+      "antonyms_st": [
+        "mpe"
+      ]
     },
-    "related_words": []
+    "merged_from": [
+      "entry_35042cf0a228a427",
+      "entry_c716b6608e051969"
+    ]
   },
   {
     "entry_id": "conv_flat_74ca4ecc",
@@ -107583,7 +104571,7 @@
       }
     ],
     "syllables": [
-      "leholimo"
+      "le-ho-li-mo"
     ],
     "morphology": {
       "root": "holimo",
@@ -107598,114 +104586,11 @@
           "leholimo"
         ],
         "usage_example": {
-          "sesotho": "Molimo a bitsa sepakapaka Leholimo. Ea e-ba mantsiboea ’me ea e-ba hoseng, letsatsi la bobeli.",
-          "english": "God called the expanse Heaven. And there was evening and there was morning, a second day.",
-          "source": "JW Bible - Genesis 1 (Verse v1001008)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "sky",
-        "firmament"
-      ],
-      "antonyms_en": [
-        "earth",
-        "hell"
-      ],
-      "synonyms_st": [
-        "sepakapaka"
-      ],
-      "antonyms_st": [
-        "lefatše"
-      ]
-    }
-  },
-  {
-    "entry_id": "entry_cf6a718f2757e35a",
-    "headword_english": "Heaven",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "leholimo",
-        "tone_marked": "leholimo",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-ho-li-mo"
-    ],
-    "morphology": {
-      "root": "holimo",
-      "derivation": "Derived from 'holimo' (above/high)",
-      "noun_class": "5"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_cf6a718f2757e35a.sense_1",
-        "definition_en": "the sky, the firmament, or the dwelling place of God",
-        "sesotho_term": [
-          "leholimo"
-        ],
-        "usage_example": {
           "sesotho": "Tšimolohong Molimo o ile a bōpa maholimo le lefatše.",
           "english": "In the beginning God created the heavens and the earth.",
           "source": "Manual Entry (Verse Heaven Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "sky",
-        "firmament"
-      ],
-      "synonyms_st": [
-        "sepakapaka"
-      ],
-      "antonyms_en": [
-        "earth",
-        "hell"
-      ],
-      "antonyms_st": [
-        "lefatše"
-      ]
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_46660ac425f172fd",
-    "headword_english": "Heaven",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "leholimo",
-        "tone_marked": "leholimo",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-ho-li-mo"
-    ],
-    "morphology": {
-      "root": "holimo",
-      "derivation": "From 'holimo' (above)",
-      "noun_class": "5"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_46660ac425f172fd.sense_1",
         "definition_en": "the sky or the dwelling place of God",
@@ -107720,12 +104605,25 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
+      "synonyms_en": [
+        "sky",
+        "firmament"
+      ],
+      "antonyms_en": [
+        "earth",
+        "hell"
+      ],
+      "synonyms_st": [
+        "sepakapaka"
+      ],
+      "antonyms_st": [
+        "lefatše"
+      ]
     },
-    "related_words": []
+    "merged_from": [
+      "entry_cf6a718f2757e35a",
+      "entry_46660ac425f172fd"
+    ]
   },
   {
     "entry_id": "st_G1_001",
@@ -108956,6 +105854,13 @@
           "english": "From these the coastland peoples of the Gentiles were separated into their lands...",
           "source": "Manual Entry (Verse Island / Coastland Ex 1)"
         }
+      },
+      {
+        "sense_id": "st_CAS_H_a64ef2cc.sense_1",
+        "definition_en": "setsomi.",
+        "sesotho_term": [
+          "setsomi"
+        ]
       }
     ],
     "thesaurus": {
@@ -108964,7 +105869,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "st_CAS_H_a64ef2cc"
+    ]
   },
   {
     "entry_id": "st_LEV14_01",
@@ -109078,7 +105986,7 @@
       }
     ],
     "syllables": [
-      "setšoantšo"
+      "se-tšo-a-ntšo"
     ],
     "morphology": {
       "root": "tšoana",
@@ -109088,59 +105996,6 @@
     "senses": [
       {
         "sense_id": "image_01",
-        "definition_en": "a representation of the external form of a person or thing; likeness",
-        "sesotho_term": [
-          "setšoantšo"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a tsoela pele ho re: “A re etse motho ka setšoantšo sa rōna, ho ea ka sebōpeho sa rōna, ’me ba laole litlhapi tsa leoatle le libōpuoa tse fofang tsa maholimo le liphoofolo tse ruuoang le lefatše lohle le phoofolo e ’ngoe le e ’ngoe e hahabang lefatšeng.”",
-          "english": "Then God said: “Let us make man in our image, according to our likeness, and let them have in subjection the fish of the sea and the flying creatures of the heavens and the domestic animals and all the earth and every creeping animal that is moving on the earth.”",
-          "source": "JW Bible - Genesis 1 (Verse v1001026)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "likeness",
-        "resemblance",
-        "statue"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [
-        "sebopeho"
-      ],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_b853e98fb124e222",
-    "headword_english": "Image / Likeness",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "setšoantšo",
-        "tone_marked": "setšoantšo",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "se-tšo-a-ntšo"
-    ],
-    "morphology": {
-      "root": "tšoana",
-      "derivation": "Deverbative from 'tšoana' (to look alike/be similar)",
-      "noun_class": "7"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_b853e98fb124e222.sense_1",
         "definition_en": "a representation of the external form of a person or thing; likeness",
         "sesotho_term": [
           "setšoantšo"
@@ -109158,13 +106013,15 @@
         "resemblance",
         "statue"
       ],
+      "antonyms_en": [],
       "synonyms_st": [
         "sebopeho"
       ],
-      "antonyms_en": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_b853e98fb124e222"
+    ]
   },
   {
     "entry_id": "st_EX1_01",
@@ -109341,6 +106198,13 @@
           "english": "They will be called by their inheritance...",
           "source": ""
         }
+      },
+      {
+        "sense_id": "st_CAS_I_a7267239.sense_1",
+        "definition_en": "lefa.",
+        "sesotho_term": [
+          "lefa"
+        ]
       }
     ],
     "thesaurus": {
@@ -109348,7 +106212,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_I_a7267239"
+    ]
   },
   {
     "entry_id": "st_TRIBE_02",
@@ -110347,7 +107214,7 @@
       }
     ],
     "syllables": [
-      "mofuta"
+      "mo-fu-ta"
     ],
     "morphology": {
       "root": "futa",
@@ -110385,60 +107252,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_da82bff4aaf54a7c",
-    "headword_english": "Kind",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "mofuta",
-        "tone_marked": "mofuta",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mo-fu-ta"
-    ],
-    "morphology": {
-      "root": "futa",
-      "derivation": "",
-      "noun_class": "3"
     },
-    "senses": [
-      {
-        "sense_id": "entry_da82bff4aaf54a7c.sense_1",
-        "definition_en": "a group of people or things having similar characteristics",
-        "sesotho_term": [
-          "mofuta"
-        ],
-        "usage_example": {
-          "sesotho": "Lifate tsa litholoana tse behang litholoana ho ea ka mefuta ea tsona.",
-          "english": "The fruit tree that yields fruit according to its kind.",
-          "source": "Manual Entry (Verse Kind Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "type",
-        "sort",
-        "category",
-        "species"
-      ],
-      "synonyms_st": [],
-      "antonyms_en": [],
-      "antonyms_st": []
-    },
-    "related_words": []
+    "merged_from": [
+      "entry_da82bff4aaf54a7c"
+    ]
   },
   {
     "entry_id": "st_G14_EX_001",
@@ -110741,63 +107558,6 @@
       }
     ],
     "syllables": [
-      "naha"
-    ],
-    "morphology": {
-      "root": "naha",
-      "derivation": "",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "land_01",
-        "definition_en": "dry land as opposed to the sea; a country or territory",
-        "sesotho_term": [
-          "naha"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a tsoela pele ho re: “Metsi a ka tlas’a maholimo a ke a bokelloe sebakeng se le seng ’me ho ke ho hlahe naha e omileng.” ’Me ha e-ba joalo.",
-          "english": "Then God said: “Let the waters under the heavens be collected together into one place, and let the dry land appear.” And it was so.",
-          "source": "JW Bible - Genesis 1 (Verse v1001009)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "ground",
-        "soil",
-        "territory"
-      ],
-      "antonyms_en": [
-        "sea"
-      ],
-      "synonyms_st": [
-        "lefatše"
-      ],
-      "antonyms_st": [
-        "leoatle"
-      ]
-    }
-  },
-  {
-    "entry_id": "entry_51b6031def97c93e",
-    "headword_english": "Land",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "naha",
-        "tone_marked": "naha",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
       "na-ha"
     ],
     "morphology": {
@@ -110807,7 +107567,7 @@
     },
     "senses": [
       {
-        "sense_id": "entry_51b6031def97c93e.sense_1",
+        "sense_id": "land_01",
         "definition_en": "dry land as opposed to the sea; a country or territory",
         "sesotho_term": [
           "naha"
@@ -110825,17 +107585,19 @@
         "soil",
         "territory"
       ],
-      "synonyms_st": [
-        "lefatše"
-      ],
       "antonyms_en": [
         "sea"
+      ],
+      "synonyms_st": [
+        "lefatše"
       ],
       "antonyms_st": [
         "leoatle"
       ]
     },
-    "related_words": []
+    "merged_from": [
+      "entry_51b6031def97c93e"
+    ]
   },
   {
     "entry_id": "st_G10_003",
@@ -111312,50 +108074,14 @@
           "leseli"
         ],
         "usage_example": {
-          "sesotho": "Molimo a re: “Leseli le ke le be teng.” Leseli la e-ba teng.",
-          "english": "Then God said, “Let there be light”; and there was light.",
+          "sesotho": "Molimo a re: 'Leseli le ke le be teng.'",
+          "english": "God said, 'Let there be light.'",
           "source": "Manual Entry (Verse Light Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_e5f314130656704e",
-    "headword_english": "Light",
-    "pos": [
+      },
       {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "leseli",
-        "tone_marked": "leseli",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-se-li"
-    ],
-    "morphology": {
-      "root": "seli",
-      "derivation": "",
-      "noun_class": "5"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_e5f314130656704e.sense_1",
-        "definition_en": "the natural agent that stimulates sight and makes things visible",
+        "sense_id": "entry_d887a2986d5f801f.sense_1",
+        "definition_en": "the natural agent that stimulates sight",
         "sesotho_term": [
           "leseli"
         ],
@@ -111371,69 +108097,21 @@
         "illumination",
         "brightness"
       ],
-      "synonyms_st": [
-        "khanya"
-      ],
       "antonyms_en": [
         "darkness"
+      ],
+      "synonyms_st": [
+        "khanya"
       ],
       "antonyms_st": [
         "lefifi"
       ]
     },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_d887a2986d5f801f",
-    "headword_english": "Light",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "leseli",
-        "tone_marked": "leseli",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-se-li"
-    ],
-    "morphology": {
-      "root": "seli",
-      "derivation": "",
-      "noun_class": "5"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_d887a2986d5f801f.sense_1",
-        "definition_en": "the natural agent that stimulates sight",
-        "sesotho_term": [
-          "leseli"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a re: 'Leseli le ke le be teng.'",
-          "english": "God said, 'Let there be light.'",
-          "source": "Manual Entry (Verse Light Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_st": [
-        "khanya"
-      ],
-      "antonyms_st": [
-        "lefifi"
-      ],
-      "synonyms_en": [],
-      "antonyms_en": []
-    },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_e5f314130656704e",
+      "entry_d887a2986d5f801f"
+    ]
   },
   {
     "entry_id": "st_G5_001",
@@ -111913,57 +108591,7 @@
       {
         "tag": "noun",
         "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "e motona",
-        "tone_marked": "e motona",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "e motona"
-    ],
-    "morphology": {
-      "root": "tona",
-      "derivation": "Adjectival stem -tona indicating masculine gender",
-      "noun_class": "1"
-    },
-    "senses": [
-      {
-        "sense_id": "male_01",
-        "definition_en": "of or denoting the sex that produces gametes, especially spermatozoa",
-        "sesotho_term": [
-          "e motona"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a bōpa motho ka setšoantšo sa hae, a mo bōpa ka setšoantšo sa Molimo; a ba bōpa e le e motona le e motšehali.",
-          "english": "And God went on to create the man in his image, in God’s image he created him; male and female he created them.",
-          "source": "JW Bible - Genesis 1 (Verse v1001027)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "masculine"
-      ],
-      "antonyms_en": [
-        "female"
-      ],
-      "synonyms_st": [
-        "monna"
-      ],
-      "antonyms_st": [
-        "e motšehali"
-      ]
-    }
-  },
-  {
-    "entry_id": "entry_ab3bbd4d6d3e1cb3",
-    "headword_english": "Male",
-    "pos": [
+      },
       {
         "tag": "adjective",
         "full": "Adjective",
@@ -111983,12 +108611,12 @@
     ],
     "morphology": {
       "root": "tona",
-      "derivation": "Adjectival stem '-tona' indicating masculine gender",
+      "derivation": "Adjectival stem -tona indicating masculine gender",
       "noun_class": "1"
     },
     "senses": [
       {
-        "sense_id": "entry_ab3bbd4d6d3e1cb3.sense_1",
+        "sense_id": "male_01",
         "definition_en": "of or denoting the sex that produces gametes, especially spermatozoa",
         "sesotho_term": [
           "e motona"
@@ -112004,17 +108632,19 @@
       "synonyms_en": [
         "masculine"
       ],
-      "synonyms_st": [
-        "monna"
-      ],
       "antonyms_en": [
         "female"
+      ],
+      "synonyms_st": [
+        "monna"
       ],
       "antonyms_st": [
         "e motšehali"
       ]
     },
-    "related_words": []
+    "merged_from": [
+      "entry_ab3bbd4d6d3e1cb3"
+    ]
   },
   {
     "entry_id": "st_G1_015",
@@ -112085,7 +108715,7 @@
       }
     ],
     "syllables": [
-      "motho"
+      "mo-tho"
     ],
     "morphology": {
       "root": "tho",
@@ -112121,65 +108751,10 @@
       "antonyms_st": [
         "phoofolo"
       ]
-    }
-  },
-  {
-    "entry_id": "entry_d73c57dc6df18540",
-    "headword_english": "Man / Person",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "motho",
-        "tone_marked": "motho",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mo-tho"
-    ],
-    "morphology": {
-      "root": "tho",
-      "derivation": "Personal class prefix 'mo-'",
-      "noun_class": "1"
     },
-    "senses": [
-      {
-        "sense_id": "entry_d73c57dc6df18540.sense_1",
-        "definition_en": "a human being; mankind",
-        "sesotho_term": [
-          "motho"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a bōpa motho ka setšoantšo sa hae.",
-          "english": "So God created man in His own image.",
-          "source": "Manual Entry (Verse Man / Person Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "human",
-        "individual"
-      ],
-      "synonyms_st": [
-        "motho oa nama"
-      ],
-      "antonyms_en": [
-        "animal",
-        "spirit"
-      ],
-      "antonyms_st": [
-        "phoofolo"
-      ]
-    },
-    "related_words": []
+    "merged_from": [
+      "entry_d73c57dc6df18540"
+    ]
   },
   {
     "entry_id": "st_EX17_03",
@@ -112812,7 +109387,7 @@
     "headword_sesotho": [
       {
         "orthographic": "moholi",
-        "tone_marked": "",
+        "tone_marked": "moholi",
         "ipa": "",
         "tone_pattern": ""
       }
@@ -112837,43 +109412,7 @@
           "english": "But a mist would go up from the earth, and it watered the entire surface of the ground.",
           "source": "JW Bible - Gen2 (Verse v1002006)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_1ba7c1f8ab792bc3",
-    "headword_english": "Mist",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "moholi",
-        "tone_marked": "moholi",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mo-ho-li"
-    ],
-    "morphology": {
-      "root": "holi",
-      "derivation": "",
-      "noun_class": "3"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_1ba7c1f8ab792bc3.sense_1",
         "definition_en": "a cloud of tiny water droplets suspended in the atmosphere",
@@ -112893,13 +109432,16 @@
         "fog",
         "haze"
       ],
+      "antonyms_en": [],
       "synonyms_st": [
         "mouoane"
       ],
-      "antonyms_en": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_1ba7c1f8ab792bc3"
+    ]
   },
   {
     "entry_id": "st_G2_002",
@@ -112939,43 +109481,7 @@
           "english": "But a mist went up from the earth and watered the whole face of the ground.",
           "source": "Manual Entry (Verse Mist Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_3c3519054fcb3e56",
-    "headword_english": "Mist / Vapor",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "moholi",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mo-ho-li"
-    ],
-    "morphology": {
-      "root": "holi",
-      "derivation": "Vapor or fog rising from the ground.",
-      "noun_class": "3"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_3c3519054fcb3e56.sense_1",
         "definition_en": "a cloud of tiny water droplets suspended in the atmosphere",
@@ -112995,7 +109501,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_3c3519054fcb3e56"
+    ]
   },
   {
     "entry_id": "st_LEV18_02",
@@ -113275,7 +109784,7 @@
     }
   },
   {
-    "entry_id": "entry_0e2b95b490fcd4f4",
+    "entry_id": "entry_d1c6673427d272d8",
     "headword_english": "Naked",
     "pos": [
       {
@@ -113287,49 +109796,6 @@
         "tag": "verb",
         "full": "Verb",
         "source_tag": "v."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "hlobotse",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "hlo-bo-tse"
-    ],
-    "morphology": {
-      "root": "hlobola",
-      "derivation": "To be without clothing.",
-      "noun_class": ""
-    },
-    "senses": [
-      {
-        "sense_id": "entry_0e2b95b490fcd4f4.sense_1",
-        "definition_en": "(of a person or part of the body) without clothing",
-        "sesotho_term": [
-          "hlobotse"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_d1c6673427d272d8",
-    "headword_english": "Naked",
-    "pos": [
-      {
-        "tag": "adjective",
-        "full": "Adjective",
-        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -113360,6 +109826,13 @@
           "english": "And they were both naked.",
           "source": "Manual Entry (Verse Naked Ex 1)"
         }
+      },
+      {
+        "sense_id": "entry_0e2b95b490fcd4f4.sense_1",
+        "definition_en": "(of a person or part of the body) without clothing",
+        "sesotho_term": [
+          "hlobotse"
+        ]
       }
     ],
     "thesaurus": {
@@ -113368,7 +109841,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_0e2b95b490fcd4f4"
+    ]
   },
   {
     "entry_id": "st_G2_022",
@@ -113552,67 +110028,22 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_be775714dd836e09",
-    "headword_english": "Night",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "bosiu",
-        "tone_marked": "bosiu",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "bo-si-u"
-    ],
-    "morphology": {
-      "root": "siu",
-      "derivation": "",
-      "noun_class": "14"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_be775714dd836e09.sense_1",
-        "definition_en": "the period of darkness between sunset and sunrise",
-        "sesotho_term": [
-          "bosiu"
-        ],
-        "usage_example": {
-          "sesotho": "Empa lefifi a le bitsa Bosiu.",
-          "english": "But the darkness He called Night.",
-          "source": "Manual Entry (Verse Night Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
       "synonyms_en": [
         "darkness",
         "nighttime"
       ],
-      "synonyms_st": [],
       "antonyms_en": [
         "day"
       ],
+      "synonyms_st": [],
       "antonyms_st": [
         "motšehare"
       ]
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_be775714dd836e09"
+    ]
   },
   {
     "entry_id": "st_G13_009",
@@ -117180,54 +113611,6 @@
         ],
         "usage_example": {
           "sesotho": "Molimo a phomola ka letsatsi la bosupa mosebetsing oohle oa hae.",
-          "english": "God rested on the seventh day from all His work.",
-          "source": "Manual Entry (Verse Rest Ex 1)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_3fb9410698679c28",
-    "headword_english": "Rest",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb",
-        "source_tag": "v."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "phomola",
-        "tone_marked": "phomola",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "pho-mo-la"
-    ],
-    "morphology": {
-      "root": "phomola",
-      "derivation": "Intransitive verb",
-      "noun_class": ""
-    },
-    "senses": [
-      {
-        "sense_id": "entry_3fb9410698679c28.sense_1",
-        "definition_en": "to cease work or movement in order to relax or recover strength",
-        "sesotho_term": [
-          "phomola"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a phomola ka letsatsi la bosupa mosebetsing oohle oa hae.",
           "english": "And He rested on the seventh day from all His work which He had done.",
           "source": "Manual Entry (Verse Rest Ex 1)"
         }
@@ -117239,18 +113622,21 @@
         "cease",
         "repose"
       ],
-      "synonyms_st": [
-        "ikhutsa"
-      ],
       "antonyms_en": [
         "work",
         "exert"
+      ],
+      "synonyms_st": [
+        "ikhutsa"
       ],
       "antonyms_st": [
         "sebetsa"
       ]
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_3fb9410698679c28"
+    ]
   },
   {
     "entry_id": "st_G2_001",
@@ -117823,49 +114209,6 @@
     "related_words": []
   },
   {
-    "entry_id": "entry_69d3cb3a63e18978",
-    "headword_english": "River",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "nōka",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "nō-ka"
-    ],
-    "morphology": {
-      "root": "nōka",
-      "derivation": "Large flowing body of water.",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_69d3cb3a63e18978.sense_1",
-        "definition_en": "a large natural stream of water flowing in a channel to the sea, a lake, or another such stream",
-        "sesotho_term": [
-          "nōka"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
     "entry_id": "entry_d8ddee72ff54e40d",
     "headword_english": "River",
     "pos": [
@@ -117878,7 +114221,7 @@
     "headword_sesotho": [
       {
         "orthographic": "nōka",
-        "tone_marked": "",
+        "tone_marked": "nōkā",
         "ipa": "",
         "tone_pattern": ""
       }
@@ -117903,54 +114246,13 @@
           "english": "A river went out of Eden to water the garden.",
           "source": "Manual Entry (Verse River Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "st_G15_EX_026",
-    "headword_english": "River",
-    "pos": [
+      },
       {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "nōka",
-        "tone_marked": "nōkā",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "no-ka"
-    ],
-    "morphology": {
-      "root": "nooka",
-      "derivation": "",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_G15_EX_026.sense_1",
-        "definition_en": "A large natural stream of water flowing in a channel.",
+        "sense_id": "entry_69d3cb3a63e18978.sense_1",
+        "definition_en": "a large natural stream of water flowing in a channel to the sea, a lake, or another such stream",
         "sesotho_term": [
           "nōka"
-        ],
-        "usage_example": {
-          "sesotho": "...mme lelakabe la mollo la tsamaya pakeng tsa mekgekgetho eo.",
-          "english": "...and a burning torch that passed between those pieces.",
-          "source": "Manual Entry (Verse Torch Ex 1)"
-        }
+        ]
       }
     ],
     "thesaurus": {
@@ -117959,7 +114261,11 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "st_G15_EX_026",
+      "entry_69d3cb3a63e18978"
+    ]
   },
   {
     "entry_id": "st_G15_C05",
@@ -118638,7 +114944,7 @@
       }
     ],
     "syllables": [
-      "leoatle"
+      "le-oa-tle"
     ],
     "morphology": {
       "root": "oatle",
@@ -118653,106 +114959,11 @@
           "leoatle"
         ],
         "usage_example": {
-          "sesotho": "Eaba Molimo o bōpa liphoofolo tsa litonanahali tsa leoatle le moea o mong le o mong o phelang o tsamaeang, tseo metsi a li hlahisitseng ka bongata ho ea ka mefuta ea tsona, le sebōpuoa se seng le se seng se fofang se nang le mapheo ho ea ka mofuta oa sona. ’Me Molimo a bona hore ho molemo.",
-          "english": "And God created the great sea creatures and all living creatures that move and swarm in the waters according to their kinds and every winged flying creature according to its kind. And God saw that it was good.",
-          "source": "JW Bible - Genesis 1 (Verse v1001021)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "ocean"
-      ],
-      "antonyms_en": [
-        "land"
-      ],
-      "synonyms_st": [],
-      "antonyms_st": [
-        "naha"
-      ]
-    }
-  },
-  {
-    "entry_id": "entry_2091d3b77169ec01",
-    "headword_english": "Sea",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "leoatle",
-        "tone_marked": "leoatle",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-oa-tle"
-    ],
-    "morphology": {
-      "root": "oatle",
-      "derivation": "",
-      "noun_class": "5"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_2091d3b77169ec01.sense_1",
-        "definition_en": "the expanse of salt water that covers most of the earth's surface",
-        "sesotho_term": [
-          "leoatle"
-        ],
-        "usage_example": {
           "sesotho": "Pokello ea metsi a e bitsa Maoatle.",
           "english": "The gathering together of the waters He called Seas.",
           "source": "Manual Entry (Verse Sea Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "ocean"
-      ],
-      "synonyms_st": [],
-      "antonyms_en": [
-        "land"
-      ],
-      "antonyms_st": [
-        "naha"
-      ]
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_4dcc62fde5459cdb",
-    "headword_english": "Sea",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "leoatle",
-        "tone_marked": "leoatle",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "le-oa-tle"
-    ],
-    "morphology": {
-      "root": "oatle",
-      "derivation": "",
-      "noun_class": "5"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_4dcc62fde5459cdb.sense_1",
         "definition_en": "the expanse of salt water",
@@ -118767,12 +114978,21 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
+      "synonyms_en": [
+        "ocean"
+      ],
+      "antonyms_en": [
+        "land"
+      ],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "naha"
+      ]
     },
-    "related_words": []
+    "merged_from": [
+      "entry_2091d3b77169ec01",
+      "entry_4dcc62fde5459cdb"
+    ]
   },
   {
     "entry_id": "st_T_0814",
@@ -118792,7 +115012,7 @@
       }
     ],
     "syllables": [
-      "tonanahali"
+      "to-na-na-ha-li"
     ],
     "morphology": {
       "root": "tona",
@@ -118807,110 +115027,11 @@
           "liphoofolo tsa litonanahali"
         ],
         "usage_example": {
-          "sesotho": "Eaba Molimo o bōpa liphoofolo tsa litonanahali tsa leoatle le moea o mong le o mong o phelang o tsamaeang, tseo metsi a li hlahisitseng ka bongata ho ea ka mefuta ea tsona, le sebōpuoa se seng le se seng se fofang se nang le mapheo ho ea ka mofuta oa sona. ’Me Molimo a bona hore ho molemo.",
-          "english": "And God created the great sea creatures and all living creatures that move and swarm in the waters according to their kinds and every winged flying creature according to its kind. And God saw that it was good.",
-          "source": "JW Bible - Genesis 1 (Verse v1001021)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "giant",
-        "behemoth",
-        "colossus"
-      ],
-      "antonyms_en": [
-        "dwarf"
-      ],
-      "synonyms_st": [
-        "seqhenqha"
-      ],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_28e0ad5570c4669e",
-    "headword_english": "Sea monster",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "tonanahali",
-        "tone_marked": "tonanahali",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "to-na-na-ha-li"
-    ],
-    "morphology": {
-      "root": "tona",
-      "derivation": "From 'tona' (large/male) + intensive suffix '-nahali' (huge/great)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_28e0ad5570c4669e.sense_1",
-        "definition_en": "a creature of immense size; a giant or monster",
-        "sesotho_term": [
-          "liphoofolo tsa litonanahali"
-        ],
-        "usage_example": {
           "sesotho": "Eaba Molimo o bōpa liphoofolo tsa litonanahali tsa leoatle.",
           "english": "So God created great sea creatures.",
           "source": "Manual Entry (Verse Sea monster Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "giant",
-        "behemoth",
-        "colossus"
-      ],
-      "synonyms_st": [
-        "seqhenqha"
-      ],
-      "antonyms_en": [
-        "dwarf"
-      ],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_ad6da2be6a6e0d9d",
-    "headword_english": "Sea monster",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "tonanahali",
-        "tone_marked": "tonanahali",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "to-na-na-ha-li"
-    ],
-    "morphology": {
-      "root": "tona",
-      "derivation": "From 'tona' (large) + intensive suffix '-nahali'",
-      "noun_class": "9"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_ad6da2be6a6e0d9d.sense_1",
         "definition_en": "a creature of immense size; a giant",
@@ -118925,12 +115046,23 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
+      "synonyms_en": [
+        "giant",
+        "behemoth",
+        "colossus"
+      ],
+      "antonyms_en": [
+        "dwarf"
+      ],
+      "synonyms_st": [
+        "seqhenqha"
+      ],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_28e0ad5570c4669e",
+      "entry_ad6da2be6a6e0d9d"
+    ]
   },
   {
     "entry_id": "st_G1_011",
@@ -119002,7 +115134,7 @@
       }
     ],
     "syllables": [
-      "peō"
+      "pe-ō"
     ],
     "morphology": {
       "root": "peō",
@@ -119017,104 +115149,11 @@
           "peō"
         ],
         "usage_example": {
-          "sesotho": "Molimo a tsoela pele ho re: “Lefatše le ke le hlahise joang, limela tse behang peō, lifate tsa litholoana tse behang litholoana ho ea ka mefuta ea tsona, tseo peō ea tsona e leng ho tsona, holim ’a lefatše.” ’Me ha e-ba joalo.",
-          "english": "Then God said: “Let the earth cause grass to sprout, seed-bearing plants and fruit trees according to their kinds, yielding fruit along with seed on the earth.” And it was so.",
-          "source": "JW Bible - Genesis 1 (Verse v1001011)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "grain",
-        "pip"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [
-        "thollo"
-      ],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_9338f11b386b1544",
-    "headword_english": "Seed",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "peō",
-        "tone_marked": "peō",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "pe-ō"
-    ],
-    "morphology": {
-      "root": "peō",
-      "derivation": "",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_9338f11b386b1544.sense_1",
-        "definition_en": "the unit of reproduction of a flowering plant",
-        "sesotho_term": [
-          "peō"
-        ],
-        "usage_example": {
           "sesotho": "Lefatše le ke le hlahise joang, limela tse behang peō.",
           "english": "Let the earth bring forth grass, the herb that yields seed.",
           "source": "Manual Entry (Verse Seed Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "grain",
-        "pip"
-      ],
-      "synonyms_st": [
-        "thollo"
-      ],
-      "antonyms_en": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_70ccac430f244d96",
-    "headword_english": "Seed",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "peō",
-        "tone_marked": "peō",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "pe-ō"
-    ],
-    "morphology": {
-      "root": "peō",
-      "derivation": "",
-      "noun_class": "9"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_70ccac430f244d96.sense_1",
         "definition_en": "the unit of reproduction of a plant",
@@ -119129,12 +115168,20 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [],
+      "synonyms_en": [
+        "grain",
+        "pip"
+      ],
       "antonyms_en": [],
-      "synonyms_st": [],
+      "synonyms_st": [
+        "thollo"
+      ],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_9338f11b386b1544",
+      "entry_70ccac430f244d96"
+    ]
   },
   {
     "entry_id": "st_G1_008",
@@ -119677,59 +115724,6 @@
       }
     ],
     "syllables": [
-      "pontšo"
-    ],
-    "morphology": {
-      "root": "bontša",
-      "derivation": "From the causative verb 'bontša' (to show)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "sign_01",
-        "definition_en": "an object, quality, or event whose presence indicates the probable presence or occurrence of something else",
-        "sesotho_term": [
-          "pontšo"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a tsoela pele ho re: “Ho ke ho be le mehloli ea leseli sepakapakeng sa maholimo ho etsa karohano pakeng tsa motšehare le bosiu; ’me e tla ba lipontšo le linako tsa selemo le matsatsi le lilemo.",
-          "english": "Then God said: “Let there be luminaries in the expanse of the heavens to make a division between the day and the night, and they will serve as signs for seasons and for days and years.",
-          "source": "JW Bible - Genesis 1 (Verse v1001014)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "token",
-        "indicator",
-        "signal"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [
-        "seka"
-      ],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_c531432fae329fd8",
-    "headword_english": "Sign",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "pontšo",
-        "tone_marked": "pontšo",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
       "po-ntšo"
     ],
     "morphology": {
@@ -119739,7 +115733,7 @@
     },
     "senses": [
       {
-        "sense_id": "entry_c531432fae329fd8.sense_1",
+        "sense_id": "sign_01",
         "definition_en": "an object, quality, or event whose presence indicates the probable presence or occurrence of something else",
         "sesotho_term": [
           "pontšo"
@@ -119757,13 +115751,15 @@
         "indicator",
         "signal"
       ],
+      "antonyms_en": [],
       "synonyms_st": [
         "seka"
       ],
-      "antonyms_en": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_c531432fae329fd8"
+    ]
   },
   {
     "entry_id": "st_G17_004",
@@ -120195,43 +116191,7 @@
         "sesotho_term": [
           "mobu"
         ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_8e25220ff7313b72",
-    "headword_english": "Soil / Ground",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "mobu",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mo-bu"
-    ],
-    "morphology": {
-      "root": "bu",
-      "derivation": "Earth as a medium for growth.",
-      "noun_class": "3"
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_8e25220ff7313b72.sense_1",
         "definition_en": "the upper layer of earth in which plants grow",
@@ -120246,7 +116206,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_8e25220ff7313b72"
+    ]
   },
   {
     "entry_id": "st_EX12_04",
@@ -120733,7 +116696,7 @@
       }
     ],
     "syllables": [
-      "mohloli oa leseli"
+      "mo-hlo-li"
     ],
     "morphology": {
       "root": "hlola",
@@ -120750,58 +116713,6 @@
         "usage_example": {
           "sesotho": "Ho ke ho be le mehloli ea leseli sepakapakeng sa maholimo.",
           "english": "Let there be lights in the firmament of the heavens.",
-          "source": "JW Bible - Genesis 1 (Verse v1001014)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "luminary",
-        "lamp"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [
-        "lebone"
-      ],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_abc0df5fe0aa2ea4",
-    "headword_english": "Source of light",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "mohloli oa leseli",
-        "tone_marked": "mohloli oa leseli",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mo-hlo-li"
-    ],
-    "morphology": {
-      "root": "hlola",
-      "derivation": "From 'mohloli' (source/fountain) + possessive particle 'oa' + 'leseli' (light)",
-      "noun_class": "3"
-    },
-    "senses": [
-      {
-        "sense_id": "entry_abc0df5fe0aa2ea4.sense_1",
-        "definition_en": "a luminary or object that emits light",
-        "sesotho_term": [
-          "mohloli oa leseli"
-        ],
-        "usage_example": {
-          "sesotho": "Ho ke ho be le mehloli ea leseli sepakapakeng sa maholimo.",
-          "english": "Let there be lights in the firmament of the heavens.",
           "source": "Manual Entry (Verse Source of light Ex 1)"
         }
       }
@@ -120811,13 +116722,15 @@
         "luminary",
         "lamp"
       ],
+      "antonyms_en": [],
       "synonyms_st": [
         "lebone"
       ],
-      "antonyms_en": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_abc0df5fe0aa2ea4"
+    ]
   },
   {
     "entry_id": "st_G13_010",
@@ -121212,56 +117125,6 @@
       }
     ],
     "syllables": [
-      "naleli"
-    ],
-    "morphology": {
-      "root": "naleli",
-      "derivation": "",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "star_01",
-        "definition_en": "a fixed luminous point in the night sky",
-        "sesotho_term": [
-          "naleli"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a etsa mehloli e ’meli e meholo ea leseli, mohloli o moholo oa leseli bakeng sa ho laola motšehare le mohloli o monyenyane oa leseli bakeng sa ho laola bosiu, le linaleli.",
-          "english": "And God went on to make the two great luminaries, the greater luminary for dominating the day and the lesser luminary for dominating the night, and also the stars.",
-          "source": "JW Bible - Genesis 1 (Verse v1001016)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "asteroid",
-        "sun"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "entry_791972b44bb67f87",
-    "headword_english": "Star",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "naleli",
-        "tone_marked": "naleli",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
       "na-le-li"
     ],
     "morphology": {
@@ -121271,7 +117134,7 @@
     },
     "senses": [
       {
-        "sense_id": "entry_791972b44bb67f87.sense_1",
+        "sense_id": "star_01",
         "definition_en": "a fixed luminous point in the night sky",
         "sesotho_term": [
           "naleli"
@@ -121288,11 +117151,13 @@
         "asteroid",
         "sun"
       ],
-      "synonyms_st": [],
       "antonyms_en": [],
+      "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "merged_from": [
+      "entry_791972b44bb67f87"
+    ]
   },
   {
     "entry_id": "st_G1_013",
@@ -127113,7 +122978,7 @@
     ],
     "morphology": {
       "root": "reha",
-      "derivation": "",
+      "derivation": "Transitive verb",
       "noun_class": ""
     },
     "senses": [
@@ -127128,43 +122993,7 @@
           "english": "And brought them to Adam to see what he would call them.",
           "source": "Manual Entry (Verse Name (to give a name) Ex 1)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_f69b433cc76f6b73",
-    "headword_english": "To name / reha",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb",
-        "source_tag": "v."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "reha",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "re-ha"
-    ],
-    "morphology": {
-      "root": "reha",
-      "derivation": "Transitive verb",
-      "noun_class": ""
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_f69b433cc76f6b73.sense_1",
         "definition_en": "to give a name to someone or something",
@@ -127184,7 +123013,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_f69b433cc76f6b73"
+    ]
   },
   {
     "entry_id": "st_EX14_04",
@@ -128112,43 +123944,7 @@
           "english": "And God went on to bless the seventh day and to declare it sacred, for on it God has been resting from all the work that he has created, all that he purposed to make.",
           "source": "JW Bible - Gen2 (Verse v1002003)"
         }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    },
-    "related_words": []
-  },
-  {
-    "entry_id": "entry_541fc8b908565b12",
-    "headword_english": "To rest",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb",
-        "source_tag": "v."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "phomola",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "pho-mo-la"
-    ],
-    "morphology": {
-      "root": "phomola",
-      "derivation": "-phomola (to cease work/activity)",
-      "noun_class": ""
-    },
-    "senses": [
+      },
       {
         "sense_id": "entry_541fc8b908565b12.sense_1",
         "definition_en": "to cease work or movement in order to relax, sleep, or recover strength",
@@ -128168,7 +123964,10 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "entry_541fc8b908565b12"
+    ]
   },
   {
     "entry_id": "st_EX36_03",
@@ -131865,63 +127664,6 @@
       }
     ],
     "syllables": [
-      "sebata"
-    ],
-    "morphology": {
-      "root": "bata",
-      "derivation": "",
-      "noun_class": "7"
-    },
-    "senses": [
-      {
-        "sense_id": "beast_01",
-        "definition_en": "a wild, often predatory animal",
-        "sesotho_term": [
-          "sebata"
-        ],
-        "usage_example": {
-          "sesotho": "Molimo a tsoela pele ho re: “Lefatše le ke le hlahise meea e phelang ho ea ka mefuta ea eona, phoofolo e ruuoang le phoofolo e hahabang le sebata sa lefatše ho ea ka mofuta oa sona.” ’Me ha e-ba joalo.",
-          "english": "Then God said: “Let the earth bring forth living creatures according to their kinds, domestic animals and creeping animals and wild animals of the earth according to their kinds.” And it was so.",
-          "source": "JW Bible - Genesis 1 (Verse v1001024)"
-        }
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "carnivore",
-        "predator",
-        "wild animal"
-      ],
-      "antonyms_en": [
-        "domestic animal"
-      ],
-      "synonyms_st": [
-        "phoofolo ea naha"
-      ],
-      "antonyms_st": [
-        "phoofolo e ruuoang"
-      ]
-    }
-  },
-  {
-    "entry_id": "entry_3aa6cf42b9258dc1",
-    "headword_english": "Wild beast",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun",
-        "source_tag": "n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "sebata",
-        "tone_marked": "sebata",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
       "se-ba-ta"
     ],
     "morphology": {
@@ -131931,7 +127673,7 @@
     },
     "senses": [
       {
-        "sense_id": "entry_3aa6cf42b9258dc1.sense_1",
+        "sense_id": "beast_01",
         "definition_en": "a wild, often predatory animal",
         "sesotho_term": [
           "sebata"
@@ -131949,17 +127691,19 @@
         "predator",
         "wild animal"
       ],
-      "synonyms_st": [
-        "phoofolo ea naha"
-      ],
       "antonyms_en": [
         "domestic animal"
+      ],
+      "synonyms_st": [
+        "phoofolo ea naha"
       ],
       "antonyms_st": [
         "phoofolo e ruuoang"
       ]
     },
-    "related_words": []
+    "merged_from": [
+      "entry_3aa6cf42b9258dc1"
+    ]
   },
   {
     "entry_id": "st_G16_C09",
@@ -136282,8 +132026,8 @@
     ],
     "morphology": {
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -136297,6 +132041,13 @@
           "english": "Joseph dreamed a dream and told it to his brothers.",
           "source": "Manual Integration (st_D_02)"
         }
+      },
+      {
+        "sense_id": "entry_726772e6d18638fb.sense_1",
+        "definition_en": "toro; v. ho lora",
+        "sesotho_term": [
+          "toro"
+        ]
       }
     ],
     "thesaurus": {
@@ -136304,7 +132055,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "entry_726772e6d18638fb"
+    ]
   },
   {
     "entry_id": "st_A_001",
@@ -136331,8 +132085,8 @@
       "source": "Dictionary integration",
       "alternatives": [],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -136346,6 +132100,13 @@
           "english": "The word 'kekeletso' means 'Adjunction'.",
           "source": "Dictionary Integration (st_A_001)"
         }
+      },
+      {
+        "sense_id": "cb8e4558-0389-4d04-9215-73af4dad69e5.sense_1",
+        "definition_en": "kekeletso",
+        "sesotho_term": [
+          "kekeletso"
+        ]
       }
     ],
     "thesaurus": {
@@ -136353,7 +132114,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "cb8e4558-0389-4d04-9215-73af4dad69e5"
+    ]
   },
   {
     "entry_id": "st_A_002",
@@ -136382,8 +132146,8 @@
         "antsa"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -136409,6 +132173,14 @@
           "english": "They adjure in a good way.",
           "source": "Dictionary Integration (st_A_002)"
         }
+      },
+      {
+        "sense_id": "b94bc8f7-28ee-4813-9a33-221511f5a2f0.sense_1",
+        "definition_en": "ho hlaponya, antsa",
+        "sesotho_term": [
+          "ho hlaponya",
+          "antsa"
+        ]
       }
     ],
     "thesaurus": {
@@ -136416,7 +132188,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "b94bc8f7-28ee-4813-9a33-221511f5a2f0"
+    ]
   },
   {
     "entry_id": "st_A_003",
@@ -136445,8 +132220,8 @@
         "tsamaisa"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -136472,6 +132247,14 @@
           "english": "They administer in a good way.",
           "source": "Dictionary Integration (st_A_003)"
         }
+      },
+      {
+        "sense_id": "bda3a793-19c2-4f1a-b099-c0101a7dcc1e.sense_1",
+        "definition_en": "ho lisa, tsamaisa",
+        "sesotho_term": [
+          "ho lisa",
+          "tsamaisa"
+        ]
       }
     ],
     "thesaurus": {
@@ -136479,7 +132262,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "bda3a793-19c2-4f1a-b099-c0101a7dcc1e"
+    ]
   },
   {
     "entry_id": "st_A_004",
@@ -136508,8 +132294,8 @@
         "tiso"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -136535,6 +132321,14 @@
           "english": "The word 'puso' means 'Administration'.",
           "source": "Dictionary Integration (st_A_004)"
         }
+      },
+      {
+        "sense_id": "a46eddbe-14e7-40c3-975e-5d1078dc8208.sense_1",
+        "definition_en": "puso, tiso",
+        "sesotho_term": [
+          "puso",
+          "tiso"
+        ]
       }
     ],
     "thesaurus": {
@@ -136542,7 +132336,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "a46eddbe-14e7-40c3-975e-5d1078dc8208"
+    ]
   },
   {
     "entry_id": "st_A_005",
@@ -136573,9 +132370,9 @@
         "babatsa",
         "ho hlompha"
       ],
-      "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "root": "makala ke",
+      "derivation": "Historical Entry",
+      "noun_class": "15"
     },
     "senses": [
       {
@@ -136637,6 +132434,17 @@
           "english": "They admire in a good way.",
           "source": "Dictionary Integration (st_A_005)"
         }
+      },
+      {
+        "sense_id": "entry_3a9cc5252c386ec2.sense_1",
+        "definition_en": "(to wonder at) ho makala ke, bōha, tsota, babatsa; (to feel respect) ho hlompha",
+        "sesotho_term": [
+          "ho makala ke",
+          "ho bōha",
+          "ho tsota",
+          "ho babatsa",
+          "ho hlompha"
+        ]
       }
     ],
     "thesaurus": {
@@ -136644,7 +132452,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "entry_3a9cc5252c386ec2"
+    ]
   },
   {
     "entry_id": "st_A_006",
@@ -136674,9 +132485,9 @@
         "ho lumela",
         "kholoa ke"
       ],
-      "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "root": "amoha",
+      "derivation": "Historical Entry",
+      "noun_class": "15"
     },
     "senses": [
       {
@@ -136726,6 +132537,16 @@
           "english": "They admit in a good way.",
           "source": "Dictionary Integration (st_A_006)"
         }
+      },
+      {
+        "sense_id": "entry_a23868d046ddfd1e.sense_1",
+        "definition_en": "(to permit to enter) ho amohela, kenya; (to receive as true) ho lumela, kholoa ke",
+        "sesotho_term": [
+          "ho amohela",
+          "ho kenya",
+          "ho lumela",
+          "ho kholoa ke"
+        ]
       }
     ],
     "thesaurus": {
@@ -136733,7 +132554,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "entry_a23868d046ddfd1e"
+    ]
   },
   {
     "entry_id": "st_A_007",
@@ -136760,8 +132584,8 @@
       "source": "Dictionary integration",
       "alternatives": [],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -136775,6 +132599,13 @@
           "english": "They admonish in a good way.",
           "source": "Dictionary Integration (st_A_007)"
         }
+      },
+      {
+        "sense_id": "ad75ca9e-a032-4280-b7c6-a6724e17d2e6.sense_1",
+        "definition_en": "ho laea",
+        "sesotho_term": [
+          "ho laea"
+        ]
       }
     ],
     "thesaurus": {
@@ -136782,7 +132613,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "ad75ca9e-a032-4280-b7c6-a6724e17d2e6"
+    ]
   },
   {
     "entry_id": "st_A_008",
@@ -136809,8 +132643,8 @@
       "source": "Dictionary integration",
       "alternatives": [],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -136824,6 +132658,13 @@
           "english": "This adolescent looks good.",
           "source": "Dictionary Integration (st_A_008)"
         }
+      },
+      {
+        "sense_id": "685322cf-105a-41dc-80fa-73d287233aa8.sense_1",
+        "definition_en": "mohlankana",
+        "sesotho_term": [
+          "mohlankana"
+        ]
       }
     ],
     "thesaurus": {
@@ -136831,7 +132672,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "685322cf-105a-41dc-80fa-73d287233aa8"
+    ]
   },
   {
     "entry_id": "st_A_009",
@@ -136857,9 +132701,9 @@
     "morphology": {
       "source": "Dictionary integration",
       "alternatives": [],
-      "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "root": "thola ngwa",
+      "derivation": "Historical Entry",
+      "noun_class": "15"
     },
     "senses": [
       {
@@ -136873,6 +132717,13 @@
           "english": "They adopt in a good way.",
           "source": "Dictionary Integration (st_A_009)"
         }
+      },
+      {
+        "sense_id": "entry_d10025a84028172e.sense_1",
+        "definition_en": "(to adopt a child) ho thola ngoana",
+        "sesotho_term": [
+          "ho thola ngoana"
+        ]
       }
     ],
     "thesaurus": {
@@ -136880,7 +132731,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "entry_d10025a84028172e"
+    ]
   },
   {
     "entry_id": "st_A_010",
@@ -136909,8 +132763,8 @@
         "ho sebeletsa Molimo"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -136936,6 +132790,13 @@
           "english": "They adoration in a good way.",
           "source": "Dictionary Integration (st_A_010)"
         }
+      },
+      {
+        "sense_id": "6b23c5a6-0f30-4ed9-b9e1-836b359eab1e.sense_1",
+        "definition_en": "ho khumamela, ho sebeletsa Molimo",
+        "sesotho_term": [
+          "ho khumamela"
+        ]
       }
     ],
     "thesaurus": {
@@ -136943,7 +132804,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "6b23c5a6-0f30-4ed9-b9e1-836b359eab1e"
+    ]
   },
   {
     "entry_id": "st_A_011",
@@ -136973,8 +132837,8 @@
         "hlophisa"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137012,6 +132876,14 @@
           "english": "They adorn in a good way.",
           "source": "Dictionary Integration (st_A_011)"
         }
+      },
+      {
+        "sense_id": "841dac46-b708-4e21-adf8-d3c6221bf378.sense_1",
+        "definition_en": "ho khabisa, lilopha, hlophisa",
+        "sesotho_term": [
+          "ho khabisa",
+          "lilopha"
+        ]
       }
     ],
     "thesaurus": {
@@ -137019,7 +132891,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "841dac46-b708-4e21-adf8-d3c6221bf378"
+    ]
   },
   {
     "entry_id": "st_A_012",
@@ -137037,6 +132912,12 @@
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
+      },
+      {
+        "orthographic": "ho tsueberenya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
       }
     ],
     "syllables": [
@@ -137048,8 +132929,8 @@
         "senya bolisa"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137075,6 +132956,20 @@
           "english": "They adulterate in a good way.",
           "source": "Dictionary Integration (st_A_012)"
         }
+      },
+      {
+        "sense_id": "entry_307ade636385a656.sense_1",
+        "definition_en": "ho tsoberenya, senya bolisa",
+        "sesotho_term": [
+          "ho tsoberenya"
+        ]
+      },
+      {
+        "sense_id": "entry_307ade636385a656.sense_1_2",
+        "definition_en": "ho tsueberenya, senya bolisa",
+        "sesotho_term": [
+          "ho tsueberenya"
+        ]
       }
     ],
     "thesaurus": {
@@ -137082,7 +132977,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "entry_307ade636385a656"
+    ]
   },
   {
     "entry_id": "st_A_013",
@@ -137109,8 +133007,8 @@
       "source": "Dictionary integration",
       "alternatives": [],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137124,6 +133022,13 @@
           "english": "The word 'bofebe' means 'Adultery'.",
           "source": "Dictionary Integration (st_A_013)"
         }
+      },
+      {
+        "sense_id": "3ae1994f-f03d-4ec2-ae59-e8b79e87d71a.sense_1",
+        "definition_en": "bofebe",
+        "sesotho_term": [
+          "bofebe"
+        ]
       }
     ],
     "thesaurus": {
@@ -137131,7 +133036,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "3ae1994f-f03d-4ec2-ae59-e8b79e87d71a"
+    ]
   },
   {
     "entry_id": "st_A_014",
@@ -137207,8 +133115,8 @@
       "source": "Dictionary integration",
       "alternatives": [],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137222,6 +133130,13 @@
           "english": "This advantage looks good.",
           "source": "Dictionary Integration (st_A_015)"
         }
+      },
+      {
+        "sense_id": "ade8abc1-63a9-471b-a3da-0fa6a66bee6e.sense_1",
+        "definition_en": "molemo",
+        "sesotho_term": [
+          "molemo"
+        ]
       }
     ],
     "thesaurus": {
@@ -137229,7 +133144,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "ade8abc1-63a9-471b-a3da-0fa6a66bee6e"
+    ]
   },
   {
     "entry_id": "st_A_016",
@@ -137259,8 +133177,8 @@
         "ngope-a-sesoha"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137298,6 +133216,13 @@
           "english": "The word 'ntho e tsohang e hlahela motho' means 'Adventure'.",
           "source": "Dictionary Integration (st_A_016)"
         }
+      },
+      {
+        "sense_id": "76d8e4bf-681f-480d-9c96-4ca557b44879.sense_1",
+        "definition_en": "ntho e tsohang e hlahela motho, tsietsi, ngope-a-sesoha",
+        "sesotho_term": [
+          "tsietsi"
+        ]
       }
     ],
     "thesaurus": {
@@ -137305,7 +133230,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "76d8e4bf-681f-480d-9c96-4ca557b44879"
+    ]
   },
   {
     "entry_id": "st_A_017",
@@ -137334,8 +133262,8 @@
         "mohanyetsi"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137361,6 +133289,14 @@
           "english": "This adversary looks good.",
           "source": "Dictionary Integration (st_A_017)"
         }
+      },
+      {
+        "sense_id": "1af75f91-c8df-4beb-a54a-c5a571a43eb5.sense_1",
+        "definition_en": "sera, mohanyetsi",
+        "sesotho_term": [
+          "sera",
+          "mohanyetsi"
+        ]
       }
     ],
     "thesaurus": {
@@ -137368,7 +133304,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "1af75f91-c8df-4beb-a54a-c5a571a43eb5"
+    ]
   },
   {
     "entry_id": "st_A_018",
@@ -137397,8 +133336,8 @@
         "bosoto"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137424,6 +133363,14 @@
           "english": "The word 'bomalibe' means 'Adversity'.",
           "source": "Dictionary Integration (st_A_018)"
         }
+      },
+      {
+        "sense_id": "30414924-c070-4d2f-a882-de9127de432c.sense_1",
+        "definition_en": "bomalibe, bosoto",
+        "sesotho_term": [
+          "bomalibe",
+          "bosoto"
+        ]
       }
     ],
     "thesaurus": {
@@ -137431,7 +133378,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "30414924-c070-4d2f-a882-de9127de432c"
+    ]
   },
   {
     "entry_id": "st_A_019",
@@ -137460,8 +133410,8 @@
         "temoso"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137487,6 +133437,14 @@
           "english": "The word 'keletso' means 'Advice'.",
           "source": "Dictionary Integration (st_A_019)"
         }
+      },
+      {
+        "sense_id": "98d960ab-2d1f-4bf2-8da4-43fa6564145d.sense_1",
+        "definition_en": "keletso, temoso",
+        "sesotho_term": [
+          "keletso",
+          "temoso"
+        ]
       }
     ],
     "thesaurus": {
@@ -137494,7 +133452,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "98d960ab-2d1f-4bf2-8da4-43fa6564145d"
+    ]
   },
   {
     "entry_id": "st_A_020",
@@ -137523,8 +133484,8 @@
         "elotsa"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137550,6 +133511,14 @@
           "english": "They advise in a good way.",
           "source": "Dictionary Integration (st_A_020)"
         }
+      },
+      {
+        "sense_id": "4d049a7d-e69d-4ebf-b7f0-485d964253b4.sense_1",
+        "definition_en": "ho lemosa, elotsa",
+        "sesotho_term": [
+          "ho lemosa",
+          "elotsa"
+        ]
       }
     ],
     "thesaurus": {
@@ -137557,7 +133526,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "4d049a7d-e69d-4ebf-b7f0-485d964253b4"
+    ]
   },
   {
     "entry_id": "st_A_021",
@@ -137649,8 +133621,8 @@
         "moniamo"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137676,6 +133648,14 @@
           "english": "The word 'hole' means 'Afar'.",
           "source": "Dictionary Integration (st_A_022)"
         }
+      },
+      {
+        "sense_id": "d85f2a65-6069-4eb3-a1cd-20d92cbc7d9d.sense_1",
+        "definition_en": "hole, moniamo",
+        "sesotho_term": [
+          "hole",
+          "moniamo"
+        ]
       }
     ],
     "thesaurus": {
@@ -137683,7 +133663,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "d85f2a65-6069-4eb3-a1cd-20d92cbc7d9d"
+    ]
   },
   {
     "entry_id": "st_A_023",
@@ -137712,8 +133695,8 @@
         "molemo"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137739,6 +133722,14 @@
           "english": "This affability looks good.",
           "source": "Dictionary Integration (st_A_023)"
         }
+      },
+      {
+        "sense_id": "5611f09f-7806-49e0-8542-9672d98daaf3.sense_1",
+        "definition_en": "mosa, molemo",
+        "sesotho_term": [
+          "mosa",
+          "molemo"
+        ]
       }
     ],
     "thesaurus": {
@@ -137746,7 +133737,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "5611f09f-7806-49e0-8542-9672d98daaf3"
+    ]
   },
   {
     "entry_id": "st_A_024",
@@ -137775,8 +133769,8 @@
         "mosebetsi"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -137802,6 +133796,14 @@
           "english": "The word 'taba' means 'Affair'.",
           "source": "Dictionary Integration (st_A_024)"
         }
+      },
+      {
+        "sense_id": "1e422f1c-12cb-40a1-aaef-0b3569d388af.sense_1",
+        "definition_en": "taba, mosebetsi",
+        "sesotho_term": [
+          "taba",
+          "mosebetsi"
+        ]
       }
     ],
     "thesaurus": {
@@ -137809,7 +133811,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "1e422f1c-12cb-40a1-aaef-0b3569d388af"
+    ]
   },
   {
     "entry_id": "st_A_025",
@@ -137840,9 +133845,9 @@
         "sisa pelo",
         "ho iketsisa"
       ],
-      "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "root": "ama pelo",
+      "derivation": "Historical Entry",
+      "noun_class": "15"
     },
     "senses": [
       {
@@ -137904,6 +133909,17 @@
           "english": "They affect in a good way.",
           "source": "Dictionary Integration (st_A_025)"
         }
+      },
+      {
+        "sense_id": "entry_6d51ba46220885c0.sense_1",
+        "definition_en": "(to move or touch) ho ama pelo, sisimosa; (to be moved) ho perama, sisa pelo; (to make a show) ho iketsisa",
+        "sesotho_term": [
+          "ho ama pelo",
+          "ho sisimosa",
+          "ho perama",
+          "ho sisa pelo",
+          "ho iketsisa"
+        ]
       }
     ],
     "thesaurus": {
@@ -137911,7 +133927,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "entry_6d51ba46220885c0"
+    ]
   },
   {
     "entry_id": "st_A_026",
@@ -137926,7 +133945,7 @@
     "headword_sesotho": [
       {
         "orthographic": "lerato",
-        "tone_marked": "",
+        "tone_marked": "lērātō",
         "ipa": "",
         "tone_pattern": ""
       }
@@ -137937,9 +133956,9 @@
     "morphology": {
       "source": "Dictionary integration",
       "alternatives": [],
-      "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "root": "rata",
+      "derivation": "Noun from verb 'rata' (to love) + nominalizing prefix 'le-'",
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -137953,14 +133972,48 @@
           "english": "The word 'lerato' means 'Affection'.",
           "source": "Dictionary Integration (st_A_026)"
         }
+      },
+      {
+        "sense_id": "8fa36761-b5fa-4d24-a3db-da5bf2a9fbd1.emotion_01",
+        "definition_en": "A gentle feeling of fondness, care, or love toward another person; tender attachment or warm regard.",
+        "sesotho_term": [
+          "lerato"
+        ]
+      },
+      {
+        "sense_id": "entry_88f0ea97e0353c5f.sense_1",
+        "definition_en": "lerato",
+        "sesotho_term": [
+          "lerato"
+        ]
       }
     ],
     "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
+      "synonyms_en": [
+        "love",
+        "fondness",
+        "tenderness",
+        "care",
+        "devotion"
+      ],
+      "antonyms_en": [
+        "hatred",
+        "dislike",
+        "indifference"
+      ],
+      "synonyms_st": [
+        "lerato",
+        "thabelo",
+        "khothatso"
+      ],
+      "antonyms_st": [
+        "lehloyo",
+        "khalefo"
+      ]
+    },
+    "merged_from": [
+      "8fa36761-b5fa-4d24-a3db-da5bf2a9fbd1"
+    ]
   },
   {
     "entry_id": "st_A_027",
@@ -137989,8 +134042,8 @@
         "omela"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138016,6 +134069,14 @@
           "english": "They affirm in a good way.",
           "source": "Dictionary Integration (st_A_027)"
         }
+      },
+      {
+        "sense_id": "d5c93758-7377-474d-82aa-a4ee76cabe41.sense_1",
+        "definition_en": "ho tiisa, omela",
+        "sesotho_term": [
+          "ho tiisa",
+          "omela"
+        ]
       }
     ],
     "thesaurus": {
@@ -138023,7 +134084,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "d5c93758-7377-474d-82aa-a4ee76cabe41"
+    ]
   },
   {
     "entry_id": "st_A_028",
@@ -138052,8 +134116,8 @@
         "komelo"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138079,6 +134143,14 @@
           "english": "The word 'tiiso' means 'Affirmation'.",
           "source": "Dictionary Integration (st_A_028)"
         }
+      },
+      {
+        "sense_id": "d36a0734-74a9-4048-ab07-43907c77e8fb.sense_1",
+        "definition_en": "tiiso, komelo",
+        "sesotho_term": [
+          "tiiso",
+          "komelo"
+        ]
       }
     ],
     "thesaurus": {
@@ -138086,7 +134158,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "d36a0734-74a9-4048-ab07-43907c77e8fb"
+    ]
   },
   {
     "entry_id": "st_A_029",
@@ -138116,8 +134191,8 @@
         "siaba"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138155,6 +134230,20 @@
           "english": "They afflict in a good way.",
           "source": "Dictionary Integration (st_A_029)"
         }
+      },
+      {
+        "sense_id": "cf86e042-df8b-450f-8ef0-b137d927f8c0.sense_1",
+        "definition_en": "ho hlokofatsa ; to be afflicted, ho hlomoha, siaba",
+        "sesotho_term": [
+          "ho hlomoha"
+        ]
+      },
+      {
+        "sense_id": "entry_177667c608784db4.sense_1",
+        "definition_en": "ho hlokofatsa; (to be afflicted) ho hlomoha, siaba",
+        "sesotho_term": [
+          "ho hlokofatsa"
+        ]
       }
     ],
     "thesaurus": {
@@ -138162,7 +134251,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "cf86e042-df8b-450f-8ef0-b137d927f8c0"
+    ]
   },
   {
     "entry_id": "st_A_030",
@@ -138191,8 +134283,8 @@
         "mahlomola"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138218,6 +134310,14 @@
           "english": "This affliction looks good.",
           "source": "Dictionary Integration (st_A_030)"
         }
+      },
+      {
+        "sense_id": "836b65b0-6b7d-4756-ad78-fb99f0304011.sense_1",
+        "definition_en": "masuabi, mahlomola",
+        "sesotho_term": [
+          "masuabi",
+          "mahlomola"
+        ]
       }
     ],
     "thesaurus": {
@@ -138225,7 +134325,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "836b65b0-6b7d-4756-ad78-fb99f0304011"
+    ]
   },
   {
     "entry_id": "st_A_031",
@@ -138254,8 +134357,8 @@
         "tšabisa"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138281,6 +134384,21 @@
           "english": "They affright in a good way.",
           "source": "Dictionary Integration (st_A_031)"
         }
+      },
+      {
+        "sense_id": "7e9fe426-3edf-4a83-883c-8834ad27308d.sense_1",
+        "definition_en": "ho tsosa, tsabisa",
+        "sesotho_term": [
+          "ho tsosa",
+          "tsabisa"
+        ]
+      },
+      {
+        "sense_id": "entry_59fff580e581282b.sense_1",
+        "definition_en": "ho tsosa, tšabisa",
+        "sesotho_term": [
+          "ho tsosa"
+        ]
       }
     ],
     "thesaurus": {
@@ -138288,7 +134406,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "7e9fe426-3edf-4a83-883c-8834ad27308d"
+    ]
   },
   {
     "entry_id": "st_A_032",
@@ -138315,8 +134436,8 @@
       "source": "Dictionary integration",
       "alternatives": [],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138330,6 +134451,13 @@
           "english": "They affront in a good way.",
           "source": "Dictionary Integration (st_A_032)"
         }
+      },
+      {
+        "sense_id": "82acca33-5c0f-4753-81bc-d125a7510209.sense_1",
+        "definition_en": "ho fahla",
+        "sesotho_term": [
+          "ho fahla"
+        ]
       }
     ],
     "thesaurus": {
@@ -138337,7 +134465,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "82acca33-5c0f-4753-81bc-d125a7510209"
+    ]
   },
   {
     "entry_id": "st_A_033",
@@ -138364,8 +134495,8 @@
       "source": "Dictionary integration",
       "alternatives": [],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138379,6 +134510,13 @@
           "english": "The word 'ka maoto' means 'Afoot'.",
           "source": "Dictionary Integration (st_A_033)"
         }
+      },
+      {
+        "sense_id": "73e1600d-b61f-4c8f-b647-9c631c71f446.sense_1",
+        "definition_en": "ka maoto",
+        "sesotho_term": [
+          "ka maoto"
+        ]
       }
     ],
     "thesaurus": {
@@ -138386,7 +134524,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "73e1600d-b61f-4c8f-b647-9c631c71f446"
+    ]
   },
   {
     "entry_id": "st_A_034",
@@ -138415,8 +134556,8 @@
         "khale"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138442,6 +134583,14 @@
           "english": "The word 'pele' means 'Aforetime'.",
           "source": "Dictionary Integration (st_A_034)"
         }
+      },
+      {
+        "sense_id": "bc893f37-a30a-4595-b2c5-a29e7fd9beed.sense_1",
+        "definition_en": "pele, khale",
+        "sesotho_term": [
+          "pele",
+          "khale"
+        ]
       }
     ],
     "thesaurus": {
@@ -138449,7 +134598,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "bc893f37-a30a-4595-b2c5-a29e7fd9beed"
+    ]
   },
   {
     "entry_id": "st_A_035",
@@ -138593,8 +134745,8 @@
         "bocha"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138620,6 +134772,14 @@
           "english": "The word 'hape' means 'Afresh'.",
           "source": "Dictionary Integration (st_A_036)"
         }
+      },
+      {
+        "sense_id": "b78f105a-c612-4f01-95cf-965bf728ea69.sense_1",
+        "definition_en": "hape, bocha",
+        "sesotho_term": [
+          "hape",
+          "bocha"
+        ]
       }
     ],
     "thesaurus": {
@@ -138627,7 +134787,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "b78f105a-c612-4f01-95cf-965bf728ea69"
+    ]
   },
   {
     "entry_id": "st_A_037",
@@ -138662,8 +134825,8 @@
         "ka mora"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138701,6 +134864,21 @@
           "english": "This after looks good.",
           "source": "Dictionary Integration (st_A_037)"
         }
+      },
+      {
+        "sense_id": "6bd308cc-376c-4280-9e9c-2e5754965a5a.sense_1",
+        "definition_en": "morao, ka morao ; prep. ka mora, ka morao",
+        "sesotho_term": [
+          "morao",
+          "ka morao ; prep. ka mora"
+        ]
+      },
+      {
+        "sense_id": "entry_bb2eaee4efe63c38.sense_1",
+        "definition_en": "morao, ka morao, ka mora",
+        "sesotho_term": [
+          "morao"
+        ]
       }
     ],
     "thesaurus": {
@@ -138708,7 +134886,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "6bd308cc-376c-4280-9e9c-2e5754965a5a"
+    ]
   },
   {
     "entry_id": "st_A_038",
@@ -138735,8 +134916,8 @@
       "source": "Dictionary integration",
       "alternatives": [],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -138750,6 +134931,13 @@
           "english": "This afternoon looks good.",
           "source": "Dictionary Integration (st_A_038)"
         }
+      },
+      {
+        "sense_id": "5e46d991-4ffe-496f-8a2f-30cc05584437.sense_1",
+        "definition_en": "motšehare oa mantsibōeng",
+        "sesotho_term": [
+          "motšehare oa mantsibōeng"
+        ]
       }
     ],
     "thesaurus": {
@@ -138757,7 +134945,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "5e46d991-4ffe-496f-8a2f-30cc05584437"
+    ]
   },
   {
     "entry_id": "st_A_039",
@@ -139039,6 +135230,12 @@
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
+      },
+      {
+        "orthographic": "l",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
       }
     ],
     "syllables": [
@@ -139050,8 +135247,8 @@
         "lebelo"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -139077,6 +135274,13 @@
           "english": "The word 'bobebe' means 'Agility'.",
           "source": "Dictionary Integration (st_A_043)"
         }
+      },
+      {
+        "sense_id": "entry_483d8836210996e3.sense_1",
+        "definition_en": "bobebe, lebelo",
+        "sesotho_term": [
+          "bobebe"
+        ]
       }
     ],
     "thesaurus": {
@@ -139084,7 +135288,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "entry_483d8836210996e3"
+    ]
   },
   {
     "entry_id": "st_A_044",
@@ -139118,9 +135325,9 @@
         "ho ferekana",
         "ho erehana"
       ],
-      "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "root": "tsukutla",
+      "derivation": "Historical Entry",
+      "noun_class": "15"
     },
     "senses": [
       {
@@ -139218,6 +135425,20 @@
           "english": "They agitate in a good way.",
           "source": "Dictionary Integration (st_A_044)"
         }
+      },
+      {
+        "sense_id": "entry_609b912e93f498c7.sense_1",
+        "definition_en": "(to stir) ho tsukutla, fulua, tsoka, tsokotsa; (to disturb) ho ferekanya, tsosa; (mentally) ho ferekana, ho erehana",
+        "sesotho_term": [
+          "ho tsukutla",
+          "ho fulua",
+          "ho tsoka",
+          "ho tsokotsa",
+          "ho ferekanya",
+          "ho tsosa",
+          "ho ferekana",
+          "ho ho erehana"
+        ]
       }
     ],
     "thesaurus": {
@@ -139225,7 +135446,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "entry_609b912e93f498c7"
+    ]
   },
   {
     "entry_id": "st_A_045",
@@ -139254,8 +135478,8 @@
         "pele"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -139281,6 +135505,14 @@
           "english": "The word 'khale' means 'Ago'.",
           "source": "Dictionary Integration (st_A_045)"
         }
+      },
+      {
+        "sense_id": "5f9866a3-1954-4450-abc1-3aa9ecffe928.sense_1",
+        "definition_en": "khale, pele",
+        "sesotho_term": [
+          "khale",
+          "pele"
+        ]
       }
     ],
     "thesaurus": {
@@ -139288,7 +135520,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "5f9866a3-1954-4450-abc1-3aa9ecffe928"
+    ]
   },
   {
     "entry_id": "st_A_046",
@@ -139380,8 +135615,8 @@
         "ho utloana"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -139407,6 +135642,14 @@
           "english": "They agree in a good way.",
           "source": "Dictionary Integration (st_A_047)"
         }
+      },
+      {
+        "sense_id": "30e5f2b9-db8e-4b15-bd63-d0219ce757f2.sense_1",
+        "definition_en": "ho lumellana, ho utloana",
+        "sesotho_term": [
+          "ho lumellana",
+          "ho utloana"
+        ]
       }
     ],
     "thesaurus": {
@@ -139414,7 +135657,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "30e5f2b9-db8e-4b15-bd63-d0219ce757f2"
+    ]
   },
   {
     "entry_id": "st_A_048",
@@ -139517,8 +135763,8 @@
       "source": "Dictionary integration",
       "alternatives": [],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -139532,6 +135778,13 @@
           "english": "The word 'tumellano' means 'Agreement'.",
           "source": "Dictionary Integration (st_A_049)"
         }
+      },
+      {
+        "sense_id": "29182606-f644-4e32-8099-e7e1c1e45efd.sense_1",
+        "definition_en": "tumellano",
+        "sesotho_term": [
+          "tumellano"
+        ]
       }
     ],
     "thesaurus": {
@@ -139539,7 +135792,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "29182606-f644-4e32-8099-e7e1c1e45efd"
+    ]
   },
   {
     "entry_id": "st_A_050",
@@ -139557,6 +135813,12 @@
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
+      },
+      {
+        "orthographic": "temo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
       }
     ],
     "syllables": [
@@ -139568,8 +135830,8 @@
         "temo"
       ],
       "root": "",
-      "derivation": "",
-      "noun_class": ""
+      "derivation": "Historical Entry (Casalis)",
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -139595,6 +135857,14 @@
           "english": "The word 'bolemi' means 'Agriculture'.",
           "source": "Dictionary Integration (st_A_050)"
         }
+      },
+      {
+        "sense_id": "a90f6b59-35c1-4a5a-bdc0-695fd1b160bb.sense_1",
+        "definition_en": "bolemi, temo",
+        "sesotho_term": [
+          "bolemi",
+          "temo"
+        ]
       }
     ],
     "thesaurus": {
@@ -139602,7 +135872,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "a90f6b59-35c1-4a5a-bdc0-695fd1b160bb"
+    ]
   },
   {
     "entry_id": "st_A_051",
@@ -294479,47 +290752,6 @@
     }
   },
   {
-    "entry_id": "st_CAS_H_a64ef2cc",
-    "headword_english": "Hunter",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "setsomi",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "setsomi"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_CAS_H_a64ef2cc.sense_1",
-        "definition_en": "setsomi.",
-        "sesotho_term": [
-          "setsomi"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "st_CAS_H_03004dc9",
     "headword_english": "Hurl",
     "pos": [
@@ -302395,47 +298627,6 @@
         "definition_en": "ho ya lefa.",
         "sesotho_term": [
           "ho ya lefa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_CAS_I_a7267239",
-    "headword_english": "Inheritance",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "lefa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "lefa"
-    ],
-    "morphology": {
-      "root": "",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_CAS_I_a7267239.sense_1",
-        "definition_en": "lefa.",
-        "sesotho_term": [
-          "lefa"
         ]
       }
     ],

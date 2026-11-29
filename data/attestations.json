@@ -4506,10 +4506,11 @@
   },
   {
     "attestation_id": "att_32f1312b10c893c6",
-    "sense_id": "entry_f720ddc47f17325d.sense_1",
+    "sense_id": "entry_8ebafd91b758cb83.sense_1",
     "corpus_id": "corpus_c33375c7bafe5117",
     "score": 1.0,
-    "timestamp": "2026-03-15T14:25:33.126170"
+    "timestamp": "2026-03-15T14:25:33.126170",
+    "relinked_from": "entry_f720ddc47f17325d.sense_1"
   },
   {
     "attestation_id": "att_e83c495e4b02cb0a",
@@ -4562,10 +4563,11 @@
   },
   {
     "attestation_id": "att_95bf96bcb728b13c",
-    "sense_id": "entry_cf6a718f2757e35a.sense_1",
+    "sense_id": "heaven_01",
     "corpus_id": "corpus_8a254390778bd1c7",
     "score": 1.0,
-    "timestamp": "2026-03-18T05:54:38.394740"
+    "timestamp": "2026-03-18T05:54:38.394740",
+    "relinked_from": "entry_cf6a718f2757e35a.sense_1"
   },
   {
     "attestation_id": "att_37fd364ed271e41b",
@@ -4583,66 +4585,75 @@
   },
   {
     "attestation_id": "att_f99435918c8a904f",
-    "sense_id": "entry_e5f314130656704e.sense_1",
+    "sense_id": "st_G1_005.sense_1",
     "corpus_id": "corpus_7e4334481323dc1e",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:02:03.346621"
+    "timestamp": "2026-03-18T06:02:03.346621",
+    "relinked_from": "entry_e5f314130656704e.sense_1"
   },
   {
     "attestation_id": "att_5927dccb1453c7a6",
-    "sense_id": "entry_be775714dd836e09.sense_1",
+    "sense_id": "st_G1_007.sense_1",
     "corpus_id": "corpus_7984e622a85dc495",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:02:03.346663"
+    "timestamp": "2026-03-18T06:02:03.346663",
+    "relinked_from": "entry_be775714dd836e09.sense_1"
   },
   {
     "attestation_id": "att_4b928b3407a07008",
-    "sense_id": "entry_fac68b34c5e2e4dc.sense_1",
+    "sense_id": "expansion_01",
     "corpus_id": "corpus_7c67cd7f317459e2",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:03:32.310224"
+    "timestamp": "2026-03-18T06:03:32.310224",
+    "relinked_from": "entry_fac68b34c5e2e4dc.sense_1"
   },
   {
     "attestation_id": "att_d5ad906175c011bd",
-    "sense_id": "entry_51b6031def97c93e.sense_1",
+    "sense_id": "land_01",
     "corpus_id": "corpus_fd418c81e0f2b30f",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:25:45.686247"
+    "timestamp": "2026-03-18T06:25:45.686247",
+    "relinked_from": "entry_51b6031def97c93e.sense_1"
   },
   {
     "attestation_id": "att_08dd4ba9a2a932a8",
-    "sense_id": "entry_2091d3b77169ec01.sense_1",
+    "sense_id": "sea_01",
     "corpus_id": "corpus_1c8867b1ae825fbb",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:25:45.686258"
+    "timestamp": "2026-03-18T06:25:45.686258",
+    "relinked_from": "entry_2091d3b77169ec01.sense_1"
   },
   {
     "attestation_id": "att_7367a0b28a49669d",
-    "sense_id": "entry_9338f11b386b1544.sense_1",
+    "sense_id": "seed_01",
     "corpus_id": "corpus_693adb6be76112fa",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:27:25.916070"
+    "timestamp": "2026-03-18T06:27:25.916070",
+    "relinked_from": "entry_9338f11b386b1544.sense_1"
   },
   {
     "attestation_id": "att_e32e570ab257dd8f",
-    "sense_id": "entry_da82bff4aaf54a7c.sense_1",
+    "sense_id": "kind_01",
     "corpus_id": "corpus_6d0707ca16ca1e23",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:27:25.916085"
+    "timestamp": "2026-03-18T06:27:25.916085",
+    "relinked_from": "entry_da82bff4aaf54a7c.sense_1"
   },
   {
     "attestation_id": "att_f0a3dd34774fa5a8",
-    "sense_id": "entry_abc0df5fe0aa2ea4.sense_1",
+    "sense_id": "light_source_01",
     "corpus_id": "corpus_6cb19b2cca599ca0",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:28:35.556586"
+    "timestamp": "2026-03-18T06:28:35.556586",
+    "relinked_from": "entry_abc0df5fe0aa2ea4.sense_1"
   },
   {
     "attestation_id": "att_fcc9111dc0040dbf",
-    "sense_id": "entry_c531432fae329fd8.sense_1",
+    "sense_id": "sign_01",
     "corpus_id": "corpus_682e8ec0a7efbcc1",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:28:35.556596"
+    "timestamp": "2026-03-18T06:28:35.556596",
+    "relinked_from": "entry_c531432fae329fd8.sense_1"
   },
   {
     "attestation_id": "att_36be2ff776e0eb7a",
@@ -4653,73 +4664,83 @@
   },
   {
     "attestation_id": "att_4b2219bb1f27b842",
-    "sense_id": "entry_791972b44bb67f87.sense_1",
+    "sense_id": "star_01",
     "corpus_id": "corpus_cdba2031543b5e6e",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:28:35.556616"
+    "timestamp": "2026-03-18T06:28:35.556616",
+    "relinked_from": "entry_791972b44bb67f87.sense_1"
   },
   {
     "attestation_id": "att_55005f293cd5aedf",
-    "sense_id": "entry_28e0ad5570c4669e.sense_1",
+    "sense_id": "monster_01",
     "corpus_id": "corpus_2af7dd89b9fa5ff0",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:29:51.506667"
+    "timestamp": "2026-03-18T06:29:51.506667",
+    "relinked_from": "entry_28e0ad5570c4669e.sense_1"
   },
   {
     "attestation_id": "att_917e1df506b83e0a",
-    "sense_id": "entry_dd772377cf71eda6.sense_1",
+    "sense_id": "bird_01",
     "corpus_id": "corpus_f3c6b622b128498f",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:29:51.506680"
+    "timestamp": "2026-03-18T06:29:51.506680",
+    "relinked_from": "entry_dd772377cf71eda6.sense_1"
   },
   {
     "attestation_id": "att_3db86820f188920d",
-    "sense_id": "entry_688020ee65163b2b.sense_1",
+    "sense_id": "reptile_01",
     "corpus_id": "corpus_63ef5651b6540cf3",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:29:51.506723"
+    "timestamp": "2026-03-18T06:29:51.506723",
+    "relinked_from": "entry_688020ee65163b2b.sense_1"
   },
   {
     "attestation_id": "att_d5684cfd7e24abed",
-    "sense_id": "entry_3aa6cf42b9258dc1.sense_1",
+    "sense_id": "beast_01",
     "corpus_id": "corpus_e0f19520259ddf70",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:29:51.506738"
+    "timestamp": "2026-03-18T06:29:51.506738",
+    "relinked_from": "entry_3aa6cf42b9258dc1.sense_1"
   },
   {
     "attestation_id": "att_e3253e323e2da6c4",
-    "sense_id": "entry_d73c57dc6df18540.sense_1",
+    "sense_id": "human_01",
     "corpus_id": "corpus_9dafa79458605eae",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:30:50.511389"
+    "timestamp": "2026-03-18T06:30:50.511389",
+    "relinked_from": "entry_d73c57dc6df18540.sense_1"
   },
   {
     "attestation_id": "att_f71dd3934a1ac60c",
-    "sense_id": "entry_b853e98fb124e222.sense_1",
+    "sense_id": "image_01",
     "corpus_id": "corpus_086fbf4af5bea404",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:30:50.511402"
+    "timestamp": "2026-03-18T06:30:50.511402",
+    "relinked_from": "entry_b853e98fb124e222.sense_1"
   },
   {
     "attestation_id": "att_baed2dae2b984f8b",
-    "sense_id": "entry_ab3bbd4d6d3e1cb3.sense_1",
+    "sense_id": "male_01",
     "corpus_id": "corpus_2c9d66f14a6086ff",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:30:50.511410"
+    "timestamp": "2026-03-18T06:30:50.511410",
+    "relinked_from": "entry_ab3bbd4d6d3e1cb3.sense_1"
   },
   {
     "attestation_id": "att_a31c443af56fbd37",
-    "sense_id": "entry_b6cda96addc45b6e.sense_1",
+    "sense_id": "female_01",
     "corpus_id": "corpus_971af4a1bdb124c2",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:30:50.511418"
+    "timestamp": "2026-03-18T06:30:50.511418",
+    "relinked_from": "entry_b6cda96addc45b6e.sense_1"
   },
   {
     "attestation_id": "att_a07c963dacf52993",
-    "sense_id": "entry_35042cf0a228a427.sense_1",
+    "sense_id": "good_01",
     "corpus_id": "corpus_70273581a3fc2d6a",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:30:50.511433"
+    "timestamp": "2026-03-18T06:30:50.511433",
+    "relinked_from": "entry_35042cf0a228a427.sense_1"
   },
   {
     "attestation_id": "att_80320268a65e95c0",
@@ -4737,17 +4758,19 @@
   },
   {
     "attestation_id": "att_12c086b1bb94a11a",
-    "sense_id": "entry_ac7d37db27700b72.sense_1",
+    "sense_id": "entry_df9098425e46b4a2.sense_1",
     "corpus_id": "corpus_6f5c5cbfbc363305",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:33:02.420449"
+    "timestamp": "2026-03-18T06:33:02.420449",
+    "relinked_from": "entry_ac7d37db27700b72.sense_1"
   },
   {
     "attestation_id": "att_2ad7a9c1e055694c",
-    "sense_id": "entry_3e85d814a2581342.sense_1",
+    "sense_id": "entry_dc1992ecf9d43782.sense_1",
     "corpus_id": "corpus_b7ec8d373ac8149b",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:33:02.420462"
+    "timestamp": "2026-03-18T06:33:02.420462",
+    "relinked_from": "entry_3e85d814a2581342.sense_1"
   },
   {
     "attestation_id": "att_960452e6ce427ea6",
@@ -4828,10 +4851,11 @@
   },
   {
     "attestation_id": "att_f45dc1780a9b2b63",
-    "sense_id": "entry_3fb9410698679c28.sense_1",
+    "sense_id": "entry_fae44b4eee1d7b6d.sense_1",
     "corpus_id": "corpus_ff9bfce9a1edf593",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:39:06.684553"
+    "timestamp": "2026-03-18T06:39:06.684553",
+    "relinked_from": "entry_3fb9410698679c28.sense_1"
   },
   {
     "attestation_id": "att_91ff860613f6172e",
@@ -4856,10 +4880,11 @@
   },
   {
     "attestation_id": "att_c48254d3d516ab80",
-    "sense_id": "entry_634bf1f5fb2792ee.sense_1",
+    "sense_id": "entry_ee7adef815ad7126.sense_1",
     "corpus_id": "corpus_da6160a4a9e41d94",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:42:24.402008"
+    "timestamp": "2026-03-18T06:42:24.402008",
+    "relinked_from": "entry_634bf1f5fb2792ee.sense_1"
   },
   {
     "attestation_id": "att_93f6cc71b35c45ba",
@@ -5061,10 +5086,11 @@
   },
   {
     "attestation_id": "att_4dcfa7123f77ea2b",
-    "sense_id": "st_G2_021.sense_1",
+    "sense_id": "entry_00d1725d97f549cf.sense_1",
     "corpus_id": "corpus_345c1b70d283ed37",
     "score": 1.0,
-    "timestamp": "2026-03-18T06:58:57.674346"
+    "timestamp": "2026-03-18T06:58:57.674346",
+    "relinked_from": "st_G2_021.sense_1"
   },
   {
     "attestation_id": "att_52dd690777ee9884",
@@ -6046,10 +6072,11 @@
   },
   {
     "attestation_id": "att_61a267dd5f778ccd",
-    "sense_id": "st_G15_EX_026.sense_1",
+    "sense_id": "entry_d8ddee72ff54e40d.sense_1",
     "corpus_id": "corpus_c2758f5a9df1bc0a",
     "score": 1.0,
-    "timestamp": "2026-03-20T14:23:45.609575"
+    "timestamp": "2026-03-20T14:23:45.609575",
+    "relinked_from": "st_G15_EX_026.sense_1"
   },
   {
     "attestation_id": "att_1bd63d3a8ade1577",

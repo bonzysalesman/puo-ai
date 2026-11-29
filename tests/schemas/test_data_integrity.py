@@ -40,6 +40,14 @@ class DataIntegrityTests(unittest.TestCase):
         self._assert_clean("dangling_sense_refs")
         self._assert_clean("dangling_corpus_refs")
 
+    def test_no_duplicate_english_sesotho_headword_pairs(self):
+        # Sesotho-only headwords may legitimately repeat (homographs).
+        from merge_duplicate_entries import headword_key
+        import collections
+        keys = collections.Counter(headword_key(e) for e in _load("lexicon.json"))
+        dups = sorted(k for k, n in keys.items() if n > 1 and k[0])
+        self.assertEqual(dups, [], f"{len(dups)} shared pairs, e.g. {dups[:5]}")
+
 
 class UniqueSenseIdTests(unittest.TestCase):
     def test_qualifies_and_avoids_taken(self):
