@@ -1,6 +1,8 @@
 import argparse
 import json
+import os
 
+from headword_check import DEFAULT_WORDLISTS, HeadwordChecker, load_wordlist
 from integrity import make_unique_sense_id
 from pos import canonicalize_pos
 from split_datasets import split_datasets
@@ -28,7 +30,20 @@ def inject_staged_entries_split(
     corpus_file,
     attestations_file,
     staged_files,
+    headword_check="off",
+    wordlist=None,
+    review_file=None,
 ):
+    """Inject staged entries into the split datasets.
+
+    headword_check: "off", "warn" (report suspect English headwords but inject
+    them) or "hold" (leave them out and write them to review_file). Suspect
+    means a word of the headword is not in `wordlist` (likely an OCR error).
+    """
+    if headword_check not in ("off", "warn", "hold"):
+        raise ValueError(f"headword_check must be off/warn/hold, not {headword_check!r}")
+    if headword_check != "off" and not wordlist:
+        raise ValueError("headword_check needs a non-empty wordlist")
     lexicon = load_json_array(lexicon_file)
     corpus = load_json_array(corpus_file)
     attestations = load_json_array(attestations_file)
@@ -81,6 +96,11 @@ def inject_staged_entries_split(
         if isinstance(row, dict) and isinstance(row.get("attestation_id"), str)
     }
 
+    checker = None
+    if headword_check != "off":
+        checker = HeadwordChecker(wordlist, existing_entry_by_en.keys())
+    review = []
+
     injected_entries = 0
     injected_corpus = 0
     injected_attestations = 0
@@ -128,6 +148,21 @@ def inject_staged_entries_split(
                         list(target.get("pos", [])) + list(entry.get("pos", []))
                     )
                 continue
+            # Only new English headwords are checked; ones already in the
+            # lexicon were accepted earlier.
+            if checker is not None and en_key and en_key not in existing_entry_by_en:
+                finding = checker.check(en_key)
+                if finding is not None:
+                    review.append(dict(
+                        finding,
+                        staged_file=staged_path,
+                        headword_english=entry.get("headword_english", ""),
+                        headword_sesotho=key[1],
+                        action="held" if headword_check == "hold" else "injected",
+                        entry=entry,
+                    ))
+                    if headword_check == "hold":
+                        continue
             for sense in entry.get("senses", []):
                 if isinstance(sense, dict):
                     claim_sense_id(entry["entry_id"], sense, sense_remap)
@@ -136,6 +171,8 @@ def inject_staged_entries_split(
             existing_headword_keys.add(key)
             if en_key:
                 existing_entry_by_en.setdefault(en_key, entry)
+                if checker is not None:
+                    checker.add_headword(en_key)
             if key[1]:
                 existing_entry_by_st.setdefault(key[1], entry)
             injected_entries += 1
@@ -181,11 +218,19 @@ def inject_staged_entries_split(
     with open(attestations_file, "w", encoding="utf-8") as f:
         json.dump(attestations, f, indent=2, ensure_ascii=False)
 
+    if review and review_file:
+        with open(review_file, "w", encoding="utf-8") as f:
+            json.dump(review, f, indent=2, ensure_ascii=False)
+
     print(f"Processed {total_processed} staged entries across files.")
     print(f"Injected entries: {injected_entries}")
     print(f"Merged senses into existing headwords: {merged_senses}")
     print(f"Injected corpus rows: {injected_corpus}")
     print(f"Injected attestations: {injected_attestations}")
+    if checker is not None:
+        verb = "Held back" if headword_check == "hold" else "Injected but flagged"
+        where = f" (see '{review_file}')" if review and review_file else ""
+        print(f"{verb} for suspect English headwords: {len(review)}{where}")
     print(
         f"Updated '{lexicon_file}', '{corpus_file}', and '{attestations_file}'."
     )
@@ -203,15 +248,40 @@ def parse_args():
         default="historical/staged/staged_casalis_a.json,historical/staged/staged_mabille_a.json,historical/staged/staged_jacottet_final.json,historical/staged/staged_jacottet_exercises.json,historical/staged/staged_paroz_final.json",
         help="Comma-separated staged JSON files to inject.",
     )
+    parser.add_argument(
+        "--headword-check",
+        choices=["hold", "warn", "off"],
+        default="hold",
+        help="hold (default): don't inject entries whose English headword has "
+        "a non-English word (likely OCR error) and list them in --review-file; "
+        "warn: inject them but still list them; off: skip the check.",
+    )
+    parser.add_argument(
+        "--wordlist",
+        default=",".join(DEFAULT_WORDLISTS),
+        help="Comma-separated English word lists; missing files are skipped.",
+    )
+    parser.add_argument("--review-file", default="reports/inject_headword_review.json")
     return parser.parse_args()
 
 
 if __name__ == "__main__":
     args = parse_args()
     staged_files = [p.strip() for p in args.staged_files.split(",") if p.strip()]
+    words = None
+    if args.headword_check != "off":
+        paths = [p.strip() for p in args.wordlist.split(",") if p.strip()]
+        words = load_wordlist(paths)
+        found = [p for p in paths if os.path.exists(p)]
+        print(f"Headword check: {len(words)} words from {', '.join(found) or 'nothing'}")
+        if not words:
+            raise SystemExit("No word list found; pass --wordlist or --headword-check off.")
     inject_staged_entries_split(
         lexicon_file=args.lexicon,
         corpus_file=args.corpus,
         attestations_file=args.attestations,
         staged_files=staged_files,
+        headword_check=args.headword_check,
+        wordlist=words,
+        review_file=args.review_file,
     )
