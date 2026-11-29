@@ -15,7 +15,7 @@ validate-schema:
 	$(PYTHON) -m unittest tests.schemas.test_dictionary_schema -v
 
 validate-all:
-	PYTHONPATH=. $(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
+	PYTHONPATH=. $(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.schemas.test_data_integrity tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
 	@echo "Checking for lexicon normalization..."
 	@grep -q "usage_example" data/lexicon.json && (echo "Error: lexicon.json contains usage_example fields. Run 'make normalize-lexicon'." && exit 1) || echo "Lexicon is normalized."
 

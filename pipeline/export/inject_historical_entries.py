@@ -1,6 +1,7 @@
 import argparse
 import json
 
+from integrity import make_unique_sense_id
 from split_datasets import split_datasets
 
 
@@ -52,6 +53,27 @@ def inject_staged_entries_split(
         for row in corpus
         if isinstance(row, dict) and isinstance(row.get("corpus_id"), str)
     }
+    existing_sense_ids = {
+        sense.get("sense_id")
+        for entry in lexicon
+        if isinstance(entry, dict)
+        for sense in entry.get("senses", [])
+        if isinstance(sense, dict)
+    }
+
+    def claim_sense_id(entry_id, sense, remap):
+        # Keep sense_ids globally unique; qualify collisions with the entry_id.
+        sid = sense.get("sense_id")
+        if not isinstance(sid, str) or not sid:
+            return
+        new = sid
+        if sid in existing_sense_ids:
+            new = make_unique_sense_id(entry_id, sid, existing_sense_ids)
+            sense["sense_id"] = new
+        else:
+            existing_sense_ids.add(sid)
+        remap.setdefault(sid, set()).add(new)
+
     existing_attestation_ids = {
         row.get("attestation_id")
         for row in attestations
@@ -69,6 +91,7 @@ def inject_staged_entries_split(
         staged_lexicon, staged_corpus, staged_attestations = split_datasets(staged)
 
         accepted_entry_ids = set()
+        sense_remap = {}
         for entry in staged_lexicon:
             total_processed += 1
             key = _headword_key(entry)
@@ -95,6 +118,7 @@ def inject_staged_entries_split(
                             continue
                         d = str(sense.get("definition_en", "")).strip().lower()
                         if d and d not in existing_defs:
+                            claim_sense_id(target.get("entry_id", ""), sense, {})
                             target_senses.append(sense)
                             existing_defs.add(d)
                             merged_senses += 1
@@ -105,6 +129,9 @@ def inject_staged_entries_split(
                         if p not in target_pos:
                             target_pos.append(p)
                 continue
+            for sense in entry.get("senses", []):
+                if isinstance(sense, dict):
+                    claim_sense_id(entry["entry_id"], sense, sense_remap)
             lexicon.append(entry)
             accepted_entry_ids.add(entry["entry_id"])
             existing_headword_keys.add(key)
@@ -135,8 +162,15 @@ def inject_staged_entries_split(
             sid = row.get("sense_id")
             if not isinstance(aid, str) or aid in existing_attestation_ids:
                 continue
-            if sid not in accepted_sense_ids:
+            targets = sense_remap.get(sid)
+            if not targets or len(targets) != 1:
+                # Unknown, or ambiguous because the batch reused a local sense_id.
                 continue
+            new_sid = next(iter(targets))
+            if new_sid not in accepted_sense_ids:
+                continue
+            if new_sid != sid:
+                row = dict(row, sense_id=new_sid)
             attestations.append(row)
             existing_attestation_ids.add(aid)
             injected_attestations += 1

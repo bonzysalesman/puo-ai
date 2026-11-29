@@ -1,0 +1,639 @@
+[
+  {
+    "attestation_id": "att_e75445c68d78278c",
+    "sense_id": "finish_01",
+    "corpus_id": "corpus_2b2f7b465fa251ad",
+    "source_raw": "JW Bible - Gen2 (2:2)",
+    "match_terms": [
+      "phetha"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_3df91ca611b7e01d",
+    "sense_id": "entry_64c5f8ade7c2bb3f.sense_1",
+    "corpus_id": "corpus_202002e8cf4f1215",
+    "source_raw": "Gen2 (v1002021)",
+    "match_terms": [
+      "phororo."
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_7668d1372ab1f9a0",
+    "sense_id": "entry_e7682e61682b92a1.sense_1",
+    "corpus_id": "corpus_61d466676f0f0f67",
+    "source_raw": "Ps103 (v19103009)",
+    "match_terms": [
+      "fuma"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_2fcdd2aea5d31169",
+    "sense_id": "entry_73e967cc51ab9a03.sense_1",
+    "corpus_id": "corpus_61d466676f0f0f67",
+    "source_raw": "Ps103 (v19103009)",
+    "match_terms": [
+      "bia molaté",
+      ".nyatsa."
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_85f870d6cd95eb51",
+    "sense_id": "entry_5a7874e3da647119.sense_1",
+    "corpus_id": "corpus_ba257eb9f302a192",
+    "source_raw": "Gen1 (v1001027)",
+    "match_terms": [
+      "e téehali"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_3bc7b12e4e83420a",
+    "sense_id": "entry_432cc0c1796bee24.sense_1",
+    "corpus_id": "corpus_916a1146aa56d0e4",
+    "source_raw": "Gen1 (v1001020)",
+    "match_terms": [
+      "ntsi."
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_bff4a96f183b50e9",
+    "sense_id": "entry_c135aa41b6cf75f1.sense_1",
+    "corpus_id": "corpus_2f0ce1cc00e015b3",
+    "source_raw": "NKJV (Psalms v19103008)",
+    "match_terms": [
+      "ho"
+    ],
+    "score": 1001.23,
+    "method": "nkjv_enrich_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_80412b07c348d6b1",
+    "sense_id": "entry_31f4c95a2c6d660f.sense_1",
+    "corpus_id": "corpus_ed7e9f32e928a14a",
+    "source_raw": "JW Bible - Gen2 (Verse v1002001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.28,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_cf2bf141658dd480",
+    "sense_id": "entry_11b55ef3791369e5.sense_1",
+    "corpus_id": "corpus_ed7e9f32e928a14a",
+    "source_raw": "JW Bible - Gen2 (Verse v1002001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.28,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_eac115d0ed999ced",
+    "sense_id": "entry_2453157b8a9b953c.sense_1",
+    "corpus_id": "corpus_ed7e9f32e928a14a",
+    "source_raw": "JW Bible - Gen2 (Verse v1002001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.28,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_6dd6ad591493ae18",
+    "sense_id": "entry_14274211404fb116.sense_1",
+    "corpus_id": "corpus_ed7e9f32e928a14a",
+    "source_raw": "JW Bible - Gen2 (Verse v1002001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.28,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_6699e17bfbe987b2",
+    "sense_id": "entry_dc136370fff906fb.sense_1",
+    "corpus_id": "corpus_ed7e9f32e928a14a",
+    "source_raw": "JW Bible - Gen2 (Verse v1002001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.28,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_2eb1b2ef162bc29e",
+    "sense_id": "entry_c88fea8497173f02.sense_1",
+    "corpus_id": "corpus_ed7e9f32e928a14a",
+    "source_raw": "JW Bible - Gen2 (Verse v1002001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.28,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_0c5011cbda7171c0",
+    "sense_id": "entry_60a5e3829cc00d6a.sense_1",
+    "corpus_id": "corpus_ed7e9f32e928a14a",
+    "source_raw": "JW Bible - Gen2 (Verse v1002001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.28,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_22308f8739cbd5c8",
+    "sense_id": "entry_17a85fbef82a39c0.sense_1",
+    "corpus_id": "corpus_ed7e9f32e928a14a",
+    "source_raw": "JW Bible - Gen2 (Verse v1002001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.28,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_70d5b4ba7c3f17c7",
+    "sense_id": "entry_baddc71adb07f10f.sense_1",
+    "corpus_id": "corpus_ed7e9f32e928a14a",
+    "source_raw": "JW Bible - Gen2 (Verse v1002001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.28,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_f178c523c3120e55",
+    "sense_id": "entry_f5f4f2dc5970e533.sense_1",
+    "corpus_id": "corpus_83d0a7127dc62076",
+    "source_raw": "JW Bible - Gen2 (Verse v1002023)",
+    "match_terms": [
+      "ea ka"
+    ],
+    "score": 1003.84,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_03f1fef85f0e837b",
+    "sense_id": "moral_01",
+    "corpus_id": "corpus_b0446bbd53ea9bb8",
+    "source_raw": "Genese 20:6 (JW/NKJV)",
+    "match_terms": [
+      "pelo e tšepahalang"
+    ],
+    "score": null,
+    "method": "normalization_migration_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_af1d5a8aad086029",
+    "sense_id": "measure_01",
+    "corpus_id": "corpus_0182c2889de42a32",
+    "source_raw": "Genesis 21",
+    "match_terms": [
+      "ho fula ka seqha"
+    ],
+    "score": null,
+    "method": "normalization_migration_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_cbf5b0a71f6418cc",
+    "sense_id": "act_01",
+    "corpus_id": "corpus_68ea5e11c075dfd3",
+    "source_raw": "Genesis 22",
+    "match_terms": [
+      "ratha patsi"
+    ],
+    "score": 1.0,
+    "method": "manual_injection_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_aafad1a8ea88f641",
+    "sense_id": "obj_02",
+    "corpus_id": "corpus_6e349bb8071201d2",
+    "source_raw": "Genesis 24",
+    "match_terms": [
+      "senoelo"
+    ],
+    "score": 1.0,
+    "method": "manual_injection_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_55418efaa787493c",
+    "sense_id": "nat_01",
+    "corpus_id": "corpus_941f7ff59ba32b14",
+    "source_raw": "Genesis 22",
+    "match_terms": [
+      "moferong"
+    ],
+    "score": 1.0,
+    "method": "manual_injection_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_2c0a62d032d197db",
+    "sense_id": "met_01",
+    "corpus_id": "corpus_26f5f94c749487da",
+    "source_raw": "Genesis 29",
+    "match_terms": [
+      "lerōle la lefatše"
+    ],
+    "score": null,
+    "method": "normalization_migration_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_2e9a83cfc8a85e69",
+    "sense_id": "likeness_01",
+    "corpus_id": "corpus_73fb8dc8c99523a6",
+    "source_raw": "",
+    "match_terms": [
+      "sebōpeho"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_d8824813362b228c",
+    "sense_id": "fountain_01",
+    "corpus_id": "corpus_98e0144bf73db92a",
+    "source_raw": "",
+    "match_terms": [
+      "mohloli"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_8e7b7b11da9f1202",
+    "sense_id": "remain_01",
+    "corpus_id": "corpus_512beec5042842a2",
+    "source_raw": "",
+    "match_terms": [
+      "sala"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_acbed276ed08a384",
+    "sense_id": "subside_01",
+    "corpus_id": "corpus_804a5356cd59d234",
+    "source_raw": "",
+    "match_terms": [
+      "kokobela"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_7c471bbe73d92728",
+    "sense_id": "kingdom_01",
+    "corpus_id": "corpus_2821fe0f6b7a0275",
+    "source_raw": "",
+    "match_terms": [
+      "’muso"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_595fb9f4c0b2117e",
+    "sense_id": "herdsman_01",
+    "corpus_id": "corpus_110fc2508a54b7d1",
+    "source_raw": "",
+    "match_terms": [
+      "balisa"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_002fd8b577a371cb",
+    "sense_id": "irrigation_01",
+    "corpus_id": "corpus_ccf180da3c6a45fb",
+    "source_raw": "",
+    "match_terms": [
+      "noselitsoeng"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_2a1a1df722305674",
+    "sense_id": "measure_02",
+    "corpus_id": "corpus_53783f2b5fd89f9b",
+    "source_raw": "",
+    "match_terms": [
+      "bophara"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_6f0c29410148f82e",
+    "sense_id": "moral_01",
+    "corpus_id": "corpus_8728ef80da4eaa31",
+    "source_raw": "",
+    "match_terms": [
+      "baetsalibe"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_7f6fb861896e7c67",
+    "sense_id": "captive_01",
+    "corpus_id": "corpus_adf151bea7288e1f",
+    "source_raw": "",
+    "match_terms": [
+      "kholeho"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_5601084f397cbcd9",
+    "sense_id": "rescue_01",
+    "corpus_id": "corpus_015169337268ad0c",
+    "source_raw": "",
+    "match_terms": [
+      "lopolla"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_6fe9631698a10dd9",
+    "sense_id": "math_01",
+    "corpus_id": "corpus_268ddae10489b776",
+    "source_raw": "",
+    "match_terms": [
+      "bala"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_9f6738a898d40b63",
+    "sense_id": "abuse_01",
+    "corpus_id": "corpus_f75e4a9d0d933c34",
+    "source_raw": "",
+    "match_terms": [
+      "hlorisa"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_dc47a2b4b0cb7ea6",
+    "sense_id": "moral_01",
+    "corpus_id": "corpus_adab50568b924b2f",
+    "source_raw": "",
+    "match_terms": [
+      "pelo e tšepahalang"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_efc188d8b2464dd5",
+    "sense_id": "emotion_01",
+    "corpus_id": "corpus_041ead7fe22862a3",
+    "source_raw": "",
+    "match_terms": [
+      "litšeho"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_696c1a3ff109f0fb",
+    "sense_id": "measure_01",
+    "corpus_id": "corpus_ac059935e410e9c7",
+    "source_raw": "",
+    "match_terms": [
+      "ho fula ka seqha"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_ad4d0e79f4018e0d",
+    "sense_id": "div_01",
+    "corpus_id": "corpus_00c8a0dd58acccd2",
+    "source_raw": "",
+    "match_terms": [
+      "Molimo ea Matla ’Ohle"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_00c4d06b982a7be7",
+    "sense_id": "emo_01",
+    "corpus_id": "corpus_dfaf28e40823a5bc",
+    "source_raw": "",
+    "match_terms": [
+      "tšabeha"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_062d3c61fb1b7501",
+    "sense_id": "quant_01",
+    "corpus_id": "corpus_6b8ea7a0b7d8161b",
+    "source_raw": "",
+    "match_terms": [
+      "karolo ea leshome"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_a33acdfb9cb0cb11",
+    "sense_id": "emot_01",
+    "corpus_id": "corpus_162e5b00f3fcb9b7",
+    "source_raw": "",
+    "match_terms": [
+      "tšelisa"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_eb681fea37dbaa43",
+    "sense_id": "soc_01",
+    "corpus_id": "corpus_bf98ec56dc439515",
+    "source_raw": "",
+    "match_terms": [
+      "ho tlatsoa matsoho ka matla"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_c195f9d19a792137",
+    "sense_id": "rel_01",
+    "corpus_id": "corpus_a03e82cb32b90c8d",
+    "source_raw": "",
+    "match_terms": [
+      "nyehelo e tsukutloang"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_1ba8e3adf56c5558",
+    "sense_id": "mat_01",
+    "corpus_id": "corpus_4f1bb245f637d32e",
+    "source_raw": "",
+    "match_terms": [
+      "bolokoe ba eona"
+    ],
+    "score": null,
+    "method": "historical_split_v1",
+    "quarantine_reason": "ambiguous_sense_id"
+  },
+  {
+    "attestation_id": "att_fc75ff8e87f36d31",
+    "sense_id": "entry_10fd16785886020b.sense_1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_ef208074458e3a25",
+    "sense_id": "entry_dce87641c6829dcf.sense_1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_db7136ececc9240b",
+    "sense_id": "entry_3fc0d087d1a26947.sense_1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_73f4b10b753bfb32",
+    "sense_id": "entry_f1690ae1a976b730.sense_1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_1178337a1052e02f",
+    "sense_id": "st_JAC_a7a68235_s1",
+    "corpus_id": "corpus_3b67a01ea72369be",
+    "source_raw": "Historical Batch Enrichment (Verse v1001018)",
+    "match_terms": [
+      "ho"
+    ],
+    "score": 1000.85,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_941e3d064370af92",
+    "sense_id": "st_JAC_71840703_s1",
+    "corpus_id": "corpus_7ea4588ce5adeeaa",
+    "source_raw": "Historical Batch Enrichment (Verse v1001001)",
+    "match_terms": [
+      "a"
+    ],
+    "score": 1000.48,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  },
+  {
+    "attestation_id": "att_1f3a71bcff497b2d",
+    "sense_id": "st_PAR_4c25417a_s1",
+    "corpus_id": "corpus_017f9ea7986c0c3e",
+    "source_raw": "Historical Batch Enrichment (Verse v1001003)",
+    "match_terms": [
+      "be"
+    ],
+    "score": 1001.34,
+    "method": "enricher_split_v1",
+    "quarantine_reason": "dangling_sense_id"
+  }
+]
