@@ -5,6 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "pipeline" / "historical"))
 from fix_jacottet_lost_glosses import FIXES, apply_fixes  # noqa: E402
+import repair_jacottet_fragments as rjf  # noqa: E402
 
 
 def entry(eid, st, defn):
@@ -42,6 +43,45 @@ class JacottetGlossTests(unittest.TestCase):
         by_id = {e["entry_id"]: e for e in json.loads(path.read_text(encoding="utf-8"))}
         for eid, (gloss, *_rest) in FIXES.items():
             self.assertEqual(by_id[eid]["senses"][0]["definition_en"], gloss)
+
+
+def raw(h, e, cls=None, plural=None):
+    return {"headword": h, "english": e, "class": cls, "plural": plural}
+
+
+def fresh(text, cont):
+    return {"text": text + (" " + " ".join(cont) if cont else ""), "continuation_lines": cont,
+            "book_page": 206}
+
+
+class FragmentRepairTests(unittest.TestCase):
+    def test_line_of_rebuilds_split_word(self):
+        self.assertEqual(rjf.line_of(raw("doo", "r")), "door")
+        self.assertEqual(rjf.line_of(raw("monna", "man, hus", "1", "banna")), "monna (1) banna, man, hus")
+
+    def test_resegment_joins_continuations_and_stops_at_entries(self):
+        groups = rjf.resegment([raw("lehata", "liar, decei-", "3", "mahata"), raw("v", "er"),
+                                raw("neng", "? adv., when ?")])
+        self.assertEqual([g[2] for g in groups], ["liar, deceiver", "? adv., when ?"])
+
+    def test_fresh_verdict(self):
+        scan = [fresh("lehata (3) mahata, liar, decei-", ["ver"]), fresh("nare (5) linare, buffalo", [])]
+        self.assertEqual(rjf.fresh_verdict(scan, "lehata", "liar, decei-", "ver")[0], "agrees")
+        self.assertEqual(rjf.fresh_verdict(scan, "nare", "buffalo", "neng ? adv., when ?")[0],
+                         "fresh_has_no_continuation")
+        self.assertEqual(rjf.fresh_verdict(scan, "lehata", "liar, decei-", "ver lehe (3) mahe, egg")[0],
+                         "over_joined")
+
+    def test_plan_only_applies_verified_groups(self):
+        lex = [entry("st_JAC_a", "lehata", "liar, decei-"), entry("st_JAC_b", "v", "er"),
+               entry("st_JAC_c", "nare", "buffalo"), entry("st_JAC_d", "neng", "? adv., when ?")]
+        rawrecs = [raw("lehata", "liar, decei-", "3", "mahata"), raw("v", "er"),
+                   raw("nare", "buffalo", "5", "linare"), raw("neng ?", "country,")]
+        scan = [fresh("lehata (3) mahata, liar, decei-", ["ver"]), fresh("nare (5) linare, buffalo", [])]
+        updates, removals, review, _ = rjf.plan(lex, [], rawrecs, scan)
+        self.assertEqual([(u[0]["entry_id"], u[1]) for u in updates], [("st_JAC_a", "liar, deceiver")])
+        self.assertEqual([e["entry_id"] for e in removals], ["st_JAC_b"])
+        self.assertEqual([r[0]["entry_id"] for r in review], ["st_JAC_c"])
 
 
 if __name__ == "__main__":
