@@ -56,14 +56,38 @@ class SesothoOCREnhancer:
                 if isinstance(lexicon_data, list):
                     for entry in lexicon_data:
                         if isinstance(entry, dict):
-                            headword = entry.get('headword_sesotho', '').lower()
+                            headword_val = entry.get('headword_sesotho', '')
+                            headword = ''
+                            
+                            # Handle headword_sesotho as string or list of objects
+                            if isinstance(headword_val, str):
+                                headword = headword_val.lower()
+                            elif isinstance(headword_val, list) and headword_val:
+                                # First item's orthographic field
+                                first = headword_val[0]
+                                if isinstance(first, dict):
+                                    headword = first.get('orthographic', '').lower()
+                                elif isinstance(first, str):
+                                    headword = first.lower()
+                                    
                             if headword:
                                 lookup[headword] = entry
                 elif isinstance(lexicon_data, dict):
                     # Handle dictionary format
                     for key, entry in lexicon_data.items():
                         if isinstance(entry, dict):
-                            headword = entry.get('headword_sesotho', key).lower()
+                            headword_val = entry.get('headword_sesotho', key)
+                            headword = ''
+                            
+                            if isinstance(headword_val, str):
+                                headword = headword_val.lower()
+                            elif isinstance(headword_val, list) and headword_val:
+                                first = headword_val[0]
+                                if isinstance(first, dict):
+                                    headword = first.get('orthographic', '').lower()
+                                elif isinstance(first, str):
+                                    headword = first.lower()
+                                    
                             if headword:
                                 lookup[headword] = entry
                 

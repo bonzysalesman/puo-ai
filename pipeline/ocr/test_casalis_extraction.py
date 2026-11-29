@@ -8,8 +8,8 @@ import json
 from pathlib import Path
 import sys
 import logging
-from enhanced_ocr_stack import EnhancedOCRStack, OCRConfig, OCREngine
-from sesotho_ocr_enhancer import SesothoOCREnhancer, SesothoOCRConfig
+from pipeline.ocr.enhanced_ocr_stack import EnhancedOCRStack, OCRConfig, OCREngine
+from pipeline.ocr.sesotho_ocr_enhancer import SesothoOCREnhancer, SesothoOCRConfig
 
 # Configure logging
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')

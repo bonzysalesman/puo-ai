@@ -14,7 +14,7 @@ import sys
 from dataclasses import dataclass
 from enum import Enum
 import logging
-from .sesotho_ocr_enhancer import SesothoOCREnhancer, SesothoOCRConfig
+from pipeline.ocr.sesotho_ocr_enhancer import SesothoOCREnhancer, SesothoOCRConfig
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
