@@ -27,6 +27,8 @@ Install dependencies:
 python3 -m pip install -r requirements.txt
 ```
 
+For the OCR stack (Surya, torch), also run `make install-ocr`.
+
 ## Core Commands
 
 Run the full test suite:

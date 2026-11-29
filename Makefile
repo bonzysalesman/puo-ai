@@ -1,9 +1,12 @@
 PYTHON ?= $(shell [ -x .venv/bin/python3 ] && echo .venv/bin/python3 || echo python3)
 
-.PHONY: install test validate-schema validate-all normalize-lexicon prune-backups ci enrich-dry enrich-write review-stage wordlist split-datasets join-view inject-historical enrich-historical init-db warden-check agreement-check architect-check red-dog-test
+.PHONY: install install-ocr test validate-schema validate-all normalize-lexicon prune-backups ci enrich-dry enrich-write review-stage wordlist split-datasets join-view inject-historical enrich-historical init-db warden-check agreement-check architect-check red-dog-test
 
 install:
 	$(PYTHON) -m pip install -r requirements.txt
+
+install-ocr:
+	$(PYTHON) -m pip install -r requirements-ocr.txt
 
 test:
 	PYTHONPATH=. $(PYTHON) -m unittest discover -s tests -t . -v
@@ -12,7 +15,7 @@ validate-schema:
 	$(PYTHON) -m unittest tests.schemas.test_dictionary_schema -v
 
 validate-all:
-	$(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
+	PYTHONPATH=. $(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
 	@echo "Checking for lexicon normalization..."
 	@grep -q "usage_example" data/lexicon.json && (echo "Error: lexicon.json contains usage_example fields. Run 'make normalize-lexicon'." && exit 1) || echo "Lexicon is normalized."
 
@@ -22,7 +25,7 @@ normalize-lexicon:
 prune-backups:
 	$(PYTHON) pipeline/cleanup_backups.py
 
-ci: validate-all test prune-backups
+ci: validate-all test
 
 enrich-dry:
 	$(PYTHON) pipeline/enrichment/enricher.py --mode split --dry-run --source-label "JW Bible - Genesis 1"
@@ -49,28 +52,28 @@ enrich-historical:
 	$(PYTHON) pipeline/enrichment/enrich_historical.py
 
 init-db:
-	python3 pipeline/init/pems_init_db.py --output data/pems_core.db
-	python3 pipeline/init/seed_orthography.py
-	python3 pipeline/init/seed_exceptions.py
-	python3 pipeline/init/seed_adjectives.py
-	python3 pipeline/init/seed_morphology.py
-	python3 pipeline/init/seed_noun_lexicon.py
+	$(PYTHON) pipeline/init/pems_init_db.py --output data/pems_core.db
+	$(PYTHON) pipeline/init/seed_orthography.py
+	$(PYTHON) pipeline/init/seed_exceptions.py
+	$(PYTHON) pipeline/init/seed_adjectives.py
+	$(PYTHON) pipeline/init/seed_morphology.py
+	$(PYTHON) pipeline/init/seed_noun_lexicon.py
 
 warden-check:
 	@echo "Verifying Warden: 'tjhuna ya me oena'..."
-	@PYTHONPATH=. python3 pipeline/linguistics/normalize_orthography.py --text "tjhuna ya me oena" | grep "chuna ea me oena"
+	@PYTHONPATH=. $(PYTHON) pipeline/linguistics/normalize_orthography.py --text "tjhuna ya me oena" | grep "chuna ea me oena"
 
 agreement-check:
 	@echo "Verifying Agreement Engine..."
-	@PYTHONPATH=. python3 -m unittest tests.linguistics.test_agreement -v | grep -E "(possessive|adjective|agreement)" | head -5
+	@PYTHONPATH=. $(PYTHON) -m unittest tests.linguistics.test_agreement -v | grep -E "(possessive|adjective|agreement)" | head -5
 
 architect-check:
 	@echo "Verifying Morphological Architect..."
-	@PYTHONPATH=. python3 -m unittest tests.linguistics.test_architect tests.linguistics.test_mutation_zones -v | tail -15
+	@PYTHONPATH=. $(PYTHON) -m unittest tests.linguistics.test_architect tests.linguistics.test_mutation_zones -v | tail -15
 
 red-dog-test:
 	@echo "🐕 Running Red Dog Test: Ntja o fubelu -> Ntja e nkhubelu"
-	@PYTHONPATH=. python3 -m unittest tests.linguistics.test_mutation_zones.TestMutationZones.test_red_dog_mutation_fubelu_to_khubelu -v
+	@PYTHONPATH=. $(PYTHON) -m unittest tests.linguistics.test_mutation_zones.TestMutationZones.test_red_dog_mutation_fubelu_to_khubelu -v
 
 # Enhanced OCR Stack targets
 test-enhanced-ocr:

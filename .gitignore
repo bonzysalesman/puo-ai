@@ -77,3 +77,6 @@ wordlist.md
 fix_lexicon_schema.py
 OCR_UPGRADE_COMPLETE.md
 WORKSPACE_PLAN.md
+
+# Page images rendered from source PDFs (large, regenerable)
+sources/pdfs/*_images/
