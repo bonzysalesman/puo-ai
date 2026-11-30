@@ -18663,5 +18663,719 @@
       "antonyms_st": []
     },
     "removed_reason": "paroz_split_line_consumed"
+  },
+  {
+    "entry_id": "st_MAB_B12_fbd90cf5",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hasa-hasana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hasa-hasana"
+    ],
+    "morphology": {
+      "root": "Hasa-hasana",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_fbd90cf5_s1",
+        "definition_en": "0, to di perse gradually. Hasesanyane,hasesane, (fro tSesanyane, tSesane), ad slowly, alittle, slightly. Hasethoto (from sethoto), ad) stupidly. Hasupa (from supa), seven t mes",
+        "sesotho_term": [
+          "Hasa-hasana"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_29197449",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Tisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Tisa"
+    ],
+    "morphology": {
+      "root": "Tisa",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_29197449_s1",
+        "definition_en": "t., to put the foot on; to press; to print; ha",
+        "sesotho_term": [
+          "Tisa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_c355376c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Tisetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Tisetsa"
+    ],
+    "morphology": {
+      "root": "Tisetsa",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_c355376c_s1",
+        "definition_en": "t., to print for; hatisana, to press each other; hatella, v. t., to cover or to train an animal too young; hatélla,v.t., to tram- ple on,to oppress, to crush; hatéllana, to crush each other; Aatakéla. y.t.,totram- ple on, to oppress; /ata",
+        "sesotho_term": [
+          "Tisetsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_2fd1a81a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Kélana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Kélana"
+    ],
+    "morphology": {
+      "root": "Kélana",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_2fd1a81a_s1",
+        "definition_en": "t., to crush one another; to trample under the feet",
+        "sesotho_term": [
+          "Kélana"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_d2cd87e3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Tikélana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Tikélana"
+    ],
+    "morphology": {
+      "root": "Tikélana",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_d2cd87e3_s1",
+        "definition_en": "t, to trample under one another's feet",
+        "sesotho_term": [
+          "Tikélana"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_5f5170a1",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Helisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Helisa"
+    ],
+    "morphology": {
+      "root": "Helisa",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_5f5170a1_s1",
+        "definition_en": "t., to help to mow hélla, vy. t, to reap for",
+        "sesotho_term": [
+          "Helisa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_d1bb99ae",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Ikhélla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Ikhélla"
+    ],
+    "morphology": {
+      "root": "Ikhélla",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_d1bb99ae_s1",
+        "definition_en": "t. to reap fo! oneself. fiela! Helang! interj., Hallo",
+        "sesotho_term": [
+          "Ikhélla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_c7b553d2",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Heletsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Heletsa"
+    ],
+    "morphology": {
+      "root": "Heletsa",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_c7b553d2_s1",
+        "definition_en": "t., to throw down, to demolish",
+        "sesotho_term": [
+          "Heletsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_3319452a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hoabalatsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hoabalatsa"
+    ],
+    "morphology": {
+      "root": "Hoabalatsa",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_3319452a_s1",
+        "definition_en": "t,, to arch",
+        "sesotho_term": [
+          "Hoabalatsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_cb153ba7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hoamisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hoamisa"
+    ],
+    "morphology": {
+      "root": "Hoamisa",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_cb153ba7_s1",
+        "definition_en": "t., to freeze, to cause to coagulate",
+        "sesotho_term": [
+          "Hoamisa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_f3dd239a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hdba-hdbana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hdba-hdbana"
+    ],
+    "morphology": {
+      "root": "Hdba-hdbana",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_f3dd239a_s1",
+        "definition_en": "t., to fight, to struggle, to wrestle",
+        "sesotho_term": [
+          "Hdba-hdbana"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_69d61633",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hoébaka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hoébaka"
+    ],
+    "morphology": {
+      "root": "Hoébaka",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_69d61633_s1",
+        "definition_en": "t., to whip much",
+        "sesotho_term": [
+          "Hoébaka"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_b0506b33",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hoerehanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hoerehanya"
+    ],
+    "morphology": {
+      "root": "Hoerehanya",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_b0506b33_s1",
+        "definition_en": "t., to agitate",
+        "sesotho_term": [
+          "Hoerehanya"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_c842bcab",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Vv",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Vv"
+    ],
+    "morphology": {
+      "root": "Vv",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_c842bcab_s1",
+        "definition_en": "to turn one on ano- ther, to shave the wall; to be close neighbours; Adh/é",
+        "sesotho_term": [
+          "Vv"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_6a04ffa4",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "La",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "La"
+    ],
+    "morphology": {
+      "root": "La",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_6a04ffa4_s1",
+        "definition_en": "t., to rub down, to polish, to dress; ikhdhla, v. r., torub oneself, to shave the wall. Hohle, kahohle, adv., every- where. Hohle, ind. pron., everything; hohle ho phelang, everything that lives",
+        "sesotho_term": [
+          "La"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_b48d85f3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Mosa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Mosa"
+    ],
+    "morphology": {
+      "root": "Mosa",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_b48d85f3_s1",
+        "definition_en": "t., to be impudent, to be proud, to make one- self big ; skhdhdmdsetsa, v. t., to rebel against",
+        "sesotho_term": [
+          "Mosa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B12_c1c2319d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hoilikéla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hoilikéla"
+    ],
+    "morphology": {
+      "root": "Hoilikéla",
+      "derivation": "Historical Entry (Mabille Batch 12)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B12_c1c2319d_s1",
+        "definition_en": "n., to become round. io ja, n,, food, lojia, hojane, conj., if; hojane ebe eba, if; ha e be hoja, I wish it were so; 0 atse a le Joaleka hoja, he is just as be- fore",
+        "sesotho_term": [
+          "Hoilikéla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b12_fragment"
   }
 ]

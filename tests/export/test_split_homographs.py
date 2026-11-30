@@ -57,7 +57,7 @@ class SplitTests(unittest.TestCase):
         lex = {e["entry_id"]: e for e in lexicon}
         for host_id, spec in SPLITS.items():
             self.assertEqual(pending_sources(lex[host_id], spec), set(), host_id)
-        self.assertEqual(lex["st_MAB_B12_cd53154d"]["senses"][0]["definition_en"], "t., to smear, to be- smear")
+        self.assertEqual(lex["st_MAB_B12_cd53154d"]["senses"][0]["definition_en"], "to smear, to besmear.")
         self.assertEqual(spelling_only_merges(lexicon), [])
 
 
