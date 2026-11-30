@@ -1,4 +1,4 @@
-"""Re-OCR the Jacottet (1906) noun vocabulary by column and group lines by indentation.
+"""Re-OCR the Jacottet (1906) vocabulary by column and group lines by indentation.
 
 The vocabulary is printed in two columns. Each entry starts at the column margin
 and its wrapped gloss lines are indented, e.g.
@@ -12,10 +12,12 @@ entry above. The result is independent evidence for which lines belong to which
 entry, used by repair_jacottet_fragments.py --verify-with.
 
 Source: Internet Archive "practicalmethodt00jacorich" (public domain). In this
-copy the noun pages are PDF pp. 218-230 (book pp. 201-213).
+copy the noun pages are PDF pp. 218-230 (book pp. 198-210) and the verb pages
+PDF pp. 231-245 (book pp. 211-225).
 
 Usage:
   python pipeline/historical/ocr_jacottet_columns.py [--pdf FILE] [--out FILE]
+  python pipeline/historical/ocr_jacottet_columns.py --verbs
 """
 import argparse
 import collections
@@ -32,6 +34,7 @@ from PIL import Image
 
 PDF = "sources/new_ingest/Edouard_Jacottet_A_Practical_Method_to_Learn_Sesuto.pdf"
 NOUN_PAGES = range(218, 231)
+VERB_PAGES = range(231, 246)
 PDF_OFFSET = 17 + 3  # this scan has 3 more leading pages than the one first used
 HEADER_BOTTOM = 240  # px at 5x: the "— 208 —" page number sits above this
 INDENT = 40          # px past the column margin that marks a continuation line
@@ -77,10 +80,13 @@ def group(lines, page, side, out):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--pdf", default=PDF)
-    p.add_argument("--out", default="historical/jacottet/jacottet_nouns_column_ocr.json")
+    p.add_argument("--out")
+    p.add_argument("--verbs", action="store_true", help="OCR the verb pages instead of the noun pages")
     args = p.parse_args()
+    kind = "verbs" if args.verbs else "nouns"
+    args.out = args.out or f"historical/jacottet/jacottet_{kind}_column_ocr.json"
     doc, out = fitz.open(args.pdf), []
-    for n in NOUN_PAGES:
+    for n in (VERB_PAGES if args.verbs else NOUN_PAGES):
         for side, im in columns(doc[n - 1]):
             group(ocr_lines(im), n, side, out)
     Path(args.out).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

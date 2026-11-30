@@ -1,0 +1,519 @@
+# Jacottet (1906), "A Practical Method to Learn Sesuto", verb vocabulary, book pp. 211-225.
+# One verb per line, as printed: stem (perfect), labels, gloss.
+# Transcribed from the column OCR of the Internet Archive scan
+# (historical/jacottet/jacottet_verbs_column_ocr.json) and the raw text layer
+# (historical/jacottet/jacottet_verbs_raw.json), which keeps the page bottoms
+# the scan loses; doubtful lines were read on the page images.
+# Labels: t. transitive, tt. doubly transitive, n. neuter (intransitive),
+# dir. directive, caus. causative, rec. reciprocal, ref. reflexive,
+# inv. inversive, int. intensive, aug. augmentative, stat. stative,
+# pass. passive, for. foreign, aux. auxiliary.
+
+# 211
+ahu (ahile), t., to build, to dwell
+ahlama (ahlamile), n., to be open; to open (the mouth)
+ahlamoloha (ahlamolohile), n., aug., to be wide open
+ahlola (ahlotse), t., to judge, to condemn
+ala (alile), t., to spread on (mats, clothes)
+alla (aletse), tt., dir., to spread on for (somebody)
+alama (alamile), t., to brood, to sit on (eggs)
+alima (alimile), tt., to lend to
+alima ho, t., to borrow from
+alimela ho (alimetse), tt., to borrow (something) from (somebody) on behalf of (somebody)
+aloha (alohile), n., to go to the grazing grounds
+alosa (alositse), t., caus., to take to the grazing grounds, to herd
+amoha (amohile), tt., to deprive (somebody) of (something)
+amohela (amohetse), t., to accept, to receive
+ana (ane), n., to swear
+antša (antšitse), t., caus., to cause to swear, to swear in
+anyesa (anyesitse), t., caus., to suckle (from ho anya, to suck)
+apara (apere), t., to wear (clothes), to put on (clothes)
+apesa (apesitse), tt., caus., to clothe (somebody)
+araba (arabile), t., to answer
+aroha (arohile), n., to be divided
+arohana (arohane), n., rec., to get divided from each other
+arola (arotse), t., to divide
+ata (atile), n., to increase
+atela (atetse), t., dir., to increase in favour of
+atoloha (atolohile), n., aug., to be much enlarged
+ba (bile), n., to be, to become
+ba le, n., to be with, to have
+ba (bile), n., aux. verb signifying: even, moreover (cf. L. 34, §2)
+baba (babile), n., to be bitter, to be sick
+
+# 212
+bajoa (bajiloe), n. (pass. of ho baba), to freeze
+baka (bakile), n., to repent
+bala (balile), t., to read, to count
+balisa (balisitse), t., caus., to teach to read
+baleha (balehile), n., to flee, to run away
+balehisa (balehisitse), t., caus., to cause to flee
+bapala (bapalile), n., to play
+batla (batlile), t., to search, to look for; as an aux. it signifies: nearly (cf. L. 35, §2)
+batlela (batletse), tt., dir., to look for (something) on behalf of (somebody)
+bea (beile), t., to put, to place
+bela (belile), n., to boil
+belaela (belaetse), n., to doubt, to be dissatisfied
+beleha (belehile), t., to be confined of
+benya (bentse), n., to be bright, to shine
+bentša (bentšitse), t., caus., to cause to shine, to polish
+bereka (berekile), t., for., to work (among Europeans)
+besa (besitse), t., to roast, to make a fire
+betla (betlile), t., to chisel, to carve
+biletsa, see bitsa
+bina (binne), t., to sing
+binela (binetse), tt., dir., to sing for
+bitsa (bitsitse), t., to call
+bitsetsa (bitselitse), or biletsa (bilelitse), tt., dir., to call (somebody) on behalf of (somebody)
+bjabjaretsa (bjabjarelitse), t., to break
+boea (boile), n., to return, to come back
+boela (boetse), n., dir., to go back to, to return to; as an aux. it signifies: again (cf. L. 35, §2)
+bofa (bofile), t., to inspan, to bind
+bofolla (bofolotse), t., inv., to outspan, to untie
+bola (bolile), n., to mould, to rot
+bolaea (bolaile), t., to kill
+bolaisa (bolaisitse), tt., caus., to cause (something) to kill (somebody)
+bolela (boletse), t., to speak, to say, to tell
+bolella (boleletse), tt., dir., to tell (something) to (somebody)
+
+# 213
+bolellana (bolellane), t., dir., rec., to tell (something) to each other
+bolla (bolotse), n., to be circumcised
+bolotsa (bololitse), t., caus., to circumcise
+boloka (bolokile), t., to keep, to save
+bona (bone), t., to see
+bonahala (bonahetse), n., stat., to appear, to be evident
+bonana (bonane), rec., to see each other
+bonela (bonetse), tt., dir., to see for, to provide
+bontša (bontšitse), tt., caus., to show (something) to (somebody)
+bontšisa (bontšisitse), t., int., to see very clearly
+bôpa (bôpile), t., to form, to mould
+botsa (botsitse), t., to ask, to inquire
+bua (buile), t., to speak, to say
+bua (buile), t., to skin
+buisa (buisitse), t., to talk to
+bula (butse), t., to open
+bulela (buletse), t., dir., to open to
+busa (busitse), t., to govern
+busa (busitse), t., to send back (caus. of ho boea)
+butsoa (butsoitse), n., to ripen, to get well cooked
+cha (chele), n., to burn, to be burnt
+chesa (chesitse), t., caus., to burn
+chaba (chabile), n., to rise (of the sun)
+chakela (chaketse), t., dir., to pay a visit to
+cheka (chekile), t., to dig
+ea (ile), n., to go
+isa (isitse), t., caus., to take to
+eketsa (ekelitse), t., to add, to increase; as an aux. it signifies: moreover, again (see L. 35, §1)
+ekeletsa (ekelelitse), tt., dir., to give more to
+elelloa (eleletsoe), t., to remember, to pay attention to
+eletsa (elelitse), t., to advise
+ema (eme), n., to stand up, to stop
+emisa (emisitse), t., caus., to raise, to stop
+emara (emere), n., to become pregnant, to conceive
+ena (enne), n., to become rich
+epela (epetse), t., to bury
+eta (etile), n., to travel
+
+# 214
+etsa (entse), t., to do, to make
+etsetsa (etselitse), tt., dir., to make or do (something) for (somebody)
+etselletsa (etsellelitse), t., int., to calumniate
+etsolla (etsolotse), t., inv., to undo
+fa (file), tt., to give (something) to (somebody)
+falla (faletse), n., to emigrate from
+fallela (falletse), n., dir., to emigrate to
+falatsa (falalitse), t., caus., to remove, to send away
+fapana (fapane), n., to differ, to quarrel
+fela (felile), n., to end, to finish
+fella (feletse), n., dir., to end (with a locative); t., to end for
+felisa (felisitse), t., caus., to finish, to destroy
+fepa (fepile), t., to feed, to nourish
+feta (fetile), t., to surpass; n., to pass away
+fetoha (fetohile), n., to change
+fiela (fietse), t., to sweep
+fihla (fihlile), n., to arrive
+fihlela (fihletse), t., dir., to arrive at, to reach
+fofa (fofile), n., to fly
+fokotsa (fokolitse), t., to diminish, to lessen
+fokoletsa (fokolelitse), tt., dir., to diminish for
+fola (folile), n., to recover, to get well
+fosa (fositse), t., to miss, to make a mistake, to do wrong
+fula (futse), t., to graze
+fulela, t., dir., to graze for
+fumana (fumane), t., to find
+fumantša (fumantšitse), and fumanisa (fumanisitse), tt., caus., to cause (somebody) to find (something)
+futhumala (futhumetse), n., to become warm
+haha (hahile), t., to build, to dwell (the same as ho ahu)
+hahela (hahetse), tt., dir., to build for
+hahisa (hahisitse), tt., caus., to help to build
+haka (hakile), t., to slip from one's memory
+halefa (halefile), n., to get angry
+halefela (halefetse), t., dir., to get angry against (somebody)
+halika (halikile), t., to roast
+
+# 215
+hama (hamile), t., to milk
+hamela (hametse), t., dir., to milk for
+hana (hanne), t., to refuse, to deny; ho hana ka, n., to refuse to give (something)
+hanella (haneletse), n., int., to stick fast
+hapa (hapile), t., to capture, to loot
+hata (hatile), t., to trample, to oppress
+hatsela (hatsetse), n., to become cold
+hauhela (hauhetse), t., to have pity upon
+hela (hetse), t., to mow (grass), to reap (wheat)
+hoeba (hoebile), n., to trade, to barter
+hola (hotse and holile), n., to grow, to get old
+hopola (hopotse), t., to think of, to remember
+hopotsa (hopolitse), tt., caus., to remind (somebody) of (something)
+hula (hutse), t., to draw (a waggon), to pull
+hla (hlile), aux. verb signifying: indeed, certainly (see L. 34, §1)
+hlaba (hlabile), t., to spear, to slaughter
+hlabisa (hlabisitse), tt., caus., to slaughter (a beast) for (a visitor), lit. to cause (him) to slaughter (it)
+hlabana (hlabanne), n., rec., to fight
+hlaha (hlahile), n., to appear, to happen
+hlahela (hlahetse), t., dir., to appear to, to happen to
+hlahloba (hlahlobile), t., to examine
+hlakola (hlakotse), t., to clean, to take away
+hlala (hlalile), t., to divorce
+hlalosa (hlalositse), to explain
+hlalosetsa (hlaloselitse), tt., dir., to explain to
+hlanya (hlantse), n., to be mad
+hlatsoa (hlatsoitse), tt., to wash
+hloa (hloele), t., to ascend, to climb
+hloesa (hloesitse), tt., caus., to help to climb
+hloea (hloile), t., to hate
+hloka (hlokile), t., to want
+hlokahala (hlokahetse), n., stat., to be rare, to be wanted
+hlokeha (hlokehile), n., stat., to be wanted
+hlokomela (hlokometse), t., to take care of
+
+# 216
+hlola (hlotse), n., to remain; as an aux. it signifies: continually (see L. 35, §2)
+hlôla (hlôtse), t., to conquer, to win
+hlôlela (hlôletse), tt., dir., to conquer in favour of
+hlôlisa (hlôlisitse), tt., caus., to cause (somebody) to conquer (somebody) (see L. 36, §1)
+hlonepha (hlonephile), t., to honour, to respect
+ichoesa (ichoesitse), ref. (from ho shoa, to die), to make believe to be dead
+iketsetsa (iketselitse), ref., dir. (from ho etsa, to make, to do), to make or to do for oneself
+imela (imetse), t., to be too heavy for
+inama (inamile), n., to bow, to stoop
+ipona (ipone), to see oneself (ref. of ho bona)
+iponela (iponetse), ref., dir. (from ho bona, to see), to see for oneself, to beware
+isa (isitse), t. (caus. of ho ea, to go), to take to
+itlhaba (itlhabile), ref. (from ho hlaba, to spear), to spear oneself
+itlhatsoa (itlhatsoitse), t., ref. (from ho hlatsoa, to wash), to wash oneself
+ithata (ithatile), ref. (from ho rata, to love), to love oneself, to be selfish
+ithuta (ithutile), t., ref. (from ho ruta, to teach), to learn
+itseba (itsebile), ref. (from ho tseba, to know), to know oneself
+itšepa (itšepile), ref. (from ho tšepa, to trust), to trust in oneself
+itumela, ref., to be glad, thankful (from ho lumela)
+ja (jele), t., to eat
+jesa (jesitse), t., caus., to cause to eat
+jala (jalile and jetse), t., to sow
+jara (jere), t., to bear, to carry
+ka, aux. verb meaning: may (see L. 35, §5)
+
+# 217
+kata (katile), t., to fill up (a hole), to tread
+kena (kene), n., to enter, to go in
+kenya (kentse), t., caus., to put in, to introduce
+kha (khile), tt., to draw (water), to pick (fruit or flowers)
+khahla (khahlile), t., to please
+khahlana (khahlane), n., to meet with
+khalemela (khalemetse), t., to scold
+khanna (khannile), t., to drive, to urge
+khaola (khaotse), t., to divide, to cut, to decide
+khasa (khasitse), n., to crawl
+khasetsa (khaselitse), n., dir., to crawl towards
+khathala (khathetse), n., to become tired
+khatholla (khatholotse), t., inv., to refresh, to rest
+khatholoha (khatholohile), n., inv., to be rested
+khatholosa (khatholositse), t., inv., caus., to refresh, to rest
+khella (kheletse), tt., dir., to draw for, to pick for
+khella, see kha
+kheloha (khelohile), t., to miss (the road); n., to err
+khetha (khethile), t., to choose
+khethela (khethetse), tt., dir., to choose for
+khetheha (khethehile), n., to fall (used of snow only)
+khina (khinne), t., to knee-halter (a horse)
+kholoa ke (khotsoe ke), pass., to be convinced of, to believe
+khona, e ka khona, it must be, it ought
+khora (khotše), n., to have eaten enough, to be full
+khumama (khumamile and khumame), n., to kneel
+khumamela (khumametse), t., dir., to kneel to
+khutla (khutlile), n., to go back, to return
+khutlela (khutletse), n., dir., to go back to
+koahela (koahetse), t., to cover
+koala (koetse), t., to shut
+koalla (koaletse), t., dir., to shut in
+koloba (kolobile), n., to get wet
+kolobetsa (kolobelitse), t., to baptise
+kôpa (kôpile), t., to beg, to ask
+kopana (kopane), n., to become joined, to meet with each other
+
+# 218
+kopanya (kopantse), t., caus., to unite, to join
+kotula (kotutse), t., to reap (kaffircorn or mealies)
+kotulisa (kotulisitse), t., caus., to help to reap
+kuta (kutile), t., to shear
+laela (laetse), tt., to order (something) to (somebody), to command
+lakatsa (lakalitse), t., to desire, to wish
+lahla (lahlile), t., to throw away, to lose
+lahleha (lahlehile), n., stat., to get lost
+lahleheloa (lahlehetsoe), pass., stat., dir., to suffer a loss (cf. L. 39, §5)
+lala (letse), n., to lay on the ground
+lalla (laletse), n., dir., to eat supper; t., to lay in ambush for
+lapa (lapile), n., to get hungry
+lata (latile), t., to fetch, to go for
+latela (latetse), t., dir., to follow
+leba (lebile), n., to go towards
+lebela (lebetse), t., dir., to watch, to guard
+lebala (lebetse), t., to forget
+leballa (lebaletse), tt., dir., to forgive (lit., to forget in favour of)
+lefa (lefile), t., to pay
+lefisa (lefisitse), tt., caus., to cause to pay, to fine
+leka (lekile), t., to try
+lekana (lekane), n., to be equal, sufficient; t., to be sufficient for
+lekanya (lekantse), t., caus., to estimate, to compare
+leleka (lelekile), t., to chase, to drive away
+lema (lemile), t., to plough
+lemoha (lemohile), t., to observe, to pay attention to
+lemosa (lemositse), tt., caus., to advise
+lesa (lesitse), t., to leave, to let go
+letsa, caus. of ho lla, which see
+lieha (liehile), n., to delay, to be late
+likela (liketse), n., to go down (of the sun)
+lila (litse), t., to smear, to plaster
+lla (llile), n., to cry, to weep, to resound
+llisa (llisitse), t., caus., to cause (somebody) to cry
+
+# 219
+letsa (letsitse), t., caus., to ring (a bell, lit., to cause it to resound)
+loana (loanne), n., to fight
+loantša (loantšitse), t., caus., to fight (somebody)
+loha (lohile), t., to weave, to plait
+loka (lokile), n., to become straight, just, right
+lokolla (lokolotse), t., inv., to untie, to deliver
+lokoloha (lokolohile), n., inv., to become loose, free
+loma (lomile), t., to bite
+luba (lubile), t., to knead
+lula (lutse), n., to sit down, to stay
+lumela (lumetse), n., to be joyful
+lumela (lumelang), good day! good bye!
+lumelisa (lumelisitse), t., caus., to salute
+makala (maketse), n., to wonder
+mamela (mametse), t., to listen to
+matha (mathile), n., to run
+mela (melile and metse), n., to grow (trees, plants etc.)
+mema (memile), t., to call, to invite
+mpa (mpile), aux. verb signifying: but (see L. 35, §1)
+na (nele), n., to rain (le nele, le nele, it has rained)
+nesa (nesitse), t., caus., to cause the rain to fall
+'na ('nile), aux. verb signifying continuation (see L. 34, §3)
+nea (neile), tt., to give
+ngala (ngalile), n., to sulk, to go away
+ngatafala (ngatafetse), n., to become numerous
+ngola (ngotse and ngolile), t., to write
+ngolla (ngoletse), tt., dir., to write to
+ngosa or qosa (ngositse), t., to accuse, to beg
+nka (nkile), t., to take
+noa (noele), t., to drink
+noesa (noesitse), tt., caus., to give to drink to
+nona (nonne), n., to become fat
+ntoo, aux. verb signifying: and then (see L. 33, §4)
+ntse, Present of ho 'na, which see
+
+# 220
+ntša (ntšitse), t., to take out, to draw out
+nyafa (nyafile), aux. verb signifying: in the nick of time (see L. 35, §3)
+nyala (nyetse), t., to marry (of a man); pass., ho nyaloa, to be married (of a woman)
+nyelisa (nyelisitse), t., to despise
+nyoloha (nyolohile), n., to ascend from
+nyolohela (nyolohetse), n., dir., to ascend to
+nyoroa (nyoriloe), pass., to become thirsty
+oa (oele), n., to fall
+oela (oetse), n., dir., to fall into, to fall down
+oesa (oesitse), t., caus., to throw down
+oma (omile), n., to become dry
+omella (omeletse), n., int., to become quite dry
+omana (omane), n., to scold, to grumble
+omanya (omantse), t., caus., to scold (somebody)
+oroha (orohile), n., to return home in the evening (of the cattle)
+orosa (orositse), t., caus., to bring (the cattle) home
+ota (otile), n., to become thin
+otla (otlile), t., to strike, to beat
+paqama (paqame and paqamile), n., to lie on one's stomach
+pata (patile), n., to hide, to bury
+phakisa (phakisitse), n., to hasten; as an aux., it signifies: quickly (see L. 34, §1)
+phalla (phaletse), n., to flow, to run
+phallisa (phallisitse), t., caus., to pursue
+pheha (phehile), t., to cook
+phehela (phehetse), tt., dir., to cook (something) for (somebody)
+phekola (phekotse), t., to give medicine to
+phela (phetse and phelile), n., to live
+pheta (phetile), t., to repeat, to tell; as an aux., it signifies: again (see L. 35, §1)
+phetela (phetetse), tt., dir., to tell (something) to (somebody)
+
+# 221
+phetha (phethile), t., to finish, to complete
+phirima (phirimile), n., to set, to go down (of the sun)
+phirimeloa (phirimetsoe), pass., dir., to be overtaken by night
+phoma (phomile), t., to deceive
+phomola (phomotse), n., to rest
+phunya (phuntse), t., to pierce, to bore
+psha (pshele), n., to dry up
+pshesa (pshesitse), t., caus., to cause to dry up
+pshatla (pshatlile), t., to break to pieces
+puruma (purumile), n., to roar
+putsa (putsitse), t., to reward, to pay
+qala (qalile), t., to begin; to attack
+qela (qetse), t., to ask, to beg
+qella (qeletse), tt., dir., to ask for (somebody)
+qenehela (qenehetse), t., dir., to have pity upon
+qeta (qetile), t., to finish, to end, to destroy
+qetella (qeteletse), int., to finish completely
+qhala (qhalile), t., to disperse, to scatter
+qhancha (qhanehile), t., to saddle up
+qhanolla (qhanolotse), t., inv., to off-saddle
+qhaqholla (qhaqholotse), t., to pull down
+qosa (qositse), see ngosa
+rafa (rafile), t., to dig (clay, minerals, etc.)
+rapalla (rapaletse), n., to lay on the ground
+rapela (rapetse), t., to pray, to intercede
+rapella (rapeletse), t., dir., to intercede for
+rata (ratile), t., to love, to like, to will
+rateha (ratehile), n., stat., to be lovable
+ratana (ratane), rec., to love one another
+re (itse), n., to say; pass. thoe
+reka (rekile), t., to buy, to barter
+rekisa (rekisitse), t., to sell; rekisa ka, n., to sell
+rema (remile), t., to cut (a tree) with an axe
+rera (rerile), t., to plan, to decide
+rialo (itsalo), n., to say so (= re joalo)
+
+# 222
+roala (roetse), t., to put on (the head or feet), to carry on the head
+roesa (roesitse), tt., caus., to put (something) upon (somebody's) head
+roba (robile), t., to break; roba mono o le mong, to be nine; roba meno e le 'meli, to be eight
+robeha (robehile), n., stat., to get broken
+robala (robetse), n., to go to sleep
+rôka (rôkile), t., to sew
+roma (romile), t., to send
+rua (ruile), t., to gain, to become rich
+ruta (rutile), tt., to teach
+ithuta (ithutile), t., ref., to learn (to teach oneself)
+sa, aux. verb signifying: still (see L. 33, §3)
+sa (sele), n., to clear off (of the night), to leave raining
+sesa (sesitse), t., caus. of ho sa, to clear off
+sala (setse), n., to stay, to remain
+se, aux. verb signifying: yet, already (see L. 33, §1)
+sebetsa (sebelitse), t., to work
+sebeletsa (sebelelitse), t., dir., to work for, to serve
+seha (sehile), t., to cut
+senya (sentse), t., to spoil, to damage
+senyetsa (senyelitse), tt., dir., to cause a damage to (somebody)
+senyeha (senyehile), n., stat., to get damaged
+senyeheloa (senyehetsoe), pass., stat., dir., to sustain a damage
+sesa (sesitse), n., to swim
+shapa (shapile), t., to beat
+shoa (shoele), n., to die
+shoela (shoetse), t., dir., to die for
+sia (siile), t., to leave, to abandon
+sila (sitse), t., to grind
+silela (siletse), tt., dir., to grind for (somebody)
+silila (silitse), t., to iron
+sitoa (sitiloe), pass., to be unable
+so, e-so, aux. verb signifying: no more (see L. 33, §2)
+suha (suhile), t., to make (a skin) supple, to tan
+supa (supile), t., to show, to point at; to be seven
+
+# 223
+supisa (supisitse), tt., caus., to show to
+tabola (tabotse), t., to tear
+tabolela (taboletse), tt., dir., to tear (the garment) of (somebody)
+taha (tahile), t., to intoxicate
+tahoa (tahiloe), pass. of ho taha, to be intoxicated
+talima (talimile), t., to look
+tata (tatile), n., to be in a hurry
+tea (teile), t., to hammer, to strike
+tena (tenne), t., to put on (trousers, petticoat, etc.)
+thaba (thabile), n., to rejoice
+thapisa (thapisitse), t., to tame
+thea (theile), t., to lay the foundations of (a house)
+theoha (theohile), n., to come down from
+theohela (theohetse), n., dir., to come down to
+thiba (thibile), t., to prevent, to shut
+thibella (thibeletse), t., int., to besiege
+thoba (thobile), n., to slip away
+thunya (thuntse), t., to fire (a gun)
+thusa (thusitse), t., to help
+thuseha (thusehile), n., stat., to get well, to recover
+tiea (tiile), n., to become firm, strong
+tiisa (tiisitse), t., caus., to strengthen
+tima (timile), t., to extinguish (a candle, a fire)
+timela (timetse), n., to perish, to die
+timetsa (timelitse), t., caus., to destroy
+timeletsa (timelelitse), t., int., to destroy completely
+titima (titimile), n., to run
+tla (tlile), n., to come
+tlisa (tlisitse), t., caus., to bring
+tlisetsa (tliselitse), tt., caus., dir., to bring to
+tlala (tletse), n., to get full
+tlatsa (tlatsitse), t., caus., to fill
+tlala (tlalile), n., to jump
+tlama (tlamile), t., to bind, to tie
+tlamella (tlameletse), t., int., to bind strongly
+tlamolla (tlamolotse), t., inv., to untie, to unbind
+tlisa, tlisetsa, see tla
+tloaela (tloaetse), t., to become accustomed to
+tloha (tlohile), n., to leave, to go away; as an aux. it signifies: afterwards (see L. 35, §2)
+
+# 224
+tlohela (tlohetse), t., dir., to go away from, to abandon
+tlosa (tlositse), t., caus., to take away, to remove
+tlola (tlotse), t., to anoint oneself with (fat)
+tlotsa (tlotsitse), t., caus., to anoint (somebody) with (fat)
+tlôla (tlôtse), n., to jump; t., to jump over
+tsamaea (tsamaile), n., to walk, to go
+tsamaisa (tsamaisitse), t., caus., to lead, to guide
+tseba (tsebile), t., to know
+tsebisa (tsebisitse), tt., caus., to let know, to inform
+tsebisisa (tsebisisitse), t., int., to know quite well
+tseka (tsekile), t., to dispute, to quarrel about
+tsietsa (tsielitse), t., to embarrass, to puzzle
+tsoa (tsoile), t., to condemn
+tsoa (tsoile), n., to go out; as an aux. it has the meaning of: having just done (see L. 35, §4)
+tsoela (tsoetse), n., dir., to go out to; tsoela pele, to go on, to progress
+tsoala (tsoetse), t., to beget, to give birth to
+tsoatsoa (tsoatsoile), aux. verb signifying: vainly (see L. 35, §2)
+tsoha (tsohile), n., to rise
+tsohela (tsohetse), n., dir., to rise early
+tsoma (tsomile), t., to hunt
+tsuba (tsubile), t., to smoke (tobacco), to take snuff
+tsubisa (tsubisitse), t., caus., to give tobacco to
+tšaba (tšabile), t., to fear
+tšabeha (tšabehile), n., stat., to be fearful
+tšeha (tšehile), n., to laugh; t., to mock (somebody)
+tšèla (tšetse), t., to pour in
+tšolla (tšolotse), t., inv., to pour out, to shed
+tšela (tšetse), t., to cross (a river)
+tšelela (tšeletse), tt., dir., to cross over; to be six
+tšelisa (tšelitse), t., caus., to help to cross; to console
+tšepa (tšepile), t., to trust, to hope
+tšoaea (tšoaile), t., to mark, to seal
+tšoana (tšoane), n., to be like
+tšoanela (tšoanetse), t., dir., to become, to be fit; ke tšoanetse, I ought
+
+# 225
+tšoantša (tšoantšitse), t., caus., to liken, to compare
+tšoantšetsa (tšoantšelitse), tt., caus., dir., to compare for, to explain (a matter) to (somebody)
+tšoara (tšoere), t., to seize, to get hold of
+tšoarela (tšoaretse), tt., dir., to forgive to
+tšoasa (tšoasitse), t., to catch (fishes)
+tšoha (tšohile), n., to get afraid, to be startled; as an aux., it means perhaps, haply (see L. 35, §2)
+utloa (utloile), n., to hear
+utloela (utloetse), t., dir., to hear on behalf of
+utloahala (utloahetse), n., stat., to be heard, to be comprehensible
+utsoa (utsoitse), t., to steal
+utsoetsa (utsoelitse), tt., dir., to steal for or from

@@ -18495,5 +18495,89 @@
       "antonyms_st": []
     },
     "removed_reason": "jacottet_split_line_consumed"
+  },
+  {
+    "entry_id": "st_JAC_294dd837",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho the",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho the"
+    ],
+    "morphology": {
+      "root": "the",
+      "derivation": "Historical Entry (Jacottet 1906)",
+      "noun_class": "15"
+    },
+    "senses": [
+      {
+        "sense_id": "st_JAC_294dd837_s1",
+        "definition_en": "cattle)",
+        "sesotho_term": [
+          "ho the"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "jacottet_verb_list_rebuilt"
+  },
+  {
+    "entry_id": "st_JAC_4701c134",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho it",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho it"
+    ],
+    "morphology": {
+      "root": "it",
+      "derivation": "Historical Entry (Jacottet 1906)",
+      "noun_class": "15"
+    },
+    "senses": [
+      {
+        "sense_id": "st_JAC_4701c134_s1",
+        "definition_en": "signities : afterwards",
+        "sesotho_term": [
+          "ho it"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "jacottet_verb_list_rebuilt"
   }
 ]
