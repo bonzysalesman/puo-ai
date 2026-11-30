@@ -389,7 +389,7 @@ FIX = {
     "st_PAR_b837011e": ('néa', 'nŏa', None, 255),
     "st_PAR_cb0dd8f5": ('nyoroéa', 'nyòrŏa', None, 255),
     "st_PAR_088f0c74": ('pélé', 'pélé', "in front, before; pēlē hō, pēl'a, ka pēlē hō, ka pēl'a, prep., in front of, before; kapēlē, adv., quickly, soon, early", 256),
-    "st_PAR_1294b99f": ('ps', 'pòngŏanē', 'cl.5, muscle (of the arm)', 256),
+    "st_PAR_1294b99f": ('ps', 'pòtòngŏanē', 'cl.5, muscle (of the arm)', 256),
     "st_PAR_1c3c1c21": ('peta', 'pòta', None, 256),
     "st_PAR_1d673ee3": ('polalé', 'pōlèlò', None, 256),
     "st_PAR_3d927470": ('phoofold', 'phòòfòlò', None, 256),
