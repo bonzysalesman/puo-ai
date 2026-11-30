@@ -42,6 +42,15 @@ class ParozPosLineTests(unittest.TestCase):
         self.assertEqual(tags("bona, to see)"), [])
 
 
+class ParozNounLabelOcrTests(unittest.TestCase):
+    def test_noun_label_ocr_spellings(self):
+        for line in ("bohalé (ma-) n. ‘cl. 6, anger, violence ; adj., angry",
+                     "léhaha (ma-) n. ¢l.3, cave", "Rôlôbè (li-) n. 3.5, pig"):
+            self.assertEqual(fp.pos_from_line(line)[0]["tag"], "noun", line)
+        self.assertEqual([p["tag"] for p in fp.pos_from_line(
+            "bohalé (ma-) n. ‘cl. 6, anger, violence ; adj., angry")], ["noun", "adjective"])
+
+
 class ParozPosApplyTests(unittest.TestCase):
     def entry(self, eid, pos, sense_ids):
         return {"entry_id": eid, "pos": pos, "senses": [{"sense_id": s} for s in sense_ids]}

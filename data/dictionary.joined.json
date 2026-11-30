@@ -171336,7 +171336,7 @@
     "morphology": {
       "root": "ba,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -171382,7 +171382,7 @@
     "morphology": {
       "root": "baba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -171427,7 +171427,7 @@
     "morphology": {
       "root": "baballa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -171468,7 +171468,7 @@
     "morphology": {
       "root": "bahōlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -171514,7 +171514,7 @@
     "morphology": {
       "root": "bajŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -171556,7 +171556,7 @@
     "morphology": {
       "root": "baka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -171598,7 +171598,7 @@
     "morphology": {
       "root": "baki",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -171644,7 +171644,7 @@
     "morphology": {
       "root": "bala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -171689,7 +171689,7 @@
     "morphology": {
       "root": "baléha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -171734,7 +171734,7 @@
     "morphology": {
       "root": "bapala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -171779,7 +171779,7 @@
     "morphology": {
       "root": "bata,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -171825,7 +171825,7 @@
     "morphology": {
       "root": "bata",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -172330,7 +172330,7 @@
     "morphology": {
       "root": "Bibele",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -172487,7 +172487,7 @@
     "morphology": {
       "root": "b6bé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -172533,7 +172533,7 @@
     "morphology": {
       "root": "bōbèbè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -172575,7 +172575,7 @@
     "morphology": {
       "root": "béchabéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -172662,7 +172662,7 @@
     "morphology": {
       "root": "bòĕa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -172789,6 +172789,10 @@
     "headword_english": "",
     "pos": [
       {
+        "tag": "noun",
+        "full": "Noun"
+      },
+      {
         "tag": "adjective",
         "full": "Adjective"
       }
@@ -172807,7 +172811,7 @@
     "morphology": {
       "root": "bohalé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -172853,7 +172857,7 @@
     "morphology": {
       "root": "bohlalé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -172894,7 +172898,7 @@
     "morphology": {
       "root": "bōhlanya",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -172940,7 +172944,7 @@
     "morphology": {
       "root": "bōhlòkŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -172986,7 +172990,7 @@
     "morphology": {
       "root": "bōhlōkō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173028,7 +173032,7 @@
     "morphology": {
       "root": "bohlola",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173069,7 +173073,7 @@
     "morphology": {
       "root": "bōhòbè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173111,7 +173115,7 @@
     "morphology": {
       "root": "bōikètlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173157,7 +173161,7 @@
     "morphology": {
       "root": "bōima",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173199,7 +173203,7 @@
     "morphology": {
       "root": "bōitšèpò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173245,7 +173249,7 @@
     "morphology": {
       "root": "bokélla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -173291,7 +173295,7 @@
     "morphology": {
       "root": "bokdlla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -173336,7 +173340,7 @@
     "morphology": {
       "root": "bola",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -173468,7 +173472,7 @@
     "morphology": {
       "root": "bélelele",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173558,7 +173562,7 @@
     "morphology": {
       "root": "bolla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -173650,7 +173654,7 @@
     "morphology": {
       "root": "bona",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -173700,7 +173704,7 @@
     "morphology": {
       "root": "bònahala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "15"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -173746,7 +173750,7 @@
     "morphology": {
       "root": "bonésa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -173787,7 +173791,7 @@
     "morphology": {
       "root": "bōngata",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173833,7 +173837,7 @@
     "morphology": {
       "root": "bōnòlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173879,7 +173883,7 @@
     "morphology": {
       "root": "bdnngéé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -173925,7 +173929,7 @@
     "morphology": {
       "root": "bont¥a",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -173971,7 +173975,7 @@
     "morphology": {
       "root": "bōomō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -174017,7 +174021,7 @@
     "morphology": {
       "root": "bopa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -174058,7 +174062,7 @@
     "morphology": {
       "root": "bépaki",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -174099,7 +174103,7 @@
     "morphology": {
       "root": "bōphēlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -174141,7 +174145,7 @@
     "morphology": {
       "root": "bōphirimèla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -174183,7 +174187,7 @@
     "morphology": {
       "root": "bōqheku",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -174225,7 +174229,7 @@
     "morphology": {
       "root": "bōrŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -174267,7 +174271,7 @@
     "morphology": {
       "root": "bōrikhŏe",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -174309,7 +174313,7 @@
     "morphology": {
       "root": "b6rok6",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -174351,7 +174355,7 @@
     "morphology": {
       "root": "bōsiu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -174443,7 +174447,7 @@
     "morphology": {
       "root": "bōtsŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -175017,7 +175021,7 @@
     "morphology": {
       "root": "chélété",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -175316,7 +175320,7 @@
     "morphology": {
       "root": "ĕka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -175799,7 +175803,7 @@
     "morphology": {
       "root": "erekisi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -176356,7 +176360,7 @@
     "morphology": {
       "root": "faqané",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -176397,7 +176401,7 @@
     "morphology": {
       "root": "fariki",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -177464,7 +177468,7 @@
     "morphology": {
       "root": "ha,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177506,7 +177510,7 @@
     "morphology": {
       "root": "habeli,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177548,7 +177552,7 @@
     "morphology": {
       "root": "habōnòlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177590,7 +177594,7 @@
     "morphology": {
       "root": "hae,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177689,7 +177693,7 @@
     "morphology": {
       "root": "hahlanō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177731,7 +177735,7 @@
     "morphology": {
       "root": "hahōlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177773,7 +177777,7 @@
     "morphology": {
       "root": "hakalo,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177815,7 +177819,7 @@
     "morphology": {
       "root": "hakhutšŏanyanē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177861,7 +177865,7 @@
     "morphology": {
       "root": "haléfa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177902,7 +177906,7 @@
     "morphology": {
       "root": "halelele,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177948,7 +177952,7 @@
     "morphology": {
       "root": "halika",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -177993,7 +177997,7 @@
     "morphology": {
       "root": "hama",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178034,7 +178038,7 @@
     "morphology": {
       "root": "hammòhò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178076,7 +178080,7 @@
     "morphology": {
       "root": "hamōnate",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178118,7 +178122,7 @@
     "morphology": {
       "root": "hampé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178164,7 +178168,7 @@
     "morphology": {
       "root": "hana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178205,7 +178209,7 @@
     "morphology": {
       "root": "hané,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178251,7 +178255,7 @@
     "morphology": {
       "root": "hanélla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178292,7 +178296,7 @@
     "morphology": {
       "root": "hang,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178334,7 +178338,7 @@
     "morphology": {
       "root": "hangata,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178376,7 +178380,7 @@
     "morphology": {
       "root": "hantlè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178418,7 +178422,7 @@
     "morphology": {
       "root": "hanyényané,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178506,7 +178510,7 @@
     "morphology": {
       "root": "hapa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178547,7 +178551,7 @@
     "morphology": {
       "root": "hapé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178589,7 +178593,7 @@
     "morphology": {
       "root": "hararō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178635,7 +178639,7 @@
     "morphology": {
       "root": "haré,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178737,7 +178741,7 @@
     "morphology": {
       "root": "hatséla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178782,7 +178786,7 @@
     "morphology": {
       "root": "haufi,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178828,7 +178832,7 @@
     "morphology": {
       "root": "hauhéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178869,7 +178873,7 @@
     "morphology": {
       "root": "hé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178915,7 +178919,7 @@
     "morphology": {
       "root": "héla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -178956,7 +178960,7 @@
     "morphology": {
       "root": "hela!",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179002,7 +179006,7 @@
     "morphology": {
       "root": "héléha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179044,7 +179048,7 @@
     "morphology": {
       "root": "hla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179089,7 +179093,7 @@
     "morphology": {
       "root": "hlaba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179130,7 +179134,7 @@
     "morphology": {
       "root": "hlaha,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179176,7 +179180,7 @@
     "morphology": {
       "root": "hlahisa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179226,7 +179230,7 @@
     "morphology": {
       "root": "hlahlama",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179271,7 +179275,7 @@
     "morphology": {
       "root": "hlahloba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179316,7 +179320,7 @@
     "morphology": {
       "root": "hlakōla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179362,7 +179366,7 @@
     "morphology": {
       "root": "hlala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179407,7 +179411,7 @@
     "morphology": {
       "root": "hlaléfa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179452,7 +179456,7 @@
     "morphology": {
       "root": "hlaléfisa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179498,7 +179502,7 @@
     "morphology": {
       "root": "hlalésa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179585,7 +179589,7 @@
     "morphology": {
       "root": "hlanya",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179630,7 +179634,7 @@
     "morphology": {
       "root": "hlaōla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179676,7 +179680,7 @@
     "morphology": {
       "root": "hlatsŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179722,7 +179726,7 @@
     "morphology": {
       "root": "hlŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179768,7 +179772,7 @@
     "morphology": {
       "root": "hlŏĕa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179814,7 +179818,7 @@
     "morphology": {
       "root": "hlòhònòlòfala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179860,7 +179864,7 @@
     "morphology": {
       "root": "hloka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179905,7 +179909,7 @@
     "morphology": {
       "root": "hlòkahala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -179951,7 +179955,7 @@
     "morphology": {
       "root": "hlokoméla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180001,7 +180005,7 @@
     "morphology": {
       "root": "hléla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180046,7 +180050,7 @@
     "morphology": {
       "root": "hlōlōhèlŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180092,7 +180096,7 @@
     "morphology": {
       "root": "hloma",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180137,7 +180141,7 @@
     "morphology": {
       "root": "hlompha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180182,7 +180186,7 @@
     "morphology": {
       "root": "hlonépha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180223,7 +180227,7 @@
     "morphology": {
       "root": "hlòòhò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -180269,7 +180273,7 @@
     "morphology": {
       "root": "hlōpha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180315,7 +180319,7 @@
     "morphology": {
       "root": "hlotha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180360,7 +180364,7 @@
     "morphology": {
       "root": "hoa,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180402,7 +180406,7 @@
     "morphology": {
       "root": "hōba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180489,7 +180493,7 @@
     "morphology": {
       "root": "hŏèba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180535,7 +180539,7 @@
     "morphology": {
       "root": "hōeletsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180577,7 +180581,7 @@
     "morphology": {
       "root": "hohle",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "15"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180619,7 +180623,7 @@
     "morphology": {
       "root": "hoja,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "15"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180664,7 +180668,7 @@
     "morphology": {
       "root": "hōlè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180706,7 +180710,7 @@
     "morphology": {
       "root": "hōlimō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180748,7 +180752,7 @@
     "morphology": {
       "root": "hōlimō hō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180832,7 +180836,7 @@
     "morphology": {
       "root": "hona,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "15"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180878,7 +180882,7 @@
     "morphology": {
       "root": "hōpōla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180924,7 +180928,7 @@
     "morphology": {
       "root": "hōpōtsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -180966,7 +180970,7 @@
     "morphology": {
       "root": "hōrē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181008,7 +181012,7 @@
     "morphology": {
       "root": "hōsasa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181050,7 +181054,7 @@
     "morphology": {
       "root": "hōsasanē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181092,7 +181096,7 @@
     "morphology": {
       "root": "hésélé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181137,7 +181141,7 @@
     "morphology": {
       "root": "hotetsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "15"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181182,7 +181186,7 @@
     "morphology": {
       "root": "hula",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181227,7 +181231,7 @@
     "morphology": {
       "root": "tkéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181272,7 +181276,7 @@
     "morphology": {
       "root": "tkétla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181453,7 +181457,7 @@
     "morphology": {
       "root": "isa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181500,7 +181504,7 @@
     "morphology": {
       "root": "isaō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181810,7 +181814,7 @@
     "morphology": {
       "root": "ka,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181852,7 +181856,7 @@
     "morphology": {
       "root": "kaé?",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -181936,7 +181940,7 @@
     "morphology": {
       "root": "kahlalo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -181977,7 +181981,7 @@
     "morphology": {
       "root": "kajenō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182023,7 +182027,7 @@
     "morphology": {
       "root": "kallana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182064,7 +182068,7 @@
     "morphology": {
       "root": "kamoō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182110,7 +182114,7 @@
     "morphology": {
       "root": "kantlé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182152,7 +182156,7 @@
     "morphology": {
       "root": "kaōfèla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182194,7 +182198,7 @@
     "morphology": {
       "root": "kapa,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182236,7 +182240,7 @@
     "morphology": {
       "root": "karabò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -182278,7 +182282,7 @@
     "morphology": {
       "root": "karōlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -182366,7 +182370,7 @@
     "morphology": {
       "root": "Ratiba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -182407,7 +182411,7 @@
     "morphology": {
       "root": "katse",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -182453,7 +182457,7 @@
     "morphology": {
       "root": "ké,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182495,7 +182499,7 @@
     "morphology": {
       "root": "keletsō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -182537,7 +182541,7 @@
     "morphology": {
       "root": "kèlèllò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -182583,7 +182587,7 @@
     "morphology": {
       "root": "kéna",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182628,7 +182632,7 @@
     "morphology": {
       "root": "kenya",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182669,7 +182673,7 @@
     "morphology": {
       "root": "kéréké",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -182760,7 +182764,7 @@
     "morphology": {
       "root": "khabanē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -182893,7 +182897,7 @@
     "morphology": {
       "root": "khaitseli",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "1 or 5"
     },
     "senses": [
       {
@@ -182934,7 +182938,7 @@
     "morphology": {
       "root": "khalé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -182980,7 +182984,7 @@
     "morphology": {
       "root": "khaléméla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -183021,7 +183025,7 @@
     "morphology": {
       "root": "khang",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -183066,7 +183070,7 @@
     "morphology": {
       "root": "khanna",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -183107,7 +183111,7 @@
     "morphology": {
       "root": "khanya",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -183152,7 +183156,7 @@
     "morphology": {
       "root": "khaoha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -183197,7 +183201,7 @@
     "morphology": {
       "root": "khaōla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -183239,7 +183243,7 @@
     "morphology": {
       "root": "khaōlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -183421,7 +183425,7 @@
     "morphology": {
       "root": "khathōlla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -183517,7 +183521,7 @@
     "morphology": {
       "root": "kheloha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -183608,7 +183612,7 @@
     "morphology": {
       "root": "khina",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -183649,7 +183653,7 @@
     "morphology": {
       "root": "khŏèlè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -183691,7 +183695,7 @@
     "morphology": {
       "root": "khŏeli",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -183733,7 +183737,7 @@
     "morphology": {
       "root": "Rhohld",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -183820,7 +183824,7 @@
     "morphology": {
       "root": "khòlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -183954,7 +183958,7 @@
     "morphology": {
       "root": "khomō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -184087,7 +184091,7 @@
     "morphology": {
       "root": "khòpò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -184313,7 +184317,7 @@
     "morphology": {
       "root": "khòtsò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -184355,7 +184359,7 @@
     "morphology": {
       "root": "Rhulu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -184534,7 +184538,7 @@
     "morphology": {
       "root": "khutsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -184575,7 +184579,7 @@
     "morphology": {
       "root": "khutsana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -184659,7 +184663,7 @@
     "morphology": {
       "root": "Réaé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -184834,7 +184838,7 @@
     "morphology": {
       "root": "kŏanō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -184876,7 +184880,7 @@
     "morphology": {
       "root": "kōbò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -184967,7 +184971,7 @@
     "morphology": {
       "root": "kòlòba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -185009,7 +185013,7 @@
     "morphology": {
       "root": "kōlōbè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -185055,7 +185059,7 @@
     "morphology": {
       "root": "kolobetsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -185096,7 +185100,7 @@
     "morphology": {
       "root": "koloi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5 and 3"
     },
     "senses": [
       {
@@ -185141,7 +185145,7 @@
     "morphology": {
       "root": "kōpa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -185187,7 +185191,7 @@
     "morphology": {
       "root": "kopana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -185232,7 +185236,7 @@
     "morphology": {
       "root": "kotsi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -185319,7 +185323,7 @@
     "morphology": {
       "root": "Rotuld",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -185364,7 +185368,7 @@
     "morphology": {
       "root": "kula",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -185409,7 +185413,7 @@
     "morphology": {
       "root": "kuta",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -185894,7 +185898,7 @@
     "morphology": {
       "root": "lébaka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186029,7 +186033,7 @@
     "morphology": {
       "root": "lébél6",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186071,7 +186075,7 @@
     "morphology": {
       "root": "lébésé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186112,7 +186116,7 @@
     "morphology": {
       "root": "lébitla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186153,7 +186157,7 @@
     "morphology": {
       "root": "lébits6",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186195,7 +186199,7 @@
     "morphology": {
       "root": "léb6éa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186282,7 +186286,7 @@
     "morphology": {
       "root": "léboné",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186323,7 +186327,7 @@
     "morphology": {
       "root": "lé-Buru",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186364,7 +186368,7 @@
     "morphology": {
       "root": "lééba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186405,7 +186409,7 @@
     "morphology": {
       "root": "léele",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186446,7 +186450,7 @@
     "morphology": {
       "root": "lĕètò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186533,7 +186537,7 @@
     "morphology": {
       "root": "lĕfatšē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186575,7 +186579,7 @@
     "morphology": {
       "root": "léfééla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186657,7 +186661,7 @@
     "morphology": {
       "root": "lĕfika",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186699,7 +186703,7 @@
     "morphology": {
       "root": "léfu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186782,7 +186786,7 @@
     "morphology": {
       "root": "léhaha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186823,7 +186827,7 @@
     "morphology": {
       "root": "léhapu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186864,7 +186868,7 @@
     "morphology": {
       "root": "léhé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186905,7 +186909,7 @@
     "morphology": {
       "root": "léhlaahléla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186946,7 +186950,7 @@
     "morphology": {
       "root": "léhlabula",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -186987,7 +186991,7 @@
     "morphology": {
       "root": "lĕhlaka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187029,7 +187033,7 @@
     "morphology": {
       "root": "lĕhlasēli",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187071,7 +187075,7 @@
     "morphology": {
       "root": "lĕhlŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187113,7 +187117,7 @@
     "morphology": {
       "root": "lĕhlòhònòlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187155,7 +187159,7 @@
     "morphology": {
       "root": "léhéatata",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187200,7 +187204,7 @@
     "morphology": {
       "root": "lĕhŏētla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187242,7 +187246,7 @@
     "morphology": {
       "root": "léhéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187283,7 +187287,7 @@
     "morphology": {
       "root": "lĕhōlimō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187325,7 +187329,7 @@
     "morphology": {
       "root": "léthld",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187366,7 +187370,7 @@
     "morphology": {
       "root": "lĕinò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187408,7 +187412,7 @@
     "morphology": {
       "root": "lĕjŏè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187496,7 +187500,7 @@
     "morphology": {
       "root": "lékala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187590,7 +187594,7 @@
     "morphology": {
       "root": "lékapa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187631,7 +187635,7 @@
     "morphology": {
       "root": "lékese",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187672,7 +187676,7 @@
     "morphology": {
       "root": "lékhaba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187713,7 +187717,7 @@
     "morphology": {
       "root": "lékhala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187754,7 +187758,7 @@
     "morphology": {
       "root": "lékhapétla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187795,7 +187799,7 @@
     "morphology": {
       "root": "lĕkhètlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187837,7 +187841,7 @@
     "morphology": {
       "root": "lékhéaba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187878,7 +187882,7 @@
     "morphology": {
       "root": "lĕkhōlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187920,7 +187924,7 @@
     "morphology": {
       "root": "Lĕkhŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -187966,7 +187970,7 @@
     "morphology": {
       "root": "lékhétla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188007,7 +188011,7 @@
     "morphology": {
       "root": "lĕkhulò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188049,7 +188053,7 @@
     "morphology": {
       "root": "lĕkŏala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188091,7 +188095,7 @@
     "morphology": {
       "root": "lékunutu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188132,7 +188136,7 @@
     "morphology": {
       "root": "lélapa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188260,7 +188264,7 @@
     "morphology": {
       "root": "lélémé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188301,7 +188305,7 @@
     "morphology": {
       "root": "lĕlibòhò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188343,7 +188347,7 @@
     "morphology": {
       "root": "lélimé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188384,7 +188388,7 @@
     "morphology": {
       "root": "lélinyané",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188425,7 +188429,7 @@
     "morphology": {
       "root": "lĕlŏala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188512,7 +188516,7 @@
     "morphology": {
       "root": "lémati",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188599,7 +188603,7 @@
     "morphology": {
       "root": "lénaka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3 and 5"
     },
     "senses": [
       {
@@ -188640,7 +188644,7 @@
     "morphology": {
       "root": "lénala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3 and 5"
     },
     "senses": [
       {
@@ -188685,7 +188689,7 @@
     "morphology": {
       "root": "lénama,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188727,7 +188731,7 @@
     "morphology": {
       "root": "léngéta",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188768,7 +188772,7 @@
     "morphology": {
       "root": "lĕngòlè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188810,7 +188814,7 @@
     "morphology": {
       "root": "lĕngòlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188852,7 +188856,7 @@
     "morphology": {
       "root": "léngopé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188893,7 +188897,7 @@
     "morphology": {
       "root": "léntldané",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188934,7 +188938,7 @@
     "morphology": {
       "root": "lĕntsŏē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -188976,7 +188980,7 @@
     "morphology": {
       "root": "lényalo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189017,7 +189021,7 @@
     "morphology": {
       "root": "lééatla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189058,7 +189062,7 @@
     "morphology": {
       "root": "lédatlé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189099,7 +189103,7 @@
     "morphology": {
       "root": "lĕōtō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189186,7 +189190,7 @@
     "morphology": {
       "root": "-léphaé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189227,7 +189231,7 @@
     "morphology": {
       "root": "légéba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189268,7 +189272,7 @@
     "morphology": {
       "root": "légéphé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189309,7 +189313,7 @@
     "morphology": {
       "root": "-légheku",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189350,7 +189354,7 @@
     "morphology": {
       "root": "lĕqōsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189392,7 +189396,7 @@
     "morphology": {
       "root": "lérako",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189433,7 +189437,7 @@
     "morphology": {
       "root": "léralla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189474,7 +189478,7 @@
     "morphology": {
       "root": "lĕrapò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189516,7 +189520,7 @@
     "morphology": {
       "root": "léré",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189557,7 +189561,7 @@
     "morphology": {
       "root": "lérdlé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189598,7 +189602,7 @@
     "morphology": {
       "root": "lérolé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189639,7 +189643,7 @@
     "morphology": {
       "root": "lérotholi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189680,7 +189684,7 @@
     "morphology": {
       "root": "léru",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189721,7 +189725,7 @@
     "morphology": {
       "root": "lérumd",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189762,7 +189766,7 @@
     "morphology": {
       "root": "lérud",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189848,7 +189852,7 @@
     "morphology": {
       "root": "lésaka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189889,7 +189893,7 @@
     "morphology": {
       "root": "lésalé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189930,7 +189934,7 @@
     "morphology": {
       "root": "lésapé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -189971,7 +189975,7 @@
     "morphology": {
       "root": "lĕsēla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190054,7 +190058,7 @@
     "morphology": {
       "root": "léshala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190095,7 +190099,7 @@
     "morphology": {
       "root": "lésholu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190136,7 +190140,7 @@
     "morphology": {
       "root": "lĕshōmè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190178,7 +190182,7 @@
     "morphology": {
       "root": "lésiba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3 and 4"
     },
     "senses": [
       {
@@ -190219,7 +190223,7 @@
     "morphology": {
       "root": "lĕsōba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190261,7 +190265,7 @@
     "morphology": {
       "root": "lĕsòlè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190303,7 +190307,7 @@
     "morphology": {
       "root": "Lēsōthō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190345,7 +190349,7 @@
     "morphology": {
       "root": "lĕtahŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190387,7 +190391,7 @@
     "morphology": {
       "root": "Létébelé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190428,7 +190432,7 @@
     "morphology": {
       "root": "lĕthò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190470,7 +190474,7 @@
     "morphology": {
       "root": "lĕting",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190512,7 +190516,7 @@
     "morphology": {
       "root": "létlald",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190553,7 +190557,7 @@
     "morphology": {
       "root": "létlapa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190594,7 +190598,7 @@
     "morphology": {
       "root": "lĕtlòtlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190636,7 +190640,7 @@
     "morphology": {
       "root": "lĕtōna",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190723,7 +190727,7 @@
     "morphology": {
       "root": "lét¥a",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190765,7 +190769,7 @@
     "morphology": {
       "root": "létsatsi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190806,7 +190810,7 @@
     "morphology": {
       "root": "létséai",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190847,7 +190851,7 @@
     "morphology": {
       "root": "lētšŏelē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190889,7 +190893,7 @@
     "morphology": {
       "root": "lĕtsòhò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190931,7 +190935,7 @@
     "morphology": {
       "root": "lét¥6l0",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -190973,7 +190977,7 @@
     "morphology": {
       "root": "lĕtsōpa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -191015,7 +191019,7 @@
     "morphology": {
       "root": "lévenkele",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -191151,7 +191155,7 @@
     "morphology": {
       "root": "lihlong,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -191328,7 +191332,7 @@
     "morphology": {
       "root": "litSila",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -191913,7 +191917,7 @@
     "morphology": {
       "root": "mabélé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -191955,7 +191959,7 @@
     "morphology": {
       "root": "mafi,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -191997,7 +192001,7 @@
     "morphology": {
       "root": "mafōlō-fōlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -192039,7 +192043,7 @@
     "morphology": {
       "root": "maharéng,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -192130,7 +192134,7 @@
     "morphology": {
       "root": "makhéthe,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -192172,7 +192176,7 @@
     "morphology": {
       "root": "mali,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -192214,7 +192218,7 @@
     "morphology": {
       "root": "malémé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -192255,7 +192259,7 @@
     "morphology": {
       "root": "malōti",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -192301,7 +192305,7 @@
     "morphology": {
       "root": "maméla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -192342,7 +192346,7 @@
     "morphology": {
       "root": "mané,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -192384,7 +192388,7 @@
     "morphology": {
       "root": "mang",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -192426,7 +192430,7 @@
     "morphology": {
       "root": "mantsibōĕa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -192468,7 +192472,7 @@
     "morphology": {
       "root": "maōbanē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -192510,7 +192514,7 @@
     "morphology": {
       "root": "mariha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -192552,7 +192556,7 @@
     "morphology": {
       "root": "masŏabi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -192598,7 +192602,7 @@
     "morphology": {
       "root": "matha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -192639,7 +192643,7 @@
     "morphology": {
       "root": "mathe,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -192689,7 +192693,7 @@
     "morphology": {
       "root": "matla,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -192731,7 +192735,7 @@
     "morphology": {
       "root": "'mè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -192819,7 +192823,7 @@
     "morphology": {
       "root": "méla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -192860,7 +192864,7 @@
     "morphology": {
       "root": "'mēlē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -192906,7 +192910,7 @@
     "morphology": {
       "root": "méma",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -192951,7 +192955,7 @@
     "morphology": {
       "root": "méso,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -192993,7 +192997,7 @@
     "morphology": {
       "root": "'mēthē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193035,7 +193039,7 @@
     "morphology": {
       "root": "metsi,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -193077,7 +193081,7 @@
     "morphology": {
       "root": "mŏahlōli",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -193119,7 +193123,7 @@
     "morphology": {
       "root": "mobu,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193161,7 +193165,7 @@
     "morphology": {
       "root": "moéa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "3"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193202,7 +193206,7 @@
     "morphology": {
       "root": "mōeti",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -193244,7 +193248,7 @@
     "morphology": {
       "root": "mōfērē-fērē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193286,7 +193290,7 @@
     "morphology": {
       "root": "mofoka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193327,7 +193331,7 @@
     "morphology": {
       "root": "mōfu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -193369,7 +193373,7 @@
     "morphology": {
       "root": "mofuta",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193415,7 +193419,7 @@
     "morphology": {
       "root": "mohalé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -193456,7 +193460,7 @@
     "morphology": {
       "root": "mōhau",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193502,7 +193506,7 @@
     "morphology": {
       "root": "lē ka mōhla ō lē mōng",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -193544,7 +193548,7 @@
     "morphology": {
       "root": "mohlala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193585,7 +193589,7 @@
     "morphology": {
       "root": "mōhlanka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -193627,7 +193631,7 @@
     "morphology": {
       "root": "mohlapé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -193668,7 +193672,7 @@
     "morphology": {
       "root": "mōhlomōng",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -193710,7 +193714,7 @@
     "morphology": {
       "root": "mōhōli",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193752,7 +193756,7 @@
     "morphology": {
       "root": "mōhōma",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193794,7 +193798,7 @@
     "morphology": {
       "root": "mohopeé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193835,7 +193839,7 @@
     "morphology": {
       "root": "mokété",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193876,7 +193880,7 @@
     "morphology": {
       "root": "mōkhŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -193918,7 +193922,7 @@
     "morphology": {
       "root": "mōkhŏenyana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -193960,7 +193964,7 @@
     "morphology": {
       "root": "mōkhosi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194002,7 +194006,7 @@
     "morphology": {
       "root": "mōkōkō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194044,7 +194048,7 @@
     "morphology": {
       "root": "mokopu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194085,7 +194089,7 @@
     "morphology": {
       "root": "mōkotla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194127,7 +194131,7 @@
     "morphology": {
       "root": "molala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194168,7 +194172,7 @@
     "morphology": {
       "root": "mōlaò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194214,7 +194218,7 @@
     "morphology": {
       "root": "molaté",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194255,7 +194259,7 @@
     "morphology": {
       "root": "mōlēkò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194297,7 +194301,7 @@
     "morphology": {
       "root": "'mōleli",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -194339,7 +194343,7 @@
     "morphology": {
       "root": "molémi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -194384,7 +194388,7 @@
     "morphology": {
       "root": "mōlēmò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194426,7 +194430,7 @@
     "morphology": {
       "root": "mōlikò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194468,7 +194472,7 @@
     "morphology": {
       "root": "Mōlimō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194510,7 +194514,7 @@
     "morphology": {
       "root": "mōllò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194552,7 +194556,7 @@
     "morphology": {
       "root": "mōloi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -194594,7 +194598,7 @@
     "morphology": {
       "root": "mōlomō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194636,7 +194640,7 @@
     "morphology": {
       "root": "mōlumò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194678,7 +194682,7 @@
     "morphology": {
       "root": "mōluŏanē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194720,7 +194724,7 @@
     "morphology": {
       "root": "mona,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -194766,7 +194770,7 @@
     "morphology": {
       "root": "monaté",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194807,7 +194811,7 @@
     "morphology": {
       "root": "mōngala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194849,7 +194853,7 @@
     "morphology": {
       "root": "mōnna-mōhōlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -194891,7 +194895,7 @@
     "morphology": {
       "root": "monō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -194933,7 +194937,7 @@
     "morphology": {
       "root": "mōnŏana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -194975,7 +194979,7 @@
     "morphology": {
       "root": "monōngŏaha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -195017,7 +195021,7 @@
     "morphology": {
       "root": "monyaka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -195058,7 +195062,7 @@
     "morphology": {
       "root": "mōnyakò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -195100,7 +195104,7 @@
     "morphology": {
       "root": "moo,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -195147,7 +195151,7 @@
     "morphology": {
       "root": "mookho",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -195188,7 +195192,7 @@
     "morphology": {
       "root": "mōputsò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -195230,7 +195234,7 @@
     "morphology": {
       "root": "mōraō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -195272,7 +195276,7 @@
     "morphology": {
       "root": "prep.,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -195313,7 +195317,7 @@
     "morphology": {
       "root": "mōrèna",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1 and 3"
     },
     "senses": [
       {
@@ -195355,7 +195359,7 @@
     "morphology": {
       "root": "mōrèrò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -195397,7 +195401,7 @@
     "morphology": {
       "root": "morifi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -195438,7 +195442,7 @@
     "morphology": {
       "root": "moriti",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -195479,7 +195483,7 @@
     "morphology": {
       "root": "Mōrŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -195521,7 +195525,7 @@
     "morphology": {
       "root": "mōrŏetsana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -195563,7 +195567,7 @@
     "morphology": {
       "root": "moroho",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -195604,7 +195608,7 @@
     "morphology": {
       "root": "morut",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -195687,7 +195691,7 @@
     "morphology": {
       "root": "mōsali",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -195729,7 +195733,7 @@
     "morphology": {
       "root": "mōsali-mōhōlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "3"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -195771,7 +195775,7 @@
     "morphology": {
       "root": "mōsebetsi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -195813,7 +195817,7 @@
     "morphology": {
       "root": "mōshēmanē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -195855,7 +195859,7 @@
     "morphology": {
       "root": "m6s0",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -195896,7 +195900,7 @@
     "morphology": {
       "root": "Mōsōthō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -195938,7 +195942,7 @@
     "morphology": {
       "root": "mōthō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -195980,7 +195984,7 @@
     "morphology": {
       "root": "mōtòhò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -196022,7 +196026,7 @@
     "morphology": {
       "root": "motsé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -196067,7 +196071,7 @@
     "morphology": {
       "root": "motséharé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -196108,7 +196112,7 @@
     "morphology": {
       "root": "mōtsō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -196150,7 +196154,7 @@
     "morphology": {
       "root": "mōtsŏala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -196192,7 +196196,7 @@
     "morphology": {
       "root": "motsOallé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "1 and 2"
     },
     "senses": [
       {
@@ -196233,7 +196237,7 @@
     "morphology": {
       "root": "mpshé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -196274,7 +196278,7 @@
     "morphology": {
       "root": "'musò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -196316,7 +196320,7 @@
     "morphology": {
       "root": "'mutlanyana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -196405,7 +196409,7 @@
     "morphology": {
       "root": "nahana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -196446,7 +196450,7 @@
     "morphology": {
       "root": "namané",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5 and 3"
     },
     "senses": [
       {
@@ -196533,7 +196537,7 @@
     "morphology": {
       "root": "néa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -196574,7 +196578,7 @@
     "morphology": {
       "root": "néng",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -196620,7 +196624,7 @@
     "morphology": {
       "root": "népa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -196665,7 +196669,7 @@
     "morphology": {
       "root": "'nētē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -196711,7 +196715,7 @@
     "morphology": {
       "root": "'nga",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -196757,7 +196761,7 @@
     "morphology": {
       "root": "ngala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -196844,7 +196848,7 @@
     "morphology": {
       "root": "ngatafala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -196885,7 +196889,7 @@
     "morphology": {
       "root": "ngŏahòla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -196927,7 +196931,7 @@
     "morphology": {
       "root": "ngŏana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -196969,7 +196973,7 @@
     "morphology": {
       "root": "ngŏanana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -197011,7 +197015,7 @@
     "morphology": {
       "root": "ngŏan'eso",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -197099,7 +197103,7 @@
     "morphology": {
       "root": "ngola",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197144,7 +197148,7 @@
     "morphology": {
       "root": "nka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197185,7 +197189,7 @@
     "morphology": {
       "root": "nkhoné",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -197226,7 +197230,7 @@
     "morphology": {
       "root": "nko",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -197267,7 +197271,7 @@
     "morphology": {
       "root": "nkŏè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -197313,7 +197317,7 @@
     "morphology": {
       "root": "nona",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197354,7 +197358,7 @@
     "morphology": {
       "root": "notsi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -197395,7 +197399,7 @@
     "morphology": {
       "root": "'notši",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197437,7 +197441,7 @@
     "morphology": {
       "root": "ntate-mōhōlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -197479,7 +197483,7 @@
     "morphology": {
       "root": "nthò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -197521,7 +197525,7 @@
     "morphology": {
       "root": "ntlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5 and 3"
     },
     "senses": [
       {
@@ -197567,7 +197571,7 @@
     "morphology": {
       "root": "ntša",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197613,7 +197617,7 @@
     "morphology": {
       "root": "nyakalla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197658,7 +197662,7 @@
     "morphology": {
       "root": "nyala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197700,7 +197704,7 @@
     "morphology": {
       "root": "nyamatsané",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -197745,7 +197749,7 @@
     "morphology": {
       "root": "nyaréla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197790,7 +197794,7 @@
     "morphology": {
       "root": "nyelisa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197831,7 +197835,7 @@
     "morphology": {
       "root": "nyéné,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -197915,7 +197919,7 @@
     "morphology": {
       "root": "nyèŏè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -197961,7 +197965,7 @@
     "morphology": {
       "root": "nyōlōha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -198007,7 +198011,7 @@
     "morphology": {
       "root": "nyōlōsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -198053,7 +198057,7 @@
     "morphology": {
       "root": "nyòrŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -198224,7 +198228,7 @@
     "morphology": {
       "root": "oli",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -198584,7 +198588,7 @@
     "morphology": {
       "root": "paka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -198625,7 +198629,7 @@
     "morphology": {
       "root": "pakeng",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -198671,7 +198675,7 @@
     "morphology": {
       "root": "paki",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -198716,7 +198720,7 @@
     "morphology": {
       "root": "palama",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -198757,7 +198761,7 @@
     "morphology": {
       "root": "palésa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -198798,7 +198802,7 @@
     "morphology": {
       "root": "palò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -198844,7 +198848,7 @@
     "morphology": {
       "root": "panya",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -198885,7 +198889,7 @@
     "morphology": {
       "root": "papali",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -198930,7 +198934,7 @@
     "morphology": {
       "root": "pagama",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -198975,7 +198979,7 @@
     "morphology": {
       "root": "pata",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199016,7 +199020,7 @@
     "morphology": {
       "root": "patsi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199057,7 +199061,7 @@
     "morphology": {
       "root": "péla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199102,7 +199106,7 @@
     "morphology": {
       "root": "pélé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199144,7 +199148,7 @@
     "morphology": {
       "root": "pelé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199185,7 +199189,7 @@
     "morphology": {
       "root": "ped",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199226,7 +199230,7 @@
     "morphology": {
       "root": "péré",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199267,7 +199271,7 @@
     "morphology": {
       "root": "perekisi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199308,7 +199312,7 @@
     "morphology": {
       "root": "phafa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199353,7 +199357,7 @@
     "morphology": {
       "root": "phahama",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199398,7 +199402,7 @@
     "morphology": {
       "root": "phakisa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199443,7 +199447,7 @@
     "morphology": {
       "root": "phalléla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199488,7 +199492,7 @@
     "morphology": {
       "root": "pheha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199533,7 +199537,7 @@
     "morphology": {
       "root": "phekōla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199579,7 +199583,7 @@
     "morphology": {
       "root": "phéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199624,7 +199628,7 @@
     "morphology": {
       "root": "phéta",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199669,7 +199673,7 @@
     "morphology": {
       "root": "phétha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199714,7 +199718,7 @@
     "morphology": {
       "root": "phirimana,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199756,7 +199760,7 @@
     "morphology": {
       "root": "phōfō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199798,7 +199802,7 @@
     "morphology": {
       "root": "phōkōjŏè",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199840,7 +199844,7 @@
     "morphology": {
       "root": "phōlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -199886,7 +199890,7 @@
     "morphology": {
       "root": "pholoha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199931,7 +199935,7 @@
     "morphology": {
       "root": "phōlōsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -199977,7 +199981,7 @@
     "morphology": {
       "root": "phémila",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200018,7 +200022,7 @@
     "morphology": {
       "root": "phòòfòlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -200109,7 +200113,7 @@
     "morphology": {
       "root": "phunya",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200154,7 +200158,7 @@
     "morphology": {
       "root": "phutha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200195,7 +200199,7 @@
     "morphology": {
       "root": "pitsò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -200237,7 +200241,7 @@
     "morphology": {
       "root": "pòhò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -200279,7 +200283,7 @@
     "morphology": {
       "root": "pōlèlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -200321,7 +200325,7 @@
     "morphology": {
       "root": "pondé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -200362,7 +200366,7 @@
     "morphology": {
       "root": "pontseng",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200403,7 +200407,7 @@
     "morphology": {
       "root": "pont§o",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -200449,7 +200453,7 @@
     "morphology": {
       "root": "pòta",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200495,7 +200499,7 @@
     "morphology": {
       "root": "potlaka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200536,7 +200540,7 @@
     "morphology": {
       "root": "pòtòngŏanē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -200578,7 +200582,7 @@
     "morphology": {
       "root": "pōtsò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -200624,7 +200628,7 @@
     "morphology": {
       "root": "psha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200669,7 +200673,7 @@
     "morphology": {
       "root": "pshatla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200710,7 +200714,7 @@
     "morphology": {
       "root": "pud",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -200755,7 +200759,7 @@
     "morphology": {
       "root": "puruma",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200888,7 +200892,7 @@
     "morphology": {
       "root": "qa,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200933,7 +200937,7 @@
     "morphology": {
       "root": "qala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -200979,7 +200983,7 @@
     "morphology": {
       "root": "qalò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -201071,7 +201075,7 @@
     "morphology": {
       "root": "qapu,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -201116,7 +201120,7 @@
     "morphology": {
       "root": "qéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -201161,7 +201165,7 @@
     "morphology": {
       "root": "qénehéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -201206,7 +201210,7 @@
     "morphology": {
       "root": "qèta",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -201248,7 +201252,7 @@
     "morphology": {
       "root": "qètèllò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -201294,7 +201298,7 @@
     "morphology": {
       "root": "qhala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -201339,7 +201343,7 @@
     "morphology": {
       "root": "qhalanya",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -201381,7 +201385,7 @@
     "morphology": {
       "root": "ghana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -201516,7 +201520,7 @@
     "morphology": {
       "root": "qhaqhōlla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -201591,27 +201595,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ghoboshéané",
+        "orthographic": "qhoboshēanē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ghoboshéané"
+      "qhoboshēanē"
     ],
     "morphology": {
-      "root": "ghoboshéané",
+      "root": "qhoboshēanē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
         "sense_id": "st_PAR_aa3308a5_s1",
         "definition_en": "\"cl. 5, fortress, natural stronghold",
         "sesotho_term": [
-          "ghoboshéané"
-        ]
+          "qhoboshēanē"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -201693,7 +201698,7 @@
     "morphology": {
       "root": "qoba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -201738,7 +201743,7 @@
     "morphology": {
       "root": "qobélla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -201783,7 +201788,7 @@
     "morphology": {
       "root": "q6sa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -202987,7 +202992,7 @@
     "morphology": {
       "root": "sé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -203030,7 +203035,7 @@
     "morphology": {
       "root": "se,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -203072,7 +203077,7 @@
     "morphology": {
       "root": "séaparo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203113,7 +203118,7 @@
     "morphology": {
       "root": "séatla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203158,7 +203163,7 @@
     "morphology": {
       "root": "sébaka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203199,7 +203204,7 @@
     "morphology": {
       "root": "sébata",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203240,7 +203245,7 @@
     "morphology": {
       "root": "sébélé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203286,7 +203291,7 @@
     "morphology": {
       "root": "sebelisa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -203331,7 +203336,7 @@
     "morphology": {
       "root": "sebetsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -203372,7 +203377,7 @@
     "morphology": {
       "root": "séchaba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203413,7 +203418,7 @@
     "morphology": {
       "root": "sééta",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203454,7 +203459,7 @@
     "morphology": {
       "root": "séfako",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203495,7 +203500,7 @@
     "morphology": {
       "root": "séfaté",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203536,7 +203541,7 @@
     "morphology": {
       "root": "séféla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203577,7 +203582,7 @@
     "morphology": {
       "root": "séfofu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203618,7 +203623,7 @@
     "morphology": {
       "root": "séfuba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203663,7 +203668,7 @@
     "morphology": {
       "root": "séha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -203746,7 +203751,7 @@
     "morphology": {
       "root": "sēhlaha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203788,7 +203793,7 @@
     "morphology": {
       "root": "sēhlòpha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203830,7 +203835,7 @@
     "morphology": {
       "root": "séhoété",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203871,7 +203876,7 @@
     "morphology": {
       "root": "sēikòkòtlèlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203913,7 +203918,7 @@
     "morphology": {
       "root": "séjo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203954,7 +203959,7 @@
     "morphology": {
       "root": "sékété",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -203995,7 +204000,7 @@
     "morphology": {
       "root": "sékola",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204036,7 +204041,7 @@
     "morphology": {
       "root": "sēkolo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204082,7 +204087,7 @@
     "morphology": {
       "root": "séla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -204123,7 +204128,7 @@
     "morphology": {
       "root": "sélata",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204164,7 +204169,7 @@
     "morphology": {
       "root": "sélémo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204205,7 +204210,7 @@
     "morphology": {
       "root": "sélépé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204246,7 +204251,7 @@
     "morphology": {
       "root": "séliba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204287,7 +204292,7 @@
     "morphology": {
       "root": "sélom6",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204329,7 +204334,7 @@
     "morphology": {
       "root": "sēnòtlòlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204375,7 +204380,7 @@
     "morphology": {
       "root": "sénya",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -204420,7 +204425,7 @@
     "morphology": {
       "root": "sēnyèha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -204462,7 +204467,7 @@
     "morphology": {
       "root": "séphali",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204503,7 +204508,7 @@
     "morphology": {
       "root": "séra",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204544,7 +204549,7 @@
     "morphology": {
       "root": "séramé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204585,7 +204590,7 @@
     "morphology": {
       "root": "sér6bé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204631,7 +204636,7 @@
     "morphology": {
       "root": "sésa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -204713,7 +204718,7 @@
     "morphology": {
       "root": "sésépa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204754,7 +204759,7 @@
     "morphology": {
       "root": "Sēsōthō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204796,7 +204801,7 @@
     "morphology": {
       "root": "séténé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204837,7 +204842,7 @@
     "morphology": {
       "root": "sétho",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204878,7 +204883,7 @@
     "morphology": {
       "root": "sétholé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204919,7 +204924,7 @@
     "morphology": {
       "root": "séthoto",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -204960,7 +204965,7 @@
     "morphology": {
       "root": "séthunya",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -205001,7 +205006,7 @@
     "morphology": {
       "root": "sétlama",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -205042,7 +205047,7 @@
     "morphology": {
       "root": "sétlharé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -205083,7 +205088,7 @@
     "morphology": {
       "root": "sētlōhōlō",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -205125,7 +205130,7 @@
     "morphology": {
       "root": "sétfOantso",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -205167,7 +205172,7 @@
     "morphology": {
       "root": "sétuld",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "7"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -205212,7 +205217,7 @@
     "morphology": {
       "root": "shapa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -205257,7 +205262,7 @@
     "morphology": {
       "root": "shéba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -205302,7 +205307,7 @@
     "morphology": {
       "root": "shŏa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -205348,7 +205353,7 @@
     "morphology": {
       "root": "shŏalanē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -205747,7 +205752,7 @@
     "morphology": {
       "root": "Sontaha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "4"
     },
     "senses": [
       {
@@ -205923,7 +205928,7 @@
     "morphology": {
       "root": "taba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -205968,7 +205973,7 @@
     "morphology": {
       "root": "tabōha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206014,7 +206019,7 @@
     "morphology": {
       "root": "tabōla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206056,7 +206061,7 @@
     "morphology": {
       "root": "taéld",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -206097,7 +206102,7 @@
     "morphology": {
       "root": "tafole",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -206142,7 +206147,7 @@
     "morphology": {
       "root": "taha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206184,7 +206189,7 @@
     "morphology": {
       "root": "takatso",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -206271,7 +206276,7 @@
     "morphology": {
       "root": "talima",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206316,7 +206321,7 @@
     "morphology": {
       "root": "tata",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206361,7 +206366,7 @@
     "morphology": {
       "root": "téa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206406,7 +206411,7 @@
     "morphology": {
       "root": "téka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206447,7 +206452,7 @@
     "morphology": {
       "root": "témo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -206492,7 +206497,7 @@
     "morphology": {
       "root": "téna",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206533,7 +206538,7 @@
     "morphology": {
       "root": "téng,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206621,7 +206626,7 @@
     "morphology": {
       "root": "thabéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206662,7 +206667,7 @@
     "morphology": {
       "root": "thabò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -206704,7 +206709,7 @@
     "morphology": {
       "root": "thaka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -206745,7 +206750,7 @@
     "morphology": {
       "root": "thapò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -206787,7 +206792,7 @@
     "morphology": {
       "root": "thata,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206833,7 +206838,7 @@
     "morphology": {
       "root": "théa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206874,7 +206879,7 @@
     "morphology": {
       "root": "théko",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -206919,7 +206924,7 @@
     "morphology": {
       "root": "thélla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -206964,7 +206969,7 @@
     "morphology": {
       "root": "theoha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207009,7 +207014,7 @@
     "morphology": {
       "root": "theosa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207054,7 +207059,7 @@
     "morphology": {
       "root": "thetsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207099,7 +207104,7 @@
     "morphology": {
       "root": "thiba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207144,7 +207149,7 @@
     "morphology": {
       "root": "thoba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207189,7 +207194,7 @@
     "morphology": {
       "root": "thoko",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5 and 3"
     },
     "senses": [
       {
@@ -207235,7 +207240,7 @@
     "morphology": {
       "root": "thola",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207276,7 +207281,7 @@
     "morphology": {
       "root": "théléana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -207317,7 +207322,7 @@
     "morphology": {
       "root": "thupa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -207362,7 +207367,7 @@
     "morphology": {
       "root": "thusa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207403,7 +207408,7 @@
     "morphology": {
       "root": "thusò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -207445,7 +207450,7 @@
     "morphology": {
       "root": "thutd",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -207486,7 +207491,7 @@
     "morphology": {
       "root": "tichéré",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -207531,7 +207536,7 @@
     "morphology": {
       "root": "tiĕa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207577,7 +207582,7 @@
     "morphology": {
       "root": "tiisa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207622,7 +207627,7 @@
     "morphology": {
       "root": "tima",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207667,7 +207672,7 @@
     "morphology": {
       "root": "timéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207712,7 +207717,7 @@
     "morphology": {
       "root": "titima",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207757,7 +207762,7 @@
     "morphology": {
       "root": "tjee,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207808,7 +207813,7 @@
     "morphology": {
       "root": "tla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207858,7 +207863,7 @@
     "morphology": {
       "root": "tlama",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207903,7 +207908,7 @@
     "morphology": {
       "root": "tlamélla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -207944,7 +207949,7 @@
     "morphology": {
       "root": "tlasé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208032,7 +208037,7 @@
     "morphology": {
       "root": "tléréfala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208077,7 +208082,7 @@
     "morphology": {
       "root": "tlisa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208122,7 +208127,7 @@
     "morphology": {
       "root": "tléaéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208167,7 +208172,7 @@
     "morphology": {
       "root": "tloha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208212,7 +208217,7 @@
     "morphology": {
       "root": "tlohéla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208257,7 +208262,7 @@
     "morphology": {
       "root": "tlola",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208302,7 +208307,7 @@
     "morphology": {
       "root": "tlōla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208347,7 +208352,7 @@
     "morphology": {
       "root": "tlōsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208393,7 +208398,7 @@
     "morphology": {
       "root": "tlotsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208435,7 +208440,7 @@
     "morphology": {
       "root": "tééba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -208476,7 +208481,7 @@
     "morphology": {
       "root": "tōkèlò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -208602,7 +208607,7 @@
     "morphology": {
       "root": "todé,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208647,7 +208652,7 @@
     "morphology": {
       "root": "tšaba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208693,7 +208698,7 @@
     "morphology": {
       "root": "t¥abéha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208739,7 +208744,7 @@
     "morphology": {
       "root": "tsamaéa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208784,7 +208789,7 @@
     "morphology": {
       "root": "tséba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -208825,7 +208830,7 @@
     "morphology": {
       "root": "tsébé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -208866,7 +208871,7 @@
     "morphology": {
       "root": "tsēbò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -208920,7 +208925,7 @@
     "morphology": {
       "root": "tšèha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209008,7 +209013,7 @@
     "morphology": {
       "root": "tšēhetsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209054,7 +209059,7 @@
     "morphology": {
       "root": "tséka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209099,7 +209104,7 @@
     "morphology": {
       "root": "tséla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209144,7 +209149,7 @@
     "morphology": {
       "root": "tšēla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209186,7 +209191,7 @@
     "morphology": {
       "root": ".tséla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -209232,7 +209237,7 @@
     "morphology": {
       "root": "tšēlisa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209278,7 +209283,7 @@
     "morphology": {
       "root": "tsépa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209319,7 +209324,7 @@
     "morphology": {
       "root": "tsépé",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -209360,7 +209365,7 @@
     "morphology": {
       "root": "tšèpò",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -209402,7 +209407,7 @@
     "morphology": {
       "root": "tsié",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -209447,7 +209452,7 @@
     "morphology": {
       "root": "tsietsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209488,7 +209493,7 @@
     "morphology": {
       "root": "t§im6",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5 and 3"
     },
     "senses": [
       {
@@ -209626,7 +209631,7 @@
     "morphology": {
       "root": "tsda",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209671,7 +209676,7 @@
     "morphology": {
       "root": "tšŏaĕa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209717,7 +209722,7 @@
     "morphology": {
       "root": "tsdala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209762,7 +209767,7 @@
     "morphology": {
       "root": "t§6ana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209808,7 +209813,7 @@
     "morphology": {
       "root": "tšŏanèla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209854,7 +209859,7 @@
     "morphology": {
       "root": "tšŏara",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209900,7 +209905,7 @@
     "morphology": {
       "root": "tšŏarèla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209946,7 +209951,7 @@
     "morphology": {
       "root": "tf6asa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -209991,7 +209996,7 @@
     "morphology": {
       "root": "tsŏèla pēlē",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -210033,7 +210038,7 @@
     "morphology": {
       "root": "t§6ené",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -210079,7 +210084,7 @@
     "morphology": {
       "root": "tsōha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -210125,7 +210130,7 @@
     "morphology": {
       "root": "tšôha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -210171,7 +210176,7 @@
     "morphology": {
       "root": "t¥6lla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -210217,7 +210222,7 @@
     "morphology": {
       "root": "tsOma",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -210258,7 +210263,7 @@
     "morphology": {
       "root": "t§6mo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -210303,7 +210308,7 @@
     "morphology": {
       "root": "tsuba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -210348,7 +210353,7 @@
     "morphology": {
       "root": "tu,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -210393,7 +210398,7 @@
     "morphology": {
       "root": "tuba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -210438,7 +210443,7 @@
     "morphology": {
       "root": "tuka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -210483,7 +210488,7 @@
     "morphology": {
       "root": "tutubala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -345482,7 +345487,7 @@
     "morphology": {
       "root": "buka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -345571,7 +345576,7 @@
     "morphology": {
       "root": "fereko",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -345614,7 +345619,7 @@
     "morphology": {
       "root": "gauda",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -345787,7 +345792,7 @@
     "morphology": {
       "root": "hlapi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -345964,7 +345969,7 @@
     "morphology": {
       "root": "hora",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -346007,7 +346012,7 @@
     "morphology": {
       "root": "joala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -346138,7 +346143,7 @@
     "morphology": {
       "root": "joang",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "6"
     },
     "senses": [
       {
@@ -346391,7 +346396,7 @@
     "morphology": {
       "root": "ketso",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -346434,7 +346439,7 @@
     "morphology": {
       "root": "khoho",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -346477,7 +346482,7 @@
     "morphology": {
       "root": "konyana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -346520,7 +346525,7 @@
     "morphology": {
       "root": "koro",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -346609,7 +346614,7 @@
     "morphology": {
       "root": "lébala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -346652,7 +346657,7 @@
     "morphology": {
       "root": "léfa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -346695,7 +346700,7 @@
     "morphology": {
       "root": "lérata",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -346738,7 +346743,7 @@
     "morphology": {
       "root": "létsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "3"
     },
     "senses": [
       {
@@ -346869,7 +346874,7 @@
     "morphology": {
       "root": "mofaho",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -346912,7 +346917,7 @@
     "morphology": {
       "root": "mofumahali",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1 and 3"
     },
     "senses": [
       {
@@ -346955,7 +346960,7 @@
     "morphology": {
       "root": "mofutsana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1 and 3"
     },
     "senses": [
       {
@@ -346998,7 +347003,7 @@
     "morphology": {
       "root": "mohala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347041,7 +347046,7 @@
     "morphology": {
       "root": "mohatla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347084,7 +347089,7 @@
     "morphology": {
       "root": "mohatsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347127,7 +347132,7 @@
     "morphology": {
       "root": "mohla",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347170,7 +347175,7 @@
     "morphology": {
       "root": "mohlankana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347213,7 +347218,7 @@
     "morphology": {
       "root": "mokhoro",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347256,7 +347261,7 @@
     "morphology": {
       "root": "molamu",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347299,7 +347304,7 @@
     "morphology": {
       "root": "molisa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347342,7 +347347,7 @@
     "morphology": {
       "root": "molisana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347388,7 +347393,7 @@
     "morphology": {
       "root": "mona,",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347431,7 +347436,7 @@
     "morphology": {
       "root": "mong",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347474,7 +347479,7 @@
     "morphology": {
       "root": "monghali",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347517,7 +347522,7 @@
     "morphology": {
       "root": "monna",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347560,7 +347565,7 @@
     "morphology": {
       "root": "mora",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347603,7 +347608,7 @@
     "morphology": {
       "root": "moraka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347646,7 +347651,7 @@
     "morphology": {
       "root": "morali",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347689,7 +347694,7 @@
     "morphology": {
       "root": "morara",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347732,7 +347737,7 @@
     "morphology": {
       "root": "moriri",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347775,7 +347780,7 @@
     "morphology": {
       "root": "moru",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347818,7 +347823,7 @@
     "morphology": {
       "root": "moshanyana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -347861,7 +347866,7 @@
     "morphology": {
       "root": "mosi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "2"
     },
     "senses": [
       {
@@ -347904,7 +347909,7 @@
     "morphology": {
       "root": "mpa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -347947,7 +347952,7 @@
     "morphology": {
       "root": "mpho",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348036,7 +348041,7 @@
     "morphology": {
       "root": "naha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348079,7 +348084,7 @@
     "morphology": {
       "root": "nako",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348122,7 +348127,7 @@
     "morphology": {
       "root": "naleli",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348165,7 +348170,7 @@
     "morphology": {
       "root": "nama",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348208,7 +348213,7 @@
     "morphology": {
       "root": "ngaka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348251,7 +348256,7 @@
     "morphology": {
       "root": "ngata",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5 and 3"
     },
     "senses": [
       {
@@ -348294,7 +348299,7 @@
     "morphology": {
       "root": "nkho",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348337,7 +348342,7 @@
     "morphology": {
       "root": "nku",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348426,7 +348431,7 @@
     "morphology": {
       "root": "noha",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348469,7 +348474,7 @@
     "morphology": {
       "root": "noka",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348512,7 +348517,7 @@
     "morphology": {
       "root": "nonyana",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348555,7 +348560,7 @@
     "morphology": {
       "root": "noto",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348598,7 +348603,7 @@
     "morphology": {
       "root": "ntate",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {
@@ -348641,7 +348646,7 @@
     "morphology": {
       "root": "ntja",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348684,7 +348689,7 @@
     "morphology": {
       "root": "ntoa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348727,7 +348732,7 @@
     "morphology": {
       "root": "phahlo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348770,7 +348775,7 @@
     "morphology": {
       "root": "phiri",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348813,7 +348818,7 @@
     "morphology": {
       "root": "pina",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348856,7 +348861,7 @@
     "morphology": {
       "root": "pitsa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348899,7 +348904,7 @@
     "morphology": {
       "root": "poli",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348942,7 +348947,7 @@
     "morphology": {
       "root": "poone",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -348985,7 +348990,7 @@
     "morphology": {
       "root": "pula",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -349120,7 +349125,7 @@
     "morphology": {
       "root": "tau",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -349163,7 +349168,7 @@
     "morphology": {
       "root": "thaba",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -349252,7 +349257,7 @@
     "morphology": {
       "root": "thato",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -349295,7 +349300,7 @@
     "morphology": {
       "root": "thipa",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -349430,7 +349435,7 @@
     "morphology": {
       "root": "tlala",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -349473,7 +349478,7 @@
     "morphology": {
       "root": "tomo",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -349516,7 +349521,7 @@
     "morphology": {
       "root": "veke",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -350934,7 +350939,7 @@
     "morphology": {
       "root": "jarete",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "5"
     },
     "senses": [
       {
@@ -351018,7 +351023,7 @@
     "morphology": {
       "root": "Musisi",
       "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
+      "noun_class": "1"
     },
     "senses": [
       {

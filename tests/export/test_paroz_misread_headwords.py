@@ -54,7 +54,7 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
                                  if not unicodedata.combining(c) or c == "̌")  # keep š
         same = [eid for eid, (old, new, gloss, _) in fm.FIX.items() if gloss is None and base(old) == base(new)]
         self.assertEqual(same, [])
-        self.assertEqual(len(fm.FIX), 445)
+        self.assertEqual(len(fm.FIX), 446)
 
 
 if __name__ == "__main__":

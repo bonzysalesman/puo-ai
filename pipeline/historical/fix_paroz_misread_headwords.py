@@ -414,6 +414,7 @@ FIX = {
     "st_PAR_6eda1032": ('putséa', '-putsŏa', 'grey', 257),
     "st_PAR_89dc68d8": ('qhaqhdlla', 'qhaqhōlla', None, 257),
     "st_PAR_8f3dd6b4": ('rdobala', 'ròbala', None, 257),
+    "st_PAR_aa3308a5": ('ghoboshéané', 'qhoboshēanē', None, 257),
     "st_PAR_b210479e": ('qgétélld', 'qètèllò', None, 257),
     "st_PAR_cf66b844": ('qôsa', 'qôsa', 'to accuse, to take to court', 257),
     "st_PAR_f3d61a5c": ('réala', 'rōala', None, 257),

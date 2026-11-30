@@ -7,7 +7,8 @@ entries in staged_paroz_final.json, so each entry's line is known; its POS
 abbreviations (v.t., v.i., adv., conj., ...) give the tags.
 
 Abbreviations are read outside [...] etymologies, in order, with the OCR
-spellings the scan produces (v,t. / v.1. / v..i, / vi, / w.tt. / V.i. / n, cl.). In Paroz
+spellings the scan produces (v,t. / v.1. / v..i, / vi, / w.tt. / V.i. / n, cl. /
+n. ‘cl. / n. ¢l. / n. 3.5). In Paroz
 "v.i." and "v.n." are intransitive, "v.tt." doubly transitive (kept as
 transitive with source_tag "v.tt."), "v.aux." an auxiliary verb and
 "verb.part." the copula ké (a particle). A line with no abbreviation but
@@ -45,7 +46,7 @@ _ABBREV = [
     (rf"\b[vw]{_SEP}t[.,]", "verb", ["transitive"], "v.t."),
     (r"\b[vw]\s?[.,]*\s?[i1ln]\s?[.,]", "verb", ["intransitive"], "v.i."),  # v.i. v..i, vi,
     (r"\bv\.,", "verb", [], "v."),
-    (rf"\bn{_SEP}(?:plur\.\s?)?c[il1]\b", "noun", [], None),
+    (rf"\bn{_SEP}(?:plur\.\s?)?[‘'¢]?\s?(?:[c¢][il1]\b|\d\.\d)", "noun", [], None),  # n. ‘cl. n. ¢l. n. 3.5
     (r"\bn\.\s?plur\.", "noun", [], None),
     (r"\badj\.", "adjective", [], None),
     (r"\badv\.", "adverb", [], None),
