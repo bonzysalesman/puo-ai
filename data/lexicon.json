@@ -338579,17 +338579,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "héla",
+        "orthographic": "hôla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "héla"
+      "hôla"
     ],
     "morphology": {
-      "root": "héla",
+      "root": "hôla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -338598,9 +338598,9 @@
         "sense_id": "st_PAR_73801855_s1",
         "definition_en": "to grow, to get old",
         "sesotho_term": [
-          "héla"
+          "hôla"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, headword re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
