@@ -40,6 +40,19 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
         self.assertEqual([gloss(eid) for eid in ("st_PAR_6f0ea476", "st_PAR_f93d6526", "st_PAR_efefa59c")],
                          ["at home", "cl.6, wool", "to be cold"])
 
+    def test_sync_roots(self):
+        e = {"entry_id": "st_PAR_x", "headword_sesotho": [{"orthographic": "bontša"}],
+             "morphology": {"root": "bont¥a"}, "senses": [{"sense_id": "st_PAR_x_s1"}]}
+        merged = {"entry_id": "st_PAR_y", "headword_sesotho": [{"orthographic": "bata"}],
+                  "morphology": {"root": "bata,"}, "senses": [{"sense_id": "st_PAR_y_s1"}, {"sense_id": "st_JAC_z_s1"}]}
+        self.assertEqual(fm.sync_roots([e, merged]), [("st_PAR_x", "bont¥a", "bontša")])
+        self.assertEqual(merged["morphology"]["root"], "bata,")
+        self.assertEqual(fm.sync_roots([e]), [])
+
+    def test_committed_roots(self):
+        lex = json.loads((ROOT / "data/lexicon.json").read_text(encoding="utf-8"))
+        self.assertEqual(fm.sync_roots(lex), [])
+
     def test_no_paroz_gloss_is_a_raw_line(self):
         import re
         lab = r"(n\.|v\.|V\.|adv\.|adj\.|conj\.|pron\.|prep\.|interj\.|interr\.|verb\.|tt\.|locat\.)"
@@ -54,7 +67,7 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
                                  if not unicodedata.combining(c) or c == "̌")  # keep š
         same = [eid for eid, (old, new, gloss, _) in fm.FIX.items() if gloss is None and base(old) == base(new)]
         self.assertEqual(same, [])
-        self.assertEqual(len(fm.FIX), 446)
+        self.assertEqual(len(fm.FIX), 469)
 
 
 if __name__ == "__main__":

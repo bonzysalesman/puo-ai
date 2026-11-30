@@ -23,7 +23,9 @@ entries are: the headword, perfect, plural prefix and POS label dropped
 ("at home", "cl.6, wool", "to boil"); Sesotho inside a gloss with its marks
 (hō bòna, not hé bdna). Where the line showed the headword was also wrong
 it is corrected ("~beli" -> "-beli", "18" -> "lē", "hohle, ka" -> "hohle").
-fix_paroz_split_lines leaves these glosses alone when it is re-run.
+fix_paroz_split_lines and fix_paroz_leftovers leave these glosses alone when re-run.
+
+Each Paroz root is then set to its headword (sync_roots).
 
 Usage:
   python pipeline/historical/fix_paroz_misread_headwords.py [--dry-run]
@@ -81,9 +83,9 @@ FIX = {
     "st_PAR_0a3d2581": ('butlé', 'butlé', 'slowly, gently', 242),
     "st_PAR_0db99d8e": ('bétséa', 'bōtsŏa', None, 242),
     "st_PAR_0f847f38": ('éféla', 'éféla', 'indeed [from hō fèla, to end]', 242),
-    "st_PAR_0fe57875": ('bôréa', 'bōrŏa', None, 242),
+    "st_PAR_0fe57875": ('bôréa', 'bōrŏa', 'cl.6, south [from Mōrŏa, Bushman]', 242),
     "st_PAR_0ff8f44e": ('béphiriméla', 'bōphirimèla', 'cl.6, west', 242),
-    "st_PAR_161d83fe": ('tka', 'ĕka', None, 242),
+    "st_PAR_161d83fe": ('tka', 'ĕka', 'it seems that; also ĕaka [from hō ka, to look like]', 242),
     "st_PAR_1c3c7c2a": ('bégheku', 'bōqheku', None, 242),
     "st_PAR_23dbd95f": ('€a', 'ĕa', 'to go', 242),
     "st_PAR_3da882aa": ('butséa', 'butsŏa', None, 242),
@@ -91,10 +93,12 @@ FIX = {
     "st_PAR_655bc5c3": ('erekist', 'erekisi', None, 242),
     "st_PAR_6f3d1d41": ('ehetsa', 'eketsa', None, 242),
     "st_PAR_892194c2": ('cha', '-cha', 'new, young', 242),
+    "st_PAR_928b5d36": ('eré', 'erē', 'when; also ĕarē, ēitse, etc. [from hō rē, to say]', 242),
     "st_PAR_9c321ab8": ('bdomô', 'bōomō', 'cl.6, wilfulness; ka bōomō, adv., wilfully', 242),
     "st_PAR_af3379ff": ('bdsiu', 'bōsiu', None, 242),
     "st_PAR_b1481c0c": ('béphéld', 'bōphēlò', None, 242),
     "st_PAR_bba2c2a1": ('bétsa', 'bōtsa', None, 242),
+    "st_PAR_bc2c7dfc": ('&ba', 'ēba', 'and then; also ĕaba, ēbile, etc. [from hō ba, to be]', 242),
     "st_PAR_bef22fed": ('€mpa', 'ēmpa', 'but', 242),
     "st_PAR_cfbd5c1c": ('ché!', 'ché!', 'no!', 242),
     "st_PAR_df06800d": ('chitja', '-chitja', 'round', 242),
@@ -122,6 +126,7 @@ FIX = {
     "st_PAR_00f6d027": ('hanyényané', 'hanyényané', 'a little, little [from -nyēnyanē, small]', 244),
     "st_PAR_1d014c4d": ('lé', 'lē hanyēnyanē', 'not at all', 244),
     "st_PAR_1edf81ed": ('hané', 'hané', 'four times [from -nè, four]', 244),
+    "st_PAR_34659111": ('haré', 'harē', "in the middle; also kaharē; har'a, ka har'a, ka harē hō, prep., in the midst of, among", 244),
     "st_PAR_36334d44": ('hlatséa', 'hlatsŏa', None, 244),
     "st_PAR_5c7d46e0": ('hammdhé', 'hammòhò', 'together', 244),
     "st_PAR_76aa61a2": ('haufi', 'haufi', 'near; haufi lē, haufi hō, prep., near', 244),
@@ -144,18 +149,20 @@ FIX = {
     "st_PAR_f816d091": ('hldhonolofala', 'hlòhònòlòfala', None, 244),
     "st_PAR_ff6a764e": ('hé', 'hé', 'then, therefore', 244),
     "st_PAR_03585644": ('joale', 'joale', 'now', 245),
+    "st_PAR_0a0a956a": ('hoja', 'hoja', 'if, if only; also hojanē', 245),
     "st_PAR_12efbbb8": ('héeba', 'hŏèba', None, 245),
     "st_PAR_1682b447": ('hona', 'hona', 'just', 245),
     "st_PAR_1a118de2": ('hoa', 'hoa', 'to shout', 245),
     "st_PAR_206c468a": ('hépétsa', 'hōpōtsa', None, 245),
     "st_PAR_27c9062c": ('tsa', 'isa', None, 245),
     "st_PAR_2c1bb256": ('hésasané', 'hōsasanē', 'to-morrow', 245),
-    "st_PAR_35fe24bb": ('hélimé', 'hōlimō', None, 245),
+    "st_PAR_35fe24bb": ('hélimé', 'hōlimō', "above; also kahōlimō; hōlim'a, ka hōlim'a, hōlimō hō, ka hōlimō hō, prep., above, upon", 245),
     "st_PAR_3f9774e4": ('hé', 'hō', 'to, from, by', 245),
     "st_PAR_5a8db5ea": ('héré', 'hōrē', 'that, in order that [from hō rē, to say]', 245),
     "st_PAR_73801855": ('héla', 'hôla', None, 245),
     "st_PAR_7aa056b1": ('hloléhéléa', 'hlōlōhèlŏa', None, 245),
     "st_PAR_8ab3de35": ('hldoho', 'hlòòhò', None, 245),
+    "st_PAR_9739fa1a": ('hésélé', 'hōsēlē', 'somewhere else; also ka hōsēlē', 245),
     "st_PAR_9a58352c": ('hélé', 'hōlè', 'far; hōlè lē, hōlè hō, prep., far from', 245),
     "st_PAR_a603bfad": ('hléla', 'hlōla', None, 245),
     "st_PAR_b2daa786": ('hélô', '-hōlō', 'big, old, great', 245),
@@ -182,12 +189,15 @@ FIX = {
     "st_PAR_498de567": ('karabé', 'karabò', None, 246),
     "st_PAR_5da58301": ('Rhahla', 'khahla', None, 246),
     "st_PAR_752563cf": ('ka', 'ka', 'at, used to reinforce a locative', 246),
+    "st_PAR_7c606f0b": ('kakang', 'kakang!', 'how big! (also -kakang!)', 246),
     "st_PAR_87cb1163": ('Rata', 'kata', None, 246),
     "st_PAR_9d656d6f": ('ka', 'ka', 'to be like', 246),
     "st_PAR_9e956d6d": ('kamoé', 'kamoō', 'kamoō ... katēng, as ... as ...', 246),
     "st_PAR_c202baa8": ('~kaé', '-kaē', 'how much, how many; with neg. v. to be, few', 246),
+    "st_PAR_ce0c92c3": ('joale', 'jŏale ka', 'as, like', 246),
     "st_PAR_d9de12a0": ('kaé?', 'kaé?', 'where?', 246),
     "st_PAR_de6013a7": ('kalo', 'kalo', 'so great, such (also -kalo)', 246),
+    "st_PAR_e872bb88": ('kale', 'kale ka', 'as big as (also -kale ka)', 246),
     "st_PAR_f8e869a7": ('kapa', 'kapa', 'or', 246),
     "st_PAR_f97beed2": ('joalo', 'joalo', 'thus, so', 246),
     "st_PAR_f9a19a75": ('kantlé', 'kantlé', 'outside; ka ntlè hō, prep., outside of, without', 246),
@@ -259,6 +269,7 @@ FIX = {
     "st_PAR_fda1b3db": ('lékhétld', 'lĕkhètlò', None, 249),
     "st_PAR_19cceb0a": ('létahéa', 'lĕtahŏa', None, 250),
     "st_PAR_267904ef": ('Léséthé', 'Lēsōthō', 'cl.3, Basutoland', 250),
+    "st_PAR_33467a38": ('léphaé', 'lēphaō', None, 250),
     "st_PAR_3d752d67": ('léséba', 'lĕsōba', None, 250),
     "st_PAR_4f4184ab": ('léqgdsa', 'lĕqōsa', None, 250),
     "st_PAR_79d53500": ('déténa', 'lĕtōna', None, 250),
@@ -267,6 +278,7 @@ FIX = {
     "st_PAR_be336d1d": ('déting', 'lĕting', None, 250),
     "st_PAR_bfacd9bd": ('lérapoé', 'lĕrapò', None, 250),
     "st_PAR_cafb94c6": ('lésdlé', 'lĕsòlè', None, 250),
+    "st_PAR_ccf664c1": ('légheku', 'lēqheku', None, 250),
     "st_PAR_d4671bde": ('léôtéô', 'lĕōtō', 'cl.3, leg, foot', 250),
     "st_PAR_d6c584fe": ('Jéthd', 'lĕthò', None, 250),
     "st_PAR_d93e4436": ('léshdmé', 'lĕshōmè', None, 250),
@@ -334,7 +346,7 @@ FIX = {
     "st_PAR_34cedf0e": ('emdéngala', 'mōngala', None, 253),
     "st_PAR_369459a0": ('mônna-modhalô', 'mōnna-mōhōlō', 'cl.1, old man [from mōnna, -hōlō, old]', 253),
     "st_PAR_4b7af4b4": ('moo', 'moo', 'here', 253),
-    "st_PAR_55edce35": ('morad', 'mōraō', None, 253),
+    "st_PAR_55edce35": ('morad', 'mōraō', "behind, afterwards; also kamōraō; ka mōraō hō, ka mōra', prep., behind, after", 253),
     "st_PAR_5abd85f8": ('méluéané', 'mōluŏanē', None, 253),
     "st_PAR_6b89059f": ('Méréa', 'Mōrŏa', None, 253),
     "st_PAR_6d148372": ('mona', 'mona', 'here', 253),
@@ -355,6 +367,7 @@ FIX = {
     "st_PAR_2aa47a6b": ('ngéan’eso', "ngŏan'eso", "cl.1, my, your, his brother, my, your, her sister; also ngŏan'eno, ngŏan'abo (plur. bana beso, bana beno, bana babo)", 254),
     "st_PAR_2b87ee21": ('ngOahola', 'ngŏahòla', 'last year [from ngŏaha, year]', 254),
     "st_PAR_37d268bd": ('né', '-nè', 'four', 254),
+    "st_PAR_43f17ed9": ('môso', 'mōsò', 'in ka mōsò, soon, after to-morrow', 254),
     "st_PAR_49928140": ('’na', '’na', 'still, continuously', 254),
     "st_PAR_516f13cd": ('Moséthé', 'Mōsōthō', None, 254),
     "st_PAR_5ff02433": ('métohd', 'mōtòhò', None, 254),
@@ -383,6 +396,7 @@ FIX = {
     "st_PAR_6c12b171": ('nyéôeé', 'nyèŏè', 'cl.5, case in court, quarrel', 255),
     "st_PAR_73c0859e": ('ôa', 'ôa', 'to fall', 255),
     "st_PAR_77b99d9a": ('dtséla', 'òtsèla', None, 255),
+    "st_PAR_7a027b30": ('pakeng', 'pakeng tsa', 'between', 255),
     "st_PAR_ae6a53a2": ('ntate-mdhôld', 'ntate-mōhōlō', 'cl.1, my grandfather [from ntate, -hōlō, old]', 255),
     "st_PAR_b5e1dde5": ('nyényané', '-nyēnyanē', 'small, young', 255),
     "st_PAR_b5ec4872": ('nthd', 'nthò', None, 255),
@@ -397,6 +411,8 @@ FIX = {
     "st_PAR_6abcf75d": ('phirimana', 'phirimana', 'cl.5, evening; ka phirimana, adv., in the evening', 256),
     "st_PAR_6b624eb1": ('pontšo', 'pontšo', 'cl.5, sign [from hō bòna, to see]', 256),
     "st_PAR_818cd060": ('phélosa', 'phōlōsa', None, 256),
+    "st_PAR_85e66e14": ('Dphosu', 'phosu', 'hō rē ..., to fall into water', 256),
+    "st_PAR_92857a65": ('pontseng', 'pontšeng ĕa', 'in view of [from hō bòna, to see]', 256),
     "st_PAR_95cd6a50": ('phokajee', 'phōkōjŏè', 'cl.5, jackal', 256),
     "st_PAR_a313961b": ('phekéla', 'phekōla', None, 256),
     "st_PAR_b59ae250": ('pohe', 'pòhò', None, 256),
@@ -412,9 +428,11 @@ FIX = {
     "st_PAR_5f685895": ('ré', 'ré', 'we', 257),
     "st_PAR_690ee923": ('rarô', '-rarō', 'three', 257),
     "st_PAR_6eda1032": ('putséa', '-putsŏa', 'grey', 257),
+    "st_PAR_740a381a": ('qa', 'qa', 'hō rē ..., to stare at', 257),
     "st_PAR_89dc68d8": ('qhaqhdlla', 'qhaqhōlla', None, 257),
     "st_PAR_8f3dd6b4": ('rdobala', 'ròbala', None, 257),
     "st_PAR_aa3308a5": ('ghoboshéané', 'qhoboshēanē', None, 257),
+    "st_PAR_ad3a245e": ('qapu', 'qapu', 'hō rē ..., to jump into water, to plunge', 257),
     "st_PAR_b210479e": ('qgétélld', 'qètèllò', None, 257),
     "st_PAR_cf66b844": ('qôsa', 'qôsa', 'to accuse, to take to court', 257),
     "st_PAR_f3d61a5c": ('réala', 'rōala', None, 257),
@@ -447,6 +465,7 @@ FIX = {
     "st_PAR_a6314669": ('sdeu', '-sŏeu', 'white', 259),
     "st_PAR_aa41f5a8": ('shéa', 'shŏa', None, 259),
     "st_PAR_c1913385": ('sérôbé', 'sérôbé', 'cl.4, nest (on the ground)', 259),
+    "st_PAR_c1c2f0ec": ('sésané', '-sēsanē', 'thin; also -sēsanyanē', 259),
     "st_PAR_f6e87c13": ('si€a', 'siĕa', 'to leave behind, to abandon', 259),
     "st_PAR_3e20fa75": ('tjee', 'tjee', 'so; adj., such', 260),
     "st_PAR_50ff3bd7": ('téng', 'téng', 'there', 260),
@@ -456,7 +475,9 @@ FIX = {
     "st_PAR_c4e95f4d": ('tlé', '-tlè', 'fine, beautiful', 260),
     "st_PAR_c5f0530c": ('ti€a', 'tiĕa', 'to become firm, strong', 260),
     "st_PAR_d2e735e2": ('thapé', 'thapò', None, 260),
+    "st_PAR_ee6eac5c": ('tlasé', 'tlasē', "below; also katlasē; tlasē hō, tlas'a, ka tlasē hō, ka tlas'a, prep., under, below", 260),
     "st_PAR_eebe6ed8": ('ténya', '-tēnya', 'thick, stout', 260),
+    "st_PAR_2086deee": ('todé', 'tŏŏè', 'plur. ting, you! (with blame)', 261),
     "st_PAR_29ba3952": ('t&la', 'tšēla', 'to cross (a river)', 261),
     "st_PAR_29e5348c": ('t§Sanéla', 'tšŏanèla', 'to become, to be fit; perf. kē tšŏanetse, I must [dir. of hō tšŏana]', 261),
     "st_PAR_5904bdcd": ('tfélisa', 'tšēlisa', None, 261),
@@ -478,11 +499,15 @@ FIX = {
     "st_PAR_e83b40ce": ('tšabéha', 'tšabéha', 'to be fearful [stat. of hō tšaba]', 261),
     "st_PAR_eda0731a": ('téaba', 'tšaba', 'to fear', 261),
     "st_PAR_f77ea0d0": ('tékelo', 'tōkèlò', None, 261),
+    "st_PAR_fb7aeb87": ('150', 'tšō', 'hō rē ..., to be black', 261),
     "st_PAR_009aa417": ('veke', 'veke', 'cl.5, week [A. week]', 262),
     "st_PAR_1d4cab26": ('tšôlla', 'tšôlla', 'to pour out, to shed [invers. of hō tsèla, to pour]', 262),
     "st_PAR_1e21abd3": ('u', 'u', 'you (sing.)', 262),
     "st_PAR_1e431485": ('tsoha', 'tšôha', None, 262),
     "st_PAR_265480e7": ('utloisisa', 'utloisisa', 'to understand [intens. of hō utlŏa]', 262),
+    "st_PAR_2a3d7687": ('tšômo', 'tšômo', 'cl.5, folktale, story', 262),
+    "st_PAR_3551ec0e": ('tu', 'tu', 'hō rē ..., to be silent', 262),
+    "st_PAR_595926c8": ('tfôasa', 'tšŏasa', 'to catch (fish, birds)', 262),
     "st_PAR_766a8584": ('tsdéla', 'tsŏèla pēlē', 'to progress, to go on [from hō tsŏa, to go out]', 262),
     "st_PAR_8788409d": ('utléahala', 'utlŏahala', None, 262),
     "st_PAR_93db9ebd": ('tšôené', 'tšôené', 'cl.5, baboon', 262),
@@ -513,6 +538,26 @@ def apply(lexicon):
     return changes
 
 
+def sync_roots(lexicon):
+    """Set morphology.root to the headword on Paroz entries. Return [(entry_id, old, new)].
+
+    Paroz headwords are written whole, so the root is the headword (919 of 1026
+    entries already had it). The other roots kept the first parse's OCR text
+    ("bont¥a", "b6rok6") or a trailing comma ("bata,"). Entries that also hold
+    senses from other dictionaries are left alone.
+    """
+    changes = []
+    for e in lexicon:
+        eid = e["entry_id"]
+        if not eid.startswith("st_PAR_") or not all(s["sense_id"].startswith(eid) for s in e["senses"]):
+            continue
+        hw, old = e["headword_sesotho"][0]["orthographic"], e["morphology"].get("root")
+        if old != hw:
+            e["morphology"]["root"] = hw
+            changes.append((eid, old, hw))
+    return changes
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--lexicon", default="data/lexicon.json")
@@ -524,6 +569,8 @@ def main():
     print(f"Corrected {len(changes)} Paroz entries:")
     for eid, old, new in changes:
         print(f"  {eid}: {old} -> {new}")
+    roots = sync_roots(lexicon)
+    print(f"Set {len(roots)} Paroz roots to the headword.")
     if args.dry_run:
         print("Dry run: nothing written.")
         return

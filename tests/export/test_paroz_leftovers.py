@@ -43,6 +43,18 @@ class ParozLeftoverTests(unittest.TestCase):
         self.assertEqual(removed, [])
         self.assertEqual(notes, ["st_PAR_4a265ed4: host not found; kept st_PAR_dcde6208"])
 
+    def test_leaves_image_rereads_alone(self):
+        host = entry("st_PAR_4a265ed4", "bōhlòkŏa", "cl.6, preciousness [from hō hlòka, to want, to need]")
+        host["senses"][0]["gloss_source"] = "Paroz 1946, re-read from the page image, p.241"
+        khona = entry("st_PAR_03bc8fc5", "khòna", "in ē ka khòna, it must be")
+        khona["senses"][0]["gloss_source"] = "Paroz 1946, re-read from the page image, p.247"
+        frag = entry("st_PAR_dcde6208", "[from", "[from hé hloka, to want, to need]")
+        out, removed, _ = fl.apply([host, khona, frag])
+        self.assertEqual(out[0]["senses"][0]["definition_en"], "cl.6, preciousness [from hō hlòka, to want, to need]")
+        self.assertEqual((out[1]["headword_sesotho"][0]["orthographic"], out[1]["senses"][0]["definition_en"]),
+                         ("khòna", "in ē ka khòna, it must be"))
+        self.assertEqual([e["entry_id"] for e in removed], ["st_PAR_dcde6208"])
+
     def test_committed_data_is_clean(self):
         lex = {e["entry_id"]: e for e in json.loads((ROOT / "data/lexicon.json").read_text(encoding="utf-8"))}
         removed = {e["entry_id"] for e in json.loads((ROOT / "data/lexicon.removed.json").read_text(encoding="utf-8"))}

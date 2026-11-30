@@ -170708,7 +170708,7 @@
       "a"
     ],
     "morphology": {
-      "root": "a,",
+      "root": "a",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -171247,7 +171247,7 @@
       "athé"
     ],
     "morphology": {
-      "root": "athé,",
+      "root": "athé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -171334,7 +171334,7 @@
       "ba"
     ],
     "morphology": {
-      "root": "ba,",
+      "root": "ba",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -171777,7 +171777,7 @@
       "bata"
     ],
     "morphology": {
-      "root": "bata,",
+      "root": "bata",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -172485,7 +172485,7 @@
       "bôbé"
     ],
     "morphology": {
-      "root": "b6bé",
+      "root": "bôbé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "6"
     },
@@ -173927,7 +173927,7 @@
       "bontša"
     ],
     "morphology": {
-      "root": "bont¥a",
+      "root": "bontša",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -174234,7 +174234,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_0fe57875_s1",
-        "definition_en": "b6réa (no plur.)-n. cl.6, south [from Méréa, Bushman]",
+        "definition_en": "cl.6, south [from Mōrŏa, Bushman]",
         "sesotho_term": [
           "bōrŏa"
         ],
@@ -174311,7 +174311,7 @@
       "bôrokô"
     ],
     "morphology": {
-      "root": "b6rok6",
+      "root": "bôrokô",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "6"
     },
@@ -174667,7 +174667,7 @@
       "butlé"
     ],
     "morphology": {
-      "root": "butlé,",
+      "root": "butlé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -175225,27 +175225,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "&ba",
+        "orthographic": "ēba",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "&ba"
+      "ēba"
     ],
     "morphology": {
-      "root": "&ba,",
+      "root": "ēba",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_bc2c7dfc_s1",
-        "definition_en": "&ba, aba, ébile, etc., verb. conj., and then [from 46 ba, to be}",
+        "definition_en": "and then; also ĕaba, ēbile, etc. [from hō ba, to be]",
         "sesotho_term": [
-          "&ba"
-        ]
+          "ēba"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.242"
       }
     ],
     "thesaurus": {
@@ -175276,7 +175277,7 @@
       "éféla"
     ],
     "morphology": {
-      "root": "éféla,",
+      "root": "éféla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -175325,7 +175326,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_161d83fe_s1",
-        "definition_en": "tka, €aka, verb.conj., it seems that [from 46 ka, to Icok like]",
+        "definition_en": "it seems that; also ĕaka [from hō ka, to look like]",
         "sesotho_term": [
           "ĕka"
         ],
@@ -175750,27 +175751,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "eré",
+        "orthographic": "erē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "eré"
+      "erē"
     ],
     "morphology": {
-      "root": "eré,",
+      "root": "erē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_928b5d36_s1",
-        "definition_en": "eré, €aré, 2itse, etc., verb.conj., when [from /é 7é, to say]",
+        "definition_en": "when; also ĕarē, ēitse, etc. [from hō rē, to say]",
         "sesotho_term": [
-          "eré"
-        ]
+          "erē"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.242"
       }
     ],
     "thesaurus": {
@@ -175844,7 +175846,7 @@
       "e-so"
     ],
     "morphology": {
-      "root": "e-so,",
+      "root": "e-so",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -176527,7 +176529,7 @@
       "fééla"
     ],
     "morphology": {
-      "root": "fééla,",
+      "root": "fééla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -177466,7 +177468,7 @@
       "ha"
     ],
     "morphology": {
-      "root": "ha,",
+      "root": "ha",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -177508,7 +177510,7 @@
       "habeli"
     ],
     "morphology": {
-      "root": "habeli,",
+      "root": "habeli",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -177592,7 +177594,7 @@
       "hae"
     ],
     "morphology": {
-      "root": "hae,",
+      "root": "hae",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -177775,7 +177777,7 @@
       "hakalo"
     ],
     "morphology": {
-      "root": "hakalo,",
+      "root": "hakalo",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -177904,7 +177906,7 @@
       "halelele"
     ],
     "morphology": {
-      "root": "halelele,",
+      "root": "halelele",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -178120,7 +178122,7 @@
       "hampé"
     ],
     "morphology": {
-      "root": "hampé,",
+      "root": "hampé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -178207,7 +178209,7 @@
       "hané"
     ],
     "morphology": {
-      "root": "hané,",
+      "root": "hané",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -178294,7 +178296,7 @@
       "hang"
     ],
     "morphology": {
-      "root": "hang,",
+      "root": "hang",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -178336,7 +178338,7 @@
       "hangata"
     ],
     "morphology": {
-      "root": "hangata,",
+      "root": "hangata",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -178420,7 +178422,7 @@
       "hanyényané"
     ],
     "morphology": {
-      "root": "hanyényané,",
+      "root": "hanyényané",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -178549,7 +178551,7 @@
       "hapé"
     ],
     "morphology": {
-      "root": "hapé,",
+      "root": "hapé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -178627,28 +178629,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "haré",
+        "orthographic": "harē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "haré"
+      "harē"
     ],
     "morphology": {
-      "root": "haré,",
+      "root": "harē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_34659111_s1",
-        "definition_en": "haré, kaharé, adv., in the middle ; har’a, ka har’a, ka haré h6, prep., in the midst of, among",
+        "definition_en": "in the middle; also kaharē; har'a, ka har'a, ka harē hō, prep., in the midst of, among",
         "sesotho_term": [
-          "haré"
+          "harē"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: haré, kaharé, adv., in the middle ; har'a, ka har'a, ka haré h6, prep., | in the midst of, among"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.244"
       }
     ],
     "thesaurus": {
@@ -178784,7 +178786,7 @@
       "haufi"
     ],
     "morphology": {
-      "root": "haufi,",
+      "root": "haufi",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -178871,7 +178873,7 @@
       "hé"
     ],
     "morphology": {
-      "root": "hé,",
+      "root": "hé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -179132,7 +179134,7 @@
       "hlaha"
     ],
     "morphology": {
-      "root": "hlaha,",
+      "root": "hlaha",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -180362,7 +180364,7 @@
       "hoa"
     ],
     "morphology": {
-      "root": "hoa,",
+      "root": "hoa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -180416,47 +180418,6 @@
           "hōba"
         ],
         "gloss_source": "Paroz 1946, re-read from the page image, p.245"
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_PAR_d63ed692",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "conjunction",
-        "full": "Conjunction"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "conj",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "conj"
-    ],
-    "morphology": {
-      "root": "conj.,",
-      "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_PAR_d63ed692_s1",
-        "definition_en": "conj., after (with the subjunctive) [from 6 ba, to be]",
-        "sesotho_term": [
-          "conj"
-        ]
       }
     ],
     "thesaurus": {
@@ -180621,17 +180582,18 @@
       "hoja"
     ],
     "morphology": {
-      "root": "hoja,",
+      "root": "hoja",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_0a0a956a_s1",
-        "definition_en": "hoja, hojan®, conj., if, if only",
+        "definition_en": "if, if only; also hojanē",
         "sesotho_term": [
           "hoja"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -180715,7 +180677,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_35fe24bb_s1",
-        "definition_en": "hélimé, kahélimé, adv., above; hélim’a, ka hélim’a, hélimé hé, ka",
+        "definition_en": "above; also kahōlimō; hōlim'a, ka hōlim'a, hōlimō hō, ka hōlimō hō, prep., above, upon",
         "sesotho_term": [
           "hōlimō"
         ],
@@ -180834,7 +180796,7 @@
       "hona"
     ],
     "morphology": {
-      "root": "hona,",
+      "root": "hona",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -181084,27 +181046,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "hésélé",
+        "orthographic": "hōsēlē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "hésélé"
+      "hōsēlē"
     ],
     "morphology": {
-      "root": "hésélé,",
+      "root": "hōsēlē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_9739fa1a_s1",
-        "definition_en": "hésélé, ka hésélé, adv., somewhere else",
+        "definition_en": "somewhere else; also ka hōsēlē",
         "sesotho_term": [
-          "hésélé"
-        ]
+          "hōsēlē"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -181724,7 +181687,7 @@
       "joale"
     ],
     "morphology": {
-      "root": "joale,",
+      "root": "joale",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -181766,7 +181729,7 @@
       "joalo"
     ],
     "morphology": {
-      "root": "joalo,",
+      "root": "joalo",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -181812,7 +181775,7 @@
       "ka"
     ],
     "morphology": {
-      "root": "ka,",
+      "root": "ka",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -182112,7 +182075,7 @@
       "kantlé"
     ],
     "morphology": {
-      "root": "kantlé,",
+      "root": "kantlé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -182196,7 +182159,7 @@
       "kapa"
     ],
     "morphology": {
-      "root": "kapa,",
+      "root": "kapa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -182455,7 +182418,7 @@
       "ké"
     ],
     "morphology": {
-      "root": "ké,",
+      "root": "ké",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -182936,7 +182899,7 @@
       "khalé"
     ],
     "morphology": {
-      "root": "khalé,",
+      "root": "khalé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -185767,7 +185730,7 @@
       "lé"
     ],
     "morphology": {
-      "root": "1é,",
+      "root": "lé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -186031,7 +185994,7 @@
       "lébélô"
     ],
     "morphology": {
-      "root": "lébél6",
+      "root": "lébélô",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -186155,7 +186118,7 @@
       "lébitsô"
     ],
     "morphology": {
-      "root": "lébits6",
+      "root": "lébitsô",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -186197,7 +186160,7 @@
       "lébôéa"
     ],
     "morphology": {
-      "root": "léb6éa",
+      "root": "lébôéa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -186742,7 +186705,7 @@
       "léha"
     ],
     "morphology": {
-      "root": "léha,",
+      "root": "léha",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -188687,7 +188650,7 @@
       "lénama"
     ],
     "morphology": {
-      "root": "lénama,",
+      "root": "lénama",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -189178,17 +189141,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "léphaé",
+        "orthographic": "lēphaō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "léphaé"
+      "lēphaō"
     ],
     "morphology": {
-      "root": "-léphaé",
+      "root": "lēphaō",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -189197,8 +189160,9 @@
         "sense_id": "st_PAR_33467a38_s1",
         "definition_en": "cl.3, crack in rock, cleft",
         "sesotho_term": [
-          "léphaé"
-        ]
+          "lēphaō"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -189301,17 +189265,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "légheku",
+        "orthographic": "lēqheku",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "légheku"
+      "lēqheku"
     ],
     "morphology": {
-      "root": "-légheku",
+      "root": "lēqheku",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -189320,8 +189284,9 @@
         "sense_id": "st_PAR_ccf664c1_s1",
         "definition_en": "cl.3, old person",
         "sesotho_term": [
-          "légheku"
-        ]
+          "lēqheku"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -190725,7 +190690,7 @@
       "létša"
     ],
     "morphology": {
-      "root": "lét¥a",
+      "root": "létša",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -190933,7 +190898,7 @@
       "létšôlo"
     ],
     "morphology": {
-      "root": "lét¥6l0",
+      "root": "létšôlo",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -191153,7 +191118,7 @@
       "lihlong"
     ],
     "morphology": {
-      "root": "lihlong,",
+      "root": "lihlong",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -191330,7 +191295,7 @@
       "litšila"
     ],
     "morphology": {
-      "root": "litSila",
+      "root": "litšila",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -191915,7 +191880,7 @@
       "mabélé"
     ],
     "morphology": {
-      "root": "mabélé,",
+      "root": "mabélé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -191957,7 +191922,7 @@
       "mafi"
     ],
     "morphology": {
-      "root": "mafi,",
+      "root": "mafi",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -192041,7 +192006,7 @@
       "maharéng"
     ],
     "morphology": {
-      "root": "maharéng,",
+      "root": "maharéng",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -192087,7 +192052,7 @@
       "makala"
     ],
     "morphology": {
-      "root": "-makala",
+      "root": "makala",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -192132,7 +192097,7 @@
       "makhéthe"
     ],
     "morphology": {
-      "root": "makhéthe,",
+      "root": "makhéthe",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -192174,7 +192139,7 @@
       "mali"
     ],
     "morphology": {
-      "root": "mali,",
+      "root": "mali",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -192344,7 +192309,7 @@
       "mané"
     ],
     "morphology": {
-      "root": "mané,",
+      "root": "mané",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -192641,7 +192606,7 @@
       "mathe"
     ],
     "morphology": {
-      "root": "mathe,",
+      "root": "mathe",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -192691,7 +192656,7 @@
       "matla"
     ],
     "morphology": {
-      "root": "matla,",
+      "root": "matla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -192953,7 +192918,7 @@
       "méso"
     ],
     "morphology": {
-      "root": "méso,",
+      "root": "méso",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "2"
     },
@@ -193037,7 +193002,7 @@
       "metsi"
     ],
     "morphology": {
-      "root": "metsi,",
+      "root": "metsi",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -193121,7 +193086,7 @@
       "mobu"
     ],
     "morphology": {
-      "root": "mobu,",
+      "root": "mobu",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "2"
     },
@@ -194722,7 +194687,7 @@
       "mona"
     ],
     "morphology": {
-      "root": "mona,",
+      "root": "mona",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -195102,7 +195067,7 @@
       "moo"
     ],
     "morphology": {
-      "root": "moo,",
+      "root": "moo",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -195239,52 +195204,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_55edce35_s1",
-        "definition_en": "morad, Raméraé, adv., behind, afterwards ; ka méraé hé, ka méra’,",
+        "definition_en": "behind, afterwards; also kamōraō; ka mōraō hō, ka mōra', prep., behind, after",
         "sesotho_term": [
           "mōraō"
         ],
         "gloss_source": "Paroz 1946, re-read from the page image, p.253"
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_PAR_2382e1dc",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "preposition",
-        "full": "Preposition"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "prep",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "prep"
-    ],
-    "morphology": {
-      "root": "prep.,",
-      "derivation": "Historical Entry (Paroz 1946)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_PAR_2382e1dc_s1",
-        "definition_en": "prep., behind, after",
-        "sesotho_term": [
-          "prep"
-        ]
       }
     ],
     "thesaurus": {
@@ -195847,27 +195771,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "môso",
+        "orthographic": "mōsò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "môso"
+      "mōsò"
     ],
     "morphology": {
-      "root": "m6s0",
+      "root": "mōsò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_43f17ed9_s1",
-        "definition_en": "m6s0 in ka més0, adv., soon, after to-morrow",
+        "definition_en": "in ka mōsò, soon, after to-morrow",
         "sesotho_term": [
-          "môso"
-        ]
+          "mōsò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.254"
       }
     ],
     "thesaurus": {
@@ -197833,7 +197758,7 @@
       "nyéné"
     ],
     "morphology": {
-      "root": "nyéné,",
+      "root": "nyéné",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -198143,7 +198068,7 @@
       "ôa"
     ],
     "morphology": {
-      "root": "6a",
+      "root": "ôa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -198617,27 +198542,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "pakeng",
+        "orthographic": "pakeng tsa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "pakeng"
+      "pakeng tsa"
     ],
     "morphology": {
-      "root": "pakeng",
+      "root": "pakeng tsa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_7a027b30_s1",
-        "definition_en": "prep., between",
+        "definition_en": "between",
         "sesotho_term": [
-          "pakeng"
+          "pakeng tsa"
         ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.255",
         "usage_example": {
           "sesotho": "Ka mor'a moo Molimo a bona hore leseli le molemo, 'me Molimo a hlahisa karohano pakeng tsa leseli le lefifi.",
           "english": "After that God saw that the light was good, and God began to divide the light from the darkness.",
@@ -199104,7 +199030,7 @@
       "pélé"
     ],
     "morphology": {
-      "root": "pélé,",
+      "root": "pélé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -199716,7 +199642,7 @@
       "phirimana"
     ],
     "morphology": {
-      "root": "phirimana,",
+      "root": "phirimana",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -200056,27 +199982,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Dphosu",
+        "orthographic": "phosu",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Dphosu"
+      "phosu"
     ],
     "morphology": {
-      "root": "Dphosu,",
+      "root": "phosu",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_85e66e14_s1",
-        "definition_en": "Dphosu, hé ré . . ., v.i., to fall into water",
+        "definition_en": "hō rē ..., to fall into water",
         "sesotho_term": [
-          "Dphosu"
-        ]
+          "phosu"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -200354,27 +200281,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "pontseng",
+        "orthographic": "pontšeng ĕa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "pontseng"
+      "pontšeng ĕa"
     ],
     "morphology": {
-      "root": "pontseng",
+      "root": "pontšeng ĕa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_92857a65_s1",
-        "definition_en": "prep., in view of [from hé bona, to see]",
+        "definition_en": "in view of [from hō bòna, to see]",
         "sesotho_term": [
-          "pontseng"
-        ]
+          "pontšeng ĕa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -200405,7 +200333,7 @@
       "pontšo"
     ],
     "morphology": {
-      "root": "pont§o",
+      "root": "pontšo",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -200890,17 +200818,18 @@
       "qa"
     ],
     "morphology": {
-      "root": "qa,",
+      "root": "qa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_740a381a_s1",
-        "definition_en": "qa, h6 ré...v.t., to stare at",
+        "definition_en": "hō rē ..., to stare at",
         "sesotho_term": [
           "qa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -201073,17 +201002,18 @@
       "qapu"
     ],
     "morphology": {
-      "root": "qapu,",
+      "root": "qapu",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_ad3a245e_s1",
-        "definition_en": "qapu, horé..., v.i., to jump into water, to plunge",
+        "definition_en": "hō rē ..., to jump into water, to plunge",
         "sesotho_term": [
           "qapu"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -201786,7 +201716,7 @@
       "qôsa"
     ],
     "morphology": {
-      "root": "q6sa",
+      "root": "qôsa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -202095,7 +202025,7 @@
       "ré"
     ],
     "morphology": {
-      "root": "ré,",
+      "root": "ré",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -202321,7 +202251,7 @@
       "rialo"
     ],
     "morphology": {
-      "root": "rialo,",
+      "root": "rialo",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -202549,7 +202479,7 @@
       "roésa"
     ],
     "morphology": {
-      "root": "r0ésa",
+      "root": "roésa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -202990,7 +202920,7 @@
       "sé"
     ],
     "morphology": {
-      "root": "sé,",
+      "root": "sé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -203033,7 +202963,7 @@
       "se"
     ],
     "morphology": {
-      "root": "se,",
+      "root": "se",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -203243,7 +203173,7 @@
       "sébélé"
     ],
     "morphology": {
-      "root": "sébélé,",
+      "root": "sébélé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "4"
     },
@@ -204290,7 +204220,7 @@
       "sélomô"
     ],
     "morphology": {
-      "root": "sélom6",
+      "root": "sélomô",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "4"
     },
@@ -204588,7 +204518,7 @@
       "sérôbé"
     ],
     "morphology": {
-      "root": "sér6bé",
+      "root": "sérôbé",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "4"
     },
@@ -204665,27 +204595,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "sésané",
+        "orthographic": "-sēsanē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "sésané"
+      "-sēsanē"
     ],
     "morphology": {
-      "root": "-sésané,",
+      "root": "-sēsanē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_c1c2f0ec_s1",
-        "definition_en": "-sésané, —sésanyané, adj., thin",
+        "definition_en": "thin; also -sēsanyanē",
         "sesotho_term": [
-          "sésané"
-        ]
+          "-sēsanē"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.259"
       }
     ],
     "thesaurus": {
@@ -206536,7 +206467,7 @@
       "téng"
     ],
     "morphology": {
-      "root": "téng,",
+      "root": "téng",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -206790,7 +206721,7 @@
       "thata"
     ],
     "morphology": {
-      "root": "thata,",
+      "root": "thata",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -207760,7 +207691,7 @@
       "tjee"
     ],
     "morphology": {
-      "root": "tjee,",
+      "root": "tjee",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -207937,28 +207868,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tlasé",
+        "orthographic": "tlasē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tlasé"
+      "tlasē"
     ],
     "morphology": {
-      "root": "tlasé,",
+      "root": "tlasē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_ee6eac5c_s1",
-        "definition_en": "tlasé, katlasé, adv., below ; tlasé hé, tlas’a, ka tlasé hé, ka tlas’a, piep., under, below",
+        "definition_en": "below; also katlasē; tlasē hō, tlas'a, ka tlasē hō, ka tlas'a, prep., under, below",
         "sesotho_term": [
-          "tlasé"
+          "tlasē"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: tlasé, katlasé, adv., below ; tlasé hé, tlas’a, ka tlasé hé, ka tlas’a, piep., | under, below"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -208595,27 +208526,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "todé",
+        "orthographic": "tŏŏè",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "todé"
+      "tŏŏè"
     ],
     "morphology": {
-      "root": "todé,",
+      "root": "tŏŏè",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_2086deee_s1",
-        "definition_en": "todé, plur. ting, interj., you! (with blame)",
+        "definition_en": "plur. ting, you! (with blame)",
         "sesotho_term": [
-          "todé"
-        ]
+          "tŏŏè"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -208696,7 +208628,7 @@
       "tšabéha"
     ],
     "morphology": {
-      "root": "t¥abéha",
+      "root": "tšabéha",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -209189,7 +209121,7 @@
       "tséla"
     ],
     "morphology": {
-      "root": ".tséla",
+      "root": "tséla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -209491,7 +209423,7 @@
       "tšimô"
     ],
     "morphology": {
-      "root": "t§im6",
+      "root": "tšimô",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5 and 3"
     },
@@ -209569,27 +209501,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "150",
+        "orthographic": "tšō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "150"
+      "tšō"
     ],
     "morphology": {
-      "root": "150,",
+      "root": "tšō",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_fb7aeb87_s1",
-        "definition_en": "150, hd vé . . ., v.i., to be black",
+        "definition_en": "hō rē ..., to be black",
         "sesotho_term": [
-          "150"
-        ]
+          "tšō"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -209765,7 +209698,7 @@
       "tšôana"
     ],
     "morphology": {
-      "root": "t§6ana",
+      "root": "tšôana",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -209939,27 +209872,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tfôasa",
+        "orthographic": "tšŏasa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tfôasa"
+      "tšŏasa"
     ],
     "morphology": {
-      "root": "tf6asa",
+      "root": "tšŏasa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_595926c8_s1",
-        "definition_en": "tf6asa (t§oasitse, v.t., to catch (fish, birds)",
+        "definition_en": "to catch (fish, birds)",
         "sesotho_term": [
-          "tfôasa"
-        ]
+          "tšŏasa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.262"
       }
     ],
     "thesaurus": {
@@ -210036,7 +209970,7 @@
       "tšôené"
     ],
     "morphology": {
-      "root": "t§6ené",
+      "root": "tšôené",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -210174,7 +210108,7 @@
       "tšôlla"
     ],
     "morphology": {
-      "root": "t¥6lla",
+      "root": "tšôlla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -210261,17 +210195,18 @@
       "tšômo"
     ],
     "morphology": {
-      "root": "t§6mo",
+      "root": "tšômo",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
     "senses": [
       {
         "sense_id": "st_PAR_2a3d7687_s1",
-        "definition_en": "t§6mo (li-} n. cl.5, folktale, story",
+        "definition_en": "cl.5, folktale, story",
         "sesotho_term": [
           "tšômo"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.262"
       }
     ],
     "thesaurus": {
@@ -210351,17 +210286,18 @@
       "tu"
     ],
     "morphology": {
-      "root": "tu,",
+      "root": "tu",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_3551ec0e_s1",
-        "definition_en": "tu, hd ré . .., v.i., to be silent",
+        "definition_en": "hō rē ..., to be silent",
         "sesotho_term": [
           "tu"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.262"
       }
     ],
     "thesaurus": {
@@ -210527,7 +210463,7 @@
       "u"
     ],
     "morphology": {
-      "root": "u,",
+      "root": "u",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -210708,7 +210644,7 @@
       "utloisisa"
     ],
     "morphology": {
-      "root": "utl0isisa",
+      "root": "utloisisa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -345659,7 +345595,7 @@
       "ha"
     ],
     "morphology": {
-      "root": "ha,",
+      "root": "ha",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -346042,28 +345978,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "joale",
+        "orthographic": "jŏale ka",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "joale"
+      "jŏale ka"
     ],
     "morphology": {
-      "root": "joale",
+      "root": "jŏale ka",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_ce0c92c3_s1",
-        "definition_en": "prep., as, like",
+        "definition_en": "as, like",
         "sesotho_term": [
-          "joale"
+          "jŏale ka"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -346183,7 +346119,7 @@
       "ka"
     ],
     "morphology": {
-      "root": "ka,",
+      "root": "ka",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -346225,7 +346161,7 @@
       "ka"
     ],
     "morphology": {
-      "root": "ka,",
+      "root": "ka",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -346257,28 +346193,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "kakang",
+        "orthographic": "kakang!",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "kakang"
+      "kakang!"
     ],
     "morphology": {
-      "root": "kakang",
+      "root": "kakang!",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_7c606f0b_s1",
-        "definition_en": "kakang ! or kakang ! adj., how big!",
+        "definition_en": "how big! (also -kakang!)",
         "sesotho_term": [
-          "kakang"
+          "kakang!"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -346299,28 +346235,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "kale",
+        "orthographic": "kale ka",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "kale"
+      "kale ka"
     ],
     "morphology": {
-      "root": "kale",
+      "root": "kale ka",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_e872bb88_s1",
-        "definition_en": "or —kale ka, adj., as big as",
+        "definition_en": "as big as (also -kale ka)",
         "sesotho_term": [
-          "kale"
+          "kale ka"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -347391,7 +347327,7 @@
       "mona"
     ],
     "morphology": {
-      "root": "mona,",
+      "root": "mona",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "2"
     },

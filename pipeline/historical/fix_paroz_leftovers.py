@@ -15,7 +15,9 @@ line in historical/paroz/paroz_vocab_raw.json and the line before it:
 - FIX: two real entries whose headword was misread.
 
 Removed entries go to data/lexicon.removed.json with a removed_reason, so
-inject's known-ID guard keeps them out. None has attestations. Safe to re-run.
+inject's known-ID guard keeps them out. None has attestations. Safe to re-run:
+glosses that fix_paroz_misread_headwords re-read from the page image are left
+alone.
 
 Usage:
   python pipeline/historical/fix_paroz_leftovers.py [--dry-run]
@@ -33,6 +35,11 @@ sys.path.insert(0, os.path.join(HERE, "..", "export"))
 from fix_jacottet_headwords import pos_list  # noqa: E402
 
 SOURCE = "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: "
+
+
+def _reread(sense):
+    """True when fix_paroz_misread_headwords has re-read this gloss from the page image."""
+    return str(sense.get("gloss_source", "")).startswith("Paroz 1946, re-read from the page image")
 
 # fragment entry_id: (host entry_id, text appended to the host's gloss)
 APPEND = {
@@ -57,6 +64,9 @@ APPEND = {
     "st_PAR_08942292": ("st_PAR_149596c4", "oneself]"),
     "st_PAR_8e3adcde": ("st_PAR_29e5348c", "[dir. of hd t&dana]"),
     "st_PAR_062a9d91": ("st_PAR_766a8584", "go out]"),
+    # Wrapped lines the image re-read (fix_paroz_misread_headwords) already puts on the host.
+    "st_PAR_d63ed692": ("st_PAR_c408bf1e", "conj., after (with the subjunctive) [from hō ba, to be]"),
+    "st_PAR_2382e1dc": ("st_PAR_55edce35", "prep., behind, after"),
 }
 # Grammar index at the end of the book (raw lines 1083-1151 of the staged batch).
 INDEX = {
@@ -97,7 +107,7 @@ def apply(lexicon, raw_line_of=None):
                 notes.append(f"{host_id}: host not found; kept {frag}")
             continue
         s = host["senses"][-1]
-        if not s["definition_en"].rstrip().endswith(text):
+        if not _reread(s) and not s["definition_en"].rstrip().endswith(text):
             s["definition_en"] = s["definition_en"].rstrip() + " " + text
             s["gloss_source"] = SOURCE + " | ".join(
                 x for x in (raw_line_of.get(host_id), raw_line_of.get(frag)) if x)
@@ -106,7 +116,7 @@ def apply(lexicon, raw_line_of=None):
     drop.update({eid: "xref" for eid in XREF})
     for eid, (headword, gloss, pos, raw) in FIX.items():
         e = by_id.get(eid)
-        if e is None:
+        if e is None or _reread(e["senses"][0]):
             continue
         e["headword_sesotho"][0]["orthographic"] = headword
         e["syllables"] = [headword]

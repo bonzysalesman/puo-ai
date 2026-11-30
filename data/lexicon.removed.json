@@ -18579,5 +18579,89 @@
       "antonyms_st": []
     },
     "removed_reason": "jacottet_verb_list_rebuilt"
+  },
+  {
+    "entry_id": "st_PAR_d63ed692",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "conjunction",
+        "full": "Conjunction"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "conj",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "conj"
+    ],
+    "morphology": {
+      "root": "conj",
+      "derivation": "Historical Entry (Paroz 1946)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_d63ed692_s1",
+        "definition_en": "conj., after (with the subjunctive) [from 6 ba, to be]",
+        "sesotho_term": [
+          "conj"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_split_line_consumed"
+  },
+  {
+    "entry_id": "st_PAR_2382e1dc",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "preposition",
+        "full": "Preposition"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "prep",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "prep"
+    ],
+    "morphology": {
+      "root": "prep",
+      "derivation": "Historical Entry (Paroz 1946)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_2382e1dc_s1",
+        "definition_en": "prep., behind, after",
+        "sesotho_term": [
+          "prep"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_split_line_consumed"
   }
 ]
