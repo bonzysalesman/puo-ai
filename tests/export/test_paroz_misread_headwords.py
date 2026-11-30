@@ -36,7 +36,7 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
         by_id = {e["entry_id"]: e for e in lex}
         hw = lambda eid: by_id[eid]["headword_sesotho"][0]["orthographic"]  # noqa: E731
         self.assertEqual([hw(eid) for eid in ("st_PAR_ed0b87cb", "st_PAR_060ba5cb", "st_PAR_1fecca9a")],
-                         ["bahōlō", "lĕfatšē", "mōshēmanē"])
+                         ["bahōlō", "lēfatšē", "mōshēmanē"])
         gloss = lambda eid: by_id[eid]["senses"][0]["definition_en"]  # noqa: E731
         self.assertEqual([gloss(eid) for eid in ("st_PAR_6f0ea476", "st_PAR_f93d6526", "st_PAR_efefa59c")],
                          ["at home", "cl.6, wool", "to be cold"])
@@ -77,6 +77,7 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
         hws = [e["headword_sesotho"][0]["orthographic"] for e in lex if e["entry_id"].startswith("st_PAR_")]
         self.assertEqual([h for h in hws if re.search("[éôÉÔ]", h)], [])
         self.assertTrue({"lēba", "latèla", "bōròkò", "qōsa", "-tōnana"} <= set(hws))
+        self.assertEqual([h for h in hws if h.lower().startswith("lĕ")], [])  # printed lē-
 
 
 if __name__ == "__main__":

@@ -8,7 +8,7 @@ number for Jacottet, so it does here too:
 
     cl.1  mo-/ba-  (mōthō, bathō)       cl.4  se-/li-  (sēkolo)
     cl.2  mo-/me-  (mōtsō, mētsō)       cl.5  n-, zero/li-  (ntlō, khomō)
-    cl.3  le-/ma-  (lĕjŏè, majŏè)       cl.6  bo-/ma-  (bōhòbè)
+    cl.3  le-/ma-  (lējŏè, majŏè)       cl.6  bo-/ma-  (bōhòbè)
 
 Two classes are kept as printed ("5 and 3" for ntlō, "1 or 5" for khaitseli).
 Plural-only nouns ("metsi, n. plur. cl.3") take the class printed.
