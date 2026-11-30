@@ -65,6 +65,8 @@ class JacottetPosDataTests(unittest.TestCase):
         self.assertEqual(fj.apply(lex, raw, staged), [])
         by_hw = {e["headword_sesotho"][0]["orthographic"]: e for e in lex if e["entry_id"] == "st_JAC_d626196a"}
         self.assertEqual([p["tag"] for p in by_hw["habonolo"]["pos"]][0], "adverb")
+        xrefs = {e["entry_id"]: [p["tag"] for p in e["pos"]] for e in lex if e["entry_id"] in fj.UNLABELLED}
+        self.assertEqual(xrefs, fj.UNLABELLED)  # santhao adverb, kateng conjunction
 
 
 if __name__ == "__main__":

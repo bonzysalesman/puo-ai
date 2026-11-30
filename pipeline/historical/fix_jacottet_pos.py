@@ -56,9 +56,11 @@ _ABBREV = [
 ]
 
 # Cross-references the book prints without a label take the tag of the entry
-# they point to: "santhao, see kasanthao" (kasanthao, adv., backwards).
+# they point to: "santhao, see kasanthao" (kasanthao, adv., backwards);
+# "kateng, see kamoo" (kamoo .... kateng, conj., as... as).
 UNLABELLED = {
     "st_JAC_17ddc47d": ["adverb"],
+    "st_JAC_0f65f531": ["conjunction"],
 }
 
 

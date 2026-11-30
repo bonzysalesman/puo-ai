@@ -135417,8 +135417,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "conjunction",
+        "full": "Conjunction"
       }
     ],
     "headword_sesotho": [
@@ -135435,7 +135435,7 @@
     "morphology": {
       "root": "kateng",
       "derivation": "Historical Entry (Jacottet 1906)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -230197,8 +230197,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "conjunction",
+        "full": "Conjunction"
       }
     ],
     "headword_sesotho": [
