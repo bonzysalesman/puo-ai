@@ -34,6 +34,7 @@ def inject_staged_entries_split(
     headword_check="off",
     wordlist=None,
     review_file=None,
+    removed_file=None,
 ):
     """Inject staged entries into the split datasets.
 
@@ -46,6 +47,15 @@ def inject_staged_entries_split(
     if headword_check != "off" and not wordlist:
         raise ValueError("headword_check needs a non-empty wordlist")
     lexicon = load_json_array(lexicon_file)
+    # Entry IDs injected before: in the lexicon, removed (removed_file), or
+    # merged into another entry. Their staged copies are stale; later fixes
+    # (gloss repairs, junk removal, merges, splits) must not be undone.
+    known_ids = {e.get("entry_id") for e in lexicon if isinstance(e, dict)}
+    if removed_file and os.path.exists(removed_file):
+        known_ids |= {e.get("entry_id") for e in load_json_array(removed_file) if isinstance(e, dict)}
+    for e in lexicon:
+        if isinstance(e, dict):
+            known_ids |= {m for m in e.get("merged_from") or [] if isinstance(m, str)}
     corpus = load_json_array(corpus_file)
     attestations = load_json_array(attestations_file)
 
@@ -53,7 +63,7 @@ def inject_staged_entries_split(
         _headword_key(entry) for entry in lexicon if isinstance(entry, dict)
     }
     existing_entry_by_en = {}
-    existing_entry_by_st = {}
+    entries_by_st = {}
     for entry in lexicon:
         if not isinstance(entry, dict):
             continue
@@ -63,8 +73,8 @@ def inject_staged_entries_split(
         st_list = entry.get("headword_sesotho", [])
         if st_list and isinstance(st_list[0], dict):
             st = str(st_list[0].get("orthographic", "")).strip().lower()
-            if st and st not in existing_entry_by_st:
-                existing_entry_by_st[st] = entry
+            if st:
+                entries_by_st.setdefault(st, []).append(entry)
     existing_corpus_ids = {
         row.get("corpus_id")
         for row in corpus
@@ -103,6 +113,7 @@ def inject_staged_entries_split(
     review = []
 
     junk_skipped = 0
+    known_skipped = 0
     injected_entries = 0
     injected_corpus = 0
     injected_attestations = 0
@@ -117,20 +128,35 @@ def inject_staged_entries_split(
         sense_remap = {}
         for entry in staged_lexicon:
             total_processed += 1
+            if entry.get("entry_id") in known_ids:
+                known_skipped += 1
+                continue
             if classify_junk(entry, wordlist or set())[0] == "junk":
                 junk_skipped += 1
                 continue
             key = _headword_key(entry)
             en_key = str(entry.get("headword_english", "")).strip().lower()
-            if key in existing_headword_keys:
-                # Resolve merge target by English key first, fall back to Sesotho orthographic
-                # (handles entries where headword_english is empty).
-                st_key = key[1]
-                target = (
-                    existing_entry_by_en.get(en_key) if en_key else None
-                ) or (
-                    existing_entry_by_st.get(st_key) if st_key else None
-                )
+            if key in existing_headword_keys and not en_key:
+                # Same Sesotho spelling and no English headword: maybe a homograph
+                # (hoba "that" vs hoba "to smear"), so never merge on spelling alone.
+                # Skip it only if its definitions are already in a same-spelling entry
+                # (a re-inject); otherwise add it as an entry of its own.
+                have = {
+                    str(s.get("definition_en", "")).strip().lower()
+                    for e in entries_by_st.get(key[1], [])
+                    for s in e.get("senses", [])
+                    if isinstance(s, dict)
+                }
+                defs = {
+                    str(s.get("definition_en", "")).strip().lower()
+                    for s in entry.get("senses", [])
+                    if isinstance(s, dict)
+                } - {""}
+                if defs <= have:
+                    continue
+            elif key in existing_headword_keys:
+                # Same English and Sesotho headword: merge new senses into it.
+                target = existing_entry_by_en.get(en_key)
                 if target is not None:
                     target_senses = target.setdefault("senses", [])
                     existing_defs = {
@@ -179,7 +205,7 @@ def inject_staged_entries_split(
                 if checker is not None:
                     checker.add_headword(en_key)
             if key[1]:
-                existing_entry_by_st.setdefault(key[1], entry)
+                entries_by_st.setdefault(key[1], []).append(entry)
             injected_entries += 1
 
         accepted_sense_ids = {
@@ -216,12 +242,10 @@ def inject_staged_entries_split(
             existing_attestation_ids.add(aid)
             injected_attestations += 1
 
-    with open(lexicon_file, "w", encoding="utf-8") as f:
-        json.dump(lexicon, f, indent=2, ensure_ascii=False)
-    with open(corpus_file, "w", encoding="utf-8") as f:
-        json.dump(corpus, f, indent=2, ensure_ascii=False)
-    with open(attestations_file, "w", encoding="utf-8") as f:
-        json.dump(attestations, f, indent=2, ensure_ascii=False)
+    for obj, path in ((lexicon, lexicon_file), (corpus, corpus_file), (attestations, attestations_file)):
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(obj, f, indent=2, ensure_ascii=False)
+            f.write("\n")
 
     if review and review_file:
         with open(review_file, "w", encoding="utf-8") as f:
@@ -230,6 +254,7 @@ def inject_staged_entries_split(
     print(f"Processed {total_processed} staged entries across files.")
     print(f"Injected entries: {injected_entries}")
     print(f"Skipped as junk (placeholders, no content): {junk_skipped}")
+    print(f"Skipped as already injected (entry ID known): {known_skipped}")
     print(f"Merged senses into existing headwords: {merged_senses}")
     print(f"Injected corpus rows: {injected_corpus}")
     print(f"Injected attestations: {injected_attestations}")
@@ -268,6 +293,8 @@ def parse_args():
         help="Comma-separated English word lists; missing files are skipped.",
     )
     parser.add_argument("--review-file", default="reports/inject_headword_review.json")
+    parser.add_argument("--removed", default="data/lexicon.removed.json",
+                        help="entries removed earlier; their IDs are not re-injected")
     return parser.parse_args()
 
 
@@ -290,4 +317,5 @@ if __name__ == "__main__":
         headword_check=args.headword_check,
         wordlist=words,
         review_file=args.review_file,
+        removed_file=args.removed,
     )

@@ -1,4 +1,4 @@
-"""Fix nine Jacottet (1906) entries with a wrong headword or a garbled gloss.
+"""Fix Jacottet (1906) entries with a wrong headword, gloss or part of speech.
 
 These were left over by the fragment repair: the gloss could not be joined
 because the headword itself was wrong (an English gloss word parsed as the
@@ -20,7 +20,7 @@ import shutil
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "export"))
-from pos import canonicalize_pos  # noqa: E402
+from pos import _label, canonicalize_pos  # noqa: E402
 
 # entry_id: dict(headword, gloss, noun_class, pos, fold_into, evidence)
 #   fold_into: the entry is the second line of another entry; its gloss is
@@ -34,8 +34,18 @@ FIXES = {
     "st_JAC_53d15f88": dict(headword="fatše", gloss="adv., on the ground, down", pos="adverb",
                             evidence='p.199: "fatše, adv., on the ground, down"; '
                                      'OCR read "Jat 8e" and wrapped the gloss after fariki'),
-    "st_JAC_4273fe63": dict(gloss="conj., that (expressing a fact, see L. 41, §3)", pos="conjunction",
+    # The four Mabille verbs merged into hoba are split off by
+    # pipeline/export/split_homographs.py; this entry is the conjunction only.
+    "st_JAC_4273fe63": dict(gloss="conj., that (expressing a fact, see L. 41, §3)", pos="conj.",
                             evidence='p.200: "hoba, conj., that (expressing a fact, see L. 41, §3)"'),
+    # The printed etymology uses a period slur for Nguni speakers; the gloss names the languages.
+    "st_JAC_16df2207": dict(gloss="lifaqane (from the Nguni languages), the wars of 1821-1825",
+                            evidence='p.199: "faqane (5) lifaqane (from the [Nguni]), the wars of 1821-1825"; '
+                                     'the gloss wraps across the column break'),
+    "st_JAC_5d432eb5": dict(fold_into="st_JAC_16df2207",
+                            evidence='"kathr), the wars of 1821-" is the second line of faqane'),
+    "st_JAC_72a2fac4": dict(headword="fariki", gloss="for., pig, pork",
+                            evidence='p.199: "fariki (5) lifariki, for., pig, pork"'),
     "st_JAC_37bfb550": dict(gloss="adj., great, big, old", pos="adjective",
                             evidence='p.200: "—holo, adj., great, big, old" (adjective root)'),
     "st_JAC_a234106a": dict(headword="katse", gloss="for., cat", noun_class="5",
@@ -58,6 +68,21 @@ FRAGMENTS = {
     "st_JAC_75cf3e9d": "mefnl, bashfal: end of lihlong",
     "st_JAC_36e8b0a9": "used|as: middle of sesu, parsed after sethunya",
 }
+
+
+def pos_list(raw):
+    """Canonical POS list for one raw tag or several; same-tag features are combined."""
+    out = {}
+    for r in [raw] if isinstance(raw, str) else raw:
+        for item in canonicalize_pos(r):
+            item.pop("source_tag", None)
+            if item["tag"] in out:
+                feats = out[item["tag"]].setdefault("features", [])
+                feats.extend(f for f in item.get("features", []) if f not in feats)
+                out[item["tag"]]["full"] = _label(item["tag"], feats)
+            else:
+                out[item["tag"]] = item
+    return list(out.values())
 
 
 def _set_headword(e, new):
@@ -92,12 +117,8 @@ def apply_fixes(lexicon, attestations, fixes=FIXES, fragments=FRAGMENTS):
             s["definition_en"] = fx["gloss"]
         if fx.get("noun_class"):
             e.setdefault("morphology", {})["noun_class"] = fx["noun_class"]
-        if fx.get("pos"):
-            tag = canonicalize_pos(fx["pos"])[0]
-            if len(e["senses"]) == 1:           # the parser's "noun" was a guess
-                e["pos"] = [tag]
-            elif all(p.get("tag") != tag["tag"] for p in e.get("pos", [])):
-                e["pos"] = e.get("pos", []) + [tag]   # merged entry: keep the other senses' tags
+        if fx.get("pos"):                       # replaces the parser's guessed "noun"
+            e["pos"] = pos_list(fx["pos"])
         s["gloss_source"] = "Jacottet 1906, corrected from the scan: " + fx["evidence"]
         fixed.append(eid)
     for eid, why in fragments.items():

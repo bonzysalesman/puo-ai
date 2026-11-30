@@ -8,6 +8,7 @@ from fix_jacottet_lost_glosses import FIXES, apply_fixes  # noqa: E402
 import repair_jacottet_fragments as rjf  # noqa: E402
 import review_jacottet_fragments as review  # noqa: E402
 import fix_jacottet_headwords as hw  # noqa: E402
+import fix_jacottet_split_lines as sl  # noqa: E402
 
 
 def entry(eid, st, defn):
@@ -106,8 +107,10 @@ class ReviewedFragmentTests(unittest.TestCase):
     def test_committed_lexicon_has_reviewed_glosses(self):
         path = Path(__file__).resolve().parents[2] / "data" / "lexicon.json"
         by_id = {e["entry_id"]: e for e in json.loads(path.read_text(encoding="utf-8"))}
+        import fix_jacottet_column_audit as later  # re-checked against the scan; its glosses win
+        import fix_jacottet_misread_headwords as reread
         for eid, (_k, gloss) in review.DECISIONS.items():
-            if gloss:
+            if gloss and eid not in later.FIX and eid not in later.DROP and eid not in reread.FIX:
                 self.assertEqual(by_id[eid]["senses"][0]["definition_en"], gloss)
 
 
@@ -127,6 +130,16 @@ class HeadwordFixTests(unittest.TestCase):
         self.assertEqual({e["entry_id"]: e["removed_reason"] for e in removed},
                          {"st_JAC_c": "jacottet_folded_into_st_JAC_b", "st_JAC_d": "jacottet_gloss_fragment"})
 
+    def test_pos_list_combines_verb_features(self):
+        self.assertEqual(hw.pos_list(["v. t.", "v.n.", "conj."]), [
+            {"tag": "verb", "full": "Verb (transitive, intransitive)", "features": ["transitive", "intransitive"]},
+            {"tag": "conjunction", "full": "Conjunction"}])
+
+    def test_committed_hoba_has_no_noun_tag(self):
+        path = Path(__file__).resolve().parents[2] / "data" / "lexicon.json"
+        hoba = next(e for e in json.loads(path.read_text(encoding="utf-8")) if e["entry_id"] == "st_JAC_4273fe63")
+        self.assertEqual([p["tag"] for p in hoba["pos"]], ["conjunction"])
+
     def test_attested_entries_are_not_removed(self):
         lex = [entry("st_JAC_b", "khabane", "a fine"), entry("st_JAC_c", "person", "; adj.")]
         atts = [{"attestation_id": "1", "sense_id": "st_JAC_c.s1", "corpus_id": "c"}]
@@ -145,6 +158,40 @@ class HeadwordFixTests(unittest.TestCase):
                 self.assertEqual(by_id[eid]["headword_sesotho"][0]["orthographic"], fx["headword"])
             if fx.get("gloss"):
                 self.assertEqual(by_id[eid]["senses"][0]["definition_en"], fx["gloss"])
+
+
+class SplitLineTests(unittest.TestCase):
+    def test_new_entries_fixes_and_fragment_records(self):
+        lex = [entry("st_JAC_676af5e6", "ngoan", "\u2019abo (1) banab\u2019abo,"),
+               entry("st_JAC_76053cdb", "brother", ", his sister")]
+        staged = {"st_JAC_88ffb4a4": {"entry_id": "st_JAC_88ffb4a4"}, "st_JAC_8f531bdc": {"entry_id": "st_JAC_8f531bdc"},
+                  "st_JAC_junk": {"entry_id": "st_JAC_junk"}}
+        out, removed, _ = sl.apply(lex, [], staged)
+        by = {e["entry_id"]: e for e in out}
+        self.assertEqual(by["st_JAC_676af5e6"]["headword_sesotho"][0]["orthographic"], "ngoan'abo")
+        self.assertNotIn("st_JAC_76053cdb", by)
+        new = by["st_JAC_88ffb4a4"]
+        self.assertEqual(new["senses"][0]["definition_en"], "banab'eno, your brother, your sister")
+        self.assertEqual(new["morphology"]["noun_class"], "1")
+        self.assertEqual({e["entry_id"]: e["removed_reason"] for e in removed}, {
+            "st_JAC_76053cdb": "jacottet_folded_into_st_JAC_676af5e6",
+            "st_JAC_8f531bdc": "jacottet_split_line_consumed",
+            "st_JAC_junk": "jacottet_fragment_never_injected"})
+
+    def test_rerun_adds_nothing(self):
+        lex = [entry("st_JAC_88ffb4a4", "ngoan'eno", "banab'eno, your brother, your sister")]
+        out, _, notes = sl.apply(lex, [], {})
+        self.assertEqual(len([e for e in out if e["entry_id"] == "st_JAC_88ffb4a4"]), 1)
+        self.assertTrue(any("already known" in n for n in notes))
+
+    def test_committed_lexicon_has_rebuilt_entries(self):
+        path = Path(__file__).resolve().parents[2] / "data"
+        by_id = {e["entry_id"]: e for e in json.loads((path / "lexicon.json").read_text(encoding="utf-8"))}
+        removed = {e["entry_id"] for e in json.loads((path / "lexicon.removed.json").read_text(encoding="utf-8"))}
+        for eid, (headword, gloss, *_rest) in sl.NEW.items():
+            self.assertEqual(by_id[eid]["headword_sesotho"][0]["orthographic"], headword)
+            self.assertEqual(by_id[eid]["senses"][0]["definition_en"], gloss)
+            self.assertNotIn(eid, removed)
 
 
 if __name__ == "__main__":

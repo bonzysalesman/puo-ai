@@ -14620,17 +14620,6 @@
     "method": "enricher_split_v1"
   },
   {
-    "attestation_id": "att_52829e4888657705",
-    "sense_id": "st_JAC_6747f30f_s1",
-    "corpus_id": "corpus_3fac19d9a3502dbe",
-    "source_raw": "Historical Batch Enrichment (Verse v1001027)",
-    "match_terms": [
-      "mo"
-    ],
-    "score": 1000.84,
-    "method": "enricher_split_v1"
-  },
-  {
     "attestation_id": "att_d75a633e6fd2f576",
     "sense_id": "st_JAC_848ce45a_s1",
     "corpus_id": "corpus_5269fbca25c8460a",
@@ -14650,17 +14639,6 @@
       "bosiu"
     ],
     "score": 1003.85,
-    "method": "enricher_split_v1"
-  },
-  {
-    "attestation_id": "att_c6879e870ea361fc",
-    "sense_id": "st_JAC_641ac3c5_s1",
-    "corpus_id": "corpus_69745ddfacf46bab",
-    "source_raw": "Historical Batch Enrichment (Verse v1001031)",
-    "match_terms": [
-      "ne"
-    ],
-    "score": 1000.35,
     "method": "enricher_split_v1"
   },
   {
@@ -14892,28 +14870,6 @@
       "molemo"
     ],
     "score": 1004.92,
-    "method": "enricher_split_v1"
-  },
-  {
-    "attestation_id": "att_81c06dcb6723078a",
-    "sense_id": "st_JAC_5b2da559_s1",
-    "corpus_id": "corpus_c29adeb43ce07a38",
-    "source_raw": "Historical Batch Enrichment (Verse v1001020)",
-    "match_terms": [
-      "li"
-    ],
-    "score": 1000.44,
-    "method": "enricher_split_v1"
-  },
-  {
-    "attestation_id": "att_e35958048cc69b6c",
-    "sense_id": "st_JAC_88f2853b_s1",
-    "corpus_id": "corpus_db59bbc7caf37fe2",
-    "source_raw": "Historical Batch Enrichment (Verse v1001019)",
-    "match_terms": [
-      "me"
-    ],
-    "score": 1001.44,
     "method": "enricher_split_v1"
   },
   {
