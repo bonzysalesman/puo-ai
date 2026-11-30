@@ -21,6 +21,14 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
         self.assertEqual((e["pos"], e["senses"][0]["definition_en"]), (pos, "to grow, to get old"))
         self.assertEqual(fm.apply([e]), [])
 
+    def test_fixes_gloss(self):
+        e = {"entry_id": "st_PAR_008f290b", "pos": [], "headword_sesotho": [{"orthographic": "ana"}],
+             "syllables": ["ana"], "morphology": {"root": "ana"},
+             "senses": [{"sense_id": "st_PAR_008f290b_s1", "definition_en": "to sweat", "sesotho_term": ["ana"]}]}
+        self.assertEqual(fm.apply([e]), [("st_PAR_008f290b", "ana", "ana")])
+        self.assertEqual(e["senses"][0]["definition_en"], "to swear")
+        self.assertEqual(fm.apply([e]), [])
+
     def test_committed_lexicon_is_corrected(self):
         lex = json.loads((ROOT / "data/lexicon.json").read_text(encoding="utf-8"))
         self.assertEqual(fm.apply(lex), [])

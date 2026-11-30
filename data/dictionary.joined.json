@@ -184580,17 +184580,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Roala",
+        "orthographic": "kôala",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Roala"
+      "kôala"
     ],
     "morphology": {
-      "root": "Roala",
+      "root": "kôala",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -184599,8 +184599,9 @@
         "sense_id": "st_PAR_84a38409_s1",
         "definition_en": "to shut",
         "sesotho_term": [
-          "Roala"
-        ]
+          "kôala"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.247"
       }
     ],
     "thesaurus": {
@@ -209712,17 +209713,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tsoha",
+        "orthographic": "tšôha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tsoha"
+      "tšôha"
     ],
     "morphology": {
-      "root": "tsoha",
+      "root": "tšôha",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "9"
     },
@@ -209731,8 +209732,9 @@
         "sense_id": "st_PAR_1e431485_s1",
         "definition_en": "to get frightened, to be startled",
         "sesotho_term": [
-          "tsoha"
-        ]
+          "tšôha"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.262"
       }
     ],
     "thesaurus": {
@@ -344674,11 +344676,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_008f290b_s1",
-        "definition_en": "to sweat",
+        "definition_en": "to swear",
         "sesotho_term": [
           "ana"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.240"
       }
     ],
     "thesaurus": {
