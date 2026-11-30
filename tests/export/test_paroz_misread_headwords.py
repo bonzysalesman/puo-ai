@@ -32,6 +32,18 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
     def test_committed_lexicon_is_corrected(self):
         lex = json.loads((ROOT / "data/lexicon.json").read_text(encoding="utf-8"))
         self.assertEqual(fm.apply(lex), [])
+        by_id = {e["entry_id"]: e for e in lex}
+        hw = lambda eid: by_id[eid]["headword_sesotho"][0]["orthographic"]  # noqa: E731
+        self.assertEqual([hw(eid) for eid in ("st_PAR_ed0b87cb", "st_PAR_060ba5cb", "st_PAR_1fecca9a")],
+                         ["bahōlō", "lĕfatšē", "mōshēmanē"])
+
+    def test_every_fix_changes_the_letters(self):
+        import unicodedata
+        base = lambda s: "".join(c for c in unicodedata.normalize("NFD", s)  # noqa: E731
+                                 if not unicodedata.combining(c) or c == "̌")  # keep š
+        same = [eid for eid, (old, new, gloss, _) in fm.FIX.items() if gloss is None and base(old) == base(new)]
+        self.assertEqual(same, [])
+        self.assertEqual(len(fm.FIX), 281)
 
 
 if __name__ == "__main__":
