@@ -146482,11 +146482,11 @@
     "senses": [
       {
         "sense_id": "st_JAC_20a82f1e_s1",
-        "definition_en": "mas/ba and lifsiba, feather",
+        "definition_en": "masiba and litšiba, feather",
         "sesotho_term": [
           "lesiba"
         ],
-        "gloss_source": "Jacottet 1906, continuation lines re-attached: feather; confirmed by column OCR, p.204"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.204"
       }
     ],
     "thesaurus": {
@@ -155216,33 +155216,34 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "adverb",
+        "full": "Adverb"
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "santhaa",
+        "orthographic": "santhao",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "santhaa"
+      "santhao"
     ],
     "morphology": {
-      "root": "santhaa",
+      "root": "santhao",
       "derivation": "Historical Entry (Jacottet 1906)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_JAC_17ddc47d_s1",
-        "definition_en": "see kasunthao",
+        "definition_en": "see kasanthao",
         "sesotho_term": [
-          "santhaa"
-        ]
+          "santhao"
+        ],
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.209"
       }
     ],
     "thesaurus": {

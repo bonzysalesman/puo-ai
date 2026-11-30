@@ -55,6 +55,12 @@ _ABBREV = [
     (r"\bloc\b(?!\.?\s*of)\.?", "noun", ["locative", "proper"], "loc."),
 ]
 
+# Cross-references the book prints without a label take the tag of the entry
+# they point to: "santhao, see kasanthao" (kasanthao, adv., backwards).
+UNLABELLED = {
+    "st_JAC_17ddc47d": ["adverb"],
+}
+
 
 def pos_from_gloss(gloss):
     """POS items for the labels in a Jacottet gloss, in order of appearance."""
@@ -104,7 +110,7 @@ def apply(lexicon, raw, staged):
         if not own:
             continue
         gloss = own[0]["definition_en"]
-        labels = pos_from_gloss(gloss)
+        labels = pos_from_gloss(gloss) or [_item(t, [], None) for t in UNLABELLED.get(eid, [])]
         klass = cls[eid]
         old_nc = e["morphology"].get("noun_class")
         if not klass and re.fullmatch(r"[1-8]", str(old_nc)) and labels and _starts_with_meaning(gloss):
