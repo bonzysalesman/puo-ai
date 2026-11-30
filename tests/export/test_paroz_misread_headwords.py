@@ -1,4 +1,5 @@
 import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -15,9 +16,9 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
              "syllables": ["héla"], "morphology": {"root": "héla"},
              "senses": [{"sense_id": "st_PAR_73801855_s1", "definition_en": "to grow, to get old",
                          "sesotho_term": ["héla"]}]}
-        self.assertEqual(fm.apply([e]), [("st_PAR_73801855", "héla", "hôla")])
+        self.assertEqual(fm.apply([e]), [("st_PAR_73801855", "héla", "hōla")])
         self.assertEqual((e["headword_sesotho"][0]["orthographic"], e["morphology"]["root"],
-                          e["senses"][0]["sesotho_term"]), ("hôla", "hôla", ["hôla"]))
+                          e["senses"][0]["sesotho_term"]), ("hōla", "hōla", ["hōla"]))
         self.assertEqual((e["pos"], e["senses"][0]["definition_en"]), (pos, "to grow, to get old"))
         self.assertEqual(fm.apply([e]), [])
 
@@ -65,13 +66,17 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
         self.assertEqual([e["entry_id"] for e in lex if e["entry_id"].startswith("st_PAR_")
                           and raw.search(e["senses"][0]["definition_en"])], [])
 
-    def test_every_fix_changes_the_letters(self):
-        import unicodedata
-        base = lambda s: "".join(c for c in unicodedata.normalize("NFD", s)  # noqa: E731
-                                 if not unicodedata.combining(c) or c == "̌")  # keep š
-        same = [eid for eid, (old, new, gloss, _) in fm.FIX.items() if gloss is None and base(old) == base(new)]
-        self.assertEqual(same, [])
-        self.assertEqual(len(fm.FIX), 644)
+    def test_every_fix_changes_something(self):
+        noop = [eid for eid, (old, new, gloss, _) in fm.FIX.items() if gloss is None and old == new]
+        self.assertEqual(noop, [])
+        self.assertEqual([new for _, new, _, _ in fm.FIX.values() if re.search("[éôÉÔ]", new)], [])
+        self.assertEqual(len(fm.FIX), 799)
+
+    def test_no_paroz_headword_has_ocr_marks(self):
+        lex = json.loads((ROOT / "data/lexicon.json").read_text(encoding="utf-8"))
+        hws = [e["headword_sesotho"][0]["orthographic"] for e in lex if e["entry_id"].startswith("st_PAR_")]
+        self.assertEqual([h for h in hws if re.search("[éôÉÔ]", h)], [])
+        self.assertTrue({"lēba", "latèla", "bōròkò", "qōsa", "-tōnana"} <= set(hws))
 
 
 if __name__ == "__main__":
