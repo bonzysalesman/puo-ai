@@ -39,6 +39,10 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
         gloss = lambda eid: by_id[eid]["senses"][0]["definition_en"]  # noqa: E731
         self.assertEqual([gloss(eid) for eid in ("st_PAR_6f0ea476", "st_PAR_f93d6526", "st_PAR_efefa59c")],
                          ["at home", "cl.6, wool", "to be cold"])
+        # read in the full pass on the images: headwords both OCR runs agreed on, Sesotho in etymologies
+        self.assertEqual([hw(eid) for eid in ("st_PAR_609b2696", "st_PAR_401e1292", "st_PAR_bb2e3101",
+                                              "st_PAR_f0a67aad")], ["lēihlò", "Lēkhōŏa", "qhana", "tšèla"])
+        self.assertEqual(gloss("st_PAR_8ce2b90d"), "cl.2, debt, guilt, adj., guilty [from hō lata, to fetch]")
 
     def test_sync_roots(self):
         e = {"entry_id": "st_PAR_x", "headword_sesotho": [{"orthographic": "bontša"}],
@@ -67,7 +71,7 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
                                  if not unicodedata.combining(c) or c == "̌")  # keep š
         same = [eid for eid, (old, new, gloss, _) in fm.FIX.items() if gloss is None and base(old) == base(new)]
         self.assertEqual(same, [])
-        self.assertEqual(len(fm.FIX), 469)
+        self.assertEqual(len(fm.FIX), 644)
 
 
 if __name__ == "__main__":

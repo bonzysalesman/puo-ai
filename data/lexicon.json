@@ -163874,17 +163874,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ahléla",
+        "orthographic": "ahlōla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ahléla"
+      "ahlōla"
     ],
     "morphology": {
-      "root": "ahléla",
+      "root": "ahlōla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -163893,8 +163893,9 @@
         "sense_id": "st_PAR_4f5e2cae_s1",
         "definition_en": "to judge",
         "sesotho_term": [
-          "ahléla"
-        ]
+          "ahlōla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.240"
       }
     ],
     "thesaurus": {
@@ -164116,7 +164117,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_90dc7d83_s1",
-        "definition_en": "to take to grazing grounds, to herd [from hé aldha]",
+        "definition_en": "to take to grazing grounds, to herd [from hō alōha]",
         "sesotho_term": [
           "alōsa"
         ],
@@ -164252,10 +164253,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_2418a972_s1",
-        "definition_en": "tt., to clothe (somebody) [caus. of hé apara]",
+        "definition_en": "to clothe (somebody) [caus. of hō apara]",
         "sesotho_term": [
           "apésa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.240"
       }
     ],
     "thesaurus": {
@@ -164297,7 +164299,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_d7cb0437_s1",
-        "definition_en": "to divide [caus. of #6 aréha]",
+        "definition_en": "to divide [caus. of hō arōha]",
         "sesotho_term": [
           "arōla"
         ],
@@ -164649,7 +164651,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_6391190f_s1",
-        "definition_en": "to catch frost (of plants) [pass. of hé baba]",
+        "definition_en": "to catch frost (of plants) [pass. of hō baba]",
         "sesotho_term": [
           "bajŏa"
         ],
@@ -165010,10 +165012,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_44f7a2a8_s1",
-        "definition_en": "t., to search, to look tor ; v.aux., almost",
+        "definition_en": "to search, to look for; v.aux., almost",
         "sesotho_term": [
           "batla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.240"
       },
       {
         "sense_id": "st_MAB_DEMO_f3d31e4c_s1",
@@ -165688,27 +165691,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "béchabéla",
+        "orthographic": "bōchabèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "béchabéla"
+      "bōchabèla"
     ],
     "morphology": {
-      "root": "béchabéla",
+      "root": "bōchabèla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "6"
     },
     "senses": [
       {
         "sense_id": "st_PAR_9c97830e_s1",
-        "definition_en": "cl.6, east [from h6é chaba, to rise]",
+        "definition_en": "cl.6, east [from hō chaba, to rise]",
         "sesotho_term": [
-          "béchabéla"
-        ]
+          "bōchabèla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.241"
       }
     ],
     "thesaurus": {
@@ -165843,7 +165847,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_97f30a8d_s1",
-        "definition_en": "to 8o back to ; v.aux., again [dir. of hé bdéa]",
+        "definition_en": "to go back to; v.aux., again [dir. of hō bōĕa]",
         "sesotho_term": [
           "bōela"
         ],
@@ -165941,11 +165945,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_df30bfe5_s1",
-        "definition_en": "‘cl. 6, anger, violence, bravery, sharpness ; adj., angry, violent, brave, sharp",
+        "definition_en": "cl.6, anger, violence, bravery, sharpness; adj., angry, violent, brave, sharp",
         "sesotho_term": [
           "bohalé"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: bohalé (ma-) n. ‘cl. 6, anger, violence, bravery, sharpness ; adj., angry, | violent, brave, sharp"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.241"
       }
     ],
     "thesaurus": {
@@ -166028,7 +166032,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_b490c40c_s1",
-        "definition_en": "cl.6, madness [from ho hlanya, to be mad]",
+        "definition_en": "cl.6, madness [from hō hlanya, to be mad]",
         "sesotho_term": [
           "bōhlanya"
         ],
@@ -166245,7 +166249,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_c0b8a415_s1",
-        "definition_en": "cl.6, prosperity, happiness [from 4/6 ikétla, to be well, at ease]",
+        "definition_en": "cl.6, prosperity, happiness [from hō ikètla, to be well, at ease]",
         "sesotho_term": [
           "bōikètlò"
         ],
@@ -166408,17 +166412,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "bokdlla",
+        "orthographic": "bòkòlla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "bokdlla"
+      "bòkòlla"
     ],
     "morphology": {
-      "root": "bokdlla",
+      "root": "bòkòlla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -166427,8 +166431,9 @@
         "sense_id": "st_PAR_381ac76c_s1",
         "definition_en": "to weep loudly, to bellow",
         "sesotho_term": [
-          "bokdlla"
-        ]
+          "bòkòlla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.241"
       }
     ],
     "thesaurus": {
@@ -166544,17 +166549,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "béléla",
+        "orthographic": "bōlèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "béléla"
+      "bōlèla"
     ],
     "morphology": {
-      "root": "béléla",
+      "root": "bōlèla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -166563,8 +166568,9 @@
         "sense_id": "st_PAR_5a3738b3_s1",
         "definition_en": "to say, to tell",
         "sesotho_term": [
-          "béléla"
-        ]
+          "bōlèla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.241"
       }
     ],
     "thesaurus": {
@@ -166585,17 +166591,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "bélelele",
+        "orthographic": "bōlelele",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "bélelele"
+      "bōlelele"
     ],
     "morphology": {
-      "root": "bélelele",
+      "root": "bōlelele",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "6"
     },
@@ -166604,8 +166610,9 @@
         "sense_id": "st_PAR_200ea854_s1",
         "definition_en": "cl.6, length [from —lelele, long]",
         "sesotho_term": [
-          "bélelele"
-        ]
+          "bōlelele"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.241"
       }
     ],
     "thesaurus": {
@@ -166630,27 +166637,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "bélélla",
+        "orthographic": "bōlèlla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "bélélla"
+      "bōlèlla"
     ],
     "morphology": {
-      "root": "bélélla",
+      "root": "bōlèlla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_82b39afa_s1",
-        "definition_en": "to tell to [dir. of 6 béléla]",
+        "definition_en": "to tell to [dir. of hō bōlèla]",
         "sesotho_term": [
-          "bélélla"
-        ]
+          "bōlèlla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.241"
       }
     ],
     "thesaurus": {
@@ -166829,7 +166837,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_d1716320_s1",
-        "definition_en": "to appear, to be evident [stat. of 5 bona)",
+        "definition_en": "to appear, to be evident [stat. of hō bòna]",
         "sesotho_term": [
           "bònahala"
         ],
@@ -166875,10 +166883,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_554dd0ba_s1",
-        "definition_en": "to light [from hé bona, to see]",
+        "definition_en": "to light [from hō bòna, to see]",
         "sesotho_term": [
           "bonésa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.241"
       }
     ],
     "thesaurus": {
@@ -166991,28 +167000,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "bdnngéé",
+        "orthographic": "bōnngŏē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "bdnngéé"
+      "bōnngŏē"
     ],
     "morphology": {
-      "root": "bdnngéé",
+      "root": "bōnngŏē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "6"
     },
     "senses": [
       {
         "sense_id": "st_PAR_bddb0cbc_s1",
-        "definition_en": "cl.6, oneness, unity ; ka bonngéé, adv., one by one [from —ngdé, one]",
+        "definition_en": "cl.6, oneness, unity; ka bōnngŏē, adv., one by one [from -ngŏē, one]",
         "sesotho_term": [
-          "bdnngéé"
+          "bōnngŏē"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: bdnngéé (no plur.) n. cl.6, oneness, unity ; ka bonngéé, adv., one by one | [from —ngdé, one]"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.241"
       }
     ],
     "thesaurus": {
@@ -167170,27 +167179,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "bépaki",
+        "orthographic": "bōpaki",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "bépaki"
+      "bōpaki"
     ],
     "morphology": {
-      "root": "bépaki",
+      "root": "bōpaki",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "6"
     },
     "senses": [
       {
         "sense_id": "st_PAR_a26bcb83_s1",
-        "definition_en": "cl.6, testimony [from 6 paka, to testify]",
+        "definition_en": "cl.6, testimony [from hō paka, to testify]",
         "sesotho_term": [
-          "bépaki"
-        ]
+          "bōpaki"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.242"
       }
     ],
     "thesaurus": {
@@ -167228,7 +167238,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_b1481c0c_s1",
-        "definition_en": "cl.6, life [from hd phéla, to live]",
+        "definition_en": "cl.6, life [from hō phēla, to live]",
         "sesotho_term": [
           "bōphēlò"
         ],
@@ -167663,10 +167673,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_a607d87a_s1",
-        "definition_en": "to talk to [caus. of hé bua}",
+        "definition_en": "to talk to [caus. of hō bua]",
         "sesotho_term": [
           "buisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.242"
       }
     ],
     "thesaurus": {
@@ -168190,11 +168201,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_d0cdc535_s1",
-        "definition_en": "to burn (something), to be hot [from hé cha, to burn]",
+        "definition_en": "to burn (something), to be hot [from hō cha, to burn]",
         "sesotho_term": [
           "chésa"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: chésa (chésitse) v.t., to burn (something), to be hot [from hé cha, | to burn]"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.242"
       }
     ],
     "thesaurus": {
@@ -168718,10 +168729,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_c38393c3_s1",
-        "definition_en": "to support, to defend [dir. of #6 éma, to stand]",
+        "definition_en": "to support, to defend [dir. of hō èma, to stand]",
         "sesotho_term": [
           "éméla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.242"
       }
     ],
     "thesaurus": {
@@ -169795,10 +169807,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_e07d4b14_s1",
-        "definition_en": "to surpass ; v.1., to pass",
+        "definition_en": "to surpass; v.i., to pass",
         "sesotho_term": [
           "feta"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.243"
       }
     ],
     "thesaurus": {
@@ -169979,10 +169992,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_f974c79c_s1",
-        "definition_en": "to arrive at, to reach [dir. of hé fihla] ; conj., until",
+        "definition_en": "to arrive at, to reach [dir. of hō fihla]; conj., until",
         "sesotho_term": [
           "fihléla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.243"
       }
     ],
     "thesaurus": {
@@ -170007,17 +170021,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Sofa",
+        "orthographic": "fōfa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Sofa"
+      "fōfa"
     ],
     "morphology": {
-      "root": "Sofa",
+      "root": "fōfa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -170026,8 +170040,9 @@
         "sense_id": "st_PAR_86e45c37_s1",
         "definition_en": "to fly",
         "sesotho_term": [
-          "Sofa"
-        ]
+          "fōfa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.243"
       }
     ],
     "thesaurus": {
@@ -170115,7 +170130,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_b42449e3_s1",
-        "definition_en": "to diminish, to lessen [caus. of hé fokdla]",
+        "definition_en": "to diminish, to lessen [caus. of hō fòkòla]",
         "sesotho_term": [
           "fokotsa"
         ],
@@ -170982,10 +170997,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_751bb336_s1",
-        "definition_en": "to get angry [from bdhalé, anger]",
+        "definition_en": "to get angry [from bōhalē, anger]",
         "sesotho_term": [
           "haléfa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.243"
       }
     ],
     "thesaurus": {
@@ -171372,10 +171388,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_654217e5_s1",
-        "definition_en": "to stick fast [intens. of hé hana, to refuse]",
+        "definition_en": "to stick fast [intens. of hō hana, to refuse]",
         "sesotho_term": [
           "hanélla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.244"
       }
     ],
     "thesaurus": {
@@ -172297,10 +172314,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_1f4ba43f_s1",
-        "definition_en": "to show, to offer [caus. of 26 hlaha}",
+        "definition_en": "to show, to offer [caus. of hō hlaha]",
         "sesotho_term": [
           "hlahisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.244"
       }
     ],
     "thesaurus": {
@@ -172597,17 +172615,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "hlalésa",
+        "orthographic": "hlalōsa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "hlalésa"
+      "hlalōsa"
     ],
     "morphology": {
-      "root": "hlalésa",
+      "root": "hlalōsa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -172616,8 +172634,9 @@
         "sense_id": "st_PAR_244c35d6_s1",
         "definition_en": "to explain",
         "sesotho_term": [
-          "hlalésa"
-        ]
+          "hlalōsa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.244"
       }
     ],
     "thesaurus": {
@@ -172792,7 +172811,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_36334d44_s1",
-        "definition_en": "to wash ‘",
+        "definition_en": "to wash",
         "sesotho_term": [
           "hlatsŏa"
         ],
@@ -172838,7 +172857,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_e0b65a96_s1",
-        "definition_en": "hlda (hidéle) v,t., to ascend, to climb",
+        "definition_en": "to ascend, to climb",
         "sesotho_term": [
           "hlŏa"
         ],
@@ -172930,7 +172949,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_f816d091_s1",
-        "definition_en": "to receive a blessing [from Alddhd, head and néld, easy, soft ; léhlohdndld, luck, blessing]",
+        "definition_en": "to receive a blessing [from hlòòhò, head and nòlò, easy, soft; lēhlòhònòlò, luck, blessing]",
         "sesotho_term": [
           "hlòhònòlòfala"
         ],
@@ -173021,7 +173040,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_8f36b6eb_s1",
-        "definition_en": "to be wanted, to die [stat. of hé hidka]",
+        "definition_en": "to be wanted, to die [stat. of hō hlòka]",
         "sesotho_term": [
           "hlòkahala"
         ],
@@ -173100,27 +173119,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "hléla",
+        "orthographic": "hlòla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "hléla"
+      "hlòla"
     ],
     "morphology": {
-      "root": "hléla",
+      "root": "hlòla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_e70f0a12_s1",
-        "definition_en": "to remain ; v. aux., continually",
+        "definition_en": "to remain; v.aux., continually",
         "sesotho_term": [
-          "hléla"
-        ]
+          "hlòla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -173610,7 +173630,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_dc23e7b6_s1",
-        "definition_en": "to shout to [from hé héa]",
+        "definition_en": "to shout to [from hō hōa]",
         "sesotho_term": [
           "hōeletsa"
         ],
@@ -174000,7 +174020,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_206c468a_s1",
-        "definition_en": "to remind of [caus. of hé hépéla}",
+        "definition_en": "to remind of [caus. of hō hōpōla]",
         "sesotho_term": [
           "hōpōtsa"
         ],
@@ -174287,27 +174307,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tkéla",
+        "orthographic": "ikèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tkéla"
+      "ikèla"
     ],
     "morphology": {
-      "root": "tkéla",
+      "root": "ikèla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_c04cf839_s1",
-        "definition_en": "to get away [pass. dir. of hd ea, to go)",
+        "definition_en": "to get away [pass. dir. of hō ea, to go]",
         "sesotho_term": [
-          "tkéla"
-        ]
+          "ikèla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -174332,17 +174353,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tkétla",
+        "orthographic": "ikètla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tkétla"
+      "ikètla"
     ],
     "morphology": {
-      "root": "tkétla",
+      "root": "ikètla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -174351,8 +174372,9 @@
         "sense_id": "st_PAR_f853b654_s1",
         "definition_en": "to be at ease, to be happy",
         "sesotho_term": [
-          "tkétla"
-        ]
+          "ikètla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -174394,10 +174416,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_b9d9908f_s1",
-        "definition_en": "to be too heavy for [from bétma, weight]",
+        "definition_en": "to be too heavy for [from bōima, weight]",
         "sesotho_term": [
           "iméla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -174484,11 +174507,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_40ea5f29_s1",
-        "definition_en": "to see for oneself, to beware [ref. dir. of hé bona, to see)",
+        "definition_en": "to see for oneself, to beware [ref. dir. of hō bòna, to see]",
         "sesotho_term": [
           "iponéla"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: iponéla (iponetsé) v.t., to see for oneself, to beware [ref. dir. of hé | bona, to see)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -174530,7 +174553,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_27c9062c_s1",
-        "definition_en": "to take to [caus. of hd €a, to go]",
+        "definition_en": "to take to [caus. of hō ĕa, to go]",
         "sesotho_term": [
           "isa"
         ],
@@ -174618,10 +174641,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_02d58952_s1",
-        "definition_en": "to learn [ref. of hé ruta, to teach]",
+        "definition_en": "to learn [ref. of hō ruta, to teach]",
         "sesotho_term": [
           "ithuta"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -174753,10 +174777,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_4640bb6a_s1",
-        "definition_en": "to. carry, to bear",
+        "definition_en": "to carry, to bear",
         "sesotho_term": [
           "jara"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -174991,27 +175016,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "kahlalo",
+        "orthographic": "kahlōlò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "kahlalo"
+      "kahlōlò"
     ],
     "morphology": {
-      "root": "kahlalo",
+      "root": "kahlōlò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
     "senses": [
       {
         "sense_id": "st_PAR_d6d3dd92_s1",
-        "definition_en": "cl.5, judgement [from hé ahléla, to judge]",
+        "definition_en": "cl.5, judgement [from hō ahlōla, to judge]",
         "sesotho_term": [
-          "kahlalo"
-        ]
+          "kahlōlò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -175308,7 +175334,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_498de567_s1",
-        "definition_en": "cl.5, answer [from hé araba, to answer)",
+        "definition_en": "cl.5, answer [from hō araba, to answer]",
         "sesotho_term": [
           "karabò"
         ],
@@ -175421,17 +175447,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Ratiba",
+        "orthographic": "katiba",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Ratiba"
+      "katiba"
     ],
     "morphology": {
-      "root": "Ratiba",
+      "root": "katiba",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -175440,8 +175466,9 @@
         "sense_id": "st_PAR_709c1ead_s1",
         "definition_en": "cl.5, hat",
         "sesotho_term": [
-          "Ratiba"
-        ]
+          "katiba"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -175609,7 +175636,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_48a0280a_s1",
-        "definition_en": "cl.5, \"intelligence, thinking {from hé éléllda, to observe]",
+        "definition_en": "cl.5, intelligence, thinking [from hō èlèllŏa, to observe]",
         "sesotho_term": [
           "kèlèllò"
         ],
@@ -175700,10 +175727,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_827f767c_s1",
-        "definition_en": "to put in, to introduce [caus. of hé kéna]",
+        "definition_en": "to put in, to introduce [caus. of hō kèna]",
         "sesotho_term": [
           "kenya"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -175907,17 +175935,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Rhahlana",
+        "orthographic": "khahlana",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Rhahlana"
+      "khahlana"
     ],
     "morphology": {
-      "root": "Rhahlana",
+      "root": "khahlana",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -175926,8 +175954,9 @@
         "sense_id": "st_PAR_5432f9c7_s1",
         "definition_en": "to meet with",
         "sesotho_term": [
-          "Rhahlana"
-        ]
+          "khahlana"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -175965,10 +175994,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_7c011e24_s1",
-        "definition_en": "cl.1 or 5, brother of a woman, sister of aman",
+        "definition_en": "cl.1 or 5, brother of a woman, sister of a man",
         "sesotho_term": [
           "khaitseli"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -176093,10 +176123,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_4b9ef7ad_s1",
-        "definition_en": "cl.5, dispute, contest [fromghd hana, to refuse]",
+        "definition_en": "cl.5, dispute, contest [from hō hana, to refuse]",
         "sesotho_term": [
           "khang"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -176269,7 +176300,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_93b428f9_s1",
-        "definition_en": "to divide, to cut, to decide [caus. of hd khaéha)",
+        "definition_en": "to divide, to cut, to decide [caus. of hō khaōha]",
         "sesotho_term": [
           "khaōla"
         ],
@@ -176311,7 +176342,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_4d07fd26_s1",
-        "definition_en": "cl.5, division, chapter [from hé khadla]",
+        "definition_en": "cl.5, division, chapter [from hō khaōla]",
         "sesotho_term": [
           "khaōlò"
         ],
@@ -176386,17 +176417,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Rhasa",
+        "orthographic": "khasa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Rhasa"
+      "khasa"
     ],
     "morphology": {
-      "root": "Rhasa",
+      "root": "khasa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -176405,8 +176436,9 @@
         "sense_id": "st_PAR_5de2f69a_s1",
         "definition_en": "to crawl",
         "sesotho_term": [
-          "Rhasa"
-        ]
+          "khasa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.247"
       }
     ],
     "thesaurus": {
@@ -176431,17 +176463,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Rhathala",
+        "orthographic": "khathala",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Rhathala"
+      "khathala"
     ],
     "morphology": {
-      "root": "Rhathala",
+      "root": "khathala",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -176450,8 +176482,9 @@
         "sense_id": "st_PAR_060f89d5_s1",
         "definition_en": "to get tired",
         "sesotho_term": [
-          "Rhathala"
-        ]
+          "khathala"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.247"
       }
     ],
     "thesaurus": {
@@ -176589,10 +176622,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_632684fe_s1",
-        "definition_en": "to miss (a road) ; v.i., to err",
+        "definition_en": "to miss (a road); v.i., to err",
         "sesotho_term": [
           "kheloha"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.247"
       }
     ],
     "thesaurus": {
@@ -176788,27 +176822,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Rhohld",
+        "orthographic": "khòhlò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Rhohld"
+      "khòhlò"
     ],
     "morphology": {
-      "root": "Rhohld",
+      "root": "khòhlò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
     "senses": [
       {
         "sense_id": "st_PAR_30c3168f_s1",
-        "definition_en": "cl.5, glen, gorge, valley .",
+        "definition_en": "cl.5, glen, gorge, valley",
         "sesotho_term": [
-          "Rhohld"
-        ]
+          "khòhlò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.247"
       }
     ],
     "thesaurus": {
@@ -176850,7 +176885,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_709666b5_s1",
-        "definition_en": "to convince (caus. of hd kholéa, to believe]",
+        "definition_en": "to convince [caus. of hō khòlŏa, to believe]",
         "sesotho_term": [
           "kholisa"
         ],
@@ -176892,7 +176927,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_8951780d_s1",
-        "definition_en": "cl.5, belief [from hd khdléa, to believe)",
+        "definition_en": "cl.5, belief [from hō khòlŏa, to believe]",
         "sesotho_term": [
           "khòlò"
         ],
@@ -176938,7 +176973,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_9170f602_s1",
-        "definition_en": "pass. to believe ; usually followed by the prep. ké",
+        "definition_en": "pass. to believe; usually followed by the prep. kē",
         "sesotho_term": [
           "khòlŏa"
         ],
@@ -177343,7 +177378,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_426ded50_s1",
-        "definition_en": "to encourage, to exhort [caus. of hd khd- thala]",
+        "definition_en": "to encourage, to exhort [caus. of hō khōthala]",
         "sesotho_term": [
           "khōthatsa"
         ],
@@ -177410,17 +177445,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Rhulu",
+        "orthographic": "khulu",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Rhulu"
+      "khulu"
     ],
     "morphology": {
-      "root": "Rhulu",
+      "root": "khulu",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -177429,8 +177464,9 @@
         "sense_id": "st_PAR_3e5df908_s1",
         "definition_en": "cl.5, tortoise",
         "sesotho_term": [
-          "Rhulu"
-        ]
+          "khulu"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.247"
       }
     ],
     "thesaurus": {
@@ -177560,7 +177596,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_279c2118_s1",
-        "definition_en": "to come back, te return",
+        "definition_en": "to come back, to return",
         "sesotho_term": [
           "khutla"
         ],
@@ -177714,17 +177750,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Réaé",
+        "orthographic": "kŏaē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Réaé"
+      "kŏaē"
     ],
     "morphology": {
-      "root": "Réaé",
+      "root": "kŏaē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -177733,8 +177769,9 @@
         "sense_id": "st_PAR_6d5a1df6_s1",
         "definition_en": "cl.5, tobacco",
         "sesotho_term": [
-          "Réaé"
-        ]
+          "kŏaē"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.247"
       }
     ],
     "thesaurus": {
@@ -177977,17 +178014,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Rokona",
+        "orthographic": "kōkōna",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Rokona"
+      "kōkōna"
     ],
     "morphology": {
-      "root": "Rokona",
+      "root": "kōkōna",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -177996,8 +178033,9 @@
         "sense_id": "st_PAR_de78d413_s1",
         "definition_en": "to chew, to masticate, to nibble",
         "sesotho_term": [
-          "Rokona"
-        ]
+          "kōkōna"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.247"
       }
     ],
     "thesaurus": {
@@ -178081,7 +178119,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_d53d9f10_s1",
-        "definition_en": "c.5, pig",
+        "definition_en": "cl.5, pig",
         "sesotho_term": [
           "kōlōbè"
         ],
@@ -178127,10 +178165,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_09facaf1_s1",
-        "definition_en": "to baptize [from h6 kéldba, to get wet]",
+        "definition_en": "to baptize [from hō kòlòba, to get wet]",
         "sesotho_term": [
           "kolobetsa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -178374,27 +178413,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Rotuld",
+        "orthographic": "kotulò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Rotuld"
+      "kotulò"
     ],
     "morphology": {
-      "root": "Rotuld",
+      "root": "kotulò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
     "senses": [
       {
         "sense_id": "st_PAR_f99a74d5_s1",
-        "definition_en": "cl.5, harvest [from hé kotula)",
+        "definition_en": "cl.5, harvest [from hō kotula]",
         "sesotho_term": [
-          "Rotuld"
-        ]
+          "kotulò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -178616,10 +178656,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_a8b00eb3_s1",
-        "definition_en": "to get lost, to go astray [stat. of 6 lahla}",
+        "definition_en": "to get lost, to go astray [stat. of hō lahla]",
         "sesotho_term": [
           "lahléha"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -179056,10 +179097,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_55184652_s1",
-        "definition_en": "to watch, to guard [dir. of hd léba, to go towards]",
+        "definition_en": "to watch, to guard [dir. of hō lēba, to go towards]",
         "sesotho_term": [
           "lébéla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -179143,10 +179185,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_806067fc_s1",
-        "definition_en": "cl. 3, mil",
+        "definition_en": "cl.3, milk",
         "sesotho_term": [
           "lébésé"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -179354,10 +179397,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_ea24a0f2_s1",
-        "definition_en": "cl. 3, candle, lamp (from hé béna, to see}",
+        "definition_en": "cl.3, candle, lamp [from hō bòna, to see]",
         "sesotho_term": [
           "léboné"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -179395,10 +179439,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_44a07f12_s1",
-        "definition_en": "cl. 3, Boer, ” Afrikander [A. Boer]",
+        "definition_en": "cl.3, Boer, Afrikander [A. Boer]",
         "sesotho_term": [
           "lé-Buru"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -179477,10 +179522,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_5ea63f69_s1",
-        "definition_en": "léele (ma-} n, cl.3, proverb, wisdom",
+        "definition_en": "cl.3, proverb, wisdom",
         "sesotho_term": [
           "léele"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -179518,7 +179564,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_d9333c00_s1",
-        "definition_en": "cl.3, journey [from hé éta, to travel]",
+        "definition_en": "cl.3, journey [from hō èta, to travel]",
         "sesotho_term": [
           "lĕètò"
         ],
@@ -179605,7 +179651,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_060ba5cb_s1",
-        "definition_en": "cl.3, earth [from fatgé, on the ground]",
+        "definition_en": "cl.3, earth [from fatšē, on the ground]",
         "sesotho_term": [
           "lĕfatšē"
         ],
@@ -179647,10 +179693,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_946ad482_s1",
-        "definition_en": "cl.3, vanity, nothingness [from fééla, only]",
+        "definition_en": "cl.3, vanity, nothingness [from fèèla, only]",
         "sesotho_term": [
           "léfééla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -179854,10 +179901,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_d25e73a4_s1",
-        "definition_en": "¢l.3, cave",
+        "definition_en": "cl.3, cave",
         "sesotho_term": [
           "léhaha"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -179936,10 +179984,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_01e2f093_s1",
-        "definition_en": "1.3, egg",
+        "definition_en": "cl.3, egg",
         "sesotho_term": [
           "léhé"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -180355,7 +180404,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_2f52e75a_s1",
-        "definition_en": "cl.3, heaven, sky, [from hdlimé, above]",
+        "definition_en": "cl.3, heaven, sky [from hōlimō, above]",
         "sesotho_term": [
           "lĕhōlimō"
         ],
@@ -180380,17 +180429,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "léthld",
+        "orthographic": "lēihlò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "léthld"
+      "lēihlò"
     ],
     "morphology": {
-      "root": "léthld",
+      "root": "lēihlò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -180399,8 +180448,9 @@
         "sense_id": "st_PAR_609b2696_s1",
         "definition_en": "cl.3, eye",
         "sesotho_term": [
-          "léthld"
-        ]
+          "lēihlò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.249"
       }
     ],
     "thesaurus": {
@@ -180568,10 +180618,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_dd9c4694_s1",
-        "definition_en": "1.3, branch",
+        "definition_en": "cl.3, branch",
         "sesotho_term": [
           "lékala"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.249"
       }
     ],
     "thesaurus": {
@@ -180621,10 +180672,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_c0183aa1_s1",
-        "definition_en": "to be equal, sufficient ; v.t., to be sufficient for:",
+        "definition_en": "to be equal, sufficient; v.t., to be sufficient for",
         "sesotho_term": [
           "lekana"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.249"
       }
     ],
     "thesaurus": {
@@ -180892,17 +180944,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lékhéaba",
+        "orthographic": "lĕkhŏaba",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lékhéaba"
+      "lĕkhŏaba"
     ],
     "morphology": {
-      "root": "lékhéaba",
+      "root": "lĕkhŏaba",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -180911,8 +180963,9 @@
         "sense_id": "st_PAR_a55ca76f_s1",
         "definition_en": "cl.3, crow",
         "sesotho_term": [
-          "lékhéaba"
-        ]
+          "lĕkhŏaba"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.249"
       }
     ],
     "thesaurus": {
@@ -180975,17 +181028,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Lĕkhŏa",
+        "orthographic": "Lēkhōŏa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Lĕkhŏa"
+      "Lēkhōŏa"
     ],
     "morphology": {
-      "root": "Lĕkhŏa",
+      "root": "Lēkhōŏa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -180994,7 +181047,7 @@
         "sense_id": "st_PAR_401e1292_s1",
         "definition_en": "cl.3, European",
         "sesotho_term": [
-          "Lĕkhŏa"
+          "Lēkhōŏa"
         ],
         "gloss_source": "Paroz 1946, re-read from the page image, p.249"
       }
@@ -181021,27 +181074,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lékhétla",
+        "orthographic": "lĕkhōtla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lékhétla"
+      "lĕkhōtla"
     ],
     "morphology": {
-      "root": "lékhétla",
+      "root": "lĕkhōtla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
     "senses": [
       {
         "sense_id": "st_PAR_0d67d325_s1",
-        "definition_en": "cl.3, court, tribunal ; kAdtla, adv., at cout",
+        "definition_en": "cl.3, court, tribunal; khōtla, adv., at court",
         "sesotho_term": [
-          "lékhétla"
-        ]
+          "lĕkhōtla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.249"
       }
     ],
     "thesaurus": {
@@ -181204,10 +181258,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_2220505a_s1",
-        "definition_en": "cl.3, reed enclosure before a hut, home.",
+        "definition_en": "cl.3, reed enclosure before a hut, home",
         "sesotho_term": [
           "lélapa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.249"
       }
     ],
     "thesaurus": {
@@ -181398,17 +181453,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lélimé",
+        "orthographic": "lēlimō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lélimé"
+      "lēlimō"
     ],
     "morphology": {
-      "root": "lélimé",
+      "root": "lēlimō",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -181417,8 +181472,9 @@
         "sense_id": "st_PAR_f9aad32d_s1",
         "definition_en": "cl.3, cannibal",
         "sesotho_term": [
-          "lélimé"
-        ]
+          "lēlimō"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.249"
       }
     ],
     "thesaurus": {
@@ -181497,7 +181553,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_8bc6995a_s1",
-        "definition_en": "1.3, mill",
+        "definition_en": "cl.3, mill",
         "sesotho_term": [
           "lĕlŏala"
         ],
@@ -181629,7 +181685,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_aac5e583_s1",
-        "definition_en": "to observe, to pay attention ta;",
+        "definition_en": "to observe, to pay attention to",
         "sesotho_term": [
           "lemōha"
         ],
@@ -181948,17 +182004,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "léntldané",
+        "orthographic": "lēntlŏanē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "léntldané"
+      "lēntlŏanē"
     ],
     "morphology": {
-      "root": "léntldané",
+      "root": "lēntlŏanē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -181967,8 +182023,9 @@
         "sense_id": "st_PAR_d1ee9e69_s1",
         "definition_en": "cl.3, toy house",
         "sesotho_term": [
-          "léntldané"
-        ]
+          "lēntlŏanē"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.249"
       }
     ],
     "thesaurus": {
@@ -182048,10 +182105,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_e1e20a53_s1",
-        "definition_en": "cl.3, marriage [from hé nyala, to marry]",
+        "definition_en": "cl.3, marriage [from hō nyala, to marry]",
         "sesotho_term": [
           "lényalo"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182072,17 +182130,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lééatla",
+        "orthographic": "lēŏatla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lééatla"
+      "lēŏatla"
     ],
     "morphology": {
-      "root": "lééatla",
+      "root": "lēŏatla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -182091,8 +182149,9 @@
         "sense_id": "st_PAR_7c035cde_s1",
         "definition_en": "cl.3, stupid, careless person",
         "sesotho_term": [
-          "lééatla"
-        ]
+          "lēŏatla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182113,17 +182172,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lédatlé",
+        "orthographic": "lēŏatlè",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lédatlé"
+      "lēŏatlè"
     ],
     "morphology": {
-      "root": "lédatlé",
+      "root": "lēŏatlè",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -182132,8 +182191,9 @@
         "sense_id": "st_PAR_988b66f9_s1",
         "definition_en": "cl.3, sea, ocean",
         "sesotho_term": [
-          "lédatlé"
-        ]
+          "lēŏatlè"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182283,17 +182343,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "légéba",
+        "orthographic": "lēqēba",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "légéba"
+      "lēqēba"
     ],
     "morphology": {
-      "root": "légéba",
+      "root": "lēqēba",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -182302,8 +182362,9 @@
         "sense_id": "st_PAR_a5ecd51d_s1",
         "definition_en": "cl.3, wound",
         "sesotho_term": [
-          "légéba"
-        ]
+          "lēqēba"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182324,17 +182385,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "légéphé",
+        "orthographic": "lēqèphè",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "légéphé"
+      "lēqèphè"
     ],
     "morphology": {
-      "root": "légéphé",
+      "root": "lēqèphè",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -182343,8 +182404,9 @@
         "sense_id": "st_PAR_e0d5b636_s1",
         "definition_en": "cl.3, page",
         "sesotho_term": [
-          "légéphé"
-        ]
+          "lēqèphè"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182466,10 +182528,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_da29d6aa_s1",
-        "definition_en": "1.3, wall",
+        "definition_en": "cl.3, wall",
         "sesotho_term": [
           "lérako"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182614,17 +182677,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lérdlé",
+        "orthographic": "lēròlè",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lérdlé"
+      "lēròlè"
     ],
     "morphology": {
-      "root": "lérdlé",
+      "root": "lēròlè",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -182633,8 +182696,9 @@
         "sense_id": "st_PAR_d333d49f_s1",
         "definition_en": "cl.3, last year’s calf",
         "sesotho_term": [
-          "lérdlé"
-        ]
+          "lēròlè"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182672,10 +182736,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_01970340_s1",
-        "definition_en": "cl.3, dust ; Lithdlé n. plur. cl.5, sweepings",
+        "definition_en": "cl.3, dust; lithōlē, n. plur. cl.5, sweepings",
         "sesotho_term": [
           "lérolé"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182713,10 +182778,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_edad9d20_s1",
-        "definition_en": "cl.3, drop [from 6 rétha, to drip]",
+        "definition_en": "cl.3, drop [from hō ròtha, to drip]",
         "sesotho_term": [
           "lérotholi"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182778,27 +182844,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lérumd",
+        "orthographic": "lērumò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lérumd"
+      "lērumò"
     ],
     "morphology": {
-      "root": "lérumd",
+      "root": "lērumò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
     "senses": [
       {
         "sense_id": "st_PAR_0ca18304_s1",
-        "definition_en": "cl.3, spear, assegai ;",
+        "definition_en": "cl.3, spear, assegai",
         "sesotho_term": [
-          "lérumd"
-        ]
+          "lērumò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182819,27 +182886,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lérud",
+        "orthographic": "lēruò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lérud"
+      "lēruò"
     ],
     "morphology": {
-      "root": "lérud",
+      "root": "lēruò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
     "senses": [
       {
         "sense_id": "st_PAR_e9950d89_s1",
-        "definition_en": "cl.3, wealth, riches [from 6 rua, to become rich]",
+        "definition_en": "cl.3, wealth, riches [from hō rua, to become rich]",
         "sesotho_term": [
-          "lérud"
-        ]
+          "lēruò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -182987,17 +183055,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lésapé",
+        "orthographic": "lēsapò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lésapé"
+      "lēsapò"
     ],
     "morphology": {
-      "root": "lésapé",
+      "root": "lēsapò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -183006,8 +183074,9 @@
         "sense_id": "st_PAR_edc08cc8_s1",
         "definition_en": "cl.3, bone",
         "sesotho_term": [
-          "lésapé"
-        ]
+          "lēsapò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -183419,7 +183488,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_19cceb0a_s1",
-        "definition_en": "cl.3, drunkard [from hé taha, to intoxicate]",
+        "definition_en": "cl.3, drunkard [from hō taha, to intoxicate]",
         "sesotho_term": [
           "lĕtahŏa"
         ],
@@ -183461,10 +183530,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_f9537232_s1",
-        "definition_en": "cl.3, red Kaffir ;",
+        "definition_en": "cl.3, red Kaffir",
         "sesotho_term": [
           "Létébelé"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -183502,7 +183572,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_d6c584fe_s1",
-        "definition_en": "cl.3, something ; generally used after a neg.v., with meaning of \"nothing\"",
+        "definition_en": "cl.3, something; generally used after a neg.v., with meaning of \"nothing\"",
         "sesotho_term": [
           "lĕthò"
         ],
@@ -183569,17 +183639,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "létlald",
+        "orthographic": "lētlalò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "létlald"
+      "lētlalò"
     ],
     "morphology": {
-      "root": "létlald",
+      "root": "lētlalò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -183588,8 +183658,9 @@
         "sense_id": "st_PAR_be144c97_s1",
         "definition_en": "cl.3, skin, leather",
         "sesotho_term": [
-          "létlald"
-        ]
+          "lētlalò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -183668,7 +183739,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_84309337_s1",
-        "definition_en": "cl.3, riches, treasure ;",
+        "definition_en": "cl.3, riches, treasure",
         "sesotho_term": [
           "lĕtlòtlò"
         ],
@@ -183710,7 +183781,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_79d53500_s1",
-        "definition_en": "cl.3, headman, councillor [from -téna, male, big]",
+        "definition_en": "cl.3, headman, councillor [from -tōna, male, big]",
         "sesotho_term": [
           "lĕtōna"
         ],
@@ -183756,10 +183827,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_882c1328_s1",
-        "definition_en": "to ring (a bell) [caus. of hé lla to cry, to resound]",
+        "definition_en": "to ring (a bell) [caus. of hō lla, to cry, to resound]",
         "sesotho_term": [
           "létsa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -183863,17 +183935,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "létséai",
+        "orthographic": "lētsŏai",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "létséai"
+      "lētsŏai"
     ],
     "morphology": {
-      "root": "létséai",
+      "root": "lētsŏai",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "3"
     },
@@ -183882,8 +183954,9 @@
         "sense_id": "st_PAR_cb9114a1_s1",
         "definition_en": "cl.3, salt",
         "sesotho_term": [
-          "létséai"
-        ]
+          "lētsŏai"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.250"
       }
     ],
     "thesaurus": {
@@ -184538,7 +184611,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_a9f65563_s1",
-        "definition_en": "to cause to fight, to combat [caus. of é dana}",
+        "definition_en": "to cause to fight, to combat [caus. of hō lŏana]",
         "sesotho_term": [
           "lŏantša"
         ],
@@ -184567,17 +184640,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "léha",
+        "orthographic": "lōha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "léha"
+      "lōha"
     ],
     "morphology": {
-      "root": "léha",
+      "root": "lōha",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -184586,8 +184659,9 @@
         "sense_id": "st_PAR_0cd7acbb_s1",
         "definition_en": "to weave, to plait",
         "sesotho_term": [
-          "léha"
-        ]
+          "lōha"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.251"
       }
     ],
     "thesaurus": {
@@ -184674,10 +184748,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_d53255b0_s1",
-        "definition_en": "to put right, to prepare [caus. of hé léka]",
+        "definition_en": "to put right, to prepare [caus. of hō lōka]",
         "sesotho_term": [
           "lokisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.251"
       }
     ],
     "thesaurus": {
@@ -184855,11 +184930,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_232ab362_s1",
-        "definition_en": "to be joyful ; v.t., to accept, to:believe; Luméla! plur. Lumélang! Good day!",
+        "definition_en": "to be joyful; v.t., to accept, to believe; Lumèla! plur. Lumèlang! Good day!",
         "sesotho_term": [
           "luméla"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: luméla (lumetsé) v.t., to be joyful ; v.t., to accept, to:believe; Luméla! | plur. Lumélang! Good day!"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.251"
       }
     ],
     "thesaurus": {
@@ -184901,10 +184976,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_bffd2811_s1",
-        "definition_en": "to agree [dir.rec. of 6 luméla]",
+        "definition_en": "to agree [dir.rec. of hō lumèla]",
         "sesotho_term": [
           "luméllana"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.251"
       }
     ],
     "thesaurus": {
@@ -184946,10 +185022,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_a48206f5_s1",
-        "definition_en": "to greet [caus. of hd. luméla]",
+        "definition_en": "to greet [caus. of hō lumèla]",
         "sesotho_term": [
           "lumelisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.251"
       }
     ],
     "thesaurus": {
@@ -185271,17 +185348,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "malémé",
+        "orthographic": "malōmè",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "malémé"
+      "malōmè"
     ],
     "morphology": {
-      "root": "malémé",
+      "root": "malōmè",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "1"
     },
@@ -185290,8 +185367,9 @@
         "sense_id": "st_PAR_bb213193_s1",
         "definition_en": "cl.1, maternal uncle",
         "sesotho_term": [
-          "malémé"
-        ]
+          "malōmè"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.251"
       }
     ],
     "thesaurus": {
@@ -185626,7 +185704,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_a0693012_s1",
-        "definition_en": "plur. cl.3, sadness [from A6é séaba, to be sad]",
+        "definition_en": "plur. cl.3, sadness [from hō sŏaba, to be sad]",
         "sesotho_term": [
           "masŏabi"
         ],
@@ -186151,7 +186229,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_40cd39e0_s1",
-        "definition_en": "cl.1, judge [from hé ahléla, to judge]",
+        "definition_en": "cl.1, judge [from hō ahlōla, to judge]",
         "sesotho_term": [
           "mŏahlōli"
         ],
@@ -186276,7 +186354,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_b118ed0a_s1",
-        "definition_en": "cl.1, traveller, visitor [from hé éta, to travel]",
+        "definition_en": "cl.1, traveller, visitor [from hō èta, to travel]",
         "sesotho_term": [
           "mōeti"
         ],
@@ -186696,10 +186774,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_cc4b17d4_s1",
-        "definition_en": "cl.t, herd",
+        "definition_en": "cl.1, herd",
         "sesotho_term": [
           "mohlapé"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.252"
       }
     ],
     "thesaurus": {
@@ -186737,7 +186816,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_ff227793_s1",
-        "definition_en": "perhaps; ka mdhloméng adv.. at one time [from mohla, time, epoch]",
+        "definition_en": "perhaps; ka mōhlomōng, adv., at one time [from mōhla, time, epoch]",
         "sesotho_term": [
           "mōhlomōng"
         ],
@@ -186779,7 +186858,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_cffb2c40_s1",
-        "definition_en": "cl. 2, fog",
+        "definition_en": "cl.2, fog",
         "sesotho_term": [
           "mōhōli"
         ],
@@ -186846,17 +186925,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "mohopeé",
+        "orthographic": "mōhòpè",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "mohopeé"
+      "mōhòpè"
     ],
     "morphology": {
-      "root": "mohopeé",
+      "root": "mōhòpè",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "2"
     },
@@ -186865,8 +186944,9 @@
         "sense_id": "st_PAR_406b64df_s1",
         "definition_en": "cl.2, drinking calabash",
         "sesotho_term": [
-          "mohopeé"
-        ]
+          "mōhòpè"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.252"
       }
     ],
     "thesaurus": {
@@ -186987,7 +187067,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_da32da05_s1",
-        "definition_en": "cl.i, son-in-law |",
+        "definition_en": "cl.1, son-in-law",
         "sesotho_term": [
           "mōkhŏenyana"
         ],
@@ -187237,7 +187317,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_56b537be_s1",
-        "definition_en": "cl.2, law [from hé6 laéa, to reprimand]",
+        "definition_en": "cl.2, law [from hō laĕa, to reprimand]",
         "sesotho_term": [
           "mōlaò"
         ],
@@ -187266,27 +187346,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "molaté",
+        "orthographic": "mōlatō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "molaté"
+      "mōlatō"
     ],
     "morphology": {
-      "root": "molaté",
+      "root": "mōlatō",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "2"
     },
     "senses": [
       {
         "sense_id": "st_PAR_8ce2b90d_s1",
-        "definition_en": "cl.2, debt, guilt, adj., guilty [from hé lata, to fetch]",
+        "definition_en": "cl.2, debt, guilt, adj., guilty [from hō lata, to fetch]",
         "sesotho_term": [
-          "molaté"
-        ]
+          "mōlatō"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.252"
       }
     ],
     "thesaurus": {
@@ -187324,7 +187405,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_540a0718_s1",
-        "definition_en": "cl.2, temptation [from /6 léka, to try]",
+        "definition_en": "cl.2, temptation [from hō lēka, to try]",
         "sesotho_term": [
           "mōlēkò"
         ],
@@ -187408,10 +187489,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_870bd8c0_s1",
-        "definition_en": "cl.1, ploughman, peasant [from /é léma, to cultivate]",
+        "definition_en": "cl.1, ploughman, peasant [from hō lēma, to cultivate]",
         "sesotho_term": [
           "molémi"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.252"
       }
     ],
     "thesaurus": {
@@ -187453,7 +187535,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_ddebef2d_s1",
-        "definition_en": "cl. 2, goodness ; adj. good, kind",
+        "definition_en": "cl.2, goodness; adj. good, kind",
         "sesotho_term": [
           "mōlēmò"
         ],
@@ -187495,7 +187577,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_d5c18e59_s1",
-        "definition_en": "cl.2, granary [from hé lika, to surround]",
+        "definition_en": "cl.2, granary [from hō lika, to surround]",
         "sesotho_term": [
           "mōlikò"
         ],
@@ -187621,7 +187703,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_01613eb8_s1",
-        "definition_en": "cl.1 oe cer, evil-doer",
+        "definition_en": "cl.1, sorcerer, evil-doer",
         "sesotho_term": [
           "mōloi"
         ],
@@ -187835,10 +187917,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_153bee20_s1",
-        "definition_en": "cl.2, sweetness ; adj. good to eat, sweet, nice",
+        "definition_en": "cl.2, sweetness; adj. good to eat, sweet, nice",
         "sesotho_term": [
           "monaté"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.253"
       }
     ],
     "thesaurus": {
@@ -187876,7 +187959,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_34cedf0e_s1",
-        "definition_en": "cl. 2, deserter, lazy person [from /dé ngala, to sulk, to run away]",
+        "definition_en": "cl.2, deserter, lazy person [from hō ngala, to sulk, to run away]",
         "sesotho_term": [
           "mōngala"
         ],
@@ -188252,7 +188335,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_03d1e81f_s1",
-        "definition_en": "cl. 2, reward, pay, salary [from /6 putsa, to reward]",
+        "definition_en": "cl.2, reward, pay, salary [from hō putsa, to reward]",
         "sesotho_term": [
           "mōputsò"
         ],
@@ -188336,7 +188419,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_c04461a9_s1",
-        "definition_en": "cl. 1 and 3, chief, king",
+        "definition_en": "cl.1 and 3, chief, king",
         "sesotho_term": [
           "mōrèna"
         ],
@@ -188378,7 +188461,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_b759a72d_s1",
-        "definition_en": "cl.2, plan, ‘purpose [from 46 réra, to plan]",
+        "definition_en": "cl.2, plan, purpose [from hō rèra, to plan]",
         "sesotho_term": [
           "mōrèrò"
         ],
@@ -188420,10 +188503,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_95b17ead_s1",
-        "definition_en": "cl.2, ‘dis",
+        "definition_en": "cl.2, dish",
         "sesotho_term": [
           "morifi"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.253"
       }
     ],
     "thesaurus": {
@@ -188610,27 +188694,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "morut",
+        "orthographic": "mōrui",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "morut"
+      "mōrui"
     ],
     "morphology": {
-      "root": "morut",
+      "root": "mōrui",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "1"
     },
     "senses": [
       {
         "sense_id": "st_PAR_b39a135e_s1",
-        "definition_en": "cl.1, rich person [from Aé rua, to get rich]",
+        "definition_en": "cl.1, rich person [from hō rua, to get rich]",
         "sesotho_term": [
-          "morut"
-        ]
+          "mōrui"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.253"
       }
     ],
     "thesaurus": {
@@ -188710,7 +188795,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_181c0d90_s1",
-        "definition_en": "cl.i, woman",
+        "definition_en": "cl.1, woman",
         "sesotho_term": [
           "mōsali"
         ],
@@ -188752,7 +188837,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_98d449bd_s1",
-        "definition_en": "cl.1, old woman [from mésali, -hélé . old]",
+        "definition_en": "cl.1, old woman [from mōsali, -hōlō, old]",
         "sesotho_term": [
           "mōsali-mōhōlō"
         ],
@@ -188794,7 +188879,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_bc8b514d_s1",
-        "definition_en": "cl.2, work [from hé sebetsa, to work]",
+        "definition_en": "cl.2, work [from hō sebetsa, to work]",
         "sesotho_term": [
           "mōsebetsi"
         ],
@@ -188836,7 +188921,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_1fecca9a_s1",
-        "definition_en": "cl.l, boy",
+        "definition_en": "cl.1, boy",
         "sesotho_term": [
           "mōshēmanē"
         ],
@@ -189074,27 +189159,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "motséharé",
+        "orthographic": "mōtšēharē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "motséharé"
+      "mōtšēharē"
     ],
     "morphology": {
-      "root": "motséharé",
+      "root": "mōtšēharē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "2"
     },
     "senses": [
       {
         "sense_id": "st_PAR_ea9c2fb4_s1",
-        "definition_en": "cl.2, noon ; adv., at midday, in day time",
+        "definition_en": "cl.2, noon; adv., at midday, in day time",
         "sesotho_term": [
-          "motséharé"
-        ]
+          "mōtšēharē"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.254"
       }
     ],
     "thesaurus": {
@@ -189199,17 +189285,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "motsOallé",
+        "orthographic": "mōtsŏallè",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "motsOallé"
+      "mōtsŏallè"
     ],
     "morphology": {
-      "root": "motsOallé",
+      "root": "mōtsŏallè",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "1 and 2"
     },
@@ -189218,8 +189304,9 @@
         "sense_id": "st_PAR_af5b81c9_s1",
         "definition_en": "cl.1 and 2, friend",
         "sesotho_term": [
-          "motsOallé"
-        ]
+          "mōtsŏallè"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.254"
       }
     ],
     "thesaurus": {
@@ -189868,10 +189955,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_1384c94d_s1",
-        "definition_en": "to become numerous [from -ngeta]",
+        "definition_en": "to become numerous [from -ngata]",
         "sesotho_term": [
           "ngatafala"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.254"
       }
     ],
     "thesaurus": {
@@ -189993,7 +190081,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_6b771d9c_s1",
-        "definition_en": "cl.1, girl [from ngéana]",
+        "definition_en": "cl.1, girl [from ngŏana]",
         "sesotho_term": [
           "ngŏanana"
         ],
@@ -190192,17 +190280,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "nkhoné",
+        "orthographic": "nkhōnō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "nkhoné"
+      "nkhōnō"
     ],
     "morphology": {
-      "root": "nkhoné",
+      "root": "nkhōnō",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "1"
     },
@@ -190211,8 +190299,9 @@
         "sense_id": "st_PAR_998e243d_s1",
         "definition_en": "cl.1, my grandmother",
         "sesotho_term": [
-          "nkhoné"
-        ]
+          "nkhōnō"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.254"
       }
     ],
     "thesaurus": {
@@ -190378,10 +190467,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_be46d39c_s1",
-        "definition_en": "cl.5, bee ; plur., honey",
+        "definition_en": "cl.5, bee; plur., honey",
         "sesotho_term": [
           "notsi"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.255"
       }
     ],
     "thesaurus": {
@@ -190545,7 +190635,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_0c3ff5fc_s1",
-        "definition_en": "cl.5 and 3, hut, house ; tlung, locat., in the house",
+        "definition_en": "cl.5 and 3, hut, house; tlung, locat., in the house",
         "sesotho_term": [
           "ntlō"
         ],
@@ -190682,11 +190772,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_9c8b8b7f_s1",
-        "definition_en": "to marry (a woman); hd nyalda, v.pass., to be married (by a man)",
+        "definition_en": "to marry (a woman); hō nyalŏa, v.pass., to be married (by a man)",
         "sesotho_term": [
           "nyala"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: nyala (nyetsé) v.t., to marry (a woman); hd nyalda, v.pass., to be | married (by a man)- :"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.255"
       }
     ],
     "thesaurus": {
@@ -191031,7 +191121,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_33ef71a7_s1",
-        "definition_en": "to go up along [caus. of hd nydloha]",
+        "definition_en": "to go up along [caus. of hō nyōlōha]",
         "sesotho_term": [
           "nyōlōsa"
         ],
@@ -191077,7 +191167,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_cb0dd8f5_s1",
-        "definition_en": "pass., to : ecome thirsty",
+        "definition_en": "pass., to become thirsty",
         "sesotho_term": [
           "nyòrŏa"
         ],
@@ -191190,27 +191280,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ohol",
+        "orthographic": "oho!",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ohol"
+      "oho!"
     ],
     "morphology": {
-      "root": "ohol",
+      "root": "oho!",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_eeac7203_s1",
-        "definition_en": "o}",
+        "definition_en": "o!",
         "sesotho_term": [
-          "ohol"
-        ]
+          "oho!"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.255"
       }
     ],
     "thesaurus": {
@@ -191321,17 +191412,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Omana",
+        "orthographic": "òmana",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Omana"
+      "òmana"
     ],
     "morphology": {
-      "root": "Omana",
+      "root": "òmana",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -191340,8 +191431,9 @@
         "sense_id": "st_PAR_ca9dfb23_s1",
         "definition_en": "to grumble",
         "sesotho_term": [
-          "Omana"
-        ]
+          "òmana"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.255"
       }
     ],
     "thesaurus": {
@@ -191425,10 +191517,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_acb76626_s1",
-        "definition_en": "become lean",
+        "definition_en": "to become lean",
         "sesotho_term": [
           "ota"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.255"
       }
     ],
     "thesaurus": {
@@ -191516,7 +191609,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_35394725_s1",
-        "definition_en": "to stretch, to put straight [invers. of hd tla}",
+        "definition_en": "to stretch, to put straight [invers. of hō òtla]",
         "sesotho_term": [
           "otlōlla"
         ],
@@ -191691,10 +191784,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_c98e0293_s1",
-        "definition_en": "cl.5, witness [from hé paka, to testify]",
+        "definition_en": "cl.5, witness [from hō paka, to testify]",
         "sesotho_term": [
           "paki"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.255"
       }
     ],
     "thesaurus": {
@@ -191818,7 +191912,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_e47e4f21_s1",
-        "definition_en": "cl.5, number [from hé bala, to count]",
+        "definition_en": "cl.5, number [from hō bala, to count]",
         "sesotho_term": [
           "palò"
         ],
@@ -191905,10 +191999,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_eedd98a9_s1",
-        "definition_en": "1.5, play, game [from hé bapala, to play]",
+        "definition_en": "cl.5, play, game [from hō bapala, to play]",
         "sesotho_term": [
           "papali"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -191933,17 +192028,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "pagama",
+        "orthographic": "paqama",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "pagama"
+      "paqama"
     ],
     "morphology": {
-      "root": "pagama",
+      "root": "paqama",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -191952,8 +192047,9 @@
         "sense_id": "st_PAR_f08ed03c_s1",
         "definition_en": "to lie on one’s stomach",
         "sesotho_term": [
-          "pagama"
-        ]
+          "paqama"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -192147,17 +192243,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "pelé",
+        "orthographic": "pēlō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "pelé"
+      "pēlō"
     ],
     "morphology": {
-      "root": "pelé",
+      "root": "pēlō",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -192166,8 +192262,9 @@
         "sense_id": "st_PAR_854561d5_s1",
         "definition_en": "cl.5, heart",
         "sesotho_term": [
-          "pelé"
-        ]
+          "pēlō"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -192188,17 +192285,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ped",
+        "orthographic": "peō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ped"
+      "peō"
     ],
     "morphology": {
-      "root": "ped",
+      "root": "peō",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -192207,8 +192304,9 @@
         "sense_id": "st_PAR_4471a4bf_s1",
         "definition_en": "cl.5, seed",
         "sesotho_term": [
-          "ped"
-        ]
+          "peō"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -192418,10 +192516,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_10885b94_s1",
-        "definition_en": "to hasten ; aux., quickly",
+        "definition_en": "to hasten; aux., quickly",
         "sesotho_term": [
           "phakisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -192951,7 +193050,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_818cd060_s1",
-        "definition_en": "to save [caus. of hd phaléha]",
+        "definition_en": "to save [caus. of hō phōlōha]",
         "sesotho_term": [
           "phōlōsa"
         ],
@@ -192980,17 +193079,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "phémila",
+        "orthographic": "phōmōla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "phémila"
+      "phōmōla"
     ],
     "morphology": {
-      "root": "phémila",
+      "root": "phōmōla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -192999,8 +193098,9 @@
         "sense_id": "st_PAR_0be78dfe_s1",
         "definition_en": "to rest",
         "sesotho_term": [
-          "phémila"
-        ]
+          "phōmōla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -193216,7 +193316,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_fc3b67e2_s1",
-        "definition_en": "cl.5, public assembly, call [from /é bitsa, to call]",
+        "definition_en": "cl.5, public assembly, call [from hō bitsa, to call]",
         "sesotho_term": [
           "pitsò"
         ],
@@ -193300,7 +193400,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_1d673ee3_s1",
-        "definition_en": "cl.5, saying [from hé baléla, to say}",
+        "definition_en": "cl.5, saying [from hō bōlèla, to say]",
         "sesotho_term": [
           "pōlèlò"
         ],
@@ -193325,17 +193425,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "pondé",
+        "orthographic": "pòndò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "pondé"
+      "pòndò"
     ],
     "morphology": {
-      "root": "pondé",
+      "root": "pòndò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -193344,8 +193444,9 @@
         "sense_id": "st_PAR_2ed061ed_s1",
         "definition_en": "cl.5, pound [A. pond]",
         "sesotho_term": [
-          "pondé"
-        ]
+          "pòndò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -193600,7 +193701,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_066f37c2_s1",
-        "definition_en": "cl.5, question [from hé bétsa, to ask]",
+        "definition_en": "cl.5, question [from hō bōtsa, to ask]",
         "sesotho_term": [
           "pōtsò"
         ],
@@ -193715,27 +193816,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "pud",
+        "orthographic": "può",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "pud"
+      "può"
     ],
     "morphology": {
-      "root": "pud",
+      "root": "può",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
     "senses": [
       {
         "sense_id": "st_PAR_cf11e1c3_s1",
-        "definition_en": "cl.5, word, language [from 6 bua, to speak]",
+        "definition_en": "cl.5, word, language [from hō bua, to speak]",
         "sesotho_term": [
-          "pud"
-        ]
+          "può"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -193956,10 +194058,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_21bb9050_s1",
-        "definition_en": "‘to begin, to attack",
+        "definition_en": "to begin, to attack",
         "sesotho_term": [
           "qala"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -193997,7 +194100,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_2fb32d5a_s1",
-        "definition_en": "cl. 5, beginning [from hé qala]",
+        "definition_en": "cl.5, beginning [from hō qala]",
         "sesotho_term": [
           "qalò"
         ],
@@ -194267,7 +194370,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_b210479e_s1",
-        "definition_en": "cl.5, end [from he qgeta]",
+        "definition_en": "cl.5, end [from hō qèta]",
         "sesotho_term": [
           "qètèllò"
         ],
@@ -194358,11 +194461,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_65f4b2a6_s1",
-        "definition_en": "to disperse, to waste [from h6 ghala, to disperse]",
+        "definition_en": "to disperse, to waste [from hō qhala, to disperse]",
         "sesotho_term": [
           "qhalanya"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: qhalanya (qhalantse) v.t., to disperse, to waste [from h6 ghala, to | disperse]"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -194383,17 +194486,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ghana",
+        "orthographic": "qhana",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ghana"
+      "qhana"
     ],
     "morphology": {
-      "root": "ghana",
+      "root": "qhana",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -194402,8 +194505,9 @@
         "sense_id": "st_PAR_bb2e3101_s1",
         "definition_en": "cl.5, saddle",
         "sesotho_term": [
-          "ghana"
-        ]
+          "qhana"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -194428,27 +194532,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ghanéha",
+        "orthographic": "qhanèha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ghanéha"
+      "qhanèha"
     ],
     "morphology": {
-      "root": "ghanéha",
+      "root": "qhanèha",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_53f813a9_s1",
-        "definition_en": "to. saddle up [from ghana]",
+        "definition_en": "to saddle up [from qhana]",
         "sesotho_term": [
-          "ghanéha"
-        ]
+          "qhanèha"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -194473,27 +194578,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ghandlla",
+        "orthographic": "qhanōlla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ghandlla"
+      "qhanōlla"
     ],
     "morphology": {
-      "root": "ghandlla",
+      "root": "qhanōlla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_8269f170_s1",
-        "definition_en": "t., to off-saddle [from ghana]",
+        "definition_en": "to off-saddle [from qhana]",
         "sesotho_term": [
-          "ghandlla"
-        ]
+          "qhanōlla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -194535,7 +194641,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_89dc68d8_s1",
-        "definition_en": "t., to pull down (a house, etc.)",
+        "definition_en": "to pull down (a house, etc.)",
         "sesotho_term": [
           "qhaqhōlla"
         ],
@@ -194564,17 +194670,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ghéba",
+        "orthographic": "qhōba",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ghéba"
+      "qhōba"
     ],
     "morphology": {
-      "root": "ghéba",
+      "root": "qhōba",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -194583,8 +194689,9 @@
         "sense_id": "st_PAR_530d3d1e_s1",
         "definition_en": "to drive, to urge",
         "sesotho_term": [
-          "ghéba"
-        ]
+          "qhōba"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -194622,7 +194729,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_aa3308a5_s1",
-        "definition_en": "\"cl. 5, fortress, natural stronghold",
+        "definition_en": "cl.5, fortress, natural stronghold",
         "sesotho_term": [
           "qhoboshēanē"
         ],
@@ -194651,17 +194758,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ghotsa",
+        "orthographic": "qhotsa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ghotsa"
+      "qhotsa"
     ],
     "morphology": {
-      "root": "ghotsa",
+      "root": "qhotsa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -194670,8 +194777,9 @@
         "sense_id": "st_PAR_37be7b67_s1",
         "definition_en": "to hatch",
         "sesotho_term": [
-          "ghotsa"
-        ]
+          "qhotsa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -195026,10 +195134,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_dfa14012_s1",
-        "definition_en": "to be lovable [stat. of hd rata]",
+        "definition_en": "to be lovable [stat. of hō rata]",
         "sesotho_term": [
           "rateha"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -195071,10 +195180,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_b115f71c_s1",
-        "definition_en": "to say, to think ; pass. hd thoé",
+        "definition_en": "to say, to think; pass. hō thŏē",
         "sesotho_term": [
           "ré"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -195203,10 +195313,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_fe2fa569_s1",
-        "definition_en": "to sell [caus. of hé réka]",
+        "definition_en": "to sell [caus. of hō rèka]",
         "sesotho_term": [
           "rekisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -195413,27 +195524,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "réalla",
+        "orthographic": "rŏalla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "réalla"
+      "rŏalla"
     ],
     "morphology": {
-      "root": "réalla",
+      "root": "rŏalla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_ba98d9d6_s1",
-        "definition_en": "to gather firewood [from hé réala}",
+        "definition_en": "to gather firewood [from hō rŏala]",
         "sesotho_term": [
-          "réalla"
-        ]
+          "rŏalla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -196092,10 +196204,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_c54a27bc_s1",
-        "definition_en": "cl.4, dress, clothes [from hé apara, to dress}",
+        "definition_en": "cl.4, dress, clothes [from hō apara, to dress]",
         "sesotho_term": [
           "séaparo"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.258"
       }
     ],
     "thesaurus": {
@@ -196178,10 +196291,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_38eca1ac_s1",
-        "definition_en": "cl.4, place, space ; adv., some way off",
+        "definition_en": "cl.4, place, space; adv., some way off",
         "sesotho_term": [
           "sébaka"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.258"
       }
     ],
     "thesaurus": {
@@ -196306,10 +196420,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_a7aee3bf_s1",
-        "definition_en": "to use, to let work [from hé sebetsa, to work}",
+        "definition_en": "to use, to let work [from hō sebetsa, to work]",
         "sesotho_term": [
           "sebelisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.258"
       }
     ],
     "thesaurus": {
@@ -196474,10 +196589,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_d09bfef8_s1",
-        "definition_en": "cl.4, hail .",
+        "definition_en": "cl.4, hail",
         "sesotho_term": [
           "séfako"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.258"
       }
     ],
     "thesaurus": {
@@ -196808,7 +196924,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_8638bd98_s1",
-        "definition_en": "cl.4, troop, group [from hé hlopha, to arrange.",
+        "definition_en": "cl.4, troop, group [from hō hlòpha, to arrange]",
         "sesotho_term": [
           "sēhlòpha"
         ],
@@ -196891,7 +197007,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_85175f7b_s1",
-        "definition_en": "cl.4, walking stick [from 6 ikékétléla, to lean on a stick]",
+        "definition_en": "cl.4, walking stick [from hō ikòkòtlèla, to lean on a stick]",
         "sesotho_term": [
           "sēikòkòtlèlò"
         ],
@@ -197184,10 +197300,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_946b23fc_s1",
-        "definition_en": "cl.4, spring, year [from 6 léma, to cultivate]",
+        "definition_en": "cl.4, spring, year [from hō lēma, to cultivate]",
         "sesotho_term": [
           "sélémo"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.258"
       }
     ],
     "thesaurus": {
@@ -197440,7 +197557,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_68cf4f0a_s1",
-        "definition_en": "to get spoiled, damaged (stat. of 6 sénya]",
+        "definition_en": "to get spoiled, damaged [stat. of hō sēnya]",
         "sesotho_term": [
           "sēnyèha"
         ],
@@ -197651,10 +197768,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_577086e8_s1",
-        "definition_en": "to-swim",
+        "definition_en": "to swim",
         "sesotho_term": [
           "sésa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.259"
       }
     ],
     "thesaurus": {
@@ -198129,28 +198247,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "sétfOantso",
+        "orthographic": "sētšŏantšo",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "sétfOantso"
+      "sētšŏantšo"
     ],
     "morphology": {
-      "root": "sétfOantso",
+      "root": "sētšŏantšo",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "4"
     },
     "senses": [
       {
         "sense_id": "st_PAR_4256ca56_s1",
-        "definition_en": "cl.4, picture, image, parable [from Ad t#ana, to look alike]",
+        "definition_en": "cl.4, picture, image, parable [from hō tšŏana, to look alike]",
         "sesotho_term": [
-          "sétfOantso"
+          "sētšŏantšo"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: sétfOantso (li-) n. cl.4, picture, image, parable [from Ad t#ana, to look | alike]"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.259"
       }
     ],
     "thesaurus": {
@@ -198171,17 +198289,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "sétuld",
+        "orthographic": "sētulò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "sétuld"
+      "sētulò"
     ],
     "morphology": {
-      "root": "sétuld",
+      "root": "sētulò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "4"
     },
@@ -198190,8 +198308,9 @@
         "sense_id": "st_PAR_dbed093d_s1",
         "definition_en": "cl.4, chair, bench [A. stoel]",
         "sesotho_term": [
-          "sétuld"
-        ]
+          "sētulò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.259"
       }
     ],
     "thesaurus": {
@@ -198576,27 +198695,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "sitéléa",
+        "orthographic": "sitèlŏa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "sitéléa"
+      "sitèlŏa"
     ],
     "morphology": {
-      "root": "sitéléa",
+      "root": "sitèlŏa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_PAR_e4a57372_s1",
-        "definition_en": "to sin against [dir. of hé sitda, to be unable to)",
+        "definition_en": "to sin against [dir. of hō sitŏa, to be unable to]",
         "sesotho_term": [
-          "sitéléa"
-        ]
+          "sitèlŏa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.259"
       }
     ],
     "thesaurus": {
@@ -199035,7 +199155,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_8a3bc5a7_s1",
-        "definition_en": "to tear [caus. of hd tabdha)",
+        "definition_en": "to tear [caus. of hō tabōha]",
         "sesotho_term": [
           "tabōla"
         ],
@@ -199060,27 +199180,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "taéld",
+        "orthographic": "taèlò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "taéld"
+      "taèlò"
     ],
     "morphology": {
-      "root": "taéld",
+      "root": "taèlò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
     "senses": [
       {
         "sense_id": "st_PAR_7eb3a288_s1",
-        "definition_en": "cl.5, order [from 6 laéla, to give orders)",
+        "definition_en": "cl.5, order [from hō laèla, to give orders]",
         "sesotho_term": [
-          "taéld"
-        ]
+          "taèlò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.259"
       }
     ],
     "thesaurus": {
@@ -199205,10 +199326,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_4d91cc06_s1",
-        "definition_en": "cl.5, desire, wish [from hé lakatsa, to desire]",
+        "definition_en": "cl.5, desire, wish [from hō lakatsa, to desire]",
         "sesotho_term": [
           "takatso"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.259"
       }
     ],
     "thesaurus": {
@@ -199468,10 +199590,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_051d731d_s1",
-        "definition_en": "cl.5, cultivation, agriculture [from hé léma, to cuitivate :",
+        "definition_en": "cl.5, cultivation, agriculture [from hō lēma, to cultivate]",
         "sesotho_term": [
           "témo"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -199642,10 +199765,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_d79c421c_s1",
-        "definition_en": "to enjoy [dir. of hé thaba}",
+        "definition_en": "to enjoy [dir. of hō thaba]",
         "sesotho_term": [
           "thabéla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -199683,7 +199807,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_8a51f652_s1",
-        "definition_en": "1.5, joy [from Aé thaba}",
+        "definition_en": "cl.5, joy [from hō thaba]",
         "sesotho_term": [
           "thabò"
         ],
@@ -199895,10 +200019,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_3427ed5c_s1",
-        "definition_en": "cl.5, price [from #6 réka, to buy]",
+        "definition_en": "cl.5, price [from hō rèka, to buy]",
         "sesotho_term": [
           "théko"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -200030,10 +200155,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_890ef44e_s1",
-        "definition_en": "to go down along [vaus. of hé thedhal}",
+        "definition_en": "to go down along [caus. of hō theōha]",
         "sesotho_term": [
           "theosa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -200210,11 +200336,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_fe5b2dd1_s1",
-        "definition_en": "cl.5 and 3, side ; thékd, kathdko, adv., aside ; thakd ha, ka thoko hé, prep., beside",
+        "definition_en": "cl.5 and 3, side; thōkò, kathōkò, adv., aside; thōkò hō, ka thōkò hō, prep., beside",
         "sesotho_term": [
           "thoko"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: thoko (ma—) n. cl.5 and 3, side ; ... thakd ha, | ka thoko hé, prep., beside"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -200280,17 +200406,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "théléana",
+        "orthographic": "thōlŏana",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "théléana"
+      "thōlŏana"
     ],
     "morphology": {
-      "root": "théléana",
+      "root": "thōlŏana",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -200299,8 +200425,9 @@
         "sense_id": "st_PAR_973a0420_s1",
         "definition_en": "cl.5, fruit",
         "sesotho_term": [
-          "théléana"
-        ]
+          "thōlŏana"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -200424,7 +200551,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_79ab2c32_s1",
-        "definition_en": "cl.5, help [from hé thusa]",
+        "definition_en": "cl.5, help [from hō thusa]",
         "sesotho_term": [
           "thusò"
         ],
@@ -200449,17 +200576,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "thutd",
+        "orthographic": "thutò",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "thutd"
+      "thutò"
     ],
     "morphology": {
-      "root": "thutd",
+      "root": "thutò",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -200468,8 +200595,9 @@
         "sense_id": "st_PAR_a9687123_s1",
         "definition_en": "cl.5, teaching, lesson, religion",
         "sesotho_term": [
-          "thutd"
-        ]
+          "thutò"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -200598,10 +200726,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_9d606ad2_s1",
-        "definition_en": "to strengthen [caus. of hé ti€a]",
+        "definition_en": "to strengthen [caus. of hō tiĕa]",
         "sesotho_term": [
           "tiisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -200919,10 +201048,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_753da698_s1",
-        "definition_en": "to bind, to tie [intens. of 16 tlama]",
+        "definition_en": "to bind, to tie [intens. of hō tlama]",
         "sesotho_term": [
           "tlamélla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -201093,10 +201223,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_942294e5_s1",
-        "definition_en": "to bring [caus. of 46 tia, to come)",
+        "definition_en": "to bring [caus. of hō tla, to come]",
         "sesotho_term": [
           "tlisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -201121,17 +201252,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tléaéla",
+        "orthographic": "tlŏaèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tléaéla"
+      "tlŏaèla"
     ],
     "morphology": {
-      "root": "tléaéla",
+      "root": "tlŏaèla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -201140,8 +201271,9 @@
         "sense_id": "st_PAR_41c8a5f3_s1",
         "definition_en": "to become used to",
         "sesotho_term": [
-          "tléaéla"
-        ]
+          "tlŏaèla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -201183,10 +201315,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_cfdfba84_s1",
-        "definition_en": "to depart, to leave [invers.of hd tla, to come]",
+        "definition_en": "to depart, to leave [invers. of hō tla, to come]",
         "sesotho_term": [
           "tloha"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -201228,10 +201361,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_569b73ce_s1",
-        "definition_en": "to let go, to leave [di. of hé tlohal",
+        "definition_en": "to let go, to leave [dir. of hō tlōha]",
         "sesotho_term": [
           "tlohéla"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -201363,7 +201497,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_bb6cf5a7_s1",
-        "definition_en": "to take away, to remove [invers. caus. of hé tla, to come]",
+        "definition_en": "to take away, to remove [invers. caus. of hō tla, to come]",
         "sesotho_term": [
           "tlōsa"
         ],
@@ -201409,11 +201543,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_149596c4_s1",
-        "definition_en": "to anoint with fat [caus. of Aé tléla, to anoint oneself]",
+        "definition_en": "to anoint with fat [caus. of hō tlòla, to anoint oneself]",
         "sesotho_term": [
           "tlotsa"
         ],
-        "gloss_source": "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: tlotsa (tlotsitse) v.t., to anoint with fat [caus. of Aé tléla, to anoint | oneself}"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -201434,17 +201568,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tééba",
+        "orthographic": "tŏèba",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tééba"
+      "tŏèba"
     ],
     "morphology": {
-      "root": "tééba",
+      "root": "tŏèba",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -201453,8 +201587,9 @@
         "sense_id": "st_PAR_2578814f_s1",
         "definition_en": "cl.5, mouse",
         "sesotho_term": [
-          "tééba"
-        ]
+          "tŏèba"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -201492,7 +201627,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_f77ea0d0_s1",
-        "definition_en": "cl.5, right [from hé loka, to become right]",
+        "definition_en": "cl.5, right [from hō lōka, to become right]",
         "sesotho_term": [
           "tōkèlò"
         ],
@@ -202099,17 +202234,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tséla",
+        "orthographic": "tšèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tséla"
+      "tšèla"
     ],
     "morphology": {
-      "root": "tséla",
+      "root": "tšèla",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -202118,8 +202253,9 @@
         "sense_id": "st_PAR_f0a67aad_s1",
         "definition_en": "to pour",
         "sesotho_term": [
-          "tséla"
-        ]
+          "tšèla"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -202278,17 +202414,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tsépa",
+        "orthographic": "tšèpa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tsépa"
+      "tšèpa"
     ],
     "morphology": {
-      "root": "tsépa",
+      "root": "tšèpa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -202297,8 +202433,9 @@
         "sense_id": "st_PAR_d1b4b41f_s1",
         "definition_en": "to trust, to hope",
         "sesotho_term": [
-          "tsépa"
-        ]
+          "tšèpa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -202319,17 +202456,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tsépé",
+        "orthographic": "tšēpē",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tsépé"
+      "tšēpē"
     ],
     "morphology": {
-      "root": "tsépé",
+      "root": "tšēpē",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "5"
     },
@@ -202338,8 +202475,9 @@
         "sense_id": "st_PAR_e1ef4fef_s1",
         "definition_en": "cl.5, iron, metal, bell",
         "sesotho_term": [
-          "tsépé"
-        ]
+          "tšēpē"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -202419,10 +202557,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_c35f4f85_s1",
-        "definition_en": "cl.5, locust ‘",
+        "definition_en": "cl.5, locust",
         "sesotho_term": [
           "tsié"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -202627,17 +202766,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tsda",
+        "orthographic": "tsŏa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tsda"
+      "tsŏa"
     ],
     "morphology": {
-      "root": "tsda",
+      "root": "tsŏa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -202646,8 +202785,9 @@
         "sense_id": "st_PAR_15889b59_s1",
         "definition_en": "to go out, to come from ; v.aux., just",
         "sesotho_term": [
-          "tsda"
-        ]
+          "tsŏa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -202718,17 +202858,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tsdala",
+        "orthographic": "tsŏala",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tsdala"
+      "tsŏala"
     ],
     "morphology": {
-      "root": "tsdala",
+      "root": "tsŏala",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -202737,8 +202877,9 @@
         "sense_id": "st_PAR_94b3289f_s1",
         "definition_en": "to beget, to give birth to",
         "sesotho_term": [
-          "tsdala"
-        ]
+          "tsŏala"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
       }
     ],
     "thesaurus": {
@@ -203219,17 +203360,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tsOma",
+        "orthographic": "tsōma",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tsOma"
+      "tsōma"
     ],
     "morphology": {
-      "root": "tsOma",
+      "root": "tsōma",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -203238,8 +203379,9 @@
         "sense_id": "st_PAR_36b357a0_s1",
         "definition_en": "to hunt",
         "sesotho_term": [
-          "tsOma"
-        ]
+          "tsōma"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.262"
       }
     ],
     "thesaurus": {
@@ -203635,7 +203777,7 @@
     "senses": [
       {
         "sense_id": "st_PAR_8788409d_s1",
-        "definition_en": "to be heard, to be comprehensible [stat. of hé utloa]",
+        "definition_en": "to be heard, to be comprehensible [stat. of hō utlŏa]",
         "sesotho_term": [
           "utlŏahala"
         ],
@@ -203681,10 +203823,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_39f0d733_s1",
-        "definition_en": "to cause to hear or fee) [caus. of 46 utlda]",
+        "definition_en": "to cause to hear or feel [caus. of hō utlŏa]",
         "sesotho_term": [
           "utloisa"
-        ]
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.262"
       }
     ],
     "thesaurus": {
@@ -203755,17 +203898,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "utsda",
+        "orthographic": "utsŏa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "utsda"
+      "utsŏa"
     ],
     "morphology": {
-      "root": "utsda",
+      "root": "utsŏa",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -203774,8 +203917,9 @@
         "sense_id": "st_PAR_58ca94cb_s1",
         "definition_en": "to steal",
         "sesotho_term": [
-          "utsda"
-        ]
+          "utsŏa"
+        ],
+        "gloss_source": "Paroz 1946, re-read from the page image, p.262"
       }
     ],
     "thesaurus": {
@@ -338368,11 +338512,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_3fc9b9e3_s1",
-        "definition_en": "aux, even, moreover, then",
+        "definition_en": "even, moreover, then",
         "sesotho_term": [
           "ba"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.240"
       }
     ],
     "thesaurus": {
@@ -338549,11 +338693,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_a33b8b32_s1",
-        "definition_en": "to send back [caus. of 46 bdéa, to return]",
+        "definition_en": "to send back [caus. of hō bōĕa, to return]",
         "sesotho_term": [
           "busa"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.242"
       }
     ],
     "thesaurus": {
@@ -338985,11 +339129,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_fc33f28a_s1",
-        "definition_en": "c1.5, hour [E. hour]",
+        "definition_en": "cl.5, hour [E. hour]",
         "sesotho_term": [
           "hora"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
       }
     ],
     "thesaurus": {
@@ -339412,11 +339556,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_082a26da_s1",
-        "definition_en": "cl.5, act, deed [from hé etsa, to do]",
+        "definition_en": "cl.5, act, deed [from hō etsa, to do]",
         "sesotho_term": [
           "ketso"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
       }
     ],
     "thesaurus": {
@@ -339498,11 +339642,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_6285e618_s1",
-        "definition_en": "cl.5, lamb [from nku, sheep}",
+        "definition_en": "cl.5, lamb [from nku, sheep]",
         "sesotho_term": [
           "konyana"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
       }
     ],
     "thesaurus": {
@@ -340148,11 +340292,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_116e3fd2_s1",
-        "definition_en": "cl.2, time, epoch ; ka méhla, always ; /é ka méhla 6 le",
+        "definition_en": "cl.2, time, epoch; ka mēhla, always; lē ka mōhla ō le mōng, adv., never; mōhla, conj., when",
         "sesotho_term": [
           "mohla"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.252"
       }
     ],
     "thesaurus": {
@@ -340191,11 +340335,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_d86d652c_s1",
-        "definition_en": "cl.1, young man [from méhlanka]",
+        "definition_en": "cl.1, young man [from mōhlanka]",
         "sesotho_term": [
           "mohlankana"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.252"
       }
     ],
     "thesaurus": {
@@ -340363,11 +340507,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_441ae64b_s1",
-        "definition_en": "cl. 1, herdboy (dim. of mélisa]",
+        "definition_en": "cl.1, herdboy [dim. of mōlisa]",
         "sesotho_term": [
           "molisana"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.253"
       }
     ],
     "thesaurus": {
@@ -340581,11 +340725,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_9a787fe3_s1",
-        "definition_en": "cl.!, son",
+        "definition_en": "cl.1, son",
         "sesotho_term": [
           "mora"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.253"
       }
     ],
     "thesaurus": {
@@ -340624,11 +340768,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_a2eeed56_s1",
-        "definition_en": "cl. 2, summer pastures",
+        "definition_en": "cl.2, summer pastures",
         "sesotho_term": [
           "moraka"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.253"
       }
     ],
     "thesaurus": {
@@ -340667,11 +340811,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_0e5dc65b_s1",
-        "definition_en": "cl.1 , daughter",
+        "definition_en": "cl.1, daughter",
         "sesotho_term": [
           "morali"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.253"
       }
     ],
     "thesaurus": {
@@ -340710,11 +340854,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_e0eb2db5_s1",
-        "definition_en": "cl. 2, vine, creeper",
+        "definition_en": "cl.2, vine, creeper",
         "sesotho_term": [
           "morara"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.253"
       }
     ],
     "thesaurus": {
@@ -340968,11 +341112,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_61170896_s1",
-        "definition_en": "cl.5, gift [from hé fa, to give]",
+        "definition_en": "cl.5, gift [from hō fa, to give]",
         "sesotho_term": [
           "mpho"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.254"
       }
     ],
     "thesaurus": {
@@ -341315,11 +341459,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_71d85e6a_s1",
-        "definition_en": "cl.5, water pot, pitcher [from 6 kha, to draw water]",
+        "definition_en": "cl.5, water pot, pitcher [from hō kha, to draw water]",
         "sesotho_term": [
           "nkho"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.254"
       }
     ],
     "thesaurus": {
@@ -341791,11 +341935,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_ba61ad6c_s1",
-        "definition_en": "cl.5, hyena :",
+        "definition_en": "cl.5, hyena",
         "sesotho_term": [
           "phiri"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -341834,11 +341978,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_0aa4a809_s1",
-        "definition_en": "cl.5, song [from hé bina, to sing]",
+        "definition_en": "cl.5, song [from hō bina, to sing]",
         "sesotho_term": [
           "pina"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -341920,11 +342064,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_40cd27e7_s1",
-        "definition_en": "cl.5, goat ;",
+        "definition_en": "cl.5, goat",
         "sesotho_term": [
           "poli"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
       }
     ],
     "thesaurus": {
@@ -342006,11 +342150,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_5a2c1c83_s1",
-        "definition_en": "ci.5, rain",
+        "definition_en": "cl.5, rain",
         "sesotho_term": [
           "pula"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.257"
       }
     ],
     "thesaurus": {
@@ -342081,17 +342225,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "réma",
+        "orthographic": "rōma",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "réma"
+      "rōma"
     ],
     "morphology": {
-      "root": "réma",
+      "root": "rōma",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "unknown"
     },
@@ -342100,9 +342244,9 @@
         "sense_id": "st_PAR_da0cd07c_s1",
         "definition_en": "to send",
         "sesotho_term": [
-          "réma"
+          "rōma"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.258"
       }
     ],
     "thesaurus": {
@@ -342273,11 +342417,11 @@
     "senses": [
       {
         "sense_id": "st_PAR_5e8198a1_s1",
-        "definition_en": "cl.5, will [from Hé rata, to like]",
+        "definition_en": "cl.5, will [from hō rata, to like]",
         "sesotho_term": [
           "thato"
         ],
-        "gloss_source": "Paroz 1946; recovered 2026-11-30 (dropped by the old same-spelling inject rule)"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.260"
       }
     ],
     "thesaurus": {
@@ -344022,28 +344166,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Musisi",
+        "orthographic": "'Musisi",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Musisi"
+      "'Musisi"
     ],
     "morphology": {
-      "root": "Musisi",
+      "root": "'Musisi",
       "derivation": "Historical Entry (Paroz 1946)",
       "noun_class": "1"
     },
     "senses": [
       {
         "sense_id": "st_PAR_c8dc0fe5_s1",
-        "definition_en": "Babusisi, cl.1, Resident Commissioner",
+        "definition_en": "cl.1, Resident Commissioner",
         "sesotho_term": [
-          "Musisi"
+          "'Musisi"
         ],
-        "gloss_source": "Paroz 1946, rebuilt from a split line: ' Musisi (Babusisi) n. cl.1, Resident Commissioner"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.254"
       }
     ],
     "thesaurus": {
