@@ -36,6 +36,17 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
         hw = lambda eid: by_id[eid]["headword_sesotho"][0]["orthographic"]  # noqa: E731
         self.assertEqual([hw(eid) for eid in ("st_PAR_ed0b87cb", "st_PAR_060ba5cb", "st_PAR_1fecca9a")],
                          ["bahōlō", "lĕfatšē", "mōshēmanē"])
+        gloss = lambda eid: by_id[eid]["senses"][0]["definition_en"]  # noqa: E731
+        self.assertEqual([gloss(eid) for eid in ("st_PAR_6f0ea476", "st_PAR_f93d6526", "st_PAR_efefa59c")],
+                         ["at home", "cl.6, wool", "to be cold"])
+
+    def test_no_paroz_gloss_is_a_raw_line(self):
+        import re
+        lab = r"(n\.|v\.|V\.|adv\.|adj\.|conj\.|pron\.|prep\.|interj\.|interr\.|verb\.|tt\.|locat\.)"
+        raw = re.compile(r"^(?!cl\.|plur\.|1\.\d)[^\s,(;?]+(?:\s+[^\s,(;?]+)?\s*(\([^)]*\)\s*\.?)?\s*[,.]?\s*" + lab)
+        lex = json.loads((ROOT / "data/lexicon.json").read_text(encoding="utf-8"))
+        self.assertEqual([e["entry_id"] for e in lex if e["entry_id"].startswith("st_PAR_")
+                          and raw.search(e["senses"][0]["definition_en"])], [])
 
     def test_every_fix_changes_the_letters(self):
         import unicodedata
@@ -43,7 +54,7 @@ class ParozMisreadHeadwordTests(unittest.TestCase):
                                  if not unicodedata.combining(c) or c == "̌")  # keep š
         same = [eid for eid, (old, new, gloss, _) in fm.FIX.items() if gloss is None and base(old) == base(new)]
         self.assertEqual(same, [])
-        self.assertEqual(len(fm.FIX), 281)
+        self.assertEqual(len(fm.FIX), 445)
 
 
 if __name__ == "__main__":

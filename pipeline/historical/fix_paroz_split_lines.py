@@ -29,6 +29,11 @@ from fix_jacottet_headwords import pos_list  # noqa: E402
 STAGED = "historical/staged/staged_paroz_final.json"
 SOURCE = "Paroz 1946, wrapped line re-attached from paroz_vocab_raw.json: "
 
+
+def _reread(sense):
+    """True when fix_paroz_misread_headwords has re-read this gloss from the page image."""
+    return str(sense.get("gloss_source", "")).startswith("Paroz 1946, re-read from the page image")
+
 # host entry_id: (text appended to its gloss, POS fix or None, fragment staged id, raw line pair)
 APPEND = {
     "st_PAR_90dc7d83": ("to herd [from hé aldha]", "v. t.", "st_PAR_7dbc23a3",
@@ -97,7 +102,7 @@ def apply(lexicon, removed, staged):
             notes.append(f"{eid}: not found")
             continue
         s = e["senses"][0]
-        if not s["definition_en"].rstrip().endswith(text):
+        if not _reread(s) and not s["definition_en"].rstrip().endswith(text):
             s["definition_en"] = s["definition_en"].rstrip() + " " + text
             s["gloss_source"] = SOURCE + raw
         if pos:
@@ -108,8 +113,9 @@ def apply(lexicon, removed, staged):
         if e is None:
             notes.append(f"{eid}: not found")
             continue
-        e["senses"][0]["definition_en"] = gloss
-        e["senses"][0]["gloss_source"] = SOURCE + raw
+        if not _reread(e["senses"][0]):
+            e["senses"][0]["definition_en"] = gloss
+            e["senses"][0]["gloss_source"] = SOURCE + raw
         e["pos"] = pos_list(pos)
         consumed.add(frag)
     added = [_new_entry(eid, *spec) for eid, spec in NEW.items() if eid not in known]

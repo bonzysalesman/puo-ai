@@ -37,10 +37,12 @@ class ParozSplitLineTests(unittest.TestCase):
 
     def test_committed_lexicon(self):
         by_id = {e["entry_id"]: e for e in json.loads((ROOT / "data/lexicon.json").read_text(encoding="utf-8"))}
+        own = lambda eid: not ps._reread(by_id[eid]["senses"][0])  # noqa: E731  image re-reads win
         for eid, (text, *_rest) in ps.APPEND.items():
-            self.assertTrue(by_id[eid]["senses"][0]["definition_en"].endswith(text), eid)
+            self.assertTrue(not own(eid) or by_id[eid]["senses"][0]["definition_en"].endswith(text), eid)
         for eid, (headword, gloss, *_rest) in ps.NEW.items():
-            self.assertEqual(by_id[eid]["senses"][0]["definition_en"], gloss)
+            if own(eid):
+                self.assertEqual(by_id[eid]["senses"][0]["definition_en"], gloss)
 
 
 if __name__ == "__main__":
