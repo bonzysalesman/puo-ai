@@ -22,8 +22,8 @@ Also:
   - Batch 10 split wrapped lines and sub-forms off as headwords of their own
     ("pèrè e fora litsèbè", "a calf away from its mother", fokolloa). Read on
     the images of pp. 82-84, they go back into the gloss they continue, and
-    the fragments are recorded as removed. finahana and finahanya continue an
-    entry on p. 81, which no batch has read, and stay for now.
+    the fragments are recorded as removed. finahana and finahanya continue
+    Fina on p. 81; add_mabille_pp77_81.py folds them into it.
 
 Usage:
   python pipeline/historical/fix_mabille_labels.py [--dry-run]

@@ -20182,5 +20182,97 @@
       "antonyms_st": []
     },
     "removed_reason": "mabille_b8_b9_not_printed"
+  },
+  {
+    "entry_id": "st_MAB_B10_0a6c53b0",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "finahana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "finahana"
+    ],
+    "morphology": {
+      "root": "finahana",
+      "derivation": "Historical Entry (Mabille Batch 10)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B10_0a6c53b0_s1",
+        "definition_en": "to contract, to shrivel up, to shrink.",
+        "sesotho_term": [
+          "finahana"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_pp77_81_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B10_f72b2b74",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "finahanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "finahanya"
+    ],
+    "morphology": {
+      "root": "finahanya",
+      "derivation": "Historical Entry (Mabille Batch 10)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B10_f72b2b74_s1",
+        "definition_en": "to contract.",
+        "sesotho_term": [
+          "finahanya"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_pp77_81_fragment"
   }
 ]

@@ -247219,96 +247219,6 @@
     }
   },
   {
-    "entry_id": "st_MAB_B10_0a6c53b0",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb (intransitive)",
-        "features": [
-          "intransitive"
-        ],
-        "source_tag": "v. n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "finahana",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "finahana"
-    ],
-    "morphology": {
-      "root": "finahana",
-      "derivation": "Historical Entry (Mabille Batch 10)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B10_0a6c53b0_s1",
-        "definition_en": "to contract, to shrivel up, to shrink.",
-        "sesotho_term": [
-          "finahana"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_MAB_B10_f72b2b74",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb (transitive)",
-        "features": [
-          "transitive"
-        ],
-        "source_tag": "v. t."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "finahanya",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "finahanya"
-    ],
-    "morphology": {
-      "root": "finahanya",
-      "derivation": "Historical Entry (Mabille Batch 10)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B10_f72b2b74_s1",
-        "definition_en": "to contract.",
-        "sesotho_term": [
-          "finahanya"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "st_MAB_B10_9abc77d4",
     "headword_english": "",
     "pos": [
@@ -361513,6 +361423,4920 @@
           "Faki"
         ],
         "gloss_source": "Mabille, re-read from the page image, PDF p.76"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_09b7a6c8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Falimèha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Falimèha"
+    ],
+    "morphology": {
+      "root": "Falimèha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_09b7a6c8_s1",
+        "definition_en": "to be awake, to watch, to be watchful; falimehisa, v. t., to cause or help to be watchful; falimehisana, v. t., to help one another to watch; falimèhèla, v. t., to watch over; falimèhèlana, v. t., to watch over one another; iphalimèhèla, v. r., to watch for oneself.",
+        "sesotho_term": [
+          "Falimèha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_ad0d3a71",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Falla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Falla"
+    ],
+    "morphology": {
+      "root": "Falla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_ad0d3a71_s1",
+        "definition_en": "to emigrate, to go away, to die; o faletse, he is gone, he is dead; ke falla motseng ona, I emigrate from this village; fallèla, v. t., to emigrate to; ke fallèla motseng ona, I emigrate to this village; falatsa, v. t., to cause to emigrate, to send away; falaletsa, v. t., to send away to; iphallèla, iphalatsa, v. r., to emigrate of one's own will.",
+        "sesotho_term": [
+          "Falla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_762997be",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Falōla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Falōla"
+    ],
+    "morphology": {
+      "root": "Falōla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_762997be_s1",
+        "definition_en": "to be loud, to sound much, to be audible from afar.",
+        "sesotho_term": [
+          "Falōla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_67a0c9a0",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Famōla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Famōla"
+    ],
+    "morphology": {
+      "root": "Famōla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_67a0c9a0_s1",
+        "definition_en": "to enlarge the nostrils; famōha, v. n., to become enlarged (of nostrils).",
+        "sesotho_term": [
+          "Famōla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_519df7a8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fanya"
+    ],
+    "morphology": {
+      "root": "Fanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_519df7a8_s1",
+        "definition_en": "to look indistinctly; litsèbè li fantse, the ears heard amiss; re fanya ho itseba, we know ourselves dimly; fantša, v. t., to betray, to take by surprise.",
+        "sesotho_term": [
+          "Fanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_dde86580",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fanya-fanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fanya-fanya"
+    ],
+    "morphology": {
+      "root": "Fanya-fanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_dde86580_s1",
+        "definition_en": "to hesitate in one's answers.",
+        "sesotho_term": [
+          "Fanya-fanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_9f3e228b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fanya-fanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fanya-fanya"
+    ],
+    "morphology": {
+      "root": "Fanya-fanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_9f3e228b_s1",
+        "definition_en": "very soft bone.",
+        "sesotho_term": [
+          "Fanya-fanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_1691ccbd",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fanyèha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fanyèha"
+    ],
+    "morphology": {
+      "root": "Fanyèha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_1691ccbd_s1",
+        "definition_en": "to hang, to suspend; ho fanyèha taba khōtla, to suspend an affair in the court, i.e. to report it and leave it there to be inquired into later on; iphanyèha, v. r., to hang oneself; fanyèhèla, v. t., to suspend for, in, etc.; fanyōlla, v. t., to unhang, to take down; fanyōlōha, v. n., to fall down; iphanyōlla, v. r., to unhang oneself.",
+        "sesotho_term": [
+          "Fanyèha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_349761cd",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Faōla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Faōla"
+    ],
+    "morphology": {
+      "root": "Faōla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_349761cd_s1",
+        "definition_en": "(or fahōla) to castrate; to prune a tree; to cut the tips of a pumpkin plant; faōlèla, v. t., to castrate for; u mphaōlèlè pèrè, castrate that horse for me.",
+        "sesotho_term": [
+          "Faōla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_7bcdc570",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fapa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fapa"
+    ],
+    "morphology": {
+      "root": "Fapa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_7bcdc570_s1",
+        "definition_en": "to wind round.",
+        "sesotho_term": [
+          "Fapa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_e9f3ba2f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fapana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fapana"
+    ],
+    "morphology": {
+      "root": "Fapana",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_e9f3ba2f_s1",
+        "definition_en": "to differ in opinion, to quarrel, to disagree; to pass each other on the road; to alternate; ba fapane le eèna, he has fallen out with him; fapanèla, to alternate for, about; fapanya, v. t., to change places, to alternate, to set at variance, to start a quarrel between, to change, to exchange; fapakana, v. n., to be very different, very mixed; iphapanya, to cause oneself to pass, i.e. not to mind, to be patient; o iphapanya le liphoso tsa batho, he bears with the faults of people; fapanyetsa, v. t., to change for, to cause to disagree for; fapanyetsana, v. t., to set one another at variance.",
+        "sesotho_term": [
+          "Fapana"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_79f706a1",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fapha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fapha"
+    ],
+    "morphology": {
+      "root": "Fapha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_79f706a1_s1",
+        "definition_en": "to praise.",
+        "sesotho_term": [
+          "Fapha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_52e05fc9",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Faphi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Faphi"
+    ],
+    "morphology": {
+      "root": "Faphi",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_52e05fc9_s1",
+        "definition_en": "ho re faphi, to go out very quickly (of a fire).",
+        "sesotho_term": [
+          "Faphi"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_e180a9a7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fapōha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fapōha"
+    ],
+    "morphology": {
+      "root": "Fapōha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_e180a9a7_s1",
+        "definition_en": "to turn away from, to go out; to have her periods; o fapōhile tsela, he has left the road; fapōhèla, v. t., to turn from the road to a place, to go to a place; o fapōhetse motseng, he has come to the village; fapōsa, v. t., to cause to turn out of the road; to cause to stray; fapōsetsa, v. t., to cause to go to.",
+        "sesotho_term": [
+          "Fapōha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_1c53ee0b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Faqa-faqa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Faqa-faqa"
+    ],
+    "morphology": {
+      "root": "Faqa-faqa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_1c53ee0b_s1",
+        "definition_en": "something soft.",
+        "sesotho_term": [
+          "Faqa-faqa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_4a7fc4fe",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Faqane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Faqane"
+    ],
+    "morphology": {
+      "root": "Faqane",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_4a7fc4fe_s1",
+        "definition_en": "time of great calamities (wars, famine, etc.).",
+        "sesotho_term": [
+          "Faqane"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.77"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_71fb80a4",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fara",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fara"
+    ],
+    "morphology": {
+      "root": "Fara",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_71fb80a4_s1",
+        "definition_en": "to hold a child on the lap; farisa, v. t., to shut a kraal, to bar; farōla, v. t., to break off; farèloa, v. n., to be unable to bring forth (khomo e faretsoe); litaba li faretsoe, affairs are inextricable; farōlla, v. t., to deliver an animal of its young; to unload a gun.",
+        "sesotho_term": [
+          "Fara"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_c4c20f94",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fara",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fara"
+    ],
+    "morphology": {
+      "root": "Fara",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_c4c20f94_s1",
+        "definition_en": "ho re fara, to be positive, quite sure.",
+        "sesotho_term": [
+          "Fara"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_3232fa6d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fara-fara",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fara-fara"
+    ],
+    "morphology": {
+      "root": "Fara-fara",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_3232fa6d_s1",
+        "definition_en": "to appear from several directions at once.",
+        "sesotho_term": [
+          "Fara-fara"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_d6df6ac1",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Farasa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Farasa"
+    ],
+    "morphology": {
+      "root": "Farasa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_d6df6ac1_s1",
+        "definition_en": "to become dispersed.",
+        "sesotho_term": [
+          "Farasa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_dff6bb5c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fariki",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fariki"
+    ],
+    "morphology": {
+      "root": "Fariki",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_dff6bb5c_s1",
+        "definition_en": "(d.) pig.",
+        "sesotho_term": [
+          "Fariki"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_8e5ea6f7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fasa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fasa"
+    ],
+    "morphology": {
+      "root": "Fasa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_8e5ea6f7_s1",
+        "definition_en": "(d.) to tie, to bind; fasōlla, v. t., to untie, to make loose.",
+        "sesotho_term": [
+          "Fasa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_4f22c4c2",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fata",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fata"
+    ],
+    "morphology": {
+      "root": "Fata",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_4f22c4c2_s1",
+        "definition_en": "to dig a hole, to hollow, to examine thoroughly, to investigate; to pull out weeds dug out with picks; fatèha, v. n., to become deeper, hollow; fatèla, v. t., to dig for; fatakanya, v. t., to disperse; fatakana, v. n., to become dispersed.",
+        "sesotho_term": [
+          "Fata"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_dedae549",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fatsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fatsa"
+    ],
+    "morphology": {
+      "root": "Fatsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_dedae549_s1",
+        "definition_en": "to cut wood, to chip.",
+        "sesotho_term": [
+          "Fatsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_6a7eb8a0",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fatše",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fatše"
+    ],
+    "morphology": {
+      "root": "Fatše",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_6a7eb8a0_s1",
+        "definition_en": "on the ground, down, low; lula fatše, sit down; kanono e luma fatše, the cannon is heard indistinctly (from lefatše, ground, earth).",
+        "sesotho_term": [
+          "Fatše"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_e384a8c5",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fatso",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fatso"
+    ],
+    "morphology": {
+      "root": "Fatso",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_e384a8c5_s1",
+        "definition_en": "war that disperses people (like faqane).",
+        "sesotho_term": [
+          "Fatso"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_f4abf9dd",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fatuku",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fatuku"
+    ],
+    "morphology": {
+      "root": "Fatuku",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_f4abf9dd_s1",
+        "definition_en": "(d.) towel.",
+        "sesotho_term": [
+          "Fatuku"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_f1af17a3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feama",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feama"
+    ],
+    "morphology": {
+      "root": "Feama",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_f1af17a3_s1",
+        "definition_en": "to be beaten down, to fall (like corn in the wind).",
+        "sesotho_term": [
+          "Feama"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_79f6d668",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèba"
+    ],
+    "morphology": {
+      "root": "Fèba",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_79f6d668_s1",
+        "definition_en": "to commit adultery; o febile le eena, o mo febile, he has commited adultery with her; febisa, v. t., to cause to commit adultery; fèbana, to commit adultery with (ba fèbane le eèna).",
+        "sesotho_term": [
+          "Fèba"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_aa7320fe",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Febere",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Febere"
+    ],
+    "morphology": {
+      "root": "Febere",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_aa7320fe_s1",
+        "definition_en": "(d.) fever.",
+        "sesotho_term": [
+          "Febere"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_44da1c1f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fecha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fecha"
+    ],
+    "morphology": {
+      "root": "Fecha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_44da1c1f_s1",
+        "definition_en": "to have sexual intercourse.",
+        "sesotho_term": [
+          "Fecha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_931b8a83",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèèla"
+    ],
+    "morphology": {
+      "root": "Fèèla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_931b8a83_s1",
+        "definition_en": "but, however, only, without reason, empty, without anything; nōka e fèèla, the river has no water; mothō ea fèèla, naked person; o sa le fèèla, she is not pregnant; ntho fèèla, a trifle, a mere nothing; ke fèèla, I have nothing; fèèla ke re, only I say.",
+        "sesotho_term": [
+          "Fèèla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_2901c6cb",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feelleng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feelleng"
+    ],
+    "morphology": {
+      "root": "Feelleng",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_2901c6cb_s1",
+        "definition_en": "in the desert (from lefèèlla).",
+        "sesotho_term": [
+          "Feelleng"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_aced15df",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fefa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fefa"
+    ],
+    "morphology": {
+      "root": "Fefa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_aced15df_s1",
+        "definition_en": "to wipe away a child's dirt.",
+        "sesotho_term": [
+          "Fefa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_f983d9d9",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèfa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèfa"
+    ],
+    "morphology": {
+      "root": "Fèfa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_f983d9d9_s1",
+        "definition_en": "to scratch, to scrape, to make smooth.",
+        "sesotho_term": [
+          "Fèfa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_826bcfc7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèfèna",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèfèna"
+    ],
+    "morphology": {
+      "root": "Fèfèna",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_826bcfc7_s1",
+        "definition_en": "to dilate, to open (as a peacock's tail); fèfènèha, v. t., to become scattered, to scatter, to open.",
+        "sesotho_term": [
+          "Fèfèna"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_58af88e5",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèfèra",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèfèra"
+    ],
+    "morphology": {
+      "root": "Fèfèra",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_58af88e5_s1",
+        "definition_en": "to winnow corn before grinding it, to blow the chaff away, to fire a volley.",
+        "sesotho_term": [
+          "Fèfèra"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_64b9d4ba",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feferetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feferetsa"
+    ],
+    "morphology": {
+      "root": "Feferetsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_64b9d4ba_s1",
+        "definition_en": "to run away.",
+        "sesotho_term": [
+          "Feferetsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_175f47ea",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèfètha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèfètha"
+    ],
+    "morphology": {
+      "root": "Fèfètha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_175f47ea_s1",
+        "definition_en": "to speak foolishly, to exagerate.",
+        "sesotho_term": [
+          "Fèfètha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_810a7013",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fefetha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fefetha"
+    ],
+    "morphology": {
+      "root": "Fefetha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_810a7013_s1",
+        "definition_en": "or fefethetsa, to pinch.",
+        "sesotho_term": [
+          "Fefetha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_b96002ad",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fefetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fefetsa"
+    ],
+    "morphology": {
+      "root": "Fefetsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_b96002ad_s1",
+        "definition_en": "to take much snuff or food.",
+        "sesotho_term": [
+          "Fefetsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_5dbfc9c8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fefōha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fefōha"
+    ],
+    "morphology": {
+      "root": "Fefōha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_5dbfc9c8_s1",
+        "definition_en": "to be blown away or about; fefōla, v. t., to blow about or away; fefōlela, v. t., to blow about to; fefōlèha, v. n., to get blown about, to fly about.",
+        "sesotho_term": [
+          "Fefōha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_21c8f6de",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèha"
+    ],
+    "morphology": {
+      "root": "Fèha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_21c8f6de_s1",
+        "definition_en": "to hang, to suspend; ho fèha mahlo, to hang one's eyes, to be much afraid; fehōlla, v. t., to unhang, to take down.",
+        "sesotho_term": [
+          "Fèha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_029539c6",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fehèlo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fehèlo"
+    ],
+    "morphology": {
+      "root": "Fehèlo",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_029539c6_s1",
+        "definition_en": "breath, sigh; semicolon.",
+        "sesotho_term": [
+          "Fehèlo"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_f7ba82d2",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fehèloane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fehèloane"
+    ],
+    "morphology": {
+      "root": "Fehèloane",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_f7ba82d2_s1",
+        "definition_en": "dim. of fehèlo, comma.",
+        "sesotho_term": [
+          "Fehèloane"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_8afe30e0",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fehèloa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fehèloa"
+    ],
+    "morphology": {
+      "root": "Fehèloa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_8afe30e0_s1",
+        "definition_en": "to breathe hard, to sigh, to pant, to be out of breath; fehèlakoa, v. n., to be puffed up, excited.",
+        "sesotho_term": [
+          "Fehèloa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.78"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_be21a060",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèhla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèhla"
+    ],
+    "morphology": {
+      "root": "Fèhla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_be21a060_s1",
+        "definition_en": "to churn; ho fèhla mollo, to kindle a fire; ho fèhla pula, to make rain.",
+        "sesotho_term": [
+          "Fèhla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_f0463578",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fehōha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fehōha"
+    ],
+    "morphology": {
+      "root": "Fehōha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_f0463578_s1",
+        "definition_en": "to rise (as dregs or clots of milk in a pot); to get up; fehōla, v. t., to lift up, to raise.",
+        "sesotho_term": [
+          "Fehōha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_bb20973a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feiha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feiha"
+    ],
+    "morphology": {
+      "root": "Feiha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_bb20973a_s1",
+        "definition_en": "(d.) fig.",
+        "sesotho_term": [
+          "Feiha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_1ef04313",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feila",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feila"
+    ],
+    "morphology": {
+      "root": "Feila",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_1ef04313_s1",
+        "definition_en": "(d.) to file.",
+        "sesotho_term": [
+          "Feila"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_7db65648",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feile",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feile"
+    ],
+    "morphology": {
+      "root": "Feile",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_7db65648_s1",
+        "definition_en": "(d.) file.",
+        "sesotho_term": [
+          "Feile"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_6774c19b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feka"
+    ],
+    "morphology": {
+      "root": "Feka",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_6774c19b_s1",
+        "definition_en": "to cover (of a dog).",
+        "sesotho_term": [
+          "Feka"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_c11973a3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fekecha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fekecha"
+    ],
+    "morphology": {
+      "root": "Fekecha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_c11973a3_s1",
+        "definition_en": "ho re fekecha, to hasten, to bring near.",
+        "sesotho_term": [
+          "Fekecha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_602c01bf",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fekefa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fekefa"
+    ],
+    "morphology": {
+      "root": "Fekefa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_602c01bf_s1",
+        "definition_en": "to scatter, to disperse.",
+        "sesotho_term": [
+          "Fekefa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_a3279f40",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fekisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fekisa"
+    ],
+    "morphology": {
+      "root": "Fekisa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_a3279f40_s1",
+        "definition_en": "to weaken, to beat, to conquer.",
+        "sesotho_term": [
+          "Fekisa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_d2d2ff1c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feko",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feko"
+    ],
+    "morphology": {
+      "root": "Feko",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_d2d2ff1c_s1",
+        "definition_en": "medecine to prevent observation.",
+        "sesotho_term": [
+          "Feko"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_1a25d1fa",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feko",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feko"
+    ],
+    "morphology": {
+      "root": "Feko",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_1a25d1fa_s1",
+        "definition_en": "the plant Crassula rubicunda, E. Mey.",
+        "sesotho_term": [
+          "Feko"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_69c75063",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèla"
+    ],
+    "morphology": {
+      "root": "Fèla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_69c75063_s1",
+        "definition_en": "to end, to finish, to perish, to die; ho fèla pelō, to become impatient; ke ho fèla, it is all, the end; ka ho fèla ha bona, all of them; e se e le ho fèla, it is already the end; ngoana oa ho fèla, the last child; ho feleng, in the end, lastly; ka ho sa feleng, world without end, for ever and ever; felisa, v. t., to bring to an end, to finish, to destroy, to put a stop to; to cause to cease; ho felisa mothō pelō, to irritate, to disgust one; felisetsa, v. t., to destroy for; felisana, to destroy one another; iphelisa, v. r., to destroy oneself; fèlla, v. n., to become finished, to end; ho fèlla likōbong, to become thin; litaba li mo feletse or o feletsoe ke litaba, he has said all he had to say; ke fèlla moo, here I stop; ho felleng, at the end, lastly; iphèlla, v. r., to finish, to end. As an auxiliary verb, it gives to the sentence the idea of certainty. O fèla a shoele, he is certainly dead; o fèlile a utsoa, he has certainly stolen.",
+        "sesotho_term": [
+          "Fèla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_dae6198b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Felahanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Felahanya"
+    ],
+    "morphology": {
+      "root": "Felahanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_dae6198b_s1",
+        "definition_en": "to kill many, to cut down, to fell.",
+        "sesotho_term": [
+          "Felahanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_f2e310ed",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Felama",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Felama"
+    ],
+    "morphology": {
+      "root": "Felama",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_f2e310ed_s1",
+        "definition_en": "to be beaten down (of crops) by rain or wind.",
+        "sesotho_term": [
+          "Felama"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_dacc80a3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Felehetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Felehetsa"
+    ],
+    "morphology": {
+      "root": "Felehetsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_dacc80a3_s1",
+        "definition_en": "to accompany part of the way; felehetsana, to accompany one another.",
+        "sesotho_term": [
+          "Felehetsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_0728ff8c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feleiti",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feleiti"
+    ],
+    "morphology": {
+      "root": "Feleiti",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_0728ff8c_s1",
+        "definition_en": "(d.) harmonica.",
+        "sesotho_term": [
+          "Feleiti"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_b5db417a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Felekanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Felekanya"
+    ],
+    "morphology": {
+      "root": "Felekanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_b5db417a_s1",
+        "definition_en": "to crush; ho felekanya litaba, to mix up questions.",
+        "sesotho_term": [
+          "Felekanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_7df1f3cb",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Felekethe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Felekethe"
+    ],
+    "morphology": {
+      "root": "Felekethe",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_7df1f3cb_s1",
+        "definition_en": "ho re felekethe, to be overwhelmed by a disease.",
+        "sesotho_term": [
+          "Felekethe"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_098b188a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Felekethèha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Felekethèha"
+    ],
+    "morphology": {
+      "root": "Felekethèha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_098b188a_s1",
+        "definition_en": "to be overwhelmed by a disease.",
+        "sesotho_term": [
+          "Felekethèha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_b40fae9f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fele-mohlaka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fele-mohlaka"
+    ],
+    "morphology": {
+      "root": "Fele-mohlaka",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_b40fae9f_s1",
+        "definition_en": "hide and seek; ho etsa fele-mohlaka, to pretend to go one way and to go the other.",
+        "sesotho_term": [
+          "Fele-mohlaka"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_b7d753f7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fena-fena",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fena-fena"
+    ],
+    "morphology": {
+      "root": "Fena-fena",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_b7d753f7_s1",
+        "definition_en": "to bind very strongly, to try tricks.",
+        "sesotho_term": [
+          "Fena-fena"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_a13d7476",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feneketsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feneketsa"
+    ],
+    "morphology": {
+      "root": "Feneketsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_a13d7476_s1",
+        "definition_en": "to do something roughly.",
+        "sesotho_term": [
+          "Feneketsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_4f9f6b76",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fenena",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fenena"
+    ],
+    "morphology": {
+      "root": "Fenena",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_4f9f6b76_s1",
+        "definition_en": "to investigate difficult matters, to persevere, to urge.",
+        "sesotho_term": [
+          "Fenena"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_f2da6a94",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (reflexive)",
+        "features": [
+          "reflexive"
+        ],
+        "source_tag": "v. r."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fenetha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fenetha"
+    ],
+    "morphology": {
+      "root": "Fenetha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_f2da6a94_s1",
+        "definition_en": "to strangle, to oppress, to despoil; iphenetha, v. t., to strangle oneself; fenethana, to strangle each other, to despoil one another.",
+        "sesotho_term": [
+          "Fenetha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_d422f29f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fenya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fenya"
+    ],
+    "morphology": {
+      "root": "Fenya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_d422f29f_s1",
+        "definition_en": "perf. fentse, to overcome, to vanquish, to conquer, to beat; fenyana, v. t., to conquer each other.",
+        "sesotho_term": [
+          "Fenya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_9da72115",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèpa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèpa"
+    ],
+    "morphology": {
+      "root": "Fèpa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_9da72115_s1",
+        "definition_en": "to feed, to nourish; fèpana, v. t., to feed, to give food to each other; iphèpa, v. r., to feed oneself; fepisa, v. t., to help a man to feed an animal in order to have a share of its flesh; fepisana, v. t., to help one another to feed; fèpèla, v. t., to feed for; to feed its little ones (of a bird); iphèpèla, v. r., to feed for oneself.",
+        "sesotho_term": [
+          "Fèpa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.79"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_bdf38e8f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fepetla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fepetla"
+    ],
+    "morphology": {
+      "root": "Fepetla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_bdf38e8f_s1",
+        "definition_en": "to grope, to hesitate to work hard; ho fepetla mothō, to ask very much from one; iphepetla, v. r., to work hard.",
+        "sesotho_term": [
+          "Fepetla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_965c7708",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèqè-fèqè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèqè-fèqè"
+    ],
+    "morphology": {
+      "root": "Fèqè-fèqè",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_965c7708_s1",
+        "definition_en": "softness, looseness, something soft, loose.",
+        "sesotho_term": [
+          "Fèqè-fèqè"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_659b4911",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèqèsèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèqèsèla"
+    ],
+    "morphology": {
+      "root": "Fèqèsèla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_659b4911_s1",
+        "definition_en": "to be soft, loose.",
+        "sesotho_term": [
+          "Fèqèsèla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_4a86f537",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèqètsèha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèqètsèha"
+    ],
+    "morphology": {
+      "root": "Fèqètsèha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_4a86f537_s1",
+        "definition_en": "to be soft, loose.",
+        "sesotho_term": [
+          "Fèqètsèha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_c8b1d921",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèra",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèra"
+    ],
+    "morphology": {
+      "root": "Fèra",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_c8b1d921_s1",
+        "definition_en": "to put on the rafters of a roof; ferōlla, v. t., to take the rafters down, to demolish a roof; fèrahana, v. n., to get joined, entwined, coiled together, to sit uncomfortably; fèrahanya, v. t., to entwine, to join.",
+        "sesotho_term": [
+          "Fèra"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_7b22a2f2",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèrèfa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèrèfa"
+    ],
+    "morphology": {
+      "root": "Fèrèfa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_7b22a2f2_s1",
+        "definition_en": "(d.) to paint.",
+        "sesotho_term": [
+          "Fèrèfa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_8736c408",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèrèfè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèrèfè"
+    ],
+    "morphology": {
+      "root": "Fèrèfè",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_8736c408_s1",
+        "definition_en": "(d.) paint, colour.",
+        "sesotho_term": [
+          "Fèrèfè"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_9b201534",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèrèha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèrèha"
+    ],
+    "morphology": {
+      "root": "Fèrèha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_9b201534_s1",
+        "definition_en": "(d.) to court; fèrèhana, to court one another; fèrèhèla, v. t., to court for; iphèrèhèla, v. r., to court for oneself.",
+        "sesotho_term": [
+          "Fèrèha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_4e90c833",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Ferehanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Ferehanya"
+    ],
+    "morphology": {
+      "root": "Ferehanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_4e90c833_s1",
+        "definition_en": "to throw down.",
+        "sesotho_term": [
+          "Ferehanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_0b9be34b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèrèhla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèrèhla"
+    ],
+    "morphology": {
+      "root": "Fèrèhla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_0b9be34b_s1",
+        "definition_en": "to speak foolishly.",
+        "sesotho_term": [
+          "Fèrèhla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_d54b3831",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Ferekanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Ferekanya"
+    ],
+    "morphology": {
+      "root": "Ferekanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_d54b3831_s1",
+        "definition_en": "to disturb, to trouble, to embroil, to perplex, to confuse; ferekanyetsa, v. t., to trouble for; ferekanyetsana, v. t., to trouble affairs for one another; ipherekanya, v. r., to perplex oneself; ferekana, v. n., to become disturbed, troubled; etc.; ferekaneng, troubled, perplexed, etc., ferekanèla, v. n., to get disturbed about, for.",
+        "sesotho_term": [
+          "Ferekanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_12fb9636",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Ferekekere",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Ferekekere"
+    ],
+    "morphology": {
+      "root": "Ferekekere",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_12fb9636_s1",
+        "definition_en": "(d.) telescope, fieldglass.",
+        "sesotho_term": [
+          "Ferekekere"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_e6f88bd3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fereketsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fereketsa"
+    ],
+    "morphology": {
+      "root": "Fereketsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_e6f88bd3_s1",
+        "definition_en": "to speak stupidly, to speak a language badly.",
+        "sesotho_term": [
+          "Fereketsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_3f14c0d3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fèrèko",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fèrèko"
+    ],
+    "morphology": {
+      "root": "Fèrèko",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_3f14c0d3_s1",
+        "definition_en": "(d.) fork.",
+        "sesotho_term": [
+          "Fèrèko"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_c87bb8bc",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Ferèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Ferèla"
+    ],
+    "morphology": {
+      "root": "Ferèla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_c87bb8bc_s1",
+        "definition_en": "to put something whole in a pot; ferèlla, v. n., to whirl (of water).",
+        "sesotho_term": [
+          "Ferèla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_a90fe57a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fereletsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fereletsa"
+    ],
+    "morphology": {
+      "root": "Fereletsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_a90fe57a_s1",
+        "definition_en": "to gather up; ho fereletsa likōbo, to gather up one's clothes in order to walk or run freely.",
+        "sesotho_term": [
+          "Fereletsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_9f09114c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Ferene",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Ferene"
+    ],
+    "morphology": {
+      "root": "Ferene",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_9f09114c_s1",
+        "definition_en": "(d.) stray animal.",
+        "sesotho_term": [
+          "Ferene"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_f59838db",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feresa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feresa"
+    ],
+    "morphology": {
+      "root": "Feresa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_f59838db_s1",
+        "definition_en": "to separate bushes so as to open a passage through them.",
+        "sesotho_term": [
+          "Feresa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_183f2d23",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Ferōha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Ferōha"
+    ],
+    "morphology": {
+      "root": "Ferōha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_183f2d23_s1",
+        "definition_en": "to have nausea.",
+        "sesotho_term": [
+          "Ferōha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_10bda503",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Feta",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Feta"
+    ],
+    "morphology": {
+      "root": "Feta",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_10bda503_s1",
+        "definition_en": "to pass, to pass away; to surpass, to exceed; to die; ho feta khōmō, to give up an ox in order to buy food; ho feta moo, moreover, further; ho feta uèna, more than you; kea u feta, I surpass you; ke mo fetile, I passed near him; fetana, to pass each other, to surpass one another; feta-fetana, to surpass each other; fetisa, v. t., to cause to pass by; to exceed, to surpass; ka ho fetisa, very much; fetisetsa v. t., to pass to, to send over to; fetisisa, v. t., to exceed very much; ka ho fetisisa exceedingly much; fetèla, v. t., to pass to; fetèla pele! go on! fetèloa, to be passed by, to loose one's children; iphetèla, v. r., to pass by; fetèlla, v. t., to exaggerate; feteletsa, v. t., to add mistakes to what one has already said, to go too far in speaking; fetelletsa, v. t., to finish one's work by doing that of another; fetèlla, o feteletse to do more harm, to overdo one's fault. The verb feta is used for expressing the degrees of comparison. Ke mohōlō ho feta uèna, I am greater that you; ke mohōlō ka ho fetisisa, I am the greatest, very great.",
+        "sesotho_term": [
+          "Feta"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.80"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_c7202af8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fethe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fethe"
+    ],
+    "morphology": {
+      "root": "Fethe",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_c7202af8_s1",
+        "definition_en": "ho re fethe, to give a hard and sudden blow.",
+        "sesotho_term": [
+          "Fethe"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_9697c899",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fethetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fethetsa"
+    ],
+    "morphology": {
+      "root": "Fethetsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_9697c899_s1",
+        "definition_en": "to throw down violently; ho fethetsa lehōla, to destroy weeds.",
+        "sesotho_term": [
+          "Fethetsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_b2bad7b8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fetla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fetla"
+    ],
+    "morphology": {
+      "root": "Fetla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_b2bad7b8_s1",
+        "definition_en": "ho re fetla, to avoid a blow.",
+        "sesotho_term": [
+          "Fetla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_b84d412b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fetlama",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fetlama"
+    ],
+    "morphology": {
+      "root": "Fetlama",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_b84d412b_s1",
+        "definition_en": "to fall, to throw oneself down, to parry or avoid a blow; to sit like a quail.",
+        "sesotho_term": [
+          "Fetlama"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_0bf07d83",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fetōha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fetōha"
+    ],
+    "morphology": {
+      "root": "Fetōha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_0bf07d83_s1",
+        "definition_en": "to change, to vary, to turn, to become; ha letsatsi le fetōha, when the sun changes, 1 P.M.; fetōhèla, v. t., to turn against, to rebel against; fetōhèlana, to turn against one another; iphetōhèla, v. r., to change; fetōla, v. t., to change, to turn, to turn into, to alter; to reply, to contradict, to answer, to retort; to translate; fetōlèha, v. n., to be changeable, fit to be changed; fetōlèla, v. t., to translate in; fetōlana, to discuss; iphetōla, v. r., to change oneself, to make of oneself.",
+        "sesotho_term": [
+          "Fetōha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_9a412df5",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fetō-fetōha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fetō-fetōha"
+    ],
+    "morphology": {
+      "root": "Fetō-fetōha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_9a412df5_s1",
+        "definition_en": "to change often, to be inconstant.",
+        "sesotho_term": [
+          "Fetō-fetōha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_74fa0aa5",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fetsa"
+    ],
+    "morphology": {
+      "root": "Fetsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_74fa0aa5_s1",
+        "definition_en": "to wipe off, with the finger, to wipe away; to finish another person's work; to give an ox as a consolation gift; fetseletsa, v. t., to wipe from one place to another (like taking from one man's hand to put into another man's hand); fetsetsa, or feletsa, or fetseletsa, v. t., to wipe in.",
+        "sesotho_term": [
+          "Fetsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_fe1951ad",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fetsa-fetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fetsa-fetsa"
+    ],
+    "morphology": {
+      "root": "Fetsa-fetsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_fe1951ad_s1",
+        "definition_en": "to wipe repeatedly.",
+        "sesotho_term": [
+          "Fetsa-fetsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_cac1c1ff",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fetseletsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fetseletsa"
+    ],
+    "morphology": {
+      "root": "Fetseletsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_cac1c1ff_s1",
+        "definition_en": "to pinch and twist one's skin.",
+        "sesotho_term": [
+          "Fetseletsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_0d616e99",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fi"
+    ],
+    "morphology": {
+      "root": "Fi",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_0d616e99_s1",
+        "definition_en": "ho re fi, to become dark, obscure.",
+        "sesotho_term": [
+          "Fi"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_0474f193",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fièla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fièla"
+    ],
+    "morphology": {
+      "root": "Fièla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_0474f193_s1",
+        "definition_en": "to sweep; fièlla, to sweep the threshing floor, i. e. to finish harvesting; re fieletse, we have finished harvesting.",
+        "sesotho_term": [
+          "Fièla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_42041270",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fifala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fifala"
+    ],
+    "morphology": {
+      "root": "Fifala",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_42041270_s1",
+        "definition_en": "to become dark; ho fifetse, it has become dark, it is dark; fifatsa, v. t., to darken, to make dark.",
+        "sesotho_term": [
+          "Fifala"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_5b350db3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fifi la 'mōtō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fifi la 'mōtō"
+    ],
+    "morphology": {
+      "root": "Fifi la 'mōtō",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_5b350db3_s1",
+        "definition_en": "great darkness.",
+        "sesotho_term": [
+          "Fifi la 'mōtō"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_6e37a3e2",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fihla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fihla"
+    ],
+    "morphology": {
+      "root": "Fihla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_6e37a3e2_s1",
+        "definition_en": "to arrive, to reach, to get; fihlisa, v. t., to cause to arrive; fihlisetsa, v. t., to cause to arrive for or to; fihlisetsana, v. t., to cause to arrive for or to one another; fihlisana, to help one another to arrive; fihlèla, v. t., to arrive at, to reach; to find, to understand, to manage; ke fihletse ha Mohapi, I have arrived at Mohapi's house; fihlèlana, v. t., to arrive at the same time or place; iphihlèla, v. r., to arrive; to notice oneself, to find oneself to be; fihlèlla, v. t., to arrive in succession; fihlèllana, to arrive one after another at the same place.",
+        "sesotho_term": [
+          "Fihla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_1fc4dfe4",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fikielletsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fikielletsa"
+    ],
+    "morphology": {
+      "root": "Fikielletsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_1fc4dfe4_s1",
+        "definition_en": "to bring food many times to people eating.",
+        "sesotho_term": [
+          "Fikielletsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_f8128d65",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Filèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Filèla"
+    ],
+    "morphology": {
+      "root": "Filèla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_f8128d65_s1",
+        "definition_en": "to walk and parry.",
+        "sesotho_term": [
+          "Filèla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P77_36160ba1",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fina",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fina"
+    ],
+    "morphology": {
+      "root": "Fina",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 77-81)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P77_36160ba1_s1",
+        "definition_en": "to make a knot, to form a bud; mokōpu oa fina, the pumpkin plant is blosoming; iphina, v. r., to gather strength, to get strong; to start, to jump, to prepare to jump; finōlla, v. t., to undo, to untie, to disembroil; finèlla, v. t., to embarrass, to tie fast; fineletsa, v. t., to bind very strongly; finahana, v. n., to contract, to shrivel up, to shrink; finahanya, v. t., to contract.",
+        "sesotho_term": [
+          "Fina"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.81"
       }
     ],
     "thesaurus": {
