@@ -26,10 +26,10 @@ class LabelTests(unittest.TestCase):
                          ["v. t.", "v. n.", "interr. pron.", "n."])
 
     def test_pos_for(self):
-        labels = {"st_MAB_DEMO_a": ["v.t."], "st_MAB_B10_b": [""], "st_MAB_B9_c": ["v. t."], "st_MAB_DEMO_d": ["noun"]}
+        labels = {"st_MAB_DEMO_a": ["v.t."], "st_MAB_B13_b": [""], "st_MAB_B9_c": ["v. t."], "st_MAB_DEMO_d": ["noun"]}
         got = ml.pos_for(entry("st_MAB_DEMO_a"), labels)
         self.assertEqual((got[0]["tag"], got[0]["features"], got[0]["source_tag"]), ("verb", ["transitive"], "v. t."))
-        self.assertEqual(ml.pos_for(entry("st_MAB_B10_b", "ho re fipha, to go out"), labels)[0]["tag"], "verb")
+        self.assertEqual(ml.pos_for(entry("st_MAB_B13_b", "ho re fipha, to go out"), labels)[0]["tag"], "verb")
         self.assertIsNone(ml.pos_for(entry("st_MAB_B9_c"), labels))      # batch 9 is to be re-read
         self.assertIsNone(ml.pos_for(entry("st_MAB_DEMO_d"), labels))    # no printed label known
         merged = entry("st_MAB_DEMO_a")

@@ -86865,14 +86865,16 @@
         "definition_en": "to become rich; fumisa, v. t., to enrich.",
         "sesotho_term": [
           "Fuma"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       },
       {
         "sense_id": "st_MAB_B10_501778be_s1",
         "definition_en": "to take the fibres off a plant.",
         "sesotho_term": [
           "Fuma"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       },
       {
         "sense_id": "entry_e7682e61682b92a1.st_MAB_B10_48561716_s1",
@@ -86887,7 +86889,11 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B10_cedc22fb",
+      "st_MAB_B10_501778be"
+    ]
   },
   {
     "entry_id": "entry_73e967cc51ab9a03",
@@ -95201,10 +95207,11 @@
       },
       {
         "sense_id": "st_MAB_B10_4979162c_s1",
-        "definition_en": "(d.), forage.",
+        "definition_en": "(d.) forage.",
         "sesotho_term": [
           "Furu"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       },
       {
         "sense_id": "entry_f506fbc37094d8e7.st_MAB_B10_0a027584_s1",
@@ -95219,7 +95226,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B10_4979162c"
+    ]
   },
   {
     "entry_id": "entry_82919ddc15a49157",
@@ -121916,10 +121926,11 @@
       },
       {
         "sense_id": "st_MAB_B10_d473685d_s1",
-        "definition_en": "to find, to discover, to receive as payment; to understand; iphumana, v. r., to find oneself; fumanēla, v. t., to find for; fumanntša, v. t., to cause or help to find; iphumanēla, v. t., to find for oneself; fumanēha (v. n., to be found out)",
+        "definition_en": "to find, to discover, to receive as payment; to understand; iphumana, v. r., to find oneself; fumanèla, v. t., to find for; fumantša, v. t., to cause or help to find; iphumanèla, v. t., to find for oneself; fumanèha, v. n., to be found out.",
         "sesotho_term": [
           "Fumana"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -121927,7 +121938,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B10_d473685d"
+    ]
   },
   {
     "entry_id": "entry_52d56eca3a0ee940",
@@ -177161,10 +177175,11 @@
       },
       {
         "sense_id": "st_MAB_B10_df433dbc_s1",
-        "definition_en": "to become cool, cold; to recover from a disease; to get well; to heal up; ke folile, I am in good health again; ipholla, v. r., to get well again; folisa, v. t., to cool, to heal; ipholisa, v. r., to heal oneself; folloa, v. n., to have one's sick person recovering.",
+        "definition_en": "to become cool, cold; to recover from a disease; to get well; to heal up; ke folile, I am in good health again; ipholla, v. r., to get well again; folisa, v. t., to cool, to heal; ipholisa, v. t., to heal oneself; folloa, v. n., to have one's sick person recovering.",
         "sesotho_term": [
           "Fola"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -177172,7 +177187,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B10_df433dbc"
+    ]
   },
   {
     "entry_id": "st_MAB_B10_8f79f497",
@@ -177209,7 +177227,8 @@
         "definition_en": "to hide oneself by stooping down.",
         "sesotho_term": [
           "Fola"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -177259,10 +177278,11 @@
       },
       {
         "sense_id": "st_MAB_B10_d3de0168_s1",
-        "definition_en": "to miss mark; to make a mistake, to be wrong; u fositse, you are wrong, guilty; ho fosa mothō, to do wrong to a person; fosana, to wrong one another; to miss one another; not to meet; fosēha, v. n., to be wrong, wrongly done, to fail to meet one another, to differ; fosisa, v. t., to cause to miss, to lead into fault; fosana, to lead each other into a mistake; fosetsa, v. t., to do wrong to; ho fosetsa mothō, to do wrong to a person; fosetsana, to do wrong to one another; fosahala, v. n., to become wrong, to be made badly; fosahatsa, v. t., to cause to be wrong, to make wrongly.",
+        "definition_en": "to miss mark; to make a mistake, to be wrong; u fositse, you are wrong, guilty; ho fosa mothō, to do wrong to a person; fosana, to wrong one another; to miss one another; not to meet; fosèha, v. n., to be wrong, wrongly done, to fail to meet one another, to differ; fosisa, v. t., to cause to miss, to lead into fault; fosana, to lead each other into a mistake; fosetsa, v. t., to do wrong to; ho fosetsa mothō, to do wrong to a person; fosetsana, to do wrong to one another; fosahala, v. n., to become wrong, to be made badly; fosahatsa, v. t., to cause to be wrong, to make wrongly.",
         "sesotho_term": [
           "Fosa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -177270,7 +177290,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B10_d3de0168"
+    ]
   },
   {
     "entry_id": "st_PAR_6a55ea12",
@@ -177399,10 +177422,11 @@
       },
       {
         "sense_id": "st_MAB_B10_7458e834_s1",
-        "definition_en": "to graze; fulisa, v. t., to herd; iphulēla, v. t., to graze by itself; iphulisetsa, v. r., to herd for oneself.",
+        "definition_en": "to graze; fulisa, v. t., to herd; iphulèla, v. t., to graze by itself; iphulisetsa, v. r., to herd for oneself.",
         "sesotho_term": [
           "Fula"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -177410,7 +177434,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B10_7458e834"
+    ]
   },
   {
     "entry_id": "st_MAB_B10_8b42f14c",
@@ -177447,7 +177474,8 @@
         "definition_en": "to shoot (with the bow), to dart.",
         "sesotho_term": [
           "Fula"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -177542,10 +177570,11 @@
       },
       {
         "sense_id": "st_MAB_B10_41d2ba7c_s1",
-        "definition_en": "to become warm, hot; ho futhumetse, it is warm; ke futhumetse, I feel warm; futhumetseng, warm; futhumalsa, v. t., to make warm, to warm.",
+        "definition_en": "to become warm, hot; ho futhumetse, it is warm; ke futhumetse, I feel warm; futhumetseng, warm; futhumatsa, v. t., to make warm, to warm.",
         "sesotho_term": [
           "Futhumala"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -177553,7 +177582,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B10_41d2ba7c"
+    ]
   },
   {
     "entry_id": "st_PAR_8fa943b9",
@@ -254214,7 +254246,8 @@
         "definition_en": "to draw one's feet or hands together; finyèlla, v. n., to arrive at, to reach; to become ripe; finyeletsa, v. t., to cause to arrive; finyetsa (of maize), to become ripe.",
         "sesotho_term": [
           "Finyèla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254255,7 +254288,8 @@
         "definition_en": "ho re fipha, to get extinguished at once.",
         "sesotho_term": [
           "Fipha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254271,7 +254305,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -254296,7 +254331,8 @@
         "definition_en": "sudden sadness.",
         "sesotho_term": [
           "Fipha-pelō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254338,10 +254374,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_e374fc0d_s1",
-        "definition_en": "to prevent one seeing well, to deceive.",
+        "definition_en": "to prevent one seing well, to deceive.",
         "sesotho_term": [
           "Fiphatsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254357,7 +254394,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -254382,7 +254420,8 @@
         "definition_en": "a very long mythical water serpent.",
         "sesotho_term": [
           "Fito"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254398,7 +254437,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -254423,7 +254463,8 @@
         "definition_en": "(ox-knot) well made knot.",
         "sesotho_term": [
           "Fito-khōmō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254439,7 +254480,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -254464,7 +254506,8 @@
         "definition_en": "(dog-knot) badly made knot.",
         "sesotho_term": [
           "Fito-ntja"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254480,7 +254523,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -254505,7 +254549,8 @@
         "definition_en": "rather, better; ke bone Mohapi, Molise fō, I have seen Mohapi, no, rather Molise.",
         "sesotho_term": [
           "Fō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254550,7 +254595,8 @@
         "definition_en": "to become weak, thin; kofi e fōfile, the coffee is tasteless, stale.",
         "sesotho_term": [
           "Fōfa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254592,10 +254638,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_98d4d8c2_s1",
-        "definition_en": "to fly; fōfēla, v. t., to fly to; fōfēlana, to fly one to another.",
+        "definition_en": "to fly; fōfèla, v. t., to fly to; fofèlana, to fly one to another.",
         "sesotho_term": [
           "Fōfa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254612,7 +254659,8 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -254637,7 +254685,8 @@
         "definition_en": "lukewarmness.",
         "sesotho_term": [
           "Fōfō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254662,17 +254711,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fōfōnēla",
+        "orthographic": "Fōfōnèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fōfōnēla"
+      "Fōfōnèla"
     ],
     "morphology": {
-      "root": "Fōfōnēla",
+      "root": "Fōfōnèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -254681,8 +254730,9 @@
         "sense_id": "st_MAB_B10_38b8f4ca_s1",
         "definition_en": "to smell, to scent, to suspect.",
         "sesotho_term": [
-          "Fōfōnēla"
-        ]
+          "Fōfōnèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254724,10 +254774,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_6bd52f73_s1",
-        "definition_en": "to pluck, to brush away, to shake off (leaves, dust); fōfōrēha, v. n., to fall (of leaves); iphōphōra, v. r., to brush one's clothes with the hand.",
+        "definition_en": "to pluck, to brush away, to shake off (leaves, dust); fōfōrèha, v. n., to fall (of leaves); iphōphōra, v. r., to brush one's clothes with the hand.",
         "sesotho_term": [
           "Fōfōra"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254772,7 +254823,8 @@
         "definition_en": "to grope, to feel in the dark.",
         "sesotho_term": [
           "Fōfōtha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254788,7 +254840,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -254813,7 +254866,8 @@
         "definition_en": "darkness, misunderstanding; ho batla fōfōtho, to grope in the dark.",
         "sesotho_term": [
           "Fōfōtho"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254858,7 +254912,8 @@
         "definition_en": "to finish up a man or beast already dying.",
         "sesotho_term": [
           "Fōfōtsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254900,10 +254955,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_a8fbb9a2_s1",
-        "definition_en": "to cut one's way through a thicket, or through a crowd of people; to en-",
+        "definition_en": "to cut one's way through a thicket, or through a crowd of people; to enlarge a hole.",
         "sesotho_term": [
           "Fohla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254945,10 +255001,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_5c53b07f_s1",
-        "definition_en": "to take off the leaves or the bark of a branch; ka ntšoe li sa fōhloa, with sweet reed not peeled, i.e. in a hurry.",
+        "definition_en": "to take off the leaves or the bark of a branch; ka ntšoè li sa fōhloa, with sweet reed not peeled, i.e. in a hurry.",
         "sesotho_term": [
           "Fōhla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -254993,7 +255050,8 @@
         "definition_en": "to strike or beat much.",
         "sesotho_term": [
           "Fohlaka"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255038,7 +255096,8 @@
         "definition_en": "to pass one another in a race.",
         "sesotho_term": [
           "Fōhla-fōhlana"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255063,17 +255122,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fohlēla",
+        "orthographic": "Fohlèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fohlēla"
+      "Fohlèla"
     ],
     "morphology": {
-      "root": "Fohlēla",
+      "root": "Fohlèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -255082,8 +255141,9 @@
         "sense_id": "st_MAB_B10_3a0420bb_s1",
         "definition_en": "to build with branches, to intertwine branches; fohletsa, v. t., to intertwine, to mix.",
         "sesotho_term": [
-          "Fohlēla"
-        ]
+          "Fohlèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255128,7 +255188,8 @@
         "definition_en": "to beat heavily and make a deep wound.",
         "sesotho_term": [
           "Fohlotsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255173,7 +255234,8 @@
         "definition_en": "to remove rubbish from a hole.",
         "sesotho_term": [
           "Fohohlisa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255218,7 +255280,8 @@
         "definition_en": "to skim.",
         "sesotho_term": [
           "Fōhōla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255260,10 +255323,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_0e352642_s1",
-        "definition_en": "to blow (of the wind); fōkisa, v. t., to cause to blow, to start; fōkēla, v. t., to blow to, towards, for.",
+        "definition_en": "to blow (of the wind); fōkisa, v. t., to cause to blow, to start; fōkèla, v. t., to blow to, towards, for.",
         "sesotho_term": [
           "Fōka"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255308,7 +255372,8 @@
         "definition_en": "to sprinkle.",
         "sesotho_term": [
           "Fōka"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255334,17 +255399,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fōkaēla",
+        "orthographic": "Fōkaèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fōkaēla"
+      "Fōkaèla"
     ],
     "morphology": {
-      "root": "Fōkaēla",
+      "root": "Fōkaèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -255353,8 +255418,9 @@
         "sense_id": "st_MAB_B10_a4daef09_s1",
         "definition_en": "to waddle; to sway about in walking.",
         "sesotho_term": [
-          "Fōkaēla"
-        ]
+          "Fōkaèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255370,7 +255436,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -255395,7 +255462,8 @@
         "definition_en": "looseness of the ground; mobu o fōkhō-fōkhō, ground made loose by melting snow.",
         "sesotho_term": [
           "Fōkhō-fōkhō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255436,7 +255504,8 @@
         "definition_en": "ho re fōkhō, to appear (of many things) at once.",
         "sesotho_term": [
           "Fōkhō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255481,7 +255550,8 @@
         "definition_en": "to emit much water (of a fountain); to throw earth up (like a mole).",
         "sesotho_term": [
           "Fōkhōtsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255506,27 +255576,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fōkhōtsēha",
+        "orthographic": "Fōkhōtsèha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fōkhōtsēha"
+      "Fōkhōtsèha"
     ],
     "morphology": {
-      "root": "Fōkhōtsēha",
+      "root": "Fōkhōtsèha",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_B10_c79cc7d0_s1",
-        "definition_en": "to become soft, meek, gen.",
+        "definition_en": "to become soft, meek, gen[tle].",
         "sesotho_term": [
-          "Fōkhōtsēha"
-        ]
+          "Fōkhōtsèha"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255542,7 +255613,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -255564,10 +255636,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_f34e4b45_s1",
-        "definition_en": "weak, thin.",
+        "definition_en": "weak thin[g].",
         "sesotho_term": [
           "Foko"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255583,7 +255656,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -255608,7 +255682,8 @@
         "definition_en": "weakness, feebleness; mothō oa foko-foko, feeble person.",
         "sesotho_term": [
           "Foko-foko"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255650,10 +255725,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_9d4559f9_s1",
-        "definition_en": "to be weak, feeble, powerless; to become scanty, short; to diminish; kea fokola, I am weak; ke fōkōtse, I have become weak; I am weak; metsi a fokola, water is become low, scarce; fokolla, to be weak for; ba fokolla mosebetsi, they have no strength or courage for the work; iphokolla, iphokolletse, v. r., to get weak; fokolloa, ke fokolloa ke pèrè, ke fokoletsoe ke pèrè, my horse is tired (for me); fokollana, v. t., to be weak for one another, not to help one another; fokolisa, v. t., to cause to be weak, to weaken; fokolisana, to weaken or discourage one another; iphokolisa, v. r., to weaken oneself; fokolisetsa, v. t., to weaken for; iphokolisetsa, v. r., to make oneself unable to do a certain work; fōkōtsa, v. t., to diminish, to lessen, to decrease; fōkōtsana, v. t., to diminish each other; fōkōletsa, v. t., to diminish for, to lessen the price; iphōkōtsa, v. r., to diminish oneself; fōkōletsana, v. t., to lessen the price for one another; fōkōtsēha, v. n., to decrease, to diminish; fōkōtsēhēla, v. t., to decrease for; ke fōkōtsehetsoe ke leruo, my fortune has decreased.",
+        "definition_en": "to be weak, feeble, powerless; to become scanty, short; to diminish; kea fokola, I am weak; ke fōkōtse, I have become weak; I am weak; metsi a fokola, water is become low, scarce; fokolla, to be weak for; ba fokolla mosebetsi, they have no strength or courage for the work; iphokolla, iphokoletse, v. r., to get weak; fokolloa, ke fokolloa ke pèrè, ke fokoletsoe ke pèrè, my horse is tired (for me); fokollana, v. t., to be weak for one another, not to help one another; fokolisa, v. t., to cause to be weak, to weaken; fokolisana, to weaken or discourage one another; iphokolisa, v. r., to weaken oneself; fokolisetsa, v. t., to weaken for; iphokōlisetsa, v. r., to make oneself unable to do a certain work; fōkōtsa, v. t., to diminish, to lessen, to decrease; fōkōtsana, v. t., to diminish each other; fōkōletsa, v. t., to diminish for, to lessen the price; iphōkōtsa, v. r., to diminish oneself; fōkōletsana, v. t., to lessen the price for one another; fōkōtsèha, v. n., to decrease, to diminish; fōkōtsèhèla, v. t., to decrease for; ke fōkōtsehetsoe ke leruo, my fortune has decreased.",
         "sesotho_term": [
           "Fokola"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
       }
     ],
     "thesaurus": {
@@ -255695,10 +255771,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_3dc30136_s1",
-        "definition_en": "to taste, to eat, in this sentence: ke sa u fōla molemo, I am am going to try or taste your goodness or usefulness (when one is working for me, helping me in my work).",
+        "definition_en": "to taste, to eat, in this sentence: ke sa u fōla molemo, I am going to try or taste your goodness or usefulness (when one is working for me, helping me in my work).",
         "sesotho_term": [
           "Fōla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -255714,7 +255791,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -255736,10 +255814,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_60e7054d.st_MAB_B10_60e7054d_s1",
-        "definition_en": "(d.), flag.",
+        "definition_en": "(d.) flag.",
         "sesotho_term": [
           "Folaga"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -255755,7 +255834,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -255780,7 +255860,8 @@
         "definition_en": "ka folè, without opposition.",
         "sesotho_term": [
           "Folè"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -255805,17 +255886,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fōllēla",
+        "orthographic": "Fōllèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fōllēla"
+      "Fōllèla"
     ],
     "morphology": {
-      "root": "Fōllēla",
+      "root": "Fōllèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -255824,8 +255905,9 @@
         "sense_id": "st_MAB_B10_a0fc280b_s1",
         "definition_en": "to thread, to string; fōlōlla, v. t., to unthread beads.",
         "sesotho_term": [
-          "Fōllēla"
-        ]
+          "Fōllèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -255850,17 +255932,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fōlōfēla",
+        "orthographic": "Fōlōfèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fōlōfēla"
+      "Fōlōfèla"
     ],
     "morphology": {
-      "root": "Fōlōfēla",
+      "root": "Fōlōfèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -255869,8 +255951,9 @@
         "sense_id": "st_MAB_B10_e6947d40_s1",
         "definition_en": "to fly; to fly at one's throat, to be displeased.",
         "sesotho_term": [
-          "Fōlōfēla"
-        ]
+          "Fōlōfèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -255915,7 +255998,8 @@
         "definition_en": "to miscarry (of an animal); fōlōlisa, v. t., to cause to miscarry.",
         "sesotho_term": [
           "Fōlōtsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -255960,7 +256044,8 @@
         "definition_en": "to assent, to know.",
         "sesotho_term": [
           "Fōma"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -255976,7 +256061,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -256001,7 +256087,8 @@
         "definition_en": "consent; pōli ea fōma, goat slaughtered by a father as a token that he has accepted the cattle given to marry his daughter.",
         "sesotho_term": [
           "Fōma"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256047,7 +256134,8 @@
         "definition_en": "to grope, to guess, to say without knowing well, to suppose.",
         "sesotho_term": [
           "Fōnesetsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256063,7 +256151,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -256085,10 +256174,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_8b3a68fc_s1",
-        "definition_en": "(e.), telephone.",
+        "definition_en": "(e.) telephone.",
         "sesotho_term": [
           "Fono-fono"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256133,7 +256223,8 @@
         "definition_en": "to speak at length on a matter; fonoketsa, v. t., to speak at length.",
         "sesotho_term": [
           "Fonoka"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256153,7 +256244,7 @@
         "features": [
           "reflexive"
         ],
-        "source_tag": "v. r"
+        "source_tag": "v. r."
       }
     ],
     "headword_sesotho": [
@@ -256178,7 +256269,8 @@
         "definition_en": "to suppose, to guess.",
         "sesotho_term": [
           "Fōnōsetsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256223,7 +256315,8 @@
         "definition_en": "to speak low, and hiding oneself.",
         "sesotho_term": [
           "Fonothetsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256239,7 +256332,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -256261,10 +256355,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_42ab597b_s1",
-        "definition_en": "or sefōōfō, lukewarmness; metsi a fōōfō or sefōōfō, tepid water.",
+        "definition_en": "lukewarmness; metsi a fōōfō or sefōōfō, tepid water; also sefōōfō.",
         "sesotho_term": [
           "Fōōfō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256280,7 +256375,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -256305,7 +256401,8 @@
         "definition_en": "bunch of beads or strings worn in the ear; marks along an unwashed cup.",
         "sesotho_term": [
           "Foofo"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256347,10 +256444,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_7f295e0b_s1",
-        "definition_en": "to drain; kōbo ea fopha, the blanket is drying (the water dripping out of it); fophisa, v. t., to wring water out of a blanket; to get wrath out of an angry person. i.e. to make an angry person show his wrath.",
+        "definition_en": "to drain; kōbo ea fopha, the blanket is drying (the water dripping out of it); fophisa, v. t., to wring water out of a blanket; to get wrath out of an angry person, i.e. to make an angry person show his wrath.",
         "sesotho_term": [
           "Fopha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256375,17 +256473,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fophēlla",
+        "orthographic": "Fophèlla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fophēlla"
+      "Fophèlla"
     ],
     "morphology": {
-      "root": "Fophēlla",
+      "root": "Fophèlla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -256394,8 +256492,9 @@
         "sense_id": "st_MAB_B10_b4ca8aca_s1",
         "definition_en": "to strike repeatedly.",
         "sesotho_term": [
-          "Fophēlla"
-        ]
+          "Fophèlla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256420,17 +256519,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fōpōtlēha",
+        "orthographic": "Fōpōtlèha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fōpōtlēha"
+      "Fōpōtlèha"
     ],
     "morphology": {
-      "root": "Fōpōtlēha",
+      "root": "Fōpōtlèha",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -256439,8 +256538,9 @@
         "sense_id": "st_MAB_B10_891f3521_s1",
         "definition_en": "to speak or act foolishly.",
         "sesotho_term": [
-          "Fōpōtlēha"
-        ]
+          "Fōpōtlèha"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256485,7 +256585,8 @@
         "definition_en": "to appear (of any people), of smoke.",
         "sesotho_term": [
           "Fōqōha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256530,7 +256631,8 @@
         "definition_en": "to plait (hair, fibres, etc.), to throw backwards; pèrè e fora litsèbè, the horse throws its ears backwards; forisa, v. t., to entangle.",
         "sesotho_term": [
           "Fora"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.83"
       }
     ],
     "thesaurus": {
@@ -256546,7 +256648,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -256571,7 +256674,8 @@
         "definition_en": "France.",
         "sesotho_term": [
           "Fōra"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -256616,7 +256720,8 @@
         "definition_en": "to graze well, to become satisfied.",
         "sesotho_term": [
           "Fōra"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -256630,7 +256735,12 @@
   {
     "entry_id": "st_MAB_B10_eee6972f",
     "headword_english": "",
-    "pos": [],
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
     "headword_sesotho": [
       {
         "orthographic": "Foraha",
@@ -256650,10 +256760,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_eee6972f_s1",
-        "definition_en": "(d.), to load, wagonload.",
+        "definition_en": "(d.) to load, wagonload.",
         "sesotho_term": [
           "Foraha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -256695,10 +256806,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_8ca3f0ca_s1",
-        "definition_en": "(d.), to load up.",
+        "definition_en": "(d.) to load up.",
         "sesotho_term": [
           "Foraha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -256715,7 +256827,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -256737,10 +256850,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_52e075ec_s1",
-        "definition_en": "(d.), water-furrow.",
+        "definition_en": "(d.) water-furrow.",
         "sesotho_term": [
           "Fōrō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -256782,10 +256896,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_b6380aa8_s1",
-        "definition_en": "to make a hole wider; forohlisa, v. t., to enlarge a hole, to go through a thicket; forohlēha, v. n., to become wider.",
+        "definition_en": "to make a hole wider; forohlisa, v. t., to elarge a hole, to go through a thicket; forohlèha, v. n., to become wider.",
         "sesotho_term": [
           "Forohla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -256830,7 +256945,8 @@
         "definition_en": "to rub, to purify; iphorola, v. r., to purify oneself after a relative's death.",
         "sesotho_term": [
           "Forola"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -256875,7 +256991,8 @@
         "definition_en": "to take out (tooth, thorn), to beat out; o fōrōhile, he has lost a front tooth.",
         "sesotho_term": [
           "Fōrōla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -256917,10 +257034,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_59d75ab0_s1",
-        "definition_en": "(d.), mould (bricks).",
+        "definition_en": "(d.) mould (bricks).",
         "sesotho_term": [
           "Foroma"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -256936,7 +257054,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -256958,10 +257077,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_67962312.st_MAB_B10_67962312_s1",
-        "definition_en": "(d.), mould.",
+        "definition_en": "(d.) mould.",
         "sesotho_term": [
           "Foromo"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257003,10 +257123,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_0bc22fd4_s1",
-        "definition_en": "to cease to have milk (of a cow); fōsetsa, v. t., to cease to have milk for, to wean (e fōselitse namane); fōsisetsa, v. t., to drive a calf away from its mother, that it may not suck anymore.",
+        "definition_en": "to cease to have milk (of a cow); fōsetsa, v. t., to cease to have milk for, to wean (e fōselitse namane); fōsisetsa, r. t., to drive a calf away from its mother, that it may not suck anymore.",
         "sesotho_term": [
           "Fōsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257031,17 +257152,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fōtēla",
+        "orthographic": "Fōtèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fōtēla"
+      "Fōtèla"
     ],
     "morphology": {
-      "root": "Fōtēla",
+      "root": "Fōtèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -257050,8 +257171,9 @@
         "sense_id": "st_MAB_B10_c792ef13_s1",
         "definition_en": "to add, to sow too much.",
         "sesotho_term": [
-          "Fōtēla"
-        ]
+          "Fōtèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257096,7 +257218,8 @@
         "definition_en": "to steal.",
         "sesotho_term": [
           "Fōtha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257112,7 +257235,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -257137,7 +257261,8 @@
         "definition_en": "completely, for good; ke sa le oa hao fōthe-fōthe, I am yours truly.",
         "sesotho_term": [
           "Fōthe"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257182,7 +257307,8 @@
         "definition_en": "to pluck off, to root out, to pull out; fōthōha, v. n., to get pulled out; to get up or away.",
         "sesotho_term": [
           "Fōthōla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257223,7 +257349,8 @@
         "definition_en": "ho re fōthō-fōthō, to root out, to pull out.",
         "sesotho_term": [
           "Fōthō-fōthō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257268,7 +257395,8 @@
         "definition_en": "to leak.",
         "sesotho_term": [
           "Fōtsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257313,7 +257441,8 @@
         "definition_en": "to become blind; foufetseng, blind; foufatsa, v. t., to make blind; ho iphoufatsa, v. r., to make oneself blind, to shut one's own eyes, to refuse to see.",
         "sesotho_term": [
           "Foufala"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257355,10 +257484,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_7ea7168c_s1",
-        "definition_en": "to shut oneself in a hut; to hatch; fuamēlla, v. t., to hatch for; ho fuamēlla bathō khotso, to make people happy.",
+        "definition_en": "to shut oneself in a hut; to hatch; fuamèlla, v. t., to hatch for; ho fuamèlla bathō khotso, to make people happy.",
         "sesotho_term": [
           "Fuama"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257400,10 +257530,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_eb2a7048_s1",
-        "definition_en": "to turn red; fubēla, v. n., to blush, to change colour; fubisa, v. t., to cause to be red; fubetsa, v. t., to redden.",
+        "definition_en": "to turn red; fubèla, v. n., to blush, to change colour; fubisa, v. t., to cause to be red; fubetsa, v. t., to redden.",
         "sesotho_term": [
           "Fuba"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257428,27 +257559,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fufēhēla",
+        "orthographic": "Fufèhèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fufēhēla"
+      "Fufèhèla"
     ],
     "morphology": {
-      "root": "Fufēhēla",
+      "root": "Fufèhèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_B10_8614e6df_s1",
-        "definition_en": "to be jealous (especially of women); fufēhēlana, to be jealous of one another.",
+        "definition_en": "to be jealous (especially of women); fufèhèlana, to be jealous of one another.",
         "sesotho_term": [
-          "Fufēhēla"
-        ]
+          "Fufèhèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257464,7 +257596,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -257486,10 +257619,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_dd2d4b6f_s1",
-        "definition_en": "\"Somebody\"; ke bolelletsoe ke Fufu, or ke bolelletsoe ke bo-Fufu, I have been told by Somebody.",
+        "definition_en": "\"Somebody\": ke boleletsoe ke Fufu, or ke boleletsoe ke bo-Fufu, I have been told by Somebody.",
         "sesotho_term": [
           "Fufu"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257514,17 +257648,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fufuēla",
+        "orthographic": "Fufuèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fufuēla"
+      "Fufuèla"
     ],
     "morphology": {
-      "root": "Fufuēla",
+      "root": "Fufuèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -257533,8 +257667,9 @@
         "sense_id": "st_MAB_B10_40758ebb_s1",
         "definition_en": "to take much at once.",
         "sesotho_term": [
-          "Fufuēla"
-        ]
+          "Fufuèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257550,11 +257685,7 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb (intransitive)",
-        "features": [
-          "intransitive"
-        ],
-        "source_tag": "v. n."
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -257576,10 +257707,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_fb5bcefd_s1",
-        "definition_en": "fufulēloa, to transpire; fufulēlloa, v. t., to be vexed or sad about; fufulelisa, v. t., to cause to transpire.",
+        "definition_en": "fufulèloa, v. n., to transpire; fufulèlloa, v. t., to be vexed or sad about; fufuletsa, v. t., to cause to transpire.",
         "sesotho_term": [
           "Fufula"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257621,10 +257753,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_057e12f3_s1",
-        "definition_en": "to pack in a narrow vessel; to make the narrow part of a grain (basket)",
+        "definition_en": "to pack in a narrow vessel; to make the narrow part of a grain basket.",
         "sesotho_term": [
           "Fufumetsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.84"
       }
     ],
     "thesaurus": {
@@ -257669,7 +257802,8 @@
         "definition_en": "to scold, to get angry with.",
         "sesotho_term": [
           "Fufumetsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -257686,7 +257820,8 @@
     "pos": [
       {
         "tag": "interjection",
-        "full": "Interjection"
+        "full": "Interjection",
+        "source_tag": "interj."
       }
     ],
     "headword_sesotho": [
@@ -257711,7 +257846,8 @@
         "definition_en": "fall down!",
         "sesotho_term": [
           "Fukha!"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -257752,7 +257888,8 @@
         "definition_en": "ho re fukha, to sit down heavily.",
         "sesotho_term": [
           "Fukha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -257777,17 +257914,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fukhaēla",
+        "orthographic": "Fukhaèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fukhaēla"
+      "Fukhaèla"
     ],
     "morphology": {
-      "root": "Fukhaēla",
+      "root": "Fukhaèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -257796,8 +257933,9 @@
         "sense_id": "st_MAB_B10_4b320ebf_s1",
         "definition_en": "to stumble or fall in muddy ground.",
         "sesotho_term": [
-          "Fukhaēla"
-        ]
+          "Fukhaèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -257842,7 +257980,8 @@
         "definition_en": "to fall down quietly, to squat down frequently (especially when a young woman is being taken to her husband).",
         "sesotho_term": [
           "Fukhama"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -257867,17 +258006,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fukhasēla",
+        "orthographic": "Fukhasèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fukhasēla"
+      "Fukhasèla"
     ],
     "morphology": {
-      "root": "Fukhasēla",
+      "root": "Fukhasèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -257886,8 +258025,9 @@
         "sense_id": "st_MAB_B10_5e3e22eb_s1",
         "definition_en": "to go through a thicket; to walk and shake one's clothes so as to make a noise.",
         "sesotho_term": [
-          "Fukhasēla"
-        ]
+          "Fukhasèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -257928,7 +258068,8 @@
         "definition_en": "ho re fuku-fuku, noise made by a stick thrown and striking the ground.",
         "sesotho_term": [
           "Fuku-fuku"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -257944,7 +258085,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -257966,10 +258108,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_9bac3a93_s1",
-        "definition_en": "the plant Manulea Crassifolia, Benth.",
+        "definition_en": "the plant, Manulea Crassfolia, Benth.",
         "sesotho_term": [
           "Fukuthoane"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -257985,7 +258128,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -258010,7 +258154,8 @@
         "definition_en": "the plant Hieracium capense, L.",
         "sesotho_term": [
           "Fukuthoane"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258053,10 +258198,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_fb3ce47f_s1",
-        "definition_en": "to dig, to scrape, to penetrate, to go in.",
+        "definition_en": "to dig, to scrape, to pentrate, to go in.",
         "sesotho_term": [
           "Fukutla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258072,7 +258218,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -258097,7 +258244,8 @@
         "definition_en": "child born with feet foremost.",
         "sesotho_term": [
           "Fulatha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258139,10 +258287,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_b6973ee0_s1",
-        "definition_en": "or fulua, to stir, to agitate.",
+        "definition_en": "to stir, to agitate; also fulua.",
         "sesotho_term": [
           "Fuluha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258187,7 +258336,8 @@
         "definition_en": "to be in fault, to be wrong.",
         "sesotho_term": [
           "Fuma"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258212,27 +258362,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fumanēha",
+        "orthographic": "Fumanèha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fumanēha"
+      "Fumanèha"
     ],
     "morphology": {
-      "root": "Fumanēha",
+      "root": "Fumanèha",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_B10_7137fa36_s1",
-        "definition_en": "to be poor; fumanēhileng, poor; fumanehisa, v. t., to cause to be poor; iphumanehisa, v. r., to make oneself poor.",
+        "definition_en": "to be poor; fumanehileng, poor; fumanehisa, v. t., to cause to be poor; iphumanehisa, v. t., to make oneself poor.",
         "sesotho_term": [
-          "Fumanēha"
-        ]
+          "Fumanèha"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258248,7 +258399,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -258273,7 +258425,8 @@
         "definition_en": "softness; kōbo e funya-funya, soft blanket.",
         "sesotho_term": [
           "Funya-funya"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258311,10 +258464,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_195d30ee_s1",
-        "definition_en": "ho re funya-funya, to work in a hurry, to do much, quickly; to add, to bring or give more.",
+        "definition_en": "ho re funya-funya, to work in a hury, to do much, quickly; to add, to bring or give more.",
         "sesotho_term": [
           "Funya-funya"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258360,7 +258514,8 @@
         "definition_en": "to pour more, to add.",
         "sesotho_term": [
           "Funyatsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258385,17 +258540,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Funyēlla",
+        "orthographic": "Funyèlla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Funyēlla"
+      "Funyèlla"
     ],
     "morphology": {
-      "root": "Funyēlla",
+      "root": "Funyèlla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -258404,8 +258559,9 @@
         "sense_id": "st_MAB_B10_ba319f5c_s1",
         "definition_en": "to arrive, to come near; funyetsa, v. t., to draw back; ho funyeletsa mothō likōbo molaleng, to despoil a person.",
         "sesotho_term": [
-          "Funyēlla"
-        ]
+          "Funyèlla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258450,7 +258606,8 @@
         "definition_en": "to put in the mouth; ho fupa melomo or selelu, to bite one's lips, to draw up one's chin as a token of anger.",
         "sesotho_term": [
           "Fupa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258492,10 +258649,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_2b64c1a1_s1",
-        "definition_en": "to clench the hand; fuparēla, v. t., to hold in the closed hand; fuparēlla, v. t., to hide for people in one's closed hand; fuparōlla, v. t., to open the hand; fuparōllēla, v. t., to open the hand for, to give; fuparōllēlana, to give to one another; fuparōlōha, v. n., to become open (of a hand).",
+        "definition_en": "to clench the hand; fuparèla, v. t., to hold in the closed hand; fuparèlla, v. t., to hide for people in one's closed hand; fuparōlla, v. t., to open the hand; fuparōllèla, v. t., to open the hand for, to give; fuparōllèlana, to give to one another; fuparōlōha, v. n., to become open (of a hand).",
         "sesotho_term": [
           "Fupara"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258540,7 +258698,8 @@
         "definition_en": "to grow, to blossom, to begin to sprout.",
         "sesotho_term": [
           "Fupuha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258585,7 +258744,8 @@
         "definition_en": "to look for, to seek.",
         "sesotho_term": [
           "Fuputla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258630,7 +258790,8 @@
         "definition_en": "to bud, to form buds.",
         "sesotho_term": [
           "Fupusa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258675,7 +258836,8 @@
         "definition_en": "to seek, to think deeply.",
         "sesotho_term": [
           "Fuputsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258717,10 +258879,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_1a72d8aa_s1",
-        "definition_en": "to make a hole, to notch, to hollow out; furēha, v. n., to get hollow; leino le furehileng, rotten tooth.",
+        "definition_en": "to make a hole, to notch, to hollow out; furèha, v. n., to get hollow; leino le furehileng, rotten tooth.",
         "sesotho_term": [
           "Fura"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258762,10 +258925,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_8ccf3332_s1",
-        "definition_en": "to form mouldy lumps instead of germinating (of Kafir corn), to remove the sand round one's feet (by water)",
+        "definition_en": "to form mouldy lumps instead of germinating (of Kafir corn), to remove the sand round one's feet (by water).",
         "sesotho_term": [
           "Fura-fura"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.85"
       }
     ],
     "thesaurus": {
@@ -258810,7 +258974,8 @@
         "definition_en": "to turn one's back upon, to abandon, to forsake; o mphuraletse, he has forsaken me; furallana, to turn the back one to another; to go in opposite directions, to part, to differ; furalatsa, v. t., to turn back.",
         "sesotho_term": [
           "Furalla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -258826,7 +258991,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -258848,10 +259014,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_6d20474a_s1",
-        "definition_en": "(d.), match.",
+        "definition_en": "(d.) match.",
         "sesotho_term": [
           "Furehoukisi"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -258867,7 +259034,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -258892,7 +259060,8 @@
         "definition_en": "lining.",
         "sesotho_term": [
           "Furu"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -258917,27 +259086,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Furumēla",
+        "orthographic": "Furumèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Furumēla"
+      "Furumèla"
     ],
     "morphology": {
-      "root": "Furumēla",
+      "root": "Furumèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_B10_640ea7c9_s1",
-        "definition_en": "to sink in, to bathe; lea furumēla, the ground is so loose that one's feet sink in it.",
+        "definition_en": "to sink; lehlabathe lea furumèla, the sand is so loose that one would sink in it.",
         "sesotho_term": [
-          "Furumēla"
-        ]
+          "Furumèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -258979,10 +259149,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_9284b336_s1",
-        "definition_en": "to excavate, to dig.",
+        "definition_en": "to excavate.",
         "sesotho_term": [
           "Furutla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259024,10 +259195,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_bcfe0cc9_s1",
-        "definition_en": "to strike lightly (of lightning); to put (bread) in the fire.",
+        "definition_en": "to strike lightly (of lightning); to put a little in the fire.",
         "sesotho_term": [
           "Fusa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259043,7 +259215,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -259068,7 +259241,8 @@
         "definition_en": "child born after twins.",
         "sesotho_term": [
           "Fusi (ea mafahla)"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259113,7 +259287,8 @@
         "definition_en": "to put in the mouth at once to eat; futisa, v. t., to give food to a child, to feed.",
         "sesotho_term": [
           "Futa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259158,7 +259333,8 @@
         "definition_en": "to be doubled up, to be cramped together; futahanya, v. t., to double up.",
         "sesotho_term": [
           "Futahana"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259200,10 +259376,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_e2d65614_s1",
-        "definition_en": "to sit down.",
+        "definition_en": "to sit doubled up.",
         "sesotho_term": [
           "Futama"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259219,7 +259396,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -259241,10 +259419,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_44ab1932_s1",
-        "definition_en": "a species of grass; snake.",
+        "definition_en": "a species of water snake.",
         "sesotho_term": [
           "Futama"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259270,27 +259449,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fuu",
+        "orthographic": "Futha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fuu"
+      "Futha"
     ],
     "morphology": {
-      "root": "Fuu",
+      "root": "Futha",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_B10_57a5cdeb_s1",
-        "definition_en": "to blow bellows, to blacksmith work.",
+        "definition_en": "to blow bellows, to do blacksmith work.",
         "sesotho_term": [
-          "Fuu"
-        ]
+          "Futha"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259331,7 +259511,8 @@
         "definition_en": "ho re fuu, to be quite drunk.",
         "sesotho_term": [
           "Fuu"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259357,17 +259538,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Fuutha",
+        "orthographic": "Futha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Fuutha"
+      "Futha"
     ],
     "morphology": {
-      "root": "Fuutha",
+      "root": "Futha",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -259376,8 +259557,9 @@
         "sense_id": "st_MAB_B10_98d69b2f_s1",
         "definition_en": "to be sore, to throb.",
         "sesotho_term": [
-          "Fuutha"
-        ]
+          "Futha"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259393,7 +259575,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -259418,7 +259601,8 @@
         "definition_en": "forge.",
         "sesotho_term": [
           "Futho"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259459,7 +259643,8 @@
         "definition_en": "ho re futla, to halt, to sit down.",
         "sesotho_term": [
           "Futla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259484,17 +259669,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Futla-futla",
+        "orthographic": "Futlama",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Futla-futla"
+      "Futlama"
     ],
     "morphology": {
-      "root": "Futla-futla",
+      "root": "Futlama",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -259503,8 +259688,9 @@
         "sense_id": "st_MAB_B10_e69ec3c6_s1",
         "definition_en": "to halt a little, to sit down, to fall.",
         "sesotho_term": [
-          "Futla-futla"
-        ]
+          "Futlama"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259546,10 +259732,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_b038158d_s1",
-        "definition_en": "to be like, to resemble, to take after one; o futsitse ntat'ae, he is like his father.",
+        "definition_en": "to be like, to ressemble, to take after one; o futsitse ntat'ae, he is like his father.",
         "sesotho_term": [
           "Futsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259565,32 +259752,34 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Futsana",
+        "orthographic": "Futsa-futsa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Futsana"
+      "Futsa-futsa"
     ],
     "morphology": {
-      "root": "Futsana",
+      "root": "Futsa-futsa",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_B10_adf22b23_s1",
-        "definition_en": "futsa, mofutsana oa mafutsa, very poor person.",
+        "definition_en": "mofutsana oa futsa-futsa, very poor person.",
         "sesotho_term": [
-          "Futsana"
-        ]
+          "Futsa-futsa"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259615,17 +259804,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Futsanēha",
+        "orthographic": "Futsanèha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Futsanēha"
+      "Futsanèha"
     ],
     "morphology": {
-      "root": "Futsanēha",
+      "root": "Futsanèha",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -259634,8 +259823,9 @@
         "sense_id": "st_MAB_B10_a431afcc_s1",
         "definition_en": "to become poor.",
         "sesotho_term": [
-          "Futsanēha"
-        ]
+          "Futsanèha"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259660,17 +259850,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Futsua",
+        "orthographic": "Futsōlla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Futsua"
+      "Futsōlla"
     ],
     "morphology": {
-      "root": "Futsua",
+      "root": "Futsōlla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -259679,8 +259869,9 @@
         "sense_id": "st_MAB_B10_ca60ad6c_s1",
         "definition_en": "to pull out, to unthatch, to undo.",
         "sesotho_term": [
-          "Futsua"
-        ]
+          "Futsōlla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259705,17 +259896,17 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Futsula",
+        "orthographic": "Futsoèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Futsula"
+      "Futsoèla"
     ],
     "morphology": {
-      "root": "Futsula",
+      "root": "Futsoèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
@@ -259724,8 +259915,9 @@
         "sense_id": "st_MAB_B10_8f2b2939_s1",
         "definition_en": "to mix bread with milk or fat; to speak without order or method.",
         "sesotho_term": [
-          "Futsula"
-        ]
+          "Futsoèla"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
@@ -259750,27 +259942,28 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Futula",
+        "orthographic": "Futuha",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Futula"
+      "Futuha"
     ],
     "morphology": {
-      "root": "Futula",
+      "root": "Futuha",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_B10_b9a3ef6e_s1",
-        "definition_en": "to go on a war expedition, to go out for a fight; futuhēla, v. t., to attack, futuhēlana, to attack one another.",
+        "definition_en": "to go on a war expedition, to go out for a fight; futuhèla, v. t., to attack, futuhèlana, to attack one another.",
         "sesotho_term": [
-          "Futula"
-        ]
+          "Futuha"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.86"
       }
     ],
     "thesaurus": {
