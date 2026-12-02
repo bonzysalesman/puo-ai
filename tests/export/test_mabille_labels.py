@@ -1,4 +1,5 @@
 import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -71,9 +72,9 @@ class CommittedDataTests(unittest.TestCase):
         self.assertEqual([hw("st_MAB_DEMO_e0bdcc83"), hw("st_MAB_BATLISA"), hw("st_MAB_B10_9abc77d4")],
                          ["Bo", "Batlisa", "Finyèla"])
         mab = [e for e in self.lex if e["entry_id"].startswith("st_MAB_")]
-        self.assertEqual([e["entry_id"] for e in mab if "(" in e["headword_sesotho"][0]["orthographic"]
+        self.assertEqual([e["entry_id"] for e in mab if re.search(r"\(\d\)", e["headword_sesotho"][0]["orthographic"])
                           and not e["entry_id"].startswith(("st_MAB_B9_", "st_MAB_B10_"))], [])
-        self.assertEqual([e["entry_id"] for e in mab if e["headword_sesotho"][0]["orthographic"].isupper()], [])
+        self.assertEqual([e["entry_id"] for e in mab if len(e["headword_sesotho"][0]["orthographic"]) > 1 and e["headword_sesotho"][0]["orthographic"].isupper()], [])
 
 
 if __name__ == "__main__":

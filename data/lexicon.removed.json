@@ -19726,5 +19726,461 @@
       "antonyms_st": []
     },
     "removed_reason": "mabille_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B9_05fe356b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "v. t.",
+        "full": "verb transitive"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Etselletsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [],
+    "morphology": {
+      "root": "Etselletsa",
+      "noun_class": "",
+      "derivation": "Historical Entry (Mabille Batch 9)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B9_05fe356b_s1",
+        "definition_en": "to calumniate, to slander; etselleltsana, to calumniate one another; iketselleli-tsa, v. r., to calumniate oneself.",
+        "sesotho_term": [
+          "Etselletsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed_repeat"
+  },
+  {
+    "entry_id": "st_MAB_B9_2d45b8a8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "conj.",
+        "full": "conjunction"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Etsoare ha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [],
+    "morphology": {
+      "root": "Etsoare ha",
+      "noun_class": "",
+      "derivation": "Historical Entry (Mabille Batch 9)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B9_2d45b8a8_s1",
+        "definition_en": "(e tsoare re ha) it has just happened; conj. when.",
+        "sesotho_term": [
+          "Etsoare ha"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed_repeat"
+  },
+  {
+    "entry_id": "st_MAB_B9_8ad62c99",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "conj.",
+        "full": "conjunction"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Etsoe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [],
+    "morphology": {
+      "root": "Etsoe",
+      "noun_class": "",
+      "derivation": "Historical Entry (Mabille Batch 9)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B9_8ad62c99_s1",
+        "definition_en": "(e tsoe) for, because; etsoe ke tse-ba, because I know.",
+        "sesotho_term": [
+          "Etsoe"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed_repeat"
+  },
+  {
+    "entry_id": "st_MAB_B8_aa520f7f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Choa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Choa"
+    ],
+    "morphology": {
+      "root": "Choa",
+      "derivation": "Historical Entry (Mabille Batch 8)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B8_aa520f7f_s1",
+        "definition_en": "or Choana; to go away quickly (of children).",
+        "sesotho_term": [
+          "Choa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed"
+  },
+  {
+    "entry_id": "st_MAB_B8_36d647ac",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Eaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Eaba"
+    ],
+    "morphology": {
+      "root": "Eaba",
+      "derivation": "Historical Entry (Mabille Batch 8)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B8_36d647ac_s1",
+        "definition_en": "long form connected with another verb; ea forms a future; ke ea ba, I am going to see; batho ba ea soa, the people shall see; ba ea re, I am wont to say.",
+        "sesotho_term": [
+          "Eaba"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed"
+  },
+  {
+    "entry_id": "st_MAB_B9_0453dc48",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Eke",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Eke"
+    ],
+    "morphology": {
+      "root": "Eke",
+      "derivation": "Historical Entry (Mabille Batch 9)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B9_0453dc48_s1",
+        "definition_en": "to add, to increase; ekana, to do to one another.",
+        "sesotho_term": [
+          "Eke"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed"
+  },
+  {
+    "entry_id": "st_MAB_B9_e8e92329",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Ekeletsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Ekeletsa"
+    ],
+    "morphology": {
+      "root": "Ekeletsa",
+      "derivation": "Historical Entry (Mabille Batch 9)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B9_e8e92329_s1",
+        "definition_en": "to add to; ekeletsana, to add to one another; ekelesano, n., addition.",
+        "sesotho_term": [
+          "Ekeletsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed"
+  },
+  {
+    "entry_id": "st_MAB_B9_c6fc514b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Emplos",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Emplos"
+    ],
+    "morphology": {
+      "root": "Emplos",
+      "derivation": "Historical Entry (Mabille Batch 9)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B9_c6fc514b_s1",
+        "definition_en": "old Sesotho for but.",
+        "sesotho_term": [
+          "Emplos"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed"
+  },
+  {
+    "entry_id": "st_MAB_B9_9a454466",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Esitaneng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Esitaneng"
+    ],
+    "morphology": {
+      "root": "Esitaneng",
+      "derivation": "Historical Entry (Mabille Batch 9)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B9_9a454466_s1",
+        "definition_en": "even, at least.",
+        "sesotho_term": [
+          "Esitaneng"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed"
+  },
+  {
+    "entry_id": "st_MAB_B9_71fd991b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fakana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fakana"
+    ],
+    "morphology": {
+      "root": "Fakana",
+      "derivation": "Historical Entry (Mabille Batch 9)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B9_71fd991b_s1",
+        "definition_en": "to hail somebody.",
+        "sesotho_term": [
+          "Fakana"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed"
+  },
+  {
+    "entry_id": "st_MAB_B9_ba2d1771",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Fakisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Fakisa"
+    ],
+    "morphology": {
+      "root": "Fakisa",
+      "derivation": "Historical Entry (Mabille Batch 9)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B9_ba2d1771_s1",
+        "definition_en": "to scrape with force, much.",
+        "sesotho_term": [
+          "Fakisa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b8_b9_not_printed"
   }
 ]
