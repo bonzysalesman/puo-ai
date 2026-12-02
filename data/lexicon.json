@@ -205683,52 +205683,10 @@
     }
   },
   {
-    "entry_id": "st_MAB_BATLA",
-    "headword_sesotho": [
-      {
-        "orthographic": "BATLA",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "senses": [
-      {
-        "definition_en": "to seek, to look for, to search for; to desire.",
-        "sense_id": "st_MAB_BATLA_S01",
-        "sesotho_term": [
-          "BATLA"
-        ]
-      }
-    ],
-    "source": "mabille_1900",
-    "headword_english": "to seek",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "syllables": [
-      "BATLA"
-    ],
-    "morphology": {
-      "root": "tla",
-      "derivation": "Historical Entry (Mabille)",
-      "noun_class": "2"
-    },
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "st_MAB_BATLISA",
     "headword_sesotho": [
       {
-        "orthographic": "BATLISA",
+        "orthographic": "Batlisa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
@@ -205739,7 +205697,7 @@
         "definition_en": "to help to seek, to try to find.",
         "sense_id": "st_MAB_BATLISA_S01",
         "sesotho_term": [
-          "BATLISA"
+          "Batlisa"
         ]
       }
     ],
@@ -205747,17 +205705,21 @@
     "headword_english": "to help to seek",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "syllables": [
-      "BATLISA"
+      "Batlisa"
     ],
     "morphology": {
-      "root": "tlisa",
+      "root": "Batlisa",
       "derivation": "Historical Entry (Mabille)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "thesaurus": {
       "synonyms_en": [],
@@ -234560,8 +234522,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -234578,7 +234544,7 @@
     "morphology": {
       "root": "Batōla",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "2"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234602,7 +234568,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -234642,8 +234609,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -234684,7 +234655,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -234724,8 +234696,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -234765,8 +234741,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -234806,8 +234786,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -234847,8 +234831,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -234888,8 +234876,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -234929,8 +234921,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -234970,8 +234966,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -235011,8 +235011,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -235052,8 +235056,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -235093,8 +235101,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235134,8 +235146,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235175,8 +235191,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -235216,8 +235236,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235257,8 +235281,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235298,8 +235326,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235339,8 +235371,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -235380,8 +235416,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235421,8 +235461,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235462,8 +235506,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235503,8 +235551,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -235544,8 +235596,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235585,8 +235641,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -235627,7 +235687,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -235667,8 +235728,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235708,8 +235773,9 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "interjection",
+        "full": "Interjection",
+        "source_tag": "interj."
       }
     ],
     "headword_sesotho": [
@@ -235749,8 +235815,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235790,8 +235860,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235831,8 +235905,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235872,8 +235950,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -235914,7 +235996,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -235954,8 +236037,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -235995,8 +236082,9 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "interjection",
+        "full": "Interjection",
+        "source_tag": "interj."
       }
     ],
     "headword_sesotho": [
@@ -236036,8 +236124,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -236078,7 +236170,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -236119,7 +236212,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -236160,7 +236254,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -236200,8 +236295,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -236241,8 +236340,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -236282,8 +236385,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -236323,8 +236430,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -236365,7 +236476,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -236406,7 +236518,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -236447,7 +236560,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -236488,7 +236602,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -236528,8 +236643,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -236569,8 +236688,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -236611,7 +236734,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -236651,8 +236775,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -236692,8 +236820,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -236733,8 +236865,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -236774,8 +236910,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -236815,8 +236955,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -236856,8 +237000,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -236897,8 +237045,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -236938,8 +237090,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -236979,8 +237135,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -237020,8 +237180,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -237061,8 +237225,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -237102,8 +237270,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -237143,8 +237315,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -237185,7 +237361,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237225,8 +237402,9 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
@@ -237266,8 +237444,9 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
@@ -237307,8 +237486,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -237348,32 +237531,32 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "prefix",
+        "full": "Prefix"
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Bo (1)",
+        "orthographic": "Bo",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Bo (1)"
+      "Bo"
     ],
     "morphology": {
-      "root": "Bo (1)",
+      "root": "Bo",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_DEMO_e0bdcc83_s1",
         "definition_en": "Prefix of the 1st class plur. used in connection with the prefixless nouns of that class and some other nouns; bo-nkhōnō, our grandmothers; it is used also to form the plural of proper nouns; placed before other nouns it gives them a collective meaning; Bo-Moshoeshoe, Moshoeshoe and his people. It is even used before a complete verbal sentence like bo-ba-re (lit.: the-they-say), people pretending to know, public reports, rumours.",
         "sesotho_term": [
-          "Bo (1)"
+          "Bo"
         ]
       }
     ],
@@ -237389,32 +237572,32 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "prefix",
+        "full": "Prefix"
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Bo (2)",
+        "orthographic": "Bo",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Bo (2)"
+      "Bo"
     ],
     "morphology": {
-      "root": "Bo (2)",
+      "root": "Bo",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_DEMO_f0edd157_s1",
         "definition_en": "Prefix of the 6th class, sing., hohobe, bread, plur. mahobe.",
         "sesotho_term": [
-          "Bo (2)"
+          "Bo"
         ]
       }
     ],
@@ -237430,8 +237613,9 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "pronoun",
+        "full": "Pronoun",
+        "source_tag": "pron."
       }
     ],
     "headword_sesotho": [
@@ -237472,7 +237656,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237513,7 +237698,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237554,7 +237740,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237595,7 +237782,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237636,7 +237824,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237677,7 +237866,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237718,7 +237908,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237759,7 +237950,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237800,7 +237992,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237841,7 +238034,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237882,7 +238076,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237923,7 +238118,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -237964,7 +238160,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238005,7 +238202,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238046,7 +238244,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238087,7 +238286,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238128,7 +238328,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238169,7 +238370,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238210,7 +238412,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238251,7 +238454,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238291,8 +238495,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -238333,7 +238541,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238374,7 +238583,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238415,7 +238625,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238456,7 +238667,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238497,7 +238709,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238538,7 +238751,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238579,7 +238793,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238620,7 +238835,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238661,7 +238877,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238701,8 +238918,9 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -238719,7 +238937,7 @@
     "morphology": {
       "root": "Bobejoana",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -238743,7 +238961,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238784,7 +239003,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238825,7 +239045,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238866,7 +239087,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238906,8 +239128,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -238924,7 +239150,7 @@
     "morphology": {
       "root": "Bobetsa",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -238948,7 +239174,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -238988,8 +239215,9 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "interjection",
+        "full": "Interjection",
+        "source_tag": "interj."
       }
     ],
     "headword_sesotho": [
@@ -239006,7 +239234,7 @@
     "morphology": {
       "root": "Bo-bo",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -239030,7 +239258,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239070,8 +239299,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -239112,7 +239345,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239153,7 +239387,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239194,7 +239429,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239235,7 +239471,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239276,7 +239513,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239317,7 +239555,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239358,7 +239597,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239398,8 +239638,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -239439,8 +239683,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -239457,7 +239705,7 @@
     "morphology": {
       "root": "Bobosèla",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -239481,7 +239729,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239521,8 +239770,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -239539,7 +239792,7 @@
     "morphology": {
       "root": "Bobothèha",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -239563,7 +239816,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239604,7 +239858,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239645,7 +239900,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239686,7 +239942,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239727,7 +239984,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239768,7 +240026,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239809,7 +240068,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239850,7 +240110,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239891,7 +240152,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239932,7 +240194,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -239973,7 +240236,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240014,7 +240278,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240055,7 +240320,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240096,7 +240362,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240137,7 +240404,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240178,7 +240446,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240219,7 +240488,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240260,7 +240530,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240301,7 +240572,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240342,7 +240614,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240383,7 +240656,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240423,8 +240697,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -240441,7 +240719,7 @@
     "morphology": {
       "root": "Bochōha",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -240465,7 +240743,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240592,7 +240871,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240633,7 +240913,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240674,7 +240955,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240715,7 +240997,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240756,7 +241039,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240797,7 +241081,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240838,7 +241123,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240879,7 +241165,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240920,7 +241207,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -240961,7 +241249,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241002,7 +241291,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241043,7 +241333,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241084,7 +241375,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241125,7 +241417,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241166,7 +241459,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241207,7 +241501,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241248,7 +241543,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241289,7 +241585,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241330,7 +241627,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241371,7 +241669,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241412,7 +241711,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241453,7 +241753,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241494,7 +241795,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241535,7 +241837,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241576,7 +241879,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241617,7 +241921,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241658,7 +241963,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241699,7 +242005,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241739,8 +242046,9 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "pronoun",
+        "full": "Pronoun",
+        "source_tag": "interr. pron."
       }
     ],
     "headword_sesotho": [
@@ -241757,7 +242065,7 @@
     "morphology": {
       "root": "Bofe",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -241781,7 +242089,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241822,7 +242131,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241863,7 +242173,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241904,7 +242215,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241945,7 +242257,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -241986,7 +242299,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242027,7 +242341,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242068,7 +242383,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242109,7 +242425,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242150,7 +242467,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242191,7 +242509,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242232,7 +242551,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242273,7 +242593,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242314,7 +242635,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242355,7 +242677,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242396,7 +242719,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242437,7 +242761,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242478,7 +242803,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242519,7 +242845,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242560,7 +242887,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242601,7 +242929,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242642,7 +242971,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242683,7 +243013,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242724,7 +243055,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242765,7 +243097,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242806,7 +243139,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242847,7 +243181,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242888,7 +243223,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242929,7 +243265,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -242970,7 +243307,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243011,7 +243349,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243052,7 +243391,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243093,7 +243433,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243134,7 +243475,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243175,7 +243517,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243215,8 +243558,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -243257,7 +243604,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243298,7 +243646,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243339,7 +243688,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243380,7 +243730,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243421,7 +243772,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243462,7 +243814,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243503,7 +243856,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243544,7 +243898,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243585,7 +243940,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243626,7 +243982,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243667,7 +244024,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243708,7 +244066,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243749,7 +244108,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243790,7 +244150,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243831,7 +244192,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243872,7 +244234,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243913,7 +244276,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243954,7 +244318,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -243995,7 +244360,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244036,7 +244402,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244077,7 +244444,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244118,7 +244486,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244159,7 +244528,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244200,7 +244570,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244241,7 +244612,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244282,7 +244654,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244323,7 +244696,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244364,7 +244738,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244405,7 +244780,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244446,7 +244822,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244487,7 +244864,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244528,7 +244906,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244569,7 +244948,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244610,7 +244990,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244651,7 +245032,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244692,7 +245074,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244733,7 +245116,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244774,7 +245158,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244815,7 +245200,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -244856,7 +245242,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245072,7 +245459,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245113,7 +245501,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245154,7 +245543,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245195,7 +245585,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245236,7 +245627,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245277,7 +245669,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245318,7 +245711,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245359,7 +245753,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245400,7 +245795,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245441,7 +245837,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245482,7 +245879,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245523,7 +245921,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245647,7 +246046,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245688,7 +246088,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245729,7 +246130,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245770,7 +246172,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245811,7 +246214,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245852,7 +246256,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245893,7 +246298,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -245934,7 +246340,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246058,7 +246465,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246099,7 +246507,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246139,8 +246548,9 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -246157,7 +246567,7 @@
     "morphology": {
       "root": "Bohle",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -246180,8 +246590,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -246198,7 +246612,7 @@
     "morphology": {
       "root": "Bohlo",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -246222,7 +246636,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246263,7 +246678,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246304,7 +246720,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246345,7 +246762,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246386,7 +246804,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246426,8 +246845,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -246444,7 +246867,7 @@
     "morphology": {
       "root": "Bohlōfa",
       "derivation": "Historical Entry (Mabille Demo Batch)",
-      "noun_class": "14"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -246468,7 +246891,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246509,7 +246933,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246550,7 +246975,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246591,7 +247017,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -246731,157 +247158,26 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Finyéla",
+        "orthographic": "Finyèla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "Finyéla"
+      "Finyèla"
     ],
     "morphology": {
-      "root": "Finyéla",
+      "root": "Finyèla",
       "derivation": "Historical Entry (Mabille Batch 10)",
       "noun_class": "unknown"
     },
     "senses": [
       {
         "sense_id": "st_MAB_B10_9abc77d4_s1",
-        "definition_en": "to draw one's feet or hands together.",
+        "definition_en": "to draw one's feet or hands together; finyèlla, v. n., to arrive at, to reach; to become ripe; finyeletsa, v. t., to cause to arrive; finyetsa (of maize), to become ripe.",
         "sesotho_term": [
-          "Finyéla"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_MAB_B10_49026988",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb (intransitive)",
-        "features": [
-          "intransitive"
-        ],
-        "source_tag": "v. n."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "finyèlla",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "finyèlla"
-    ],
-    "morphology": {
-      "root": "finyèlla",
-      "derivation": "Historical Entry (Mabille Batch 10)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B10_49026988_s1",
-        "definition_en": "to arrive at, to reach; to become ripe.",
-        "sesotho_term": [
-          "finyèlla"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_MAB_B10_3fcf86eb",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb (transitive)",
-        "features": [
-          "transitive"
-        ],
-        "source_tag": "v. t."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "finyeletsa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "finyeletsa"
-    ],
-    "morphology": {
-      "root": "finyeletsa",
-      "derivation": "Historical Entry (Mabille Batch 10)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B10_3fcf86eb_s1",
-        "definition_en": "to cause to arrive.",
-        "sesotho_term": [
-          "finyeletsa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_MAB_B10_9633809b",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "finyetsa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "finyetsa"
-    ],
-    "morphology": {
-      "root": "finyetsa",
-      "derivation": "Historical Entry (Mabille Batch 10)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B10_9633809b_s1",
-        "definition_en": "(of maize), to become ripe.",
-        "sesotho_term": [
-          "finyetsa"
+          "Finyèla"
         ]
       }
     ],
@@ -246897,8 +247193,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -248078,8 +248374,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -248318,95 +248614,9 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_9d4559f9_s1",
-        "definition_en": "to be weak, feeble, powerless; to become scanty, short; to diminish; kea fokola, I am weak; ke fōkōtse, I have become weak; I am weak; metsi a fokola, water is become low, scarce; fokolla, to be weak for; ba fokolla mosebetsi, they have (no strength)",
+        "definition_en": "to be weak, feeble, powerless; to become scanty, short; to diminish; kea fokola, I am weak; ke fōkōtse, I have become weak; I am weak; metsi a fokola, water is become low, scarce; fokolla, to be weak for; ba fokolla mosebetsi, they have no strength or courage for the work; iphokolla, iphokolletse, v. r., to get weak; fokolloa, ke fokolloa ke pèrè, ke fokoletsoe ke pèrè, my horse is tired (for me); fokollana, v. t., to be weak for one another, not to help one another; fokolisa, v. t., to cause to be weak, to weaken; fokolisana, to weaken or discourage one another; iphokolisa, v. r., to weaken oneself; fokolisetsa, v. t., to weaken for; iphokolisetsa, v. r., to make oneself unable to do a certain work; fōkōtsa, v. t., to diminish, to lessen, to decrease; fōkōtsana, v. t., to diminish each other; fōkōletsa, v. t., to diminish for, to lessen the price; iphōkōtsa, v. r., to diminish oneself; fōkōletsana, v. t., to lessen the price for one another; fōkōtsēha, v. n., to decrease, to diminish; fōkōtsēhēla, v. t., to decrease for; ke fōkōtsehetsoe ke leruo, my fortune has decreased.",
         "sesotho_term": [
           "Fokola"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_MAB_B10_2b7981f8",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "fokolloa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "fokolloa"
-    ],
-    "morphology": {
-      "root": "fokolloa",
-      "derivation": "Historical Entry (Mabille Batch 10)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B10_2b7981f8_s1",
-        "definition_en": "(no strength or courage for the work); iphokolla, iphokolletse, v. r., to get weak; fokolloa, ke fokolloa ke pèrè, ke fokoletsoe ke pèrè, my horse is tired (for me); fokollana, v. t., to be weak for one another, not to help one another; fokolisa, v. t., to cause to be weak, to weaken; fokolisana, to weaken or discourage one another; iphokolisa, v. r., to weaken oneself; fokolisetsa, v. t., to weaken for; iphokolisetsa, v. r., to make oneself unable to do a certain work.",
-        "sesotho_term": [
-          "fokolloa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_MAB_B10_6a33ec50",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb (transitive)",
-        "features": [
-          "transitive"
-        ],
-        "source_tag": "v. t."
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "fōkōtsa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "fōkōtsa"
-    ],
-    "morphology": {
-      "root": "fōkōtsa",
-      "derivation": "Historical Entry (Mabille Batch 10)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B10_6a33ec50_s1",
-        "definition_en": "to diminish, to lessen, to decrease; fōkōtsana, v. t., to diminish each other; fōkōletsa, v. t., to diminish for, to lessen the price; iphōkōtsa, v. r., to diminish oneself; fōkōletsana, v. t., to lessen the price for one another; fōkōtsēha, v. n., to decrease, to diminish; fōkōtsēhēla, v. t., to decrease for; ke fōkōtsehetsoe ke leruo, my fortune has decreased.",
-        "sesotho_term": [
-          "fōkōtsa"
         ]
       }
     ],
@@ -249281,50 +249491,9 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_2f6a4d96_s1",
-        "definition_en": "to plait (hair, fibres, etc.), to throw backwards; (horse)",
+        "definition_en": "to plait (hair, fibres, etc.), to throw backwards; pèrè e fora litsèbè, the horse throws its ears backwards; forisa, v. t., to entangle.",
         "sesotho_term": [
           "Fora"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_MAB_B10_b3c6a404",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "pèrè e fora litsèbè",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "pèrè e fora litsèbè"
-    ],
-    "morphology": {
-      "root": "pèrè e fora litsèbè",
-      "derivation": "Historical Entry (Mabille Batch 10)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B10_b3c6a404_s1",
-        "definition_en": "the horse throws its ears backwards; forisa, v. t., to entangle.",
-        "sesotho_term": [
-          "pèrè e fora litsèbè"
         ]
       }
     ],
@@ -249798,50 +249967,9 @@
     "senses": [
       {
         "sense_id": "st_MAB_B10_0bc22fd4_s1",
-        "definition_en": "to cease to have milk (of a cow); fōsetsa, v. t., to cease to have milk for, to wean (e fōselitse namane); fōsisetsa, v. t., to drive (a calf)",
+        "definition_en": "to cease to have milk (of a cow); fōsetsa, v. t., to cease to have milk for, to wean (e fōselitse namane); fōsisetsa, v. t., to drive a calf away from its mother, that it may not suck anymore.",
         "sesotho_term": [
           "Fōsa"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_MAB_B10_c8192a17",
-    "headword_english": "",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "a calf away from its mother",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "a calf away from its mother"
-    ],
-    "morphology": {
-      "root": "a calf away from its mother",
-      "derivation": "Historical Entry (Mabille Batch 10)",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B10_c8192a17_s1",
-        "definition_en": "that it may not suck anymore.",
-        "sesotho_term": [
-          "a calf away from its mother"
         ]
       }
     ],
@@ -250033,8 +250161,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -250562,8 +250690,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -250738,8 +250866,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -250993,8 +251121,12 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
       }
     ],
     "headword_sesotho": [
@@ -251118,7 +251250,12 @@
   {
     "entry_id": "st_MAB_B10_195d30ee",
     "headword_english": "",
-    "pos": [],
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
     "headword_sesotho": [
       {
         "orthographic": "Funya-funya",
@@ -252130,7 +252267,12 @@
   {
     "entry_id": "st_MAB_B10_bdd60a45",
     "headword_english": "",
-    "pos": [],
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
     "headword_sesotho": [
       {
         "orthographic": "Fuu",
@@ -252255,8 +252397,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -357439,6 +357581,2239 @@
           "Hoja, hojane"
         ],
         "gloss_source": "Mabille, re-read from the page image, PDF p.96"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_62cd8640",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hoka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hoka"
+    ],
+    "morphology": {
+      "root": "Hoka",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_62cd8640_s1",
+        "definition_en": "to entice, to draw by cunning",
+        "sesotho_term": [
+          "Hoka"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_62291d16",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hoka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hoka"
+    ],
+    "morphology": {
+      "root": "Hoka",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_62291d16_s1",
+        "definition_en": "to be standin motionless. Hokae, adv,, where ?",
+        "sesotho_term": [
+          "Hoka"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_b1879998",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hokae",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hokae"
+    ],
+    "morphology": {
+      "root": "Hokae",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_b1879998_s1",
+        "definition_en": "how much? 4e | hokae ! how much? hov long ? Hokalo, adv, so much; h hokalo, it is so much",
+        "sesotho_term": [
+          "Hokae"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_b321cff8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hokana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hokana"
+    ],
+    "morphology": {
+      "root": "Hokana",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_b321cff8_s1",
+        "definition_en": "so much; Ho ho kana, it is so much",
+        "sesotho_term": [
+          "Hokana"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_70ba13e5",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôkèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôkèla"
+    ],
+    "morphology": {
+      "root": "Hôkèla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_70ba13e5_s1",
+        "definition_en": "to tie; hokahanya v. t, to tie many thing together",
+        "sesotho_term": [
+          "Hôkèla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_abfe56f7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hoko-hoko",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hoko-hoko"
+    ],
+    "morphology": {
+      "root": "Hoko-hoko",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_abfe56f7_s1",
+        "definition_en": "weakness; »10 sebetsi o hoko-hoko, uncertan business. Hôkôbala, v, n,, to swell (a: meatin a pot); to mak oneself big; to sit dow long in a place",
+        "sesotho_term": [
+          "Hoko-hoko"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_2ff2bed7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hokôléla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hokôléla"
+    ],
+    "morphology": {
+      "root": "Hokôléla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_2ff2bed7_s1",
+        "definition_en": "to carry fire from outside into a house",
+        "sesotho_term": [
+          "Hokôléla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_8a0fd2d7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôkôtla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôkôtla"
+    ],
+    "morphology": {
+      "root": "Hôkôtla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_8a0fd2d7_s1",
+        "definition_en": "to walk in grea numbers. Hola, conj, if",
+        "sesotho_term": [
+          "Hôkôtla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_ba6d0412",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "unknown",
+        "full": "Unknown",
+        "source_tag": "ind. pron."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hola",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hola"
+    ],
+    "morphology": {
+      "root": "Hola",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_ba6d0412_s1",
+        "definition_en": "that yonder",
+        "sesotho_term": [
+          "Hola"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_28cc5998",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôla"
+    ],
+    "morphology": {
+      "root": "Hôla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_28cc5998_s1",
+        "definition_en": "formerly, before. Hôla, v, n., to grow, to become big, to get old; ke hälile, où ke hoise, I am old; hôlileng old; hôlisa, v. t., to cause to grow, to bring up, tc educate, to praise, to mag- nify; ôlisana, to make one another great; hülisetsa v. t, to educate for; ikhà- lisa, v, +. 10 raise oneself to educate oneself; khali. selsa, V. Tr, to educate foi oneself; hüléla, v. t, tc become great for, to grow for; hälèloa, to be advanced in pregnancy; #osali enoa 1 hôletsoe, that woman ji: advanced in her pregnancy ikhälèla, v. r., to grow foi or by oneself; hälélana to grow for one another",
+        "sesotho_term": [
+          "Hôla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_2f543f72",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôle",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôle"
+    ],
+    "morphology": {
+      "root": "Hôle",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_2f543f72_s1",
+        "definition_en": "far; Aôle le motse, far from the village; dim, le hüjana. w Hôlèha,v.t., to tie, tobind; 4ôlla, v. t., to untie, to loosen, to ho deliver, to free, Holla! interj.,, to drive sprews o= out of a field",
+        "sesotho_term": [
+          "Hôle"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_30bd17de",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Holimô",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Holimô"
+    ],
+    "morphology": {
+      "root": "Holimô",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_30bd17de_s1",
+        "definition_en": "above; Aolimà TA ha, holim'a, ka holimô ho, {S prep., on, upon, above",
+        "sesotho_term": [
+          "Holimô"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_3dc86d6d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôllèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôllèla"
+    ],
+    "morphology": {
+      "root": "Hôllèla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_3dc86d6d_s1",
+        "definition_en": "to drink much, o- to gulp, to exact a high in price",
+        "sesotho_term": [
+          "Hôllèla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_4d34893d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Holofala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Holofala"
+    ],
+    "morphology": {
+      "root": "Holofala",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_4d34893d_s1",
+        "definition_en": "to become lame, is crippled; holofalla, v. t., to re become crippled for; péré ca n hace € mo holofaletse, or 0 halafaletsoe ke pèrè ea hae, re his horse has become lame: ë. ikholofalla, v.r., to become it lame; Aholofatsa, v. t, to cause to be lame; holofatsana, to cripple one another; hole. faletsa, v.t., to cause to be lame for; ikholofatsa, v. je r., to cause oneself to be Tr lame, impotent, incurable; g, holofctseng, crippled, lame, e impotent, incurable. o Hôlüka, v. t., to make round; = hôlükana, y. n., to become € round, 1, Hôlôketsa, v.t,, to pronounce j- badly, to prattle, to stutter, ï to speak badly to. j- Holola, v.n,, to cry, to bellow, dr to bemoan. o Hôlôtsa, v. t, to unstring W (beads); to pull cut (a leaf d of a book); Aôlotséha, v. n. o to hang out straight. is Hôma, hômèéla, v. t. to put, to d ornament, to inlet ; to stick ] 4 to one's clothes; Aüméloa, À to have seeds sticking in r, one’s clothes; ke Ahôme",
+        "sesotho_term": [
+          "Holofala"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_a45d1cea",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hômaréèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hômaréèla"
+    ],
+    "morphology": {
+      "root": "Hômaréèla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_a45d1cea_s1",
+        "definition_en": "to stick to, to hold firmly to, to adhere to",
+        "sesotho_term": [
+          "Hômaréèla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_3da40e6a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "conjunction",
+        "full": "Conjunction",
+        "source_tag": "conj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Homme",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Homme"
+    ],
+    "morphology": {
+      "root": "Homme",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_3da40e6a_s1",
+        "definition_en": "and; interject., homme ? and what ?",
+        "sesotho_term": [
+          "Homme"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_1c7c258f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "unknown",
+        "full": "Unknown",
+        "source_tag": "dem. pron."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hona",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hona"
+    ],
+    "morphology": {
+      "root": "Hona",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_1c7c258f_s1",
+        "definition_en": "er, sing. this, that; ko bua hona, that talking; hona hoo, that very thing ; hona leng, even there ; hona joale, just now, at once; efsoe le hona, be- cause further ; /e hona, even to0, moreover ; ke bone tau, € khoôlë le hona, 1 have seen a lion, and 4 big one too. dona, v. n., to snore, to purr, to growl; honèla, v. t, to roar at, to threaten, 1ônama, v. n., to startle, to become strong; hünamisa, v. t., to strengthen, loneletsa, v. t., to fold up. fong (from ‘ugoe), adj, ho hong, one thing, something, something else; ha ja ho hong, other food; ho hong le ha hong, everything. fong, adv. at the same time, together ; »ahong, together, atthe same time; re fihlile hong, 01 mahong, we have arrived at the same time. longata (from \"gala, adj. much; 4oja ho hongata much food, or food is plentiful; ho hongata, it is much. lonû, dem, pron. that yonder, that. 1ônôha, v. n., to be jealous, envious; hénôhèla, v, t. to be jealous of; Aôndhélana, to be jealous of one another. lonotha, v. n, to grumble",
+        "sesotho_term": [
+          "Hona"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_9f13ad32",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Honothèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Honothèla"
+    ],
+    "morphology": {
+      "root": "Honothèla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_9f13ad32_s1",
+        "definition_en": "to speak low while hiding oneself, lônya, v. t. to pluck out, lonyèla, v. n. to get drawn",
+        "sesotho_term": [
+          "Honothèla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_be728040",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Honyopetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Honyopetsa"
+    ],
+    "morphology": {
+      "root": "Honyopetsa",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_be728040_s1",
+        "definition_en": "10 make wrinkles round the eyes as in anger, to look startled",
+        "sesotho_term": [
+          "Honyopetsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_95f8354d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "unknown",
+        "full": "Unknown",
+        "source_tag": "dem. pron."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hoo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hoo"
+    ],
+    "morphology": {
+      "root": "Hoo",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_95f8354d_s1",
+        "definition_en": "this; hoo ke'ng! what is this? ho bala hoo, that reading",
+        "sesotho_term": [
+          "Hoo"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_fc6d9d73",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôpa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôpa"
+    ],
+    "morphology": {
+      "root": "Hôpa",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_fc6d9d73_s1",
+        "definition_en": "to scrape ; A, v. n. to feel pain; hüpela, v. t., to remove the bread that is sticking in a pot. Hope, ind, pron., which?",
+        "sesotho_term": [
+          "Hôpa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_960db07c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôpôla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôpôla"
+    ],
+    "morphology": {
+      "root": "Hôpôla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_960db07c_s1",
+        "definition_en": "to think, to think of, to remember, to intend ; to goto;u hôpülse ka! where art thou going ? ikhopüla, v. r., to think of oneself ; hüpa- lana, to think of, or to remem- ber one another ; Aüpôtsa, v. t., to remind; Aüpütsana, to remind one another ; kh5p1- isa, v. r., to remind oneself ; hôpülèla, v.t. to think for; to have an idea before one ; hüpülélana, to think or care for one another ; 1kAg- pôlèla, v.r., to think for one- self",
+        "sesotho_term": [
+          "Hôpôla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_987fd8ea",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hopolo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hopolo"
+    ],
+    "morphology": {
+      "root": "Hopolo",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_987fd8ea_s1",
+        "definition_en": "a variety of Kafir- corn",
+        "sesotho_term": [
+          "Hopolo"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_c02ed6e4",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hogisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hogisa"
+    ],
+    "morphology": {
+      "root": "Hogisa",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_c02ed6e4_s1",
+        "definition_en": "to embarrass, to insist",
+        "sesotho_term": [
+          "Hogisa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_f414663d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hora",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hora"
+    ],
+    "morphology": {
+      "root": "Hora",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_f414663d_s1",
+        "definition_en": "hour",
+        "sesotho_term": [
+          "Hora"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_90fa2b59",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hora",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hora"
+    ],
+    "morphology": {
+      "root": "Hora",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_90fa2b59_s1",
+        "definition_en": "to wipe what remains ina pot with the hand; *",
+        "sesotho_term": [
+          "Hora"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_446d89cf",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Horëlla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Horëlla"
+    ],
+    "morphology": {
+      "root": "Horëlla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_446d89cf_s1",
+        "definition_en": "to gather with the hand, to be the last; horeletseng, last; horisa, v.t., to wipe, to finish up",
+        "sesotho_term": [
+          "Horëlla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_643ddaee",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Horamèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Horamèla"
+    ],
+    "morphology": {
+      "root": "Horamèla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_643ddaee_s1",
+        "definition_en": "to cling to, Hore, con). that, in order that; ka hore, because. Hore, horeng, hore hoitseng, certain; wmotho oa horeng, a certain person; ke bone hore hoïtseng, | have seen a certain thing; More ha ka, a certain thing of mine. Hôrôhôsa, v, n, to make a rustling noise. Hôrühôso, n., rustling noise, Hôrôlôtsa, v, t,, to take up the last of something",
+        "sesotho_term": [
+          "Horamèla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_6ba592dc",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Horomana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Horomana"
+    ],
+    "morphology": {
+      "root": "Horomana",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_6ba592dc_s1",
+        "definition_en": "to gather together (of many people)",
+        "sesotho_term": [
+          "Horomana"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_48f1b147",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôrômèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôrômèla"
+    ],
+    "morphology": {
+      "root": "Hôrômèla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_48f1b147_s1",
+        "definition_en": "to pour out; hürômelsa, hürümeletsa, v. t. to spread out, to pour on the ground",
+        "sesotho_term": [
+          "Hôrômèla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_b76f1d57",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôrômetsèha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôrômetsèha"
+    ],
+    "morphology": {
+      "root": "Hôrômetsèha",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_b76f1d57_s1",
+        "definition_en": "to rush, to fall out, to be spilt at once. Hôrôsa, v, t, to move one’s bedding when sleepless",
+        "sesotho_term": [
+          "Hôrômetsèha"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_6a6f98da",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Horoto",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Horoto"
+    ],
+    "morphology": {
+      "root": "Horoto",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_6a6f98da_s1",
+        "definition_en": "girth",
+        "sesotho_term": [
+          "Horoto"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_fa224f0a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Horula",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Horula"
+    ],
+    "morphology": {
+      "root": "Horula",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_fa224f0a_s1",
+        "definition_en": "to drain the last drop, to wipe what remains of food",
+        "sesotho_term": [
+          "Horula"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_c0fbc42c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      },
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hosasa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hosasa"
+    ],
+    "morphology": {
+      "root": "Hosasa",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_c0fbc42c_s1",
+        "definition_en": "morning; the day after to-morrow ; hosasa ho hong le ho hong, every morning",
+        "sesotho_term": [
+          "Hosasa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_29c6dbda",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      },
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hosasane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hosasane"
+    ],
+    "morphology": {
+      "root": "Hosasane",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_29c6dbda_s1",
+        "definition_en": "this morning; tO-morrow; ke ‘mone hosasane, 1 have seen him this morning ; ke tla 1la hosasane, 1 shall come to- morrow. Ho se, followed by a verb, reverses its meaning and forms a kind of noun. Every verb may be construed in this way; a few examples will be sufficient ; ko se bole, v. n, not to rot; incor- ruptibility; ko se bôlle, v. n. not to get circumcised, uncircomcision: ho se lüke, v. n, not to be straight",
+        "sesotho_term": [
+          "Hosasane"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_1295d640",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôshôbha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôshôbha"
+    ],
+    "morphology": {
+      "root": "Hôshôbha",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_1295d640_s1",
+        "definition_en": "to be poured out, ] to fall out {as a leaf out of a book)",
+        "sesotho_term": [
+          "Hôshôbha"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_17c6adcb",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hôshôla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hôshôla"
+    ],
+    "morphology": {
+      "root": "Hôshôla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_17c6adcb_s1",
+        "definition_en": "to breed much. Hotèla v. n,, to take fire, to ; burn ; Aotetsa, v. t. to light À a fire or a candle ; hotvletsa, 1 v. t. to light for",
+        "sesotho_term": [
+          "Hôshôla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_cfb56b3c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hotla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hotla"
+    ],
+    "morphology": {
+      "root": "Hotla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_cfb56b3c_s1",
+        "definition_en": "to cry loudly, to L sing for a long time ; hotléla, v. t,, to bellow for ; hollélana, to bellow for one another ; ; to want to fight",
+        "sesotho_term": [
+          "Hotla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_8890cae6",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hotle",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hotle"
+    ],
+    "morphology": {
+      "root": "Hotle",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_8890cae6_s1",
+        "definition_en": "beauti- ful, pretty, good; ha hotle, ; itis pretty, good; ho phela ho hotle, a beautitul life; ho hotle, n, beauty, goodness, righteousness. _ Hotobèlla, v.t.,to make straight for a certain man in a fight, to press a man in court ; hard ; hotobéllana, to quarrel, to attack one another : to go | for one another. | Hôtôüla, v. t., to pull out. to pull up; hätéléha. +. n, to get scraped. _ Hôtsa, v.t. to light a fire, to make a fire. _ Hotsitsikôkoana, n, a certain game of children, stakes. __ Hotëo (from mi3o), adj, black; S n. ho hot$o hona, that black thing. __ Hotäsoana (from /founa/. adj. | black (of females.. _. Hula, v.t.,, to draw, to pull. to drag; tkhula, v. r., to drag",
+        "sesotho_term": [
+          "Hotle"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_472a7b51",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hulèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hulèla"
+    ],
+    "morphology": {
+      "root": "Hulèla",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_472a7b51_s1",
+        "definition_en": "to drag for, to draw upon or to; Au/élana, to drag one another to; ikhulèla, v, t, to draw to, for or upon oneself",
+        "sesotho_term": [
+          "Hulèla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_ecd771ec",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hulanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hulanya"
+    ],
+    "morphology": {
+      "root": "Hulanya",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_ecd771ec_s1",
+        "definition_en": "to drag rough- lv. badly; Anlana, v. n, to",
+        "sesotho_term": [
+          "Hulanya"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_dfa67c44",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hulanyetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hulanyetsa"
+    ],
+    "morphology": {
+      "root": "Hulanyetsa",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_dfa67c44_s1",
+        "definition_en": "to drag to, in, for ; to draw the enemy by means of a grass rope smeared with drugs",
+        "sesotho_term": [
+          "Hulanyetsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_c29bff2a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hula-hula",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hula-hula"
+    ],
+    "morphology": {
+      "root": "Hula-hula",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_c29bff2a_s1",
+        "definition_en": "thing drawn about (like the bowels of a slaughtered animal)",
+        "sesotho_term": [
+          "Hula-hula"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_52d6fbaf",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hupulô",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hupulô"
+    ],
+    "morphology": {
+      "root": "Hupulô",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_52d6fbaf_s1",
+        "definition_en": "hoop iron",
+        "sesotho_term": [
+          "Hupulô"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_3a8f70c3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "unknown",
+        "full": "Unknown",
+        "source_tag": "aux. verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hila",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hila"
+    ],
+    "morphology": {
+      "root": "Hila",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_3a8f70c3_s1",
+        "definition_en": "giving the prin- cipal verb amoreaffirmative meaning; a hla a bua, he did speak; ke hlile ke llile, 1 have indeed come; Ala u je, do eat; hlong le ee, do go",
+        "sesotho_term": [
+          "Hila"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_b9e03698",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hlaahlaafethe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hlaahlaafethe"
+    ],
+    "morphology": {
+      "root": "Hlaahlaafethe",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_b9e03698_s1",
+        "definition_en": "rough work, coarsely done work, quick work",
+        "sesotho_term": [
+          "Hlaahlaafethe"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_fef53a9a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hlaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hlaba"
+    ],
+    "morphology": {
+      "root": "Hlaba",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_fef53a9a_s1",
+        "definition_en": "aloe, Aloe horrida, Hilaba, n,, big heap of grain",
+        "sesotho_term": [
+          "Hlaba"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_009856f7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hiaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hiaba"
+    ],
+    "morphology": {
+      "root": "Hiaba",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_009856f7_s1",
+        "definition_en": "of dark brown co- lour with yellow nose ; fem. hlabana",
+        "sesotho_term": [
+          "Hiaba"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_921a343d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hiaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hiaba"
+    ],
+    "morphology": {
+      "root": "Hiaba",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_921a343d_s1",
+        "definition_en": "to prick, tosting, to spear, to wound ; to slaugh- ter, to offend; Ho hlabau kn mählo ; to look fixedly at ; ho hlaba ligalo, to go from one place to another; ho Alaba gôthô, to lie down knees up; ho hlaba kübo, to receive from your uncle an ox, the skin of which will be turned into a blanket; ho hlaba teng, to speak rightly ; lo hlaba mo- khosi, to raise the cry of alarm, to alarm; linonyana li hlabile mabélè lihlohoana, birds have eaten the top of the Kafircorn ears ; Alabana, to sting or offend each other ; HkhümS li hlabana ma- ghubu sakeng, cattle wound one another in the kraal, are too many; to fight; A/aba- nëla, v.t., to fight for ; Alaba",
+        "sesotho_term": [
+          "Hiaba"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_bbe3c745",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hilaba-hlabane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hilaba-hlabane"
+    ],
+    "morphology": {
+      "root": "Hilaba-hlabane",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_bbe3c745_s1",
+        "definition_en": "burr weed | (Xanthium spinosum). __ Hilabana, adj, of a dark brown colour with yellow nose (of | a female)",
+        "sesotho_term": [
+          "Hilaba-hlabane"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_B13_b64ec811",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hiabanélano",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hiabanélano"
+    ],
+    "morphology": {
+      "root": "Hiabanélano",
+      "derivation": "Historical Entry (Mabille Batch 13)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B13_b64ec811_s1",
+        "definition_en": "mmutual defense, ; support, aid. . Hilabanèlo, n. fighting for, aid",
+        "sesotho_term": [
+          "Hiabanélano"
+        ]
       }
     ],
     "thesaurus": {

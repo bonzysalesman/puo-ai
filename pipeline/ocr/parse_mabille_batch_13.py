@@ -7,8 +7,7 @@ from pathlib import Path
 # Matches: Headword, optional (from ...), comma/period, POS tag
 # Allows headwords with diacritics, numbers (OCR artifacts for macrons/accents), hyphens, and apostrophes
 ENTRY_START_PAT = re.compile(
-    r'(?:^|\n)([A-Za-z0-9šŠāēōīūéèëōô\-\’\'\!]+(?:\s+[A-Za-z0-9šŠāēōīūéèëōô\-\’\']+)?)\s*(?:\([^\)]+\))?\s*[,;\.]\s*(n\.|v\.|v\.\s*[tnir\.]+|adj\.|adv\.|prep\.|conj\.|pron\.|interj\.|locat\.\s*prep\.|possess\.\s*part\.|poss\.\s*pron\.)',
-    re.IGNORECASE
+    r'(?:^|\n)([Hh][A-Za-z0-9šŠāēōīūéèëòô\-\’\'\!]+(?:\s+[A-Za-z0-9šŠāēōīūéèëòô\-\’\']+){0,4})\s*(?:\([^\)]+\))?\s*[,;\.]\s*(v\.\s*[tnir]\.?|dem\.\s*pron\.?(?:\s+neut\.\s+gend\.?(?:\s+sing\.?)?)?|ind\.\s*pron\.?|interr\.\s*pron\.?|poss\.\s*pron\.?|locat\.\s*prep\.?|possess\.\s*part\.?|aux\.\s*verb|n\.\s+and\s+adv\.?|n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|interj\.)',
 )
 
 # Known replacements for OCR noise in headwords

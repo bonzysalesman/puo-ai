@@ -19377,5 +19377,354 @@
       "antonyms_st": []
     },
     "removed_reason": "mabille_b12_fragment"
+  },
+  {
+    "entry_id": "st_MAB_BATLA",
+    "headword_sesotho": [
+      {
+        "orthographic": "BATLA",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "senses": [
+      {
+        "definition_en": "to seek, to look for, to search for; to desire.",
+        "sense_id": "st_MAB_BATLA_S01",
+        "sesotho_term": [
+          "BATLA"
+        ]
+      }
+    ],
+    "source": "mabille_1900",
+    "headword_english": "to seek",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "syllables": [
+      "BATLA"
+    ],
+    "morphology": {
+      "root": "tla",
+      "derivation": "Historical Entry (Mabille)",
+      "noun_class": "2"
+    },
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B10_49026988",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "finyèlla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "finyèlla"
+    ],
+    "morphology": {
+      "root": "finyèlla",
+      "derivation": "Historical Entry (Mabille Batch 10)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B10_49026988_s1",
+        "definition_en": "to arrive at, to reach; to become ripe.",
+        "sesotho_term": [
+          "finyèlla"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B10_3fcf86eb",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "finyeletsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "finyeletsa"
+    ],
+    "morphology": {
+      "root": "finyeletsa",
+      "derivation": "Historical Entry (Mabille Batch 10)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B10_3fcf86eb_s1",
+        "definition_en": "to cause to arrive.",
+        "sesotho_term": [
+          "finyeletsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B10_9633809b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "finyetsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "finyetsa"
+    ],
+    "morphology": {
+      "root": "finyetsa",
+      "derivation": "Historical Entry (Mabille Batch 10)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B10_9633809b_s1",
+        "definition_en": "(of maize), to become ripe.",
+        "sesotho_term": [
+          "finyetsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B10_2b7981f8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "fokolloa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "fokolloa"
+    ],
+    "morphology": {
+      "root": "fokolloa",
+      "derivation": "Historical Entry (Mabille Batch 10)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B10_2b7981f8_s1",
+        "definition_en": "(no strength or courage for the work); iphokolla, iphokolletse, v. r., to get weak; fokolloa, ke fokolloa ke pèrè, ke fokoletsoe ke pèrè, my horse is tired (for me); fokollana, v. t., to be weak for one another, not to help one another; fokolisa, v. t., to cause to be weak, to weaken; fokolisana, to weaken or discourage one another; iphokolisa, v. r., to weaken oneself; fokolisetsa, v. t., to weaken for; iphokolisetsa, v. r., to make oneself unable to do a certain work.",
+        "sesotho_term": [
+          "fokolloa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B10_6a33ec50",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "fōkōtsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "fōkōtsa"
+    ],
+    "morphology": {
+      "root": "fōkōtsa",
+      "derivation": "Historical Entry (Mabille Batch 10)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B10_6a33ec50_s1",
+        "definition_en": "to diminish, to lessen, to decrease; fōkōtsana, v. t., to diminish each other; fōkōletsa, v. t., to diminish for, to lessen the price; iphōkōtsa, v. r., to diminish oneself; fōkōletsana, v. t., to lessen the price for one another; fōkōtsēha, v. n., to decrease, to diminish; fōkōtsēhēla, v. t., to decrease for; ke fōkōtsehetsoe ke leruo, my fortune has decreased.",
+        "sesotho_term": [
+          "fōkōtsa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B10_b3c6a404",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "pèrè e fora litsèbè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "pèrè e fora litsèbè"
+    ],
+    "morphology": {
+      "root": "pèrè e fora litsèbè",
+      "derivation": "Historical Entry (Mabille Batch 10)",
+      "noun_class": "9"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B10_b3c6a404_s1",
+        "definition_en": "the horse throws its ears backwards; forisa, v. t., to entangle.",
+        "sesotho_term": [
+          "pèrè e fora litsèbè"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B10_c8192a17",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "a calf away from its mother",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "a calf away from its mother"
+    ],
+    "morphology": {
+      "root": "a calf away from its mother",
+      "derivation": "Historical Entry (Mabille Batch 10)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B10_c8192a17_s1",
+        "definition_en": "that it may not suck anymore.",
+        "sesotho_term": [
+          "a calf away from its mother"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_fragment"
   }
 ]

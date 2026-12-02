@@ -3,31 +3,53 @@ import hashlib
 import json
 from pathlib import Path
 
-# Expanded POS Map for Mabille
+# Expanded POS Map for Mabille (canonical lexicon.schema.json format)
 POS_MAP = {
-    "n.": ("noun", "Noun"),
-    "v.": ("verb", "Verb"),
-    "v. n.": ("v. n.", "Verb Neuter"),
-    "v. t.": ("v. t.", "Verb Transitive"),
-    "adj.": ("adjective", "Adjective"),
-    "adv.": ("adverb", "Adverb"),
-    "v. i.": ("v. n.", "Verb Neuter"),
-    "interj.": ("interjection", "Interjection"),
-    "prep.": ("preposition", "Preposition"),
-    "conj.": ("conjunction", "Conjunction"),
-    "pron.": ("pronoun", "Pronoun"),
-    "locat. prep.": ("preposition", "Preposition (Locative)"),
-    "possess. part.": ("particle", "Particle (Possessive)"),
-    "poss. pron.": ("pronoun", "Pronoun (Possessive)"),
+    "n.": [("noun", "Noun", [], "n.")],
+    "v.": [("verb", "Verb", [], "v.")],
+    "v. n.": [("verb", "Verb (intransitive)", ["intransitive"], "v. n.")],
+    "v. t.": [("verb", "Verb (transitive)", ["transitive"], "v. t.")],
+    "v. r.": [("verb", "Verb (reflexive)", ["reflexive"], "v. r.")],
+    "v. i.": [("verb", "Verb (intransitive)", ["intransitive"], "v. i.")],
+    "aux. verb": [("verb", "Verb", [], "aux. verb")],
+    "adj.": [("adjective", "Adjective", [], "adj.")],
+    "adv.": [("adverb", "Adverb", [], "adv.")],
+    "n. and adv.": [("noun", "Noun", [], "n."), ("adverb", "Adverb", [], "adv.")],
+    "interj.": [("interjection", "Interjection", [], "interj.")],
+    "prep.": [("preposition", "Preposition", [], "prep.")],
+    "conj.": [("conjunction", "Conjunction", [], "conj.")],
+    "pron.": [("pronoun", "Pronoun", [], "pron.")],
+    "dem. pron.": [("pronoun", "Pronoun", [], "dem. pron.")],
+    "ind. pron.": [("pronoun", "Pronoun", [], "ind. pron.")],
+    "interr. pron.": [("pronoun", "Pronoun", [], "interr. pron.")],
+    "locat. prep.": [("preposition", "Preposition (locative)", ["locative"], "locat. prep.")],
+    "possess. part.": [("particle", "Particle (possessive)", ["possessive"], "possess. part.")],
+    "poss. pron.": [("pronoun", "Pronoun (possessive)", ["possessive"], "poss. pron.")],
 }
 
 def map_pos(raw: str) -> list:
-    raw = raw.strip().lower().rstrip(".")
-    tag, full = POS_MAP.get(raw + ".", (raw, "Unknown"))
-    if full == "Unknown":
-        # Try without the trailing dot if it failed
-        tag, full = POS_MAP.get(raw, (raw, "Unknown"))
-    return [{"tag": tag, "full": full}]
+    norm = " ".join(raw.strip().lower().split())
+    norm = norm.replace("v.t", "v. t").replace("v.n", "v. n").replace("v.r", "v. r").replace("v.i", "v. i")
+    if norm.startswith("dem. pron"):
+        norm = "dem. pron."
+    elif norm.startswith("n. and adv"):
+        norm = "n. and adv."
+    elif not norm.endswith(".") and norm != "aux. verb":
+        norm_dot = norm + "."
+        if norm_dot in POS_MAP:
+            norm = norm_dot
+    items = POS_MAP.get(norm)
+    if not items:
+        return [{"tag": "unknown", "full": "Unknown", "source_tag": raw.strip()}]
+    out = []
+    for tag, full, feats, src in items:
+        d = {"tag": tag, "full": full}
+        if feats:
+            d["features"] = feats
+        if src != tag:
+            d["source_tag"] = src
+        out.append(d)
+    return out
 
 def stable_hash(text: str, length: int = 8) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:length]
