@@ -376640,5 +376640,838 @@
       "synonyms_st": [],
       "antonyms_st": []
     }
+  },
+  {
+    "entry_id": "st_MAB_P66_bd935aa1",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Cha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Cha"
+    ],
+    "morphology": {
+      "root": "Cha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_bd935aa1_s1",
+        "definition_en": "to burn; perf. chéle; nama e chéle, the meat is burnt; ke chéle lentsoe, my voice is burnt, I have lost my voice (hoarseness); o chéle ke mollo, he has been burnt by fire; chèla, v. n., to burn it or for, to get into trouble; chesa, v. t., to burn; to light; to be hot; chesetsa, v. t., to burn for; chesetsana, v. t., to burn for each other; ba chesetsane matlo, they have burnt one another's house; cheseletsa, v. t., to burn for; ba ile ba mo cheseletsa (ba mo cheselelitse) ka tlung, they have burnt him in his house; a icheseletsa le ntlo, he burnt himself with (or in) his house; chesèha, v. n., to be burning, to be zealous; chesèhèla, v. t., to have zeal for, to desire much; chesèhèlana, v. t., to have zeal for each other's affairs; chesèlletsa, v. t., to burn something distant, to want to fight, to meet, etc.",
+        "sesotho_term": [
+          "Cha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_df21caf1",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Cha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Cha"
+    ],
+    "morphology": {
+      "root": "Cha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_df21caf1_s1",
+        "definition_en": "ho palama cha, to ride quickly.",
+        "sesotho_term": [
+          "Cha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_507ef55a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chaa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chaa"
+    ],
+    "morphology": {
+      "root": "Chaa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_507ef55a_s1",
+        "definition_en": "ho re chaa, to be quite right, straight, becoming.",
+        "sesotho_term": [
+          "Chaa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_a399e22c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chaake",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chaake"
+    ],
+    "morphology": {
+      "root": "Chaake",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_a399e22c_s1",
+        "definition_en": "maize.",
+        "sesotho_term": [
+          "Chaake"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_7d8c36c1",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chaba"
+    ],
+    "morphology": {
+      "root": "Chaba",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_7d8c36c1_s1",
+        "definition_en": "to rise (of the sun); chabisa, v. t., to cause to shine; chabisetsa, v. t., to cause to shine for; chabèla, v. t., to rise for; letsatsi le nchabetse, or ke chabetsoe ke letsatsi ke le nōkeng, the sun rose when I was at the river; (letsatsi) le chabetse motšeo, famine has become great in one's house.",
+        "sesotho_term": [
+          "Chaba"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_a8b18f79",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chaba"
+    ],
+    "morphology": {
+      "root": "Chaba",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_a8b18f79_s1",
+        "definition_en": "a certain kind of earth used for smearing walls and floors.",
+        "sesotho_term": [
+          "Chaba"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_97ecc3cf",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chaba"
+    ],
+    "morphology": {
+      "root": "Chaba",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_97ecc3cf_s1",
+        "definition_en": "white and black (or any other colour) shot with white; salt and pepper; for females, chabana.",
+        "sesotho_term": [
+          "Chaba"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_cc1271c3",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chabōla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chabōla"
+    ],
+    "morphology": {
+      "root": "Chabōla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_cc1271c3_s1",
+        "definition_en": "grass used as a substitute for a candle or for fire wood in a hut.",
+        "sesotho_term": [
+          "Chabōla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_83823b17",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Cha-bosiu",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Cha-bosiu"
+    ],
+    "morphology": {
+      "root": "Cha-bosiu",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_83823b17_s1",
+        "definition_en": "blister coming by itself (from ho cha and bosiu).",
+        "sesotho_term": [
+          "Cha-bosiu"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_0876d157",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chacha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chacha"
+    ],
+    "morphology": {
+      "root": "Chacha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_0876d157_s1",
+        "definition_en": "bit of dry wood stick.",
+        "sesotho_term": [
+          "Chacha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_ee8f5e89",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chachaka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chachaka"
+    ],
+    "morphology": {
+      "root": "Chachaka",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_ee8f5e89_s1",
+        "definition_en": "to go from place to place, to give orders; chachakèla, v. t., to go about giving orders; chachaketsa, to tell; ho chachaketsa batho litaba, to tell people the chief's orders.",
+        "sesotho_term": [
+          "Chachaka"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_cd07b1f8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chachametsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chachametsa"
+    ],
+    "morphology": {
+      "root": "Chachametsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_cd07b1f8_s1",
+        "definition_en": "to run quickly; chachamelisa, v. t., to cause to run; naleli e chachametsang, shooting star.",
+        "sesotho_term": [
+          "Chachametsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_67037c6a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chachana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chachana"
+    ],
+    "morphology": {
+      "root": "Chachana",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_67037c6a_s1",
+        "definition_en": "small bundle of dry sticks; ho hlanya ka chachana, to be fond of beating.",
+        "sesotho_term": [
+          "Chachana"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_5e2eae4a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chachatsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chachatsa"
+    ],
+    "morphology": {
+      "root": "Chachatsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_5e2eae4a_s1",
+        "definition_en": "to splash, to sprinkle.",
+        "sesotho_term": [
+          "Chachatsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_a4c3df3a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chachèha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chachèha"
+    ],
+    "morphology": {
+      "root": "Chachèha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_a4c3df3a_s1",
+        "definition_en": "to have a strong desire, to crave; chachehisa, v. t., to bait; chachehisana, v. t. to bait one another.",
+        "sesotho_term": [
+          "Chachèha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_82cd2091",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chachehisano",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chachehisano"
+    ],
+    "morphology": {
+      "root": "Chachehisano",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_82cd2091_s1",
+        "definition_en": "baiting each other.",
+        "sesotho_term": [
+          "Chachehisano"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_e1fd7b08",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chachehiso",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chachehiso"
+    ],
+    "morphology": {
+      "root": "Chachehiso",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_e1fd7b08_s1",
+        "definition_en": "baiting.",
+        "sesotho_term": [
+          "Chachehiso"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_125e9ceb",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chachèho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chachèho"
+    ],
+    "morphology": {
+      "root": "Chachèho",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_125e9ceb_s1",
+        "definition_en": "bait.",
+        "sesotho_term": [
+          "Chachèho"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P66_0d80913d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Chacho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Chacho"
+    ],
+    "morphology": {
+      "root": "Chacho",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille p. 66)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P66_0d80913d_s1",
+        "definition_en": "fire wood (in the language of the initiation of girls).",
+        "sesotho_term": [
+          "Chacho"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.66"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
   }
 ]
