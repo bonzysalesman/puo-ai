@@ -232803,7 +232803,7 @@
     "morphology": {
       "root": "Chachōlōtsa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -232811,7 +232811,8 @@
         "definition_en": "to run, shoot (of a star).",
         "sesotho_term": [
           "Chachōlōtsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -232848,7 +232849,7 @@
     "morphology": {
       "root": "Chaea",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -232856,7 +232857,8 @@
         "definition_en": "to reap much; chaile mabèlè, he has reaped much Kafircorn.",
         "sesotho_term": [
           "Chaea"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -232893,7 +232895,7 @@
     "morphology": {
       "root": "Chaèla",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -232901,7 +232903,8 @@
         "definition_en": "to drive a span of horses or oxen.",
         "sesotho_term": [
           "Chaèla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -232938,7 +232941,7 @@
     "morphology": {
       "root": "Chaèlla",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -232946,7 +232949,8 @@
         "definition_en": "to snap one's fingers; ho chaèlla motho matsoho, to approve: \"I knew you would speak so,\" to applaud, to approve, to congratulate.",
         "sesotho_term": [
           "Chaèlla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -232983,7 +232987,7 @@
     "morphology": {
       "root": "Chafōtsa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -232991,7 +232995,8 @@
         "definition_en": "to walk much; ichafōletsa, to walk much.",
         "sesotho_term": [
           "Chafōtsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233028,7 +233033,7 @@
     "morphology": {
       "root": "Chaha",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233036,7 +233041,8 @@
         "definition_en": "to reap much.",
         "sesotho_term": [
           "Chaha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233067,10 +233073,12 @@
         "tone_pattern": ""
       }
     ],
-    "syllables": [],
+    "syllables": [
+      "Chaha"
+    ],
     "morphology": {
       "root": "Chaha",
-      "noun_class": "",
+      "noun_class": "unknown",
       "derivation": "Historical Entry (Mabille Batch 7)"
     },
     "senses": [
@@ -233079,7 +233087,8 @@
         "definition_en": "to beat.",
         "sesotho_term": [
           "Chaha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233114,7 +233123,7 @@
     "morphology": {
       "root": "Chaka",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233122,7 +233131,8 @@
         "definition_en": "war axe.",
         "sesotho_term": [
           "Chaka"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233153,10 +233163,12 @@
         "tone_pattern": ""
       }
     ],
-    "syllables": [],
+    "syllables": [
+      "Chaka"
+    ],
     "morphology": {
       "root": "Chaka",
-      "noun_class": "",
+      "noun_class": "unknown",
       "derivation": "Historical Entry (Mabille Batch 7)"
     },
     "senses": [
@@ -233165,7 +233177,8 @@
         "definition_en": "to take a walk, to walk about; chakisa, v. t., to take out for a walk; chakèla, v. t., to take a walk to, to visit, to pay a visit; chakèlana, to visit each other, to be on friendly terms.",
         "sesotho_term": [
           "Chaka"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233200,7 +233213,7 @@
     "morphology": {
       "root": "Chakara",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233208,7 +233221,8 @@
         "definition_en": "obstinacy; motho ea chakara, obstinate person; one who lounges much.",
         "sesotho_term": [
           "Chakara"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233245,7 +233259,7 @@
     "morphology": {
       "root": "Chakatsa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233253,7 +233267,8 @@
         "definition_en": "to flower (of maize only).",
         "sesotho_term": [
           "Chakatsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233281,10 +233296,12 @@
         "tone_pattern": ""
       }
     ],
-    "syllables": [],
+    "syllables": [
+      "Chakatsa"
+    ],
     "morphology": {
       "root": "Chakatsa",
-      "noun_class": "",
+      "noun_class": "unknown",
       "derivation": "Historical Entry (Mabille Batch 7)"
     },
     "senses": [
@@ -233293,7 +233310,8 @@
         "definition_en": "male flower of maize.",
         "sesotho_term": [
           "Chakatsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233328,7 +233346,7 @@
     "morphology": {
       "root": "Chakèlano",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233336,7 +233354,8 @@
         "definition_en": "visiting each other, friendly relations (from ho chaka).",
         "sesotho_term": [
           "Chakèlano"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233370,7 +233389,7 @@
     "morphology": {
       "root": "Chakèlo",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233378,7 +233397,8 @@
         "definition_en": "visit (from ho chaka).",
         "sesotho_term": [
           "Chakèlo"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233412,7 +233432,7 @@
     "morphology": {
       "root": "Chako",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233420,7 +233440,8 @@
         "definition_en": "taking a walk, lounge (from ho chaka).",
         "sesotho_term": [
           "Chako"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233457,7 +233478,7 @@
     "morphology": {
       "root": "Chala",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233465,7 +233486,8 @@
         "definition_en": "ho re chala, to pass quickly.",
         "sesotho_term": [
           "Chala"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233502,7 +233524,7 @@
     "morphology": {
       "root": "Chalaka",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233510,7 +233532,8 @@
         "definition_en": "to go from place to place; chalakèla, v. t., to hunt for, to go here and there for.",
         "sesotho_term": [
           "Chalaka"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233547,7 +233570,7 @@
     "morphology": {
       "root": "Chalametsa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233555,7 +233578,8 @@
         "definition_en": "to pass quickly, to pass quickly.",
         "sesotho_term": [
           "Chalametsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233592,7 +233616,7 @@
     "morphology": {
       "root": "Chalatsa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233600,7 +233624,8 @@
         "definition_en": "to look about distrustfully.",
         "sesotho_term": [
           "Chalatsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233637,7 +233662,7 @@
     "morphology": {
       "root": "Chali",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233645,7 +233670,8 @@
         "definition_en": "ho re chali, to pass very quickly.",
         "sesotho_term": [
           "Chali"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233679,7 +233705,7 @@
     "morphology": {
       "root": "Chalieme",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233687,7 +233713,8 @@
         "definition_en": "tale-teller, one who talks much, who talks about other people's affairs.",
         "sesotho_term": [
           "Chalieme"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233721,7 +233748,7 @@
     "morphology": {
       "root": "Chalimano",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233729,7 +233756,8 @@
         "definition_en": "looking at each other (from ho shalima).",
         "sesotho_term": [
           "Chalimano"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233763,7 +233791,7 @@
     "morphology": {
       "root": "Chalimo",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233771,7 +233799,8 @@
         "definition_en": "look, appearance (from ho shalima).",
         "sesotho_term": [
           "Chalimo"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233808,7 +233837,7 @@
     "morphology": {
       "root": "Chalitsa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233816,7 +233845,8 @@
         "definition_en": "to pass very quickly; ho chalitsa ka leleme, to put the tongue out and in quickly as a sign of contempt.",
         "sesotho_term": [
           "Chalitsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233850,7 +233880,7 @@
     "morphology": {
       "root": "Challa-challa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233858,7 +233888,8 @@
         "definition_en": "a species of lizzard.",
         "sesotho_term": [
           "Challa-challa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233895,7 +233926,7 @@
     "morphology": {
       "root": "Chamèlla",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233903,7 +233934,8 @@
         "definition_en": "to get used to; to come near.",
         "sesotho_term": [
           "Chamèlla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233940,7 +233972,7 @@
     "morphology": {
       "root": "Chanchèlla",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233948,7 +233980,8 @@
         "definition_en": "to speak on a question too long.",
         "sesotho_term": [
           "Chanchèlla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -233982,7 +234015,7 @@
     "morphology": {
       "root": "Chang-cheletse'ng?",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -233990,7 +234023,8 @@
         "definition_en": "Ke chang-cheletse'ng! It does not matter to me if this goes bad. Why should I bother about that?",
         "sesotho_term": [
           "Chang-cheletse'ng?"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234024,7 +234058,7 @@
     "morphology": {
       "root": "Chaōla",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234032,7 +234066,8 @@
         "definition_en": "the grass Agrostis gigantea, Roth. or Agrostis alba, L.",
         "sesotho_term": [
           "Chaōla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234066,7 +234101,7 @@
     "morphology": {
       "root": "Chankana",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234074,7 +234109,8 @@
         "definition_en": "prison.",
         "sesotho_term": [
           "Chankana"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234108,7 +234144,7 @@
     "morphology": {
       "root": "Chao",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234116,7 +234152,8 @@
         "definition_en": "a dance, a song.",
         "sesotho_term": [
           "Chao"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234150,7 +234187,7 @@
     "morphology": {
       "root": "Chapano",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234158,7 +234195,8 @@
         "definition_en": "flogging one another (from ho shapa).",
         "sesotho_term": [
           "Chapano"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234195,7 +234233,7 @@
     "morphology": {
       "root": "Chapha",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234203,7 +234241,8 @@
         "definition_en": "ho re chapha, to rise, to shine.",
         "sesotho_term": [
           "Chapha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234240,7 +234279,7 @@
     "morphology": {
       "root": "Chapitsa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234248,7 +234287,8 @@
         "definition_en": "to draw very little milk, to milk a little; chapiletsa, v. t., to draw a little milk for.",
         "sesotho_term": [
           "Chapitsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234282,7 +234322,7 @@
     "morphology": {
       "root": "Chapo",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234290,7 +234330,8 @@
         "definition_en": "flogging (from ho shapa).",
         "sesotho_term": [
           "Chapo"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234327,7 +234368,7 @@
     "morphology": {
       "root": "Chata",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234335,7 +234376,8 @@
         "definition_en": "to marry; chatisa, v. t., to marry, to perform the marriage ceremony.",
         "sesotho_term": [
           "Chata"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234369,7 +234411,7 @@
     "morphology": {
       "root": "Chato-chato",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234377,7 +234419,8 @@
         "definition_en": "many colours (lichato-chato).",
         "sesotho_term": [
           "Chato-chato"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234414,7 +234457,7 @@
     "morphology": {
       "root": "Chatsa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234422,7 +234465,8 @@
         "definition_en": "to look quickly, to glance, to see dimly.",
         "sesotho_term": [
           "Chatsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234459,7 +234503,7 @@
     "morphology": {
       "root": "Chatsoa",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234467,7 +234511,8 @@
         "definition_en": "to get frostbitten; ho chatsitsoe, there has been a frost.",
         "sesotho_term": [
           "Chatsoa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
@@ -234501,7 +234546,7 @@
     "morphology": {
       "root": "Chè",
       "derivation": "Historical Entry (Mabille Batch 7)",
-      "noun_class": "None"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -234509,7 +234554,8 @@
         "definition_en": "no; chè ho, chè bo bo.",
         "sesotho_term": [
           "Chè"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.67"
       }
     ],
     "thesaurus": {
