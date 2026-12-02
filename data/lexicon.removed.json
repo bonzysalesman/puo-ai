@@ -20274,5 +20274,42 @@
       "antonyms_st": []
     },
     "removed_reason": "mabille_pp77_81_fragment"
+  },
+  {
+    "entry_id": "st_MAB_B11_79bc9e47",
+    "headword_english": "",
+    "pos": [],
+    "headword_sesotho": [
+      {
+        "orthographic": "hoa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "hoa"
+    ],
+    "morphology": {
+      "root": "hoa",
+      "derivation": "Historical Entry (Mabille Batch 11)",
+      "noun_class": "9"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_B11_79bc9e47_s1",
+        "definition_en": "form of the same pronoun in the absolute present and the negative perfect: hoa etsoa, it is being done; ha hoa etsoa, it has not been done.",
+        "sesotho_term": [
+          "hoa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "mabille_b11_fragment"
   }
 ]

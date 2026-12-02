@@ -74,7 +74,7 @@ def pos_items(label):
     return [_item(tag, feats, label)]
 
 
-def _new_entry(row):
+def _new_entry(row, derivation=DERIVATION):
     eid, hw = row["entry_id"], row["headword"]
     return {
         "entry_id": eid,
@@ -82,24 +82,28 @@ def _new_entry(row):
         "pos": [],
         "headword_sesotho": [{"orthographic": hw, "tone_marked": "", "ipa": "", "tone_pattern": ""}],
         "syllables": [hw],
-        "morphology": {"root": hw, "noun_class": "unknown", "derivation": DERIVATION},
+        "morphology": {"root": hw, "noun_class": "unknown", "derivation": derivation},
         "senses": [{"sense_id": f"{eid}_s1", "definition_en": "", "sesotho_term": [hw]}],
         "thesaurus": {"synonyms_en": [], "antonyms_en": [], "synonyms_st": [], "antonyms_st": []},
     }
 
 
-def _set_sense(s, row):
+def _set_sense(s, row, source=SOURCE):
     s["definition_en"] = row["gloss"]
     s["sesotho_term"] = [row["headword"]]
-    s["gloss_source"] = SOURCE.format(row["page"])
+    s["gloss_source"] = source.format(row["page"])
 
 
 def _dump(obj):
     return json.dumps(obj, sort_keys=True, ensure_ascii=False)
 
 
-def apply(lexicon, removed, rows):
-    """Return (lexicon, changed ids). Safe to re-run."""
+def apply(lexicon, removed, rows, prefix=PREFIX, derivation=DERIVATION, source=SOURCE, pos=None):
+    """Return (lexicon, changed ids). Safe to re-run.
+
+    Rows whose ID starts with `prefix` and is not in the lexicon are added;
+    other IDs must name an entry, or a sense ("..._s1") merged elsewhere."""
+    pos = pos or pos_items
     by_id = {e["entry_id"]: e for e in lexicon}
     host_of = {s["sense_id"]: (e, s) for e in lexicon for s in e["senses"]}
     gone = {e["entry_id"] for e in removed}
@@ -109,7 +113,7 @@ def apply(lexicon, removed, rows):
         if eid.endswith("_s1") and eid in host_of:          # a sense merged into another entry
             host, s = host_of[eid]
             before = _dump([s, host.get("merged_from")])
-            _set_sense(s, r)
+            _set_sense(s, r, source)
             sid = eid[:-len("_s1")]
             if sid not in (host.get("merged_from") or []):
                 host["merged_from"] = list(host.get("merged_from") or []) + [sid]
@@ -118,9 +122,9 @@ def apply(lexicon, removed, rows):
             continue
         e = by_id.get(eid)
         if e is None:
-            if eid in gone or not eid.startswith(PREFIX):
+            if eid in gone or not eid.startswith(prefix):
                 continue
-            e = _new_entry(r)
+            e = _new_entry(r, derivation)
             added.append(e)
         before = _dump(e)
         if e["headword_sesotho"][0]["orthographic"] != r["headword"]:
@@ -128,8 +132,8 @@ def apply(lexicon, removed, rows):
         e["syllables"] = [r["headword"]]
         e["morphology"]["root"] = r["headword"]
         e["morphology"]["noun_class"] = "unknown"
-        e["pos"] = pos_items(r["pos"])
-        _set_sense(next(s for s in e["senses"] if s["sense_id"].endswith(eid + "_s1")), r)
+        e["pos"] = pos(r["pos"])
+        _set_sense(next(s for s in e["senses"] if s["sense_id"].endswith(eid + "_s1")), r, source)
         if _dump(e) != before:
             changed.append(eid)
     return lexicon + added, changed

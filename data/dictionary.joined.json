@@ -138532,10 +138532,11 @@
       },
       {
         "sense_id": "st_MAB_B11_a49fd60d_s1",
-        "definition_en": "when, if; ha e sale, ever since; ha e le, as for.",
+        "definition_en": "when, if; ha e sa le, ever since; ha e se, except.",
         "sesotho_term": [
           "Ha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -138543,7 +138544,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B11_a49fd60d"
+    ]
   },
   {
     "entry_id": "st_MAB_B11_bf7cb8fe",
@@ -138554,7 +138558,8 @@
         "full": "Preposition (locative)",
         "features": [
           "locative"
-        ]
+        ],
+        "source_tag": "locat. prep."
       }
     ],
     "headword_sesotho": [
@@ -138576,10 +138581,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_bf7cb8fe_s1",
-        "definition_en": "at (with a proper name or a pronoun); ha Letsie, at Letsie's place; ha heso, at home.",
+        "definition_en": "at (before a proper name or a poss. pronoun); ha Letsie, at Letsie's place; ha hae; at his home.",
         "sesotho_term": [
           "Ha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -138596,10 +138602,7 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb (negative)",
-        "features": [
-          "negative"
-        ],
+        "full": "Adverb",
         "source_tag": "adv. of negation"
       }
     ],
@@ -138622,10 +138625,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_c51cfff6_s1",
-        "definition_en": "no; ha ke tsebe, I do not know.",
+        "definition_en": "not; ha ke tsebe, I do not know.",
         "sesotho_term": [
           "Ha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -138639,7 +138643,12 @@
   {
     "entry_id": "st_MAB_B11_dc6c9f13",
     "headword_english": "",
-    "pos": [],
+    "pos": [
+      {
+        "tag": "pronoun",
+        "full": "Pronoun"
+      }
+    ],
     "headword_sesotho": [
       {
         "orthographic": "Ha",
@@ -138659,10 +138668,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_dc6c9f13_s1",
-        "definition_en": "form of the pronoun of the past, as: ha etsoa, it was done.",
+        "definition_en": "form of the pron. ho in the past, as: ha etsoa, it was done; hoa, form of the same pron. in the absolute present, and the negative perfect; hoa etsoa, it is being done; ha hoa etsoa, it has not been done.",
         "sesotho_term": [
           "Ha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -138682,7 +138692,8 @@
         "full": "Particle (possessive)",
         "features": [
           "possessive"
-        ]
+        ],
+        "source_tag": "possess. part."
       }
     ],
     "headword_sesotho": [
@@ -138704,10 +138715,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_5dd91b7b_s1",
-        "definition_en": "of the 5th class; used as a noun: ha hao, hao, your living, your life.",
+        "definition_en": "of the infinitive used as a noun: ho phela ha hao, your living, your life.",
         "sesotho_term": [
           "Ha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -138746,10 +138758,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_5113f925_s1",
-        "definition_en": "put to adjectives to make them adverbs; nyane, adj., little; hanyane, adv., a little; bonolo, gentleness; habonolo, adv., gently.",
+        "definition_en": "put to adjectives or nouns to make them adverbs, as: nyenyane, adj., little; hanyenyane, adv., a little; bonolo, n., easiness; habonolo, adv., easily.",
         "sesotho_term": [
           "Ha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -138791,7 +138804,8 @@
         "definition_en": "put to cardinal numbers to make them adverbs; leshōme, adj., ten; haleshōme, adv., ten times.",
         "sesotho_term": [
           "Ha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -138841,10 +138855,11 @@
       },
       {
         "sense_id": "st_MAB_B11_32249845_s1",
-        "definition_en": "(from peli, two), twice.",
+        "definition_en": "twice (from peli, two).",
         "sesotho_term": [
           "Habeli"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -138852,7 +138867,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B11_32249845"
+    ]
   },
   {
     "entry_id": "st_JAC_06055415",
@@ -138894,10 +138912,11 @@
       },
       {
         "sense_id": "st_MAB_B11_8292f724_s1",
-        "definition_en": "one's native place; ha habo mothō, one's relatives; ha habo, the home where he lives; habo mohōlō, n., at his grand father's.",
+        "definition_en": "one's native place; oa habo mothō, one's relatives; ha habo, the home where he lives; habo mohōlō, n., at his grand father's.",
         "sesotho_term": [
           "Habo"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -138905,7 +138924,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B11_8292f724"
+    ]
   },
   {
     "entry_id": "st_JAC_d626196a",
@@ -138946,10 +138968,11 @@
       },
       {
         "sense_id": "st_MAB_B11_205af349_s1",
-        "definition_en": "(from bonolo, easiness), easily, softly.",
+        "definition_en": "easily, softly (from bonolo, easiness).",
         "sesotho_term": [
           "Habonolo"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -138957,7 +138980,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B11_205af349"
+    ]
   },
   {
     "entry_id": "st_JAC_4c8fa43d",
@@ -139050,7 +139076,8 @@
         "definition_en": "home, residence, place; adv., hae, at home; hae ha hae, at his own house; ke ea hae, I am going home.",
         "sesotho_term": [
           "Hae"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -139058,7 +139085,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B11_26004a25"
+    ]
   },
   {
     "entry_id": "st_MAB_B11_3ebc6133",
@@ -139069,7 +139099,8 @@
         "full": "Pronoun (possessive)",
         "features": [
           "possessive"
-        ]
+        ],
+        "source_tag": "poss. pron."
       }
     ],
     "headword_sesotho": [
@@ -139091,10 +139122,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_3ebc6133_s1",
-        "definition_en": "3rd. pers. sing., 1st. class, his, her; pèrè ea hae, his horse.",
+        "definition_en": "3rd. pers. sing. 1st. class, his, her; pèrè ea hae, his horse.",
         "sesotho_term": [
           "Hae"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -259754,7 +259786,8 @@
     "pos": [
       {
         "tag": "interjection",
-        "full": "Interjection"
+        "full": "Interjection",
+        "source_tag": "interj."
       }
     ],
     "headword_sesotho": [
@@ -259779,43 +259812,8 @@
         "definition_en": "ah!",
         "sesotho_term": [
           "Ha!"
-        ]
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_MAB_B11_79bc9e47",
-    "headword_english": "",
-    "pos": [],
-    "headword_sesotho": [
-      {
-        "orthographic": "hoa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "hoa"
-    ],
-    "morphology": {
-      "root": "hoa",
-      "derivation": "Historical Entry (Mabille Batch 11)",
-      "noun_class": "9"
-    },
-    "senses": [
-      {
-        "sense_id": "st_MAB_B11_79bc9e47_s1",
-        "definition_en": "form of the same pronoun in the absolute present and the negative perfect: hoa etsoa, it is being done; ha hoa etsoa, it has not been done.",
-        "sesotho_term": [
-          "hoa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -259878,11 +259876,11 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb (intransitive)",
+        "full": "Verb (transitive)",
         "features": [
-          "intransitive"
+          "transitive"
         ],
-        "source_tag": "v. n."
+        "source_tag": "v. t."
       }
     ],
     "headword_sesotho": [
@@ -259904,10 +259902,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_b22d957b_s1",
-        "definition_en": "to strive for, to work for; habēlla, v. t., to go straight to; habeletsa, v. n., to go quickly to, to hasten to.",
+        "definition_en": "to strive for, to work for; habèlla, v. t., to go quickly to; habeletsa, v. n., to go quickly to, to hasten to.",
         "sesotho_term": [
           "Haba"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -259949,10 +259948,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_73833671_s1",
-        "definition_en": "ho haba mpa, to draw the stomach in; habisa, v. t., to compress in one's stomach, as a sign of hunger.",
+        "definition_en": "ho haba mpa, to draw one's stomach in; habisa, v. t., to press in one's stomach as a sign of hunger.",
         "sesotho_term": [
           "Haba"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -259995,10 +259995,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_fbf9d294_s1",
-        "definition_en": "to look around, to give a furtive look, to blink.",
+        "definition_en": "to look around, to cast a furtive look, to glance.",
         "sesotho_term": [
           "Habanya"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {
@@ -260040,10 +260041,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_a9080797_s1",
-        "definition_en": "to have fits of hysterical crying, supposed to be caused by tricks used by a young man; habisa, v. t., to use tricks called lehabea upon a young man or girl, to make him or her love somebody, to give him or her hysterical fits of weeping.",
+        "definition_en": "to have fits of hysterical crying, supposed to be caused by tricks used by a young man; habeisa, v. t., to use tricks called lehabea upon a young man or girl, to make him or her love somebody, to give him or her hysterical fits of weeping.",
         "sesotho_term": [
           "Habea"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260088,7 +260090,8 @@
         "definition_en": "to walk stupidly, thoughtlessly, quickly.",
         "sesotho_term": [
           "Habeèla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260104,7 +260107,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -260126,10 +260130,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_1eb2b862_s1",
-        "definition_en": "(from bobèbè), easily, lightly.",
+        "definition_en": "easily, lightly (from bobèbè).",
         "sesotho_term": [
           "Habobèbè"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260145,7 +260150,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -260167,10 +260173,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_fc45b02d_s1",
-        "definition_en": "(from bobebō), easily, lightly.",
+        "definition_en": "easily, lightly (from bobebō).",
         "sesotho_term": [
           "Habobebō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260186,7 +260193,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -260208,10 +260216,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_bfa96259_s1",
-        "definition_en": "(from bohlōkō, pain), painfully.",
+        "definition_en": "painfully (from bohlōkō, pain).",
         "sesotho_term": [
           "Habohlōkō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260227,7 +260236,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -260249,10 +260259,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_6e2ba6ca_s1",
-        "definition_en": "(from boima, heaviness), heavily.",
+        "definition_en": "heavily (from boima, heaviness).",
         "sesotho_term": [
           "Haboima"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260294,10 +260305,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_e6786ee5_s1",
-        "definition_en": "to sip, to drink (porridge), to eat a little.",
+        "definition_en": "to sip, to eat (porridge), to eat a little.",
         "sesotho_term": [
           "Habōla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260313,7 +260325,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -260335,10 +260348,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_361b4559_s1",
-        "definition_en": "(d.), small shot.",
+        "definition_en": "(d.) small shot.",
         "sesotho_term": [
           "Habōle"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260354,7 +260368,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -260379,7 +260394,8 @@
         "definition_en": "very wide bag.",
         "sesotho_term": [
           "Habōlla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260424,7 +260440,8 @@
         "definition_en": "to become enlarged; habōlla, v. t., to enlarge.",
         "sesotho_term": [
           "Habōlōha"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260440,7 +260457,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -260462,10 +260480,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_d0202ea5_s1",
-        "definition_en": "(d.), oats.",
+        "definition_en": "(d.) oats.",
         "sesotho_term": [
           "Habore"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260481,7 +260500,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -260503,10 +260523,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_6ced3f03_s1",
-        "definition_en": "or haborobeli, eight times.",
+        "definition_en": "eight times; also haborobeli.",
         "sesotho_term": [
           "Haboroba meno e le 'meli"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260522,7 +260543,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -260544,10 +260566,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_abf5d4dd_s1",
-        "definition_en": "or haborobong, nine times.",
+        "definition_en": "nine times; also haborobong.",
         "sesotho_term": [
           "Haboroba mono o le mong"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260563,7 +260586,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -260585,10 +260609,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_cd547c1d_s1",
-        "definition_en": "(from bosula), badly, in an unpleasant or uncomfortable way.",
+        "definition_en": "badly, in an unpleasant or uncomfortable way (from bosula).",
         "sesotho_term": [
           "Habosula"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260604,7 +260629,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -260629,7 +260655,8 @@
         "definition_en": "North wind.",
         "sesotho_term": [
           "Habo-Tsibela"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260671,10 +260698,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_429e0d64_s1",
-        "definition_en": "to walk briskly; to strike with a cloth, a skirt.",
+        "definition_en": "to walk brickly; to strike with a cloth, a skin.",
         "sesotho_term": [
           "Habula"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260719,7 +260747,8 @@
         "definition_en": "to be insufficient for, to run short of; lijo li mo haeletse or o haeletsoe ke lijo, he has run short of food; haèlloa, v. p., to run short, to want; ke tla haèlloa, I shall run short, I shall not have enough.",
         "sesotho_term": [
           "Haèlla"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260735,7 +260764,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -260760,7 +260790,8 @@
         "definition_en": "where thou wast born, where thy parents live; e-ea ha enō, go to thy parents.",
         "sesotho_term": [
           "Ha enō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260776,7 +260807,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -260801,7 +260833,8 @@
         "definition_en": "where I was born, where my parents live; ke ea ha esō, I go to my parents.",
         "sesotho_term": [
           "Ha esō"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260817,7 +260850,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -260839,10 +260873,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_7b2372e1_s1",
-        "definition_en": "(d.), hut tax; duty; tax.",
+        "definition_en": "(d.) hut tax; duty; tax.",
         "sesotho_term": [
           "Hafa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260884,10 +260919,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_b7fb22e9_s1",
-        "definition_en": "(d.), to pay a tax; hafisa, v. t., to impose a tax; hafēla, v. t., to pay a tax for or to.",
+        "definition_en": "(d.) to pay a tax; hafisa, v. t., to impose a tax; hafèla, v. t., to pay a tax for or to.",
         "sesotho_term": [
           "Hafa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260930,10 +260966,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_481da37f_s1",
-        "definition_en": "to scatter, to disperse, to be prodigal, to waste; hafaka, v. t., to throw away, to waste, to spoil; hafisa, v. t., to put into trouble; hafēla, v. t., to eat or drink by throwing food or drink into the mouth with the hand; hafetsa, v. n., to rain a little, to splash (pula ea hafetsa).",
+        "definition_en": "to scatter, to disperse, to be prodigal, to waste; hafaka, v. t., to throw away, to waste, to spoil; hafisa, v. t. to put into trouble; hafèla, v. t., to eat or drink by throwing food or drink into the mouth with the hand; hafetsa, v. n., to rain a little, to splash (pula ea hafetsa).",
         "sesotho_term": [
           "Hafa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -260979,7 +261016,8 @@
         "definition_en": "to tell lies.",
         "sesotho_term": [
           "Hafotsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -261024,7 +261062,8 @@
         "definition_en": "to cut one's way through a thicket.",
         "sesotho_term": [
           "Hafōtsa"
-        ]
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -376380,6 +376419,219 @@
           "Hara"
         ],
         "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P87_fb5e3257",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Galasi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Galasi"
+    ],
+    "morphology": {
+      "root": "Galasi",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille Batch 11)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P87_fb5e3257_s1",
+        "definition_en": "(d.) glass.",
+        "sesotho_term": [
+          "Galasi"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P87_288dc0f1",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Gansi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Gansi"
+    ],
+    "morphology": {
+      "root": "Gansi",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille Batch 11)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P87_288dc0f1_s1",
+        "definition_en": "(d.) goose.",
+        "sesotho_term": [
+          "Gansi"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P87_ac2e51bd",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Gauda",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Gauda"
+    ],
+    "morphology": {
+      "root": "Gauda",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille Batch 11)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P87_ac2e51bd_s1",
+        "definition_en": "(d.) gold.",
+        "sesotho_term": [
+          "Gauda"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P87_3e7f44b8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Goè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Goè"
+    ],
+    "morphology": {
+      "root": "Goè",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille Batch 11)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P87_3e7f44b8_s1",
+        "definition_en": "ho re goè, to cease, to leave off.",
+        "sesotho_term": [
+          "Goè"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P87_678ce040",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Goa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Goa"
+    ],
+    "morphology": {
+      "root": "Goa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille Batch 11)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P87_678ce040_s1",
+        "definition_en": "ho re goa, to be white.",
+        "sesotho_term": [
+          "Goa"
+        ],
+        "gloss_source": "Mabille, re-read from the page image, PDF p.87"
       }
     ],
     "thesaurus": {

@@ -55,7 +55,11 @@ class SplitTests(unittest.TestCase):
     def test_committed_lexicon_is_split_and_reviewed(self):
         lexicon = json.loads((DATA / "lexicon.json").read_text(encoding="utf-8"))
         lex = {e["entry_id"]: e for e in lexicon}
+        removed = {e["entry_id"] for e in json.loads((DATA / "lexicon.removed.json").read_text(encoding="utf-8"))}
         for host_id, spec in SPLITS.items():
+            if host_id in removed:  # e.g. hoa, a fragment of Ha recorded as removed after its split
+                self.assertNotIn(host_id, lex)
+                continue
             self.assertEqual(pending_sources(lex[host_id], spec), set(), host_id)
         self.assertEqual(lex["st_MAB_B12_cd53154d"]["senses"][0]["definition_en"], "to smear, to besmear.")
         self.assertEqual(spelling_only_merges(lexicon), [])
