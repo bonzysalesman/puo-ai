@@ -177735,10 +177735,11 @@
       },
       {
         "sense_id": "st_MAB_B11_11f7950d_s1",
-        "definition_en": "to build, to settle, to dwell, to live; ke hahile mona, I have settled down here; I am living here; hahisa, v. t., to help to build, to cause to live happily; to edify; hahisana, to help each other to build; to be neighbours; to live with each other; hahèla, v. t., to build for; to build a nest (of a bird); hahèlana, to build one for another; to live near one another; ikhahèla, v. t., to live by oneself, to build for oneself; hahèlla, v. n., to stay for a time; to feed one tho' not the owner; wives in a house, but does not work; haheletsa, v. t., to protect; ho haheletsana, v. t., to make a shelter for one another.",
+        "definition_en": "to build, to settle, to dwell, to live; ke hahile mona, I have settled down here; I am living here; hahisa, v. t., to help to build, to cause to live happily; to edify; hahisana, to help each other to build; to be neighbours; to live with each other; hahèla, v. t., to build for; to build a nest (of a bird); hahèlana, to build one for another; to live near one another; ikhahèla, v. t., to live by oneself; to build for oneself; hahèlla, v., n., to stay for a time; to feed one tho' not the owner wives in a house, but does not work; haheletsa, v. t., to protect; ho haheletsana, v. t., to make a shelter for one another.",
         "sesotho_term": [
           "Haha"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.88"
       }
     ],
     "thesaurus": {
@@ -177746,7 +177747,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_MAB_B11_11f7950d"
+    ]
   },
   {
     "entry_id": "st_PAR_f9017d5d",
@@ -261065,7 +261069,8 @@
         "definition_en": "to creep.",
         "sesotho_term": [
           "Hahaba"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -261110,7 +261115,8 @@
         "definition_en": "to push on, to swell, to strive, to run; to get full, thick; to become stiff (of the skin); to become astonished; hahamalla, v. t., to strive for or to.",
         "sesotho_term": [
           "Hahamala"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -261155,7 +261161,8 @@
         "definition_en": "to take many things, all things; haharèla, v. t., to continue doing something out of spite; haharetsa, v. t., to take much.",
         "sesotho_term": [
           "Hahara"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -261200,7 +261207,8 @@
         "definition_en": "to arrogate, to claim more than is proper or right; ikhahatlèlla, v. r., to desire much, to take more than what is due, to insist unduly.",
         "sesotho_term": [
           "Hahatlèla"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -261245,7 +261253,8 @@
         "definition_en": "to coagulate, to become thick from cold; to get angry, dry; to have a hard expression; to cool; ho hahloa ke moea, to be improved by a change of air.",
         "sesotho_term": [
           "Hahla"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -261290,7 +261299,8 @@
         "definition_en": "to stifle, to choke; hahlametsa, v. t., to choke, to stifle; ikhahlametsa, v. r., to intrude, to interfere; to get oneself into trouble.",
         "sesotho_term": [
           "Hahlamèla"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -261306,7 +261316,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -261331,7 +261342,8 @@
         "definition_en": "five times.",
         "sesotho_term": [
           "Hahlanō"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -261376,7 +261388,8 @@
         "definition_en": "to tear, to rent; hahōlèla, v. t., to tear for; hahōlèlana, v. t., to tear one another's clothes; hahōha, v. n., to become torn.",
         "sesotho_term": [
           "Hahōla"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -261392,7 +261405,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -261414,10 +261428,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_778c1b89_s1",
-        "definition_en": "(from khōlō, great), greatly, much; hahōlō-hōlō, very much.",
+        "definition_en": "greatly, much; hahōlō-hōlō, very much (from khōlō, great).",
         "sesotho_term": [
           "Hahōlō"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -261459,10 +261474,11 @@
     "senses": [
       {
         "sense_id": "st_MAB_B11_405e1691_s1",
-        "definition_en": "to fall, to tumble down (like a wall).",
+        "definition_en": "to fall, to draw, aside.",
         "sesotho_term": [
           "Hahōlōha"
-        ]
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
       }
     ],
     "thesaurus": {
@@ -373262,6 +373278,3108 @@
           "Fina"
         ],
         "gloss_source": "Mabille, read from the page image, PDF p.81"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_9d3a7628",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "interjection",
+        "full": "Interjection",
+        "source_tag": "interj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haiaha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haiaha"
+    ],
+    "morphology": {
+      "root": "Haiaha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_9d3a7628_s1",
+        "definition_en": "Hurrah!",
+        "sesotho_term": [
+          "Haiaha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_c98cd439",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haila",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haila"
+    ],
+    "morphology": {
+      "root": "Haila",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_c98cd439_s1",
+        "definition_en": "to crush, to grind coarsely.",
+        "sesotho_term": [
+          "Haila"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_6592ba5d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haisa"
+    ],
+    "morphology": {
+      "root": "Haisa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_6592ba5d_s1",
+        "definition_en": "to outstrip, to eclipse.",
+        "sesotho_term": [
+          "Haisa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_3680a301",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haka"
+    ],
+    "morphology": {
+      "root": "Haka",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_3680a301_s1",
+        "definition_en": "(d.) brooch, hook.",
+        "sesotho_term": [
+          "Haka"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_cf737428",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haka"
+    ],
+    "morphology": {
+      "root": "Haka",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_cf737428_s1",
+        "definition_en": "to slip from one's memory; litaba li mo hakile or o hakiloe ke litaba, he has forgotten the affairs; hakanèha, v. n., to forget; hakōlla, v. t., to remind; hakōllana, v. t., to remind one another; hakōlōha, v. n., to be reminded, to remember; hakōlōhèloa, v. n., to bethink, to remember; hakanya, v. t., to conjecture, to suppose; ikhakanya, v. r., to disguise oneself.",
+        "sesotho_term": [
+          "Haka"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_fe6372ff",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakae",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakae"
+    ],
+    "morphology": {
+      "root": "Hakae",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_fe6372ff_s1",
+        "definition_en": "how many times? how long? how much?",
+        "sesotho_term": [
+          "Hakae"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_dd7e7085",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakakale",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakakale"
+    ],
+    "morphology": {
+      "root": "Hakakale",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_dd7e7085_s1",
+        "definition_en": "so much, so long; hakalo ka palo ea bathō, as many times as the number of people; also hakakalo, hakalo.",
+        "sesotho_term": [
+          "Hakakale"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_54ab5210",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakakang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakakang"
+    ],
+    "morphology": {
+      "root": "Hakakang",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_54ab5210_s1",
+        "definition_en": "how much! much; ha ke bone hakakang, I dont see well; ha bangata hakakang! how many they are!",
+        "sesotho_term": [
+          "Hakakang"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_f0420967",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakala"
+    ],
+    "morphology": {
+      "root": "Hakala",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_f0420967_s1",
+        "definition_en": "to get very angry, to outrun; hakalla, v. n. to get angry.",
+        "sesotho_term": [
+          "Hakala"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_3eb40650",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakana"
+    ],
+    "morphology": {
+      "root": "Hakana",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_3eb40650_s1",
+        "definition_en": "so many, so much.",
+        "sesotho_term": [
+          "Hakana"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_715c917d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakalo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakalo"
+    ],
+    "morphology": {
+      "root": "Hakalo",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_715c917d_s1",
+        "definition_en": "so much (from kalo).",
+        "sesotho_term": [
+          "Hakalo"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_66b205b5",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakanya"
+    ],
+    "morphology": {
+      "root": "Hakanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_66b205b5_s1",
+        "definition_en": "to suppose, to suspect, hakanyetsa, v. t., to suspect somebody; ikhakanya, v. r., to diguise oneself.",
+        "sesotho_term": [
+          "Hakanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_754dd952",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakeisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakeisa"
+    ],
+    "morphology": {
+      "root": "Hakeisa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_754dd952_s1",
+        "definition_en": "ho hakeisa mahlo, to move the eyes in order to avoid those of others.",
+        "sesotho_term": [
+          "Hakeisa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_e9ca4898",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakila",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakila"
+    ],
+    "morphology": {
+      "root": "Hakila",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_e9ca4898_s1",
+        "definition_en": "to be violent, severe.",
+        "sesotho_term": [
+          "Hakila"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_d0bd60c6",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakhutšoanyane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakhutšoanyane"
+    ],
+    "morphology": {
+      "root": "Hakhutšoanyane",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_d0bd60c6_s1",
+        "definition_en": "shortly, a little, briefly; also hakhutšoane (from khutšoanyane, short).",
+        "sesotho_term": [
+          "Hakhutšoanyane"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.89"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_26e20936",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakōla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakōla"
+    ],
+    "morphology": {
+      "root": "Hakōla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_26e20936_s1",
+        "definition_en": "to graze new grass; hakōlisa, v. t., take cattle to graze new grass.",
+        "sesotho_term": [
+          "Hakōla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_2792a99c",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakōnōha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakōnōha"
+    ],
+    "morphology": {
+      "root": "Hakōnōha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_2792a99c_s1",
+        "definition_en": "to become warm (of water on the fire); hakōnōsa, v. t., to warm water; hakōnōsetsa, v. t. to warm for; u nkhakōnōsetse metsi, make warm water for me.",
+        "sesotho_term": [
+          "Hakōnōha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_f6eafa72",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hakōtha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hakōtha"
+    ],
+    "morphology": {
+      "root": "Hakōtha",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_f6eafa72_s1",
+        "definition_en": "to change one's mind often, to vary in one's opinions.",
+        "sesotho_term": [
+          "Hakōtha"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_346d6dc1",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hala"
+    ],
+    "morphology": {
+      "root": "Hala",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_346d6dc1_s1",
+        "definition_en": "to be a glutton; to be angry.",
+        "sesotho_term": [
+          "Hala"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_c9d1e125",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hala"
+    ],
+    "morphology": {
+      "root": "Hala",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_c9d1e125_s1",
+        "definition_en": "to have the death rattle.",
+        "sesotho_term": [
+          "Hala"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_27a78b69",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halaba"
+    ],
+    "morphology": {
+      "root": "Halaba",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_27a78b69_s1",
+        "definition_en": "to catch after a hard pursuit; to run down.",
+        "sesotho_term": [
+          "Halaba"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_0b866ae7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halahahla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halahahla"
+    ],
+    "morphology": {
+      "root": "Halahahla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_0b866ae7_s1",
+        "definition_en": "to arrive suddenly, to rush or charge in.",
+        "sesotho_term": [
+          "Halahahla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_0b7eb374",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halala"
+    ],
+    "morphology": {
+      "root": "Halala",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_0b7eb374_s1",
+        "definition_en": "to despise a gift or food because of it small size.",
+        "sesotho_term": [
+          "Halala"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_c27b39e8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "interjection",
+        "full": "Interjection",
+        "source_tag": "interj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halala!",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halala!"
+    ],
+    "morphology": {
+      "root": "Halala!",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_c27b39e8_s1",
+        "definition_en": "of astonishment.",
+        "sesotho_term": [
+          "Halala!"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_7d9d6959",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halalèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halalèla"
+    ],
+    "morphology": {
+      "root": "Halalèla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_7d9d6959_s1",
+        "definition_en": "to be holy; halaletsa, v. t., to make holy, to sanctify; ikhalaletsa, v. n., to sanctify oneself; ikhalalletsa, v. r., to sanctify oneself for; halaletsana, to sanctify one another; halalèha, v. n., to be sanctified, holy.",
+        "sesotho_term": [
+          "Halalèla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_967b948e",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hale",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hale"
+    ],
+    "morphology": {
+      "root": "Hale",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_967b948e_s1",
+        "definition_en": "(d.) gun shot.",
+        "sesotho_term": [
+          "Hale"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_3f0cee18",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hale-hale",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hale-hale"
+    ],
+    "morphology": {
+      "root": "Hale-hale",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_3f0cee18_s1",
+        "definition_en": "strong exercise, efforts; also lehale-hale.",
+        "sesotho_term": [
+          "Hale-hale"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_2242824e",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halefa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halefa"
+    ],
+    "morphology": {
+      "root": "Halefa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_2242824e_s1",
+        "definition_en": "to become angry; o halefile, he is angry; halefisa, v. t., to make angry; halefisana, to irritate one another; halefisetsa, v. t., to irritate against; ikhalefisa, v. r. to irritate oneself; halefèla, v. t., to get angry with; halefèlana, to get angry with one another; ikhalefèla, v. t., to get angry with oneself, or without reason.",
+        "sesotho_term": [
+          "Halefa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_6367eebc",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halekhōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halekhōlō"
+    ],
+    "morphology": {
+      "root": "Halekhōlō",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_6367eebc_s1",
+        "definition_en": "a hundred times (from lekhōlō).",
+        "sesotho_term": [
+          "Halekhōlō"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_14e06b92",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halelele",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halelele"
+    ],
+    "morphology": {
+      "root": "Halelele",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_14e06b92_s1",
+        "definition_en": "long, for a long time, for a long distanee (from telele).",
+        "sesotho_term": [
+          "Halelele"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_873e9a3a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haleletsana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haleletsana"
+    ],
+    "morphology": {
+      "root": "Haleletsana",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_873e9a3a_s1",
+        "definition_en": "for a fairly long time (dim. of halelele).",
+        "sesotho_term": [
+          "Haleletsana"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_4a4be484",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haleshōme",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haleshōme"
+    ],
+    "morphology": {
+      "root": "Haleshōme",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_4a4be484_s1",
+        "definition_en": "ten times (from leshōme).",
+        "sesotho_term": [
+          "Haleshōme"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_fb91777d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halika",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halika"
+    ],
+    "morphology": {
+      "root": "Halika",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_fb91777d_s1",
+        "definition_en": "to roast.",
+        "sesotho_term": [
+          "Halika"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_dbc53498",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halima",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halima"
+    ],
+    "morphology": {
+      "root": "Halima",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_dbc53498_s1",
+        "definition_en": "to glitter, to be bright; halimōlōha, v. n., to reflect the light, to be bright.",
+        "sesotho_term": [
+          "Halima"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_b9c56916",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Halofo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Halofo"
+    ],
+    "morphology": {
+      "root": "Halofo",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_b9c56916_s1",
+        "definition_en": "(d.) half, part.",
+        "sesotho_term": [
+          "Halofo"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_6cb0ab84",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hama",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hama"
+    ],
+    "morphology": {
+      "root": "Hama",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_6cb0ab84_s1",
+        "definition_en": "to milk; ho hama mala, to take out the contents of the bowels of a slaughtered animal; ikhama, v. r., to milk oneself; hamèla, v. t., to milk for or in.",
+        "sesotho_term": [
+          "Hama"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_6a39dad8",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hamamorao",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hamamorao"
+    ],
+    "morphology": {
+      "root": "Hamamorao",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_6a39dad8_s1",
+        "definition_en": "afterwards, later on (from morao).",
+        "sesotho_term": [
+          "Hamamorao"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_33f856bc",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hamara",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hamara"
+    ],
+    "morphology": {
+      "root": "Hamara",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_33f856bc_s1",
+        "definition_en": "to seize with violence; also hamarèla.",
+        "sesotho_term": [
+          "Hamara"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_5260f371",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hammoho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hammoho"
+    ],
+    "morphology": {
+      "root": "Hammoho",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_5260f371_s1",
+        "definition_en": "together, at the same time; ho èma hammoho, to keep quite still; also 'moho.",
+        "sesotho_term": [
+          "Hammoho"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_aa39eeba",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hamolemo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hamolemo"
+    ],
+    "morphology": {
+      "root": "Hamolemo",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_aa39eeba_s1",
+        "definition_en": "gently, nicely, well (from molemo).",
+        "sesotho_term": [
+          "Hamolemo"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_8bf2e5ba",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hamonate",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hamonate"
+    ],
+    "morphology": {
+      "root": "Hamonate",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_8bf2e5ba_s1",
+        "definition_en": "nicely, well (from monate).",
+        "sesotho_term": [
+          "Hamonate"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_98c2460e",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hamorao",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hamorao"
+    ],
+    "morphology": {
+      "root": "Hamorao",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_98c2460e_s1",
+        "definition_en": "afterwards, behind, lately, later on.",
+        "sesotho_term": [
+          "Hamorao"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_9f222104",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hamorao-rao",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hamorao-rao"
+    ],
+    "morphology": {
+      "root": "Hamorao-rao",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_9f222104_s1",
+        "definition_en": "after a long time, very late.",
+        "sesotho_term": [
+          "Hamorao-rao"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_eb68a546",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hamoraonyana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hamoraonyana"
+    ],
+    "morphology": {
+      "root": "Hamoraonyana",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_eb68a546_s1",
+        "definition_en": "a little later.",
+        "sesotho_term": [
+          "Hamoraonyana"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_293dd917",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hampe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hampe"
+    ],
+    "morphology": {
+      "root": "Hampe",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_293dd917_s1",
+        "definition_en": "badly, wickedly; very much (from mpe).",
+        "sesotho_term": [
+          "Hampe"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_7d0eee60",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "particle",
+        "full": "Particle",
+        "source_tag": "interr. part."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hana"
+    ],
+    "morphology": {
+      "root": "Hana",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_7d0eee60_s1",
+        "definition_en": "Hana ke mang? Who is it?",
+        "sesotho_term": [
+          "Hana"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_6d2e55e0",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hana"
+    ],
+    "morphology": {
+      "root": "Hana",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_6d2e55e0_s1",
+        "definition_en": "to refuse, to deny, to say no; ke hana le (or ka) nku ea ka, I refuse to part with my sheep; o hanne, he has refused; litaba li hanne, matters cannot be put right; hanana, to refuse one another, to disagree, to dislike; hanèha, v. n., to be impossible; hanèla, v. t., to prevent, to refuse, to forbid, to oppose, to resist; hanèlana, to resist one another; ikhanèla, v. t. to refuse; hanèlla, v. n., to stick fast; koloi e haneletse, the wagon has stuck fast; hantša, v. t., to cause to refuse; ikhantša, v. r., to refuse voluntarily, purposely; hanyetsa, v. t., to oppose, to contradict; hanyetsana, to discuss, to contradict, to quarrel, to contradict one another.",
+        "sesotho_term": [
+          "Hana"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.90"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_e40f1fab",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanè"
+    ],
+    "morphology": {
+      "root": "Hanè",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_e40f1fab_s1",
+        "definition_en": "four times (from 'nè).",
+        "sesotho_term": [
+          "Hanè"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_290ef93d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "pronoun",
+        "full": "Pronoun",
+        "source_tag": "dem. pron."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hane"
+    ],
+    "morphology": {
+      "root": "Hane",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_290ef93d_s1",
+        "definition_en": "that thing yonder.",
+        "sesotho_term": [
+          "Hane"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_afead84f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanekausi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanekausi"
+    ],
+    "morphology": {
+      "root": "Hanekausi",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_afead84f_s1",
+        "definition_en": "(d.) glove.",
+        "sesotho_term": [
+          "Hanekausi"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_d6fce04b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hang"
+    ],
+    "morphology": {
+      "root": "Hang",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_d6fce04b_s1",
+        "definition_en": "once, at once, suddenly; hang-hang, all at once; ho hang, at once (from 'ngoe).",
+        "sesotho_term": [
+          "Hang"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_24d8e3be",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hangata",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hangata"
+    ],
+    "morphology": {
+      "root": "Hangata",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_24d8e3be_s1",
+        "definition_en": "often, many times; hangata-ngata, very often (from ngata).",
+        "sesotho_term": [
+          "Hangata"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_b38cd4af",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanong",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanong"
+    ],
+    "morphology": {
+      "root": "Hanong",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_b38cd4af_s1",
+        "definition_en": "in the mouth; ho kèna mothō ka hanong, to enter one's mouth, i.e. to interrupt one; ho ba ka hanong, to be in the mouth, i.e. to speak (from lehano).",
+        "sesotho_term": [
+          "Hanong"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_3663143e",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanse",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanse"
+    ],
+    "morphology": {
+      "root": "Hanse",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_3663143e_s1",
+        "definition_en": "(d.) goose.",
+        "sesotho_term": [
+          "Hanse"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_9014049f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "conjunction",
+        "full": "Conjunction",
+        "source_tag": "conj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanthe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanthe"
+    ],
+    "morphology": {
+      "root": "Hanthe",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_9014049f_s1",
+        "definition_en": "whereas; like athe.",
+        "sesotho_term": [
+          "Hanthe"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_7a3fe116",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hantle",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hantle"
+    ],
+    "morphology": {
+      "root": "Hantle",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_7a3fe116_s1",
+        "definition_en": "well, rightly; ke hantle, all right (from ntle).",
+        "sesotho_term": [
+          "Hantle"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_b17d1294",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanya"
+    ],
+    "morphology": {
+      "root": "Hanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_b17d1294_s1",
+        "definition_en": "to reap or remove corn so as to save it from danger.",
+        "sesotho_term": [
+          "Hanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_e97aa37f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanyane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanyane"
+    ],
+    "morphology": {
+      "root": "Hanyane",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_e97aa37f_s1",
+        "definition_en": "act of saving corn.",
+        "sesotho_term": [
+          "Hanyane"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_7422d4d0",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanyane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanyane"
+    ],
+    "morphology": {
+      "root": "Hanyane",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_7422d4d0_s1",
+        "definition_en": "a little, little; ka hanyane, a little, in little quantities (from nyane).",
+        "sesotho_term": [
+          "Hanyane"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_ceb3d422",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanyapèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanyapèla"
+    ],
+    "morphology": {
+      "root": "Hanyapèla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_ceb3d422_s1",
+        "definition_en": "to frown at; hanyapetsa, v. t., to cause to frown; to contract; ho hanyapetsa sefahlèho, to frown.",
+        "sesotho_term": [
+          "Hanyapèla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_8c167c2b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hanyenyane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hanyenyane"
+    ],
+    "morphology": {
+      "root": "Hanyenyane",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_8c167c2b_s1",
+        "definition_en": "a little, little, sparingly (from nyenyane).",
+        "sesotho_term": [
+          "Hanyenyane"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_a96e706b",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "interjection",
+        "full": "Interjection",
+        "source_tag": "interj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hao!",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hao!"
+    ],
+    "morphology": {
+      "root": "Hao!",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_a96e706b_s1",
+        "definition_en": "indeed.",
+        "sesotho_term": [
+          "Hao!"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_2930347d",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "pronoun",
+        "full": "Pronoun (possessive)",
+        "features": [
+          "possessive"
+        ],
+        "source_tag": "poss. pron."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hao",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hao"
+    ],
+    "morphology": {
+      "root": "Hao",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_2930347d_s1",
+        "definition_en": "2nd pers. sing., thy, thine; nku ea hao, thy sheep.",
+        "sesotho_term": [
+          "Hao"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_7fdb2b72",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haōhanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haōhanya"
+    ],
+    "morphology": {
+      "root": "Haōhanya",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_7fdb2b72_s1",
+        "definition_en": "to divide, to cross a road, separate; haōhana, v. n., to get separated, to part with each other.",
+        "sesotho_term": [
+          "Haōhanya"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_67cf669f",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haōla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haōla"
+    ],
+    "morphology": {
+      "root": "Haōla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_67cf669f_s1",
+        "definition_en": "to go through a country, to traverse; haōlōha, v. n., to disperse so as to make room for one.",
+        "sesotho_term": [
+          "Haōla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_12b47760",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hapa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hapa"
+    ],
+    "morphology": {
+      "root": "Hapa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_12b47760_s1",
+        "definition_en": "to snatch, to seize, to capture, to take spoil; ho hapa litšoa, to take certain head of cattle (litšoa) at the marriage of a niece (by her maternal uncle); pass. hapshoa, hapjoa, hapuoa, to become enraptured, inecstacy; hapèha, v. n., to be caught; hapisa, v. t., to give one a share of the spoil; hapisana, v. t., to give shares to one another; hapèla, v. t., to capture from or for; ho hapèlana, v. t., to capture from or for one another; ikhapèla, v. r., to capture for oneself; hapèlla, v. t., to capture for, to give one's chief or father what one has earned or captured; hapaka, v. t., to capture much, indiscriminately, everywhere.",
+        "sesotho_term": [
+          "Hapa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_9453e017",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hape",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hape"
+    ],
+    "morphology": {
+      "root": "Hape",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_9453e017_s1",
+        "definition_en": "again; hape-hape, again for the second time; again and again.",
+        "sesotho_term": [
+          "Hape"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_6c4928c7",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haphōtsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haphōtsa"
+    ],
+    "morphology": {
+      "root": "Haphōtsa",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_6c4928c7_s1",
+        "definition_en": "to speak foolishly.",
+        "sesotho_term": [
+          "Haphōtsa"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_18c7f856",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (intransitive)",
+        "features": [
+          "intransitive"
+        ],
+        "source_tag": "v. n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Haqabèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Haqabèla"
+    ],
+    "morphology": {
+      "root": "Haqabèla",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_18c7f856_s1",
+        "definition_en": "to hang down, although being firm (of the horns of cattle).",
+        "sesotho_term": [
+          "Haqabèla"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_MAB_P89_6ea5cd0a",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb (transitive)",
+        "features": [
+          "transitive"
+        ],
+        "source_tag": "v. t."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hara",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hara"
+    ],
+    "morphology": {
+      "root": "Hara",
+      "noun_class": "unknown",
+      "derivation": "Historical Entry (Mabille pp. 89-91)"
+    },
+    "senses": [
+      {
+        "sense_id": "st_MAB_P89_6ea5cd0a_s1",
+        "definition_en": "to coil ropes, to make a pot round, to arch; ikhara, v. r., to coil oneself; harèha, v. n., to get arched, coiled up; harana, to coil one another.",
+        "sesotho_term": [
+          "Hara"
+        ],
+        "gloss_source": "Mabille, read from the page image, PDF p.91"
       }
     ],
     "thesaurus": {
