@@ -1,4762 +1,5042 @@
 [
-    {
-        "headword_english": [
-            "Bastard"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ea"
-        },
-        "senses": [
-            {
-                "definition": "ea tsoetsoeng bonyatsing.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Batch"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sehlopha"
-        },
-        "senses": [
-            {
-                "definition": "sehlopha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bath"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "morifi"
-        },
-        "senses": [
-            {
-                "definition": "morifi o moholo oa ho iphotla.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Battalion"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lekhotla"
-        },
-        "senses": [
-            {
-                "definition": "lekhotla la masole.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Battery"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sehlopha"
-        },
-        "senses": [
-            {
-                "definition": "sehlopha sa kano.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bawl"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho meketsa"
-        },
-        "senses": [
-            {
-                "definition": "ho meketsa, ho heeletsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bay"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "of"
-        },
-        "senses": [
-            {
-                "definition": "(of the sea) koro ea leoatle.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Be"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho ba"
-        },
-        "senses": [
-            {
-                "definition": "ho ba.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beach"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lebopo"
-        },
-        "senses": [
-            {
-                "definition": "lebopo la leoatle le nang le lehlabathe.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beacon"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mokoekootoane"
-        },
-        "senses": [
-            {
-                "definition": "mokoekootoane.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bead"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sefaha"
-        },
-        "senses": [
-            {
-                "definition": "sefaha, tona.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beak"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "molomo"
-        },
-        "senses": [
-            {
-                "definition": "molomo oa nonyana.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beam"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho benya"
-        },
-        "senses": [
-            {
-                "definition": "ho benya, ho khanya.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beam"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "timber"
-        },
-        "senses": [
-            {
-                "definition": "(timber) balaka.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bean"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "naoa"
-        },
-        "senses": [
-            {
-                "definition": "naoa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bear"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "to"
-        },
-        "senses": [
-            {
-                "definition": "(to carry) ho jara; (to suffer) ho mamella; (to produce) ho tsoala, ho bea litholoana.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bearer"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mojari"
-        },
-        "senses": [
-            {
-                "definition": "mojari, lengosa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beast"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "phoofolo"
-        },
-        "senses": [
-            {
-                "definition": "phoofolo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beat"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "to"
-        },
-        "senses": [
-            {
-                "definition": "(to knock) ho otla, ho bata, ho shapa; (to overcome) ho hlola.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beautiful"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e ntle.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Because"
-        ],
-        "pos": [
-            "conjunction"
-        ],
-        "headword_sesotho": {
-            "orthographic": "kahobane"
-        },
-        "senses": [
-            {
-                "definition": "kahobane.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bed"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "malao"
-        },
-        "senses": [
-            {
-                "definition": "malao, liphate, bete.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bedding"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "bete"
-        },
-        "senses": [
-            {
-                "definition": "bete le ntho tsohle tsa eona, malao, mealo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bedroom"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "phaposi"
-        },
-        "senses": [
-            {
-                "definition": "phaposi, kemere.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bedstead"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "bete"
-        },
-        "senses": [
-            {
-                "definition": "bete.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bee"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "notsi"
-        },
-        "senses": [
-            {
-                "definition": "notsi, semana.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Before"
-        ],
-        "pos": [
-            "preposition"
-        ],
-        "headword_sesotho": {
-            "orthographic": "pel'a"
-        },
-        "senses": [
-            {
-                "definition": "pel'a, kapele ho.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beginning"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "qalo"
-        },
-        "senses": [
-            {
-                "definition": "qalo, tšimololo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Below"
-        ],
-        "pos": [
-            "preposition"
-        ],
-        "headword_sesotho": {
-            "orthographic": "tlas'a"
-        },
-        "senses": [
-            {
-                "definition": "tlas'a, katlase.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Benediction"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "hlohonolofatso"
-        },
-        "senses": [
-            {
-                "definition": "hlohonolofatso.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Befriend"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho etsa"
-        },
-        "senses": [
-            {
-                "definition": "ho etsa e mong ka setsoalle, ho thusa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beg"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "to"
-        },
-        "senses": [
-            {
-                "definition": "(to ask earnestly) ho rapela; (to ask alms) ho kopa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beget"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tsoala"
-        },
-        "senses": [
-            {
-                "definition": "ho tsoala, ho beleha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beggar"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mokopi"
-        },
-        "senses": [
-            {
-                "definition": "mokopi, mokoki.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bell"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "tšepe"
-        },
-        "senses": [
-            {
-                "definition": "tšepe, tlelapa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bench"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "a"
-        },
-        "senses": [
-            {
-                "definition": "(a seat) setulo; (the court) baahloli; (a table) tafole ea ho betla.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beneath"
-        ],
-        "pos": [
-            "preposition"
-        ],
-        "headword_sesotho": {
-            "orthographic": "tlas'a"
-        },
-        "senses": [
-            {
-                "definition": "tlas'a, katlase.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beneficent"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ea"
-        },
-        "senses": [
-            {
-                "definition": "ea molemo, ea fanang.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Benefit"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "molemo"
-        },
-        "senses": [
-            {
-                "definition": "molemo, thuso; v. (to do good) ho thusa; (to gain advantage) ho fumana molemo, ho tsoela pele.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Benevolence"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "molemo"
-        },
-        "senses": [
-            {
-                "definition": "molemo, mosa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Benighted"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "to"
-        },
-        "senses": [
-            {
-                "definition": "to be benighted, ho phirimeloa, ho ba lefifing.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Benumbed"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "to"
-        },
-        "senses": [
-            {
-                "definition": "to be benumbed, ho shoa bohatsu.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bequeath"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho siela"
-        },
-        "senses": [
-            {
-                "definition": "ho siela motho lefa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bequest"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "neo"
-        },
-        "senses": [
-            {
-                "definition": "neo e sieloang motho.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bereft"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "to"
-        },
-        "senses": [
-            {
-                "definition": "to be bereft, ho shueloa ke.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Berry"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "khunoane"
-        },
-        "senses": [
-            {
-                "definition": "khunoane.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Berth"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "a"
-        },
-        "senses": [
-            {
-                "definition": "(a room in a ship) phaposi ea ho robala sekepeng; (an appointment) kabelo ea motho; to give a wide berth, ho kuekuetla haholo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beseech"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho rapelisisa"
-        },
-        "senses": [
-            {
-                "definition": "ho rapelisisa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beside"
-        ],
-        "pos": [
-            "preposition"
-        ],
-        "headword_sesotho": {
-            "orthographic": "kathoko"
-        },
-        "senses": [
-            {
-                "definition": "kathoko ho, kantle ho, haufi le; to be beside one's self, ho ferekana haholo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Besides"
-        ],
-        "pos": [
-            "adverb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "kantle"
-        },
-        "senses": [
-            {
-                "definition": "kantle ho moo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bet"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho beha"
-        },
-        "senses": [
-            {
-                "definition": "ho beha kapele.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bewilder"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho hlakanya"
-        },
-        "senses": [
-            {
-                "definition": "ho hlakanya, ho makatsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bewitch"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho loea"
-        },
-        "senses": [
-            {
-                "definition": "ho loea, ho nena.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bill"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "of"
-        },
-        "senses": [
-            {
-                "definition": "(of a bird) molomo oa nonyana; (an account) bele, lengolo la molato.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Black"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "motšo"
-        },
-        "senses": [
-            {
-                "definition": "motšo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blacksmith"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "motleli"
-        },
-        "senses": [
-            {
-                "definition": "motleli.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blame"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho nyatsa"
-        },
-        "senses": [
-            {
-                "definition": "ho nyatsa, ho bea molato.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blessing"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lehlohonolo"
-        },
-        "senses": [
-            {
-                "definition": "lehlohonolo, tshebeletso.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bold"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "bohale"
-        },
-        "senses": [
-            {
-                "definition": "bohale, ea sa tšabeng.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bolt"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "a"
-        },
-        "senses": [
-            {
-                "definition": "(a pin) sepekere se seholo; (of a door) mofaka; v. ho koala ka mofaka.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bond"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "setlamo"
-        },
-        "senses": [
-            {
-                "definition": "setlamo, mofofatla.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Border"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "moeli"
-        },
-        "senses": [
-            {
-                "definition": "moeli, thōko.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bore"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho phoola"
-        },
-        "senses": [
-            {
-                "definition": "ho phoola; (to annoy) ho khathatsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bosom"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sefuba"
-        },
-        "senses": [
-            {
-                "definition": "sefuba.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Both"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "beli"
-        },
-        "senses": [
-            {
-                "definition": "-beli, ka bobeli.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bough"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lekala"
-        },
-        "senses": [
-            {
-                "definition": "lekala la sefate.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boundary"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "moeli"
-        },
-        "senses": [
-            {
-                "definition": "moeli.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bow"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "to"
-        },
-        "senses": [
-            {
-                "definition": "(to bend) ho koba; (to salute) ho inama; n. (for shooting) seqha; (of a ship) nko ea sekepe.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Box"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lepolanka"
-        },
-        "senses": [
-            {
-                "definition": "lepolanka, lebokose.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brief"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "khutšoa"
-        },
-        "senses": [
-            {
-                "definition": "khutšoa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bull"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "poho"
-        },
-        "senses": [
-            {
-                "definition": "poho.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bump"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "a"
-        },
-        "senses": [
-            {
-                "definition": "(a swelling) borurusi, thuruho; (a thump) thulo; v. ho thesela.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bungle"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho etsa"
-        },
-        "senses": [
-            {
-                "definition": "ho etsa mosebetsi ka mokhoa o sa tsabisahaleng.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Burglar"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lesholu"
-        },
-        "senses": [
-            {
-                "definition": "lesholu (le phunyang matlo bosiu).",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Burial"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "kepelo"
-        },
-        "senses": [
-            {
-                "definition": "kepelo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Burweed"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sehlaba"
-        },
-        "senses": [
-            {
-                "definition": "sehlaba-hlabane, mokaōla.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Burying-place"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "phupu"
-        },
-        "senses": [
-            {
-                "definition": "phupu.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bushel"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "morula"
-        },
-        "senses": [
-            {
-                "definition": "morula.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bushman"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mo"
-        },
-        "senses": [
-            {
-                "definition": "mo-Roa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bustle"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mofere"
-        },
-        "senses": [
-            {
-                "definition": "mofere-fere mosebetsiing.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Busybody"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "shokhue"
-        },
-        "senses": [
-            {
-                "definition": "shokhue, lefenefene.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Butchery"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "p"
-        },
-        "senses": [
-            {
-                "definition": "pōlao e khōlō, mofēla.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Butt"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho thula"
-        },
-        "senses": [
-            {
-                "definition": "ho thula, thesela.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Butterfly"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "serurubele"
-        },
-        "senses": [
-            {
-                "definition": "serurubele.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Buttermilk"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mof"
-        },
-        "senses": [
-            {
-                "definition": "mofēhlo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Buttocks"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "seb"
-        },
-        "senses": [
-            {
-                "definition": "sebōnō.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Buzz"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho h"
-        },
-        "senses": [
-            {
-                "definition": "ho hōba.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "By-and-by"
-        ],
-        "pos": [
-            "adverb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "kapele"
-        },
-        "senses": [
-            {
-                "definition": "kapele, hamoronyana.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Banknote"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "chelete"
-        },
-        "senses": [
-            {
-                "definition": "chelete ea pampiri.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bankrupt"
-        ],
-        "pos": [
-            "unknown"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ea"
-        },
-        "senses": [
-            {
-                "definition": "ea sitiloang ho lefa melato ea hae.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Banner"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "folaga"
-        },
-        "senses": [
-            {
-                "definition": "folaga.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Banquet"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "seb"
-        },
-        "senses": [
-            {
-                "definition": "sebōka se seholo sa lijo, selallo se seholo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Banter"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "litšeho"
-        },
-        "senses": [
-            {
-                "definition": "litšeho, mosuaso.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Baptism"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "kolobetso"
-        },
-        "senses": [
-            {
-                "definition": "kolobetso.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Baptise"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho kolobetsa"
-        },
-        "senses": [
-            {
-                "definition": "ho kolobetsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bar"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho kualla"
-        },
-        "senses": [
-            {
-                "definition": "ho kualla, thibela.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barbed"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e nang le lintlha tse hlabang, e meutloa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barber"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "’mendi"
-        },
-        "senses": [
-            {
-                "definition": "’mendi.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bare"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e hlobotseng, feela; v. ho hlobolisa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barefooted"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ea"
-        },
-        "senses": [
-            {
-                "definition": "ea sa roaleng letho.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barely"
-        ],
-        "pos": [
-            "adverb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ke"
-        },
-        "senses": [
-            {
-                "definition": "ke batle ke se na (e.g., ke batle ke se na chelete e lekanang).",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bark"
-        ],
-        "pos": [
-            "unknown"
-        ],
-        "headword_sesotho": {
-            "orthographic": "of"
-        },
-        "senses": [
-            {
-                "definition": "(of a dog) ho bohola; (of a tree) lekhapetla; (a ship) sekepe.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barley"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "garese"
-        },
-        "senses": [
-            {
-                "definition": "garese.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barrel"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "a"
-        },
-        "senses": [
-            {
-                "definition": "(a cask) faki; (of a gun) lopo, koto ea sethunya.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barren"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "of"
-        },
-        "senses": [
-            {
-                "definition": "(of things) e nyopa; (of land) lehale.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barrenness"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "bonyopa"
-        },
-        "senses": [
-            {
-                "definition": "bonyopa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barricade"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lerako"
-        },
-        "senses": [
-            {
-                "definition": "lerako le etselitsoeng ho loana, lehena.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Barter"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho reka"
-        },
-        "senses": [
-            {
-                "definition": "ho reka, rekisa, bapatsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Base"
-        ],
-        "pos": [
-            "unknown"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e nyatsehang; (foundation) motheo; (of voice) lentsue la tlase pineng; v. ho thea.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Basin"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "morifi"
-        },
-        "senses": [
-            {
-                "definition": "morifi, mokeke, lefisoana.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bask"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho ora"
-        },
-        "senses": [
-            {
-                "definition": "ho ora letsatsing, ho nthamela.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Basket"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "seroto"
-        },
-        "senses": [
-            {
-                "definition": "seroto, setlatla; (large) sesiu; (with lid) sethala.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bat"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "’mankhane"
-        },
-        "senses": [
-            {
-                "definition": "’mankhane.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Battle"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ntoa"
-        },
-        "senses": [
-            {
-                "definition": "ntoa, phapang, qabang.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beef"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "nama"
-        },
-        "senses": [
-            {
-                "definition": "nama ea khomo ha e hlabiloe.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beer"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "light"
-        },
-        "senses": [
-            {
-                "definition": "(light) leting; (strong) joala.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Besiege"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho thibella"
-        },
-        "senses": [
-            {
-                "definition": "ho thibella, patisetsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Besmear"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tlotsa"
-        },
-        "senses": [
-            {
-                "definition": "ho tlotsa, ho faphatsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Besom"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lefielo"
-        },
-        "senses": [
-            {
-                "definition": "lefielo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Best"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e fetang tsohle ka molemo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bestow"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho neha"
-        },
-        "senses": [
-            {
-                "definition": "ho neha, ho fana.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Betray"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho eka"
-        },
-        "senses": [
-            {
-                "definition": "ho eka.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Betroth"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho beeletsa"
-        },
-        "senses": [
-            {
-                "definition": "ho beeletsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Better"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e fetang e ’ngoe ka molemo; (in health) ho chachamoha, ho ikutloa hamorenyana.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Between"
-        ],
-        "pos": [
-            "preposition"
-        ],
-        "headword_sesotho": {
-            "orthographic": "pakeng"
-        },
-        "senses": [
-            {
-                "definition": "pakeng tsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beware"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho hlokomela"
-        },
-        "senses": [
-            {
-                "definition": "ho hlokomela, ho itšireletsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bewail"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho lila"
-        },
-        "senses": [
-            {
-                "definition": "ho lila, ho bokolla.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bible"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "Bibele"
-        },
-        "senses": [
-            {
-                "definition": "Bibele.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bicycle"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "baesekele"
-        },
-        "senses": [
-            {
-                "definition": "baesekele.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bid"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho laela"
-        },
-        "senses": [
-            {
-                "definition": "ho laela.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Big"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e khōlō.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bile"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "nyooko"
-        },
-        "senses": [
-            {
-                "definition": "nyooko.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bind"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tlama"
-        },
-        "senses": [
-            {
-                "definition": "ho tlama, ho bōpa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bird"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "nonyana"
-        },
-        "senses": [
-            {
-                "definition": "nonyana.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Birth"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "tsoalo"
-        },
-        "senses": [
-            {
-                "definition": "tsoalo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bit"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "of"
-        },
-        "senses": [
-            {
-                "definition": "(of a bridle) koatlele; (a piece) sekotloana, sengoatho.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bite"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho loma"
-        },
-        "senses": [
-            {
-                "definition": "ho loma.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bitter"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e utloang bohloko, e babang.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blanket"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "kobo"
-        },
-        "senses": [
-            {
-                "definition": "kobo, kobo ea boya.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blaspheme"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho nyefola"
-        },
-        "senses": [
-            {
-                "definition": "ho nyefola Molimo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blast"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "of"
-        },
-        "senses": [
-            {
-                "definition": "(of wind) sefefo; (of a trumpet) molumo; v. (to blow up) ho qhōmisa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blaze"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lelakabe"
-        },
-        "senses": [
-            {
-                "definition": "lelakabe; v. ho tuka haholo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bleat"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho lla"
-        },
-        "senses": [
-            {
-                "definition": "ho lla (joalo ka nku kapa poli).",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bleed"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tsoa"
-        },
-        "senses": [
-            {
-                "definition": "ho tsoa mali; (to let blood) ho pōtsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bless"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho hlohonolofatsa"
-        },
-        "senses": [
-            {
-                "definition": "ho hlohonolofatsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blind"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sefofu"
-        },
-        "senses": [
-            {
-                "definition": "sefofu; v. ho fofafatsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bliss"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "thabo"
-        },
-        "senses": [
-            {
-                "definition": "thabo e khōlō.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blister"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "setšofoli"
-        },
-        "senses": [
-            {
-                "definition": "setšofoli, phallo; v. ho tšofola.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blood"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mali"
-        },
-        "senses": [
-            {
-                "definition": "mali.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bloom"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "palesa"
-        },
-        "senses": [
-            {
-                "definition": "palesa; v. ho thunya.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blow"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "as"
-        },
-        "senses": [
-            {
-                "definition": "(as wind) ho foka; (with the mouth) ho fofutsa; (one's nose) ho fula; n. (a stroke) seotlo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blue"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "putsoa"
-        },
-        "senses": [
-            {
-                "definition": "putsoa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blunder"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho foša"
-        },
-        "senses": [
-            {
-                "definition": "ho foša, ho etsa phoso; n. phoso.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Board"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lepolanka"
-        },
-        "senses": [
-            {
-                "definition": "lepolanka.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boast"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho ithorisa"
-        },
-        "senses": [
-            {
-                "definition": "ho ithorisa, ho ikgantšha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Body"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "’mele"
-        },
-        "senses": [
-            {
-                "definition": "’mele; (a corpse) setopo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boil"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "as"
-        },
-        "senses": [
-            {
-                "definition": "(as water) ho bela; (to cook) ho pheha; n. (a sore) sethupha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bone"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lesapo"
-        },
-        "senses": [
-            {
-                "definition": "lesapo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Book"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "buka"
-        },
-        "senses": [
-            {
-                "definition": "buka.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boot"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "seeta"
-        },
-        "senses": [
-            {
-                "definition": "seeta (se seholo).",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Borrow"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho adima"
-        },
-        "senses": [
-            {
-                "definition": "ho adima.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bottle"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "botlelo"
-        },
-        "senses": [
-            {
-                "definition": "botlelo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bottom"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "tlas’a"
-        },
-        "senses": [
-            {
-                "definition": "tlas’a, katlase; (of a vessel) sebono.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boy"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "moshanyana"
-        },
-        "senses": [
-            {
-                "definition": "moshanyana.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brain"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "boboko"
-        },
-        "senses": [
-            {
-                "definition": "boboko.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Branch"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lekala"
-        },
-        "senses": [
-            {
-                "definition": "lekala.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brand"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "of"
-        },
-        "senses": [
-            {
-                "definition": "(of fire) sekhong; (a mark) letšoao; v. ho tšoaea.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brandy"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "boranti"
-        },
-        "senses": [
-            {
-                "definition": "boranti.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brass"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lepoloto"
-        },
-        "senses": [
-            {
-                "definition": "lepoloto, tšoeu.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bread"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "borotho"
-        },
-        "senses": [
-            {
-                "definition": "borotho, bohobe.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Breadth"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "bophara"
-        },
-        "senses": [
-            {
-                "definition": "bophara.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Break"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho roba"
-        },
-        "senses": [
-            {
-                "definition": "ho roba, ho pshatla, ho thuha; (as a law) ho tloha, ho tlola.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Breakfast"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sefihlo"
-        },
-        "senses": [
-            {
-                "definition": "sefihlo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Breast"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sefuba"
-        },
-        "senses": [
-            {
-                "definition": "sefuba; (of a woman) letsele.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Breath"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "moea"
-        },
-        "senses": [
-            {
-                "definition": "moea, phefumoloho.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Breathe"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho phefumoloha"
-        },
-        "senses": [
-            {
-                "definition": "ho phefumoloha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Breed"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tsoalisa"
-        },
-        "senses": [
-            {
-                "definition": "ho tsoalisa, ho hlahisa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Breeze"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "moeanyana"
-        },
-        "senses": [
-            {
-                "definition": "moeanyana o pholileng.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brick"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "setene"
-        },
-        "senses": [
-            {
-                "definition": "setene.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bride"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ngoetsi"
-        },
-        "senses": [
-            {
-                "definition": "ngoetsi.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bridegroom"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "monyali"
-        },
-        "senses": [
-            {
-                "definition": "monyali.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bridge"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "borokho"
-        },
-        "senses": [
-            {
-                "definition": "borokho.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bridle"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "tomeletso"
-        },
-        "senses": [
-            {
-                "definition": "tomeletso, boritiri.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bright"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e khanyang, e benyang.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brim"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "molomo"
-        },
-        "senses": [
-            {
-                "definition": "molomo (oa ntho).",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bring"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tlisa"
-        },
-        "senses": [
-            {
-                "definition": "ho tlisa; (bring forth) ho tsoala, ho hlahisa; (bring up) ho hōlisa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Broad"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e phara, e sephara.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Broom"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lefielo"
-        },
-        "senses": [
-            {
-                "definition": "lefielo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Broth"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "moro"
-        },
-        "senses": [
-            {
-                "definition": "moro.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brother"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "moena"
-        },
-        "senses": [
-            {
-                "definition": "moena, moholo (of the same sex); kgaitseli (of the opposite sex).",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brow"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "phatla"
-        },
-        "senses": [
-            {
-                "definition": "phatla; (eyebrow) ntši.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bruise"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho khoba"
-        },
-        "senses": [
-            {
-                "definition": "ho khoba, ho lita; n. ntho e khobileng.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brush"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "borasala"
-        },
-        "senses": [
-            {
-                "definition": "borasala, se-hloekisa-liaparo; v. ho hloekisa ka borasala.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brute"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sebatana"
-        },
-        "senses": [
-            {
-                "definition": "sebatana, phoofolo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bucket"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "emere"
-        },
-        "senses": [
-            {
-                "definition": "emere.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bud"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "khana"
-        },
-        "senses": [
-            {
-                "definition": "khana; v. ho thunya.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Buffalo"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "nare"
-        },
-        "senses": [
-            {
-                "definition": "nare.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bug"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "tsitsiri"
-        },
-        "senses": [
-            {
-                "definition": "tsitsiri.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Build"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho haha"
-        },
-        "senses": [
-            {
-                "definition": "ho haha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Builder"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mohahebi"
-        },
-        "senses": [
-            {
-                "definition": "mohahebi.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bullet"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lerolo"
-        },
-        "senses": [
-            {
-                "definition": "lerolo, kulo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bullock"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "pholo"
-        },
-        "senses": [
-            {
-                "definition": "pholo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bunch"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "leshlapi"
-        },
-        "senses": [
-            {
-                "definition": "leshlapi, sehlopha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bundle"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ngata"
-        },
-        "senses": [
-            {
-                "definition": "ngata, se-faha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Burden"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "moroalo"
-        },
-        "senses": [
-            {
-                "definition": "moroalo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Burn"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tuka"
-        },
-        "senses": [
-            {
-                "definition": "ho tuka; (to set on fire) ho chesa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Burst"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho thunya"
-        },
-        "senses": [
-            {
-                "definition": "ho thunya, ho qhōma.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bury"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho pata"
-        },
-        "senses": [
-            {
-                "definition": "ho pata, ho epela.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bush"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sehlahla"
-        },
-        "senses": [
-            {
-                "definition": "sehlahla, moru.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Busy"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ea"
-        },
-        "senses": [
-            {
-                "definition": "ea maphathaphathe.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "But"
-        ],
-        "pos": [
-            "conjunction"
-        ],
-        "headword_sesotho": {
-            "orthographic": "empa"
-        },
-        "senses": [
-            {
-                "definition": "empa, athe.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Butcher"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "moshuphi"
-        },
-        "senses": [
-            {
-                "definition": "moshuphi; (one who sells meat) morekisi oa nama.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Butter"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "se"
-        },
-        "senses": [
-            {
-                "definition": "se-tloolo sa lebese, botoro.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Button"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "konopo"
-        },
-        "senses": [
-            {
-                "definition": "konopo; v. ho konopa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Buy"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho reka"
-        },
-        "senses": [
-            {
-                "definition": "ho reka.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "By"
-        ],
-        "pos": [
-            "preposition"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ka"
-        },
-        "senses": [
-            {
-                "definition": "ka, pela, haufi le.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beet"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sehoete"
-        },
-        "senses": [
-            {
-                "definition": "sehoete (se sefubelu).",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Befit"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho t"
-        },
-        "senses": [
-            {
-                "definition": "ho téuandla, l6kéla.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bestir"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tsdsa"
-        },
-        "senses": [
-            {
-                "definition": "ho tsdsa, radsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blend"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho kopanya"
-        },
-        "senses": [
-            {
-                "definition": "ho kopanya, tsuu kanya.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blindness"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "bofofu"
-        },
-        "senses": [
-            {
-                "definition": "bofofu.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blink"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho panya"
-        },
-        "senses": [
-            {
-                "definition": "ho panya, quatsi ma.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blithe"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e thabileng.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bloodshed"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "tsdl"
-        },
-        "senses": [
-            {
-                "definition": "tsdlého ea mali, 5 tSdllo ea mali.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blur"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "letheba"
-        },
-        "senses": [
-            {
-                "definition": "letheba; v. ho sila1 fatsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blush"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho fubela"
-        },
-        "senses": [
-            {
-                "definition": "ho fubela.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bluster"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tlerdha"
-        },
-        "senses": [
-            {
-                "definition": "ho tlerdha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boar"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "kolobe"
-        },
-        "senses": [
-            {
-                "definition": "kolobe ea raha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bee-hive"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mo"
-        },
-        "senses": [
-            {
-                "definition": "mo-aho oa linotši.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beetle"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "khukhwane"
-        },
-        "senses": [
-            {
-                "definition": "khukhwane.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bent"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e khopameng, e kōbileng.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beverage"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "seno"
-        },
-        "senses": [
-            {
-                "definition": "seno.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blossom"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho thunya"
-        },
-        "senses": [
-            {
-                "definition": "ho thunya lipalesa; n. palesa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blunt"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e thithibanyeng, e sa buleng.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boat"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sekepe"
-        },
-        "senses": [
-            {
-                "definition": "sekepe, mokoro.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bother"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tšoenya"
-        },
-        "senses": [
-            {
-                "definition": "ho tšoenya, ho khathatsa.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bowl"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sekotlolo"
-        },
-        "senses": [
-            {
-                "definition": "sekotlolo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Braid"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho loha"
-        },
-        "senses": [
-            {
-                "definition": "ho loha.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Broken-hearted"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ea"
-        },
-        "senses": [
-            {
-                "definition": "ea pshatlehileng pelo.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brotherhood"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "boena"
-        },
-        "senses": [
-            {
-                "definition": "boena, mokhatlo oa bara ba motho.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brown"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e sootho.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bully"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mohlapi"
-        },
-        "senses": [
-            {
-                "definition": "mohlapi; v. ho hlorisa ba banyenyane.",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bane"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "selapa"
-        },
-        "senses": [
-            {
-                "definition": "selapa, ntho e kotsi",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bedtime"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "nako"
-        },
-        "senses": [
-            {
-                "definition": "nako ea ho robala",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Befall"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho hlahela"
-        },
-        "senses": [
-            {
-                "definition": "ho hlahela",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bestiality"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "bolulo"
-        },
-        "senses": [
-            {
-                "definition": "bolulo ba liphoofolo",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Birthday"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "letsatsi"
-        },
-        "senses": [
-            {
-                "definition": "letsatsi la tsoalo",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bleach"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho soeufatsa"
-        },
-        "senses": [
-            {
-                "definition": "ho soeufatsa",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Block"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "koto"
-        },
-        "senses": [
-            {
-                "definition": "koto la sefate; (v. obstruct) ho thibela",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Blood-thirsty"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ea"
-        },
-        "senses": [
-            {
-                "definition": "ea ratang mali",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boarding-house"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ntlo"
-        },
-        "senses": [
-            {
-                "definition": "ntlo ea lijo",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boldly"
-        ],
-        "pos": [
-            "adverb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ka"
-        },
-        "senses": [
-            {
-                "definition": "ka sebete",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Booty"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "khapo"
-        },
-        "senses": [
-            {
-                "definition": "khapo",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bound"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tlola"
-        },
-        "senses": [
-            {
-                "definition": "ho tlola; (limit) n. moeli",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bowels"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mala"
-        },
-        "senses": [
-            {
-                "definition": "mala",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bracelet"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lefuhela"
-        },
-        "senses": [
-            {
-                "definition": "lefuhela, se-faha-sa-letsoho",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brag"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho ithorisa"
-        },
-        "senses": [
-            {
-                "definition": "ho ithorisa, ho ikhantša",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Breach"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lekhalo"
-        },
-        "senses": [
-            {
-                "definition": "lekhalo",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Breeches"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "borikhoe"
-        },
-        "senses": [
-            {
-                "definition": "borikhoe",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brew"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho ritela"
-        },
-        "senses": [
-            {
-                "definition": "ho ritela",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brink"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mosebe"
-        },
-        "senses": [
-            {
-                "definition": "mosebe, nst'i",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brooch"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sekela"
-        },
-        "senses": [
-            {
-                "definition": "sekela",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bubble"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "lefulo"
-        },
-        "senses": [
-            {
-                "definition": "lefulo; (v.) ho belabela",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Buckle"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "paka"
-        },
-        "senses": [
-            {
-                "definition": "paka; (v.) ho pakela",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bulb"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "topola"
-        },
-        "senses": [
-            {
-                "definition": "topola",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bulky"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "kh"
-        },
-        "senses": [
-            {
-                "definition": "khōlō-khōlō",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Back"
-        ],
-        "pos": [
-            "unknown"
-        ],
-        "headword_sesotho": {
-            "orthographic": "morao"
-        },
-        "senses": [
-            {
-                "definition": "morao; (part of body) mokokotlo",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bad"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e mpe",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bashful"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ea"
-        },
-        "senses": [
-            {
-                "definition": "ea lihlong, lihlong",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Basis"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "motheo"
-        },
-        "senses": [
-            {
-                "definition": "motheo",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beforehand"
-        ],
-        "pos": [
-            "adverb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "e"
-        },
-        "senses": [
-            {
-                "definition": "e sa le pele",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Begrudge"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho tsona"
-        },
-        "senses": [
-            {
-                "definition": "ho tsona",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bellow"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho bokolla"
-        },
-        "senses": [
-            {
-                "definition": "ho bokolla, ho rora",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bend"
-        ],
-        "pos": [
-            "verb"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ho khopama"
-        },
-        "senses": [
-            {
-                "definition": "ho khopama, ho kōba",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Beyond"
-        ],
-        "pos": [
-            "unknown"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ka"
-        },
-        "senses": [
-            {
-                "definition": "ka n'ane, n'ane ho",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Boiling-house"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ntlo"
-        },
-        "senses": [
-            {
-                "definition": "ntlo ea ho phehela",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Brave"
-        ],
-        "pos": [
-            "adjective"
-        ],
-        "headword_sesotho": {
-            "orthographic": "ea"
-        },
-        "senses": [
-            {
-                "definition": "ea sebete",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bravery"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "sebete"
-        },
-        "senses": [
-            {
-                "definition": "sebete",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Bribe"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "phephetso"
-        },
-        "senses": [
-            {
-                "definition": "phephetso; (modern) tjotjo",
-                "usage_examples": []
-            }
-        ]
-    },
-    {
-        "headword_english": [
-            "Business"
-        ],
-        "pos": [
-            "noun"
-        ],
-        "headword_sesotho": {
-            "orthographic": "mosebetsi"
-        },
-        "senses": [
-            {
-                "definition": "mosebetsi, taba",
-                "usage_examples": []
-            }
-        ]
-    }
+  {
+    "headword_english": [
+      "Bastard"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ea"
+    },
+    "senses": [
+      {
+        "definition": "ea tsoetsoeng bonyatsing.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2dc64819a0"
+  },
+  {
+    "headword_english": [
+      "Batch"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sehlopha"
+    },
+    "senses": [
+      {
+        "definition": "sehlopha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_4290ae4f75"
+  },
+  {
+    "headword_english": [
+      "Bath"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "morifi"
+    },
+    "senses": [
+      {
+        "definition": "morifi o moholo oa ho iphotla.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5dbe834790"
+  },
+  {
+    "headword_english": [
+      "Battalion"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lekhotla"
+    },
+    "senses": [
+      {
+        "definition": "lekhotla la masole.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_29d23ae3e3"
+  },
+  {
+    "headword_english": [
+      "Battery"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sehlopha"
+    },
+    "senses": [
+      {
+        "definition": "sehlopha sa kano.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b958c9509d"
+  },
+  {
+    "headword_english": [
+      "Bawl"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho meketsa"
+    },
+    "senses": [
+      {
+        "definition": "ho meketsa, ho heeletsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_8db5480626"
+  },
+  {
+    "headword_english": [
+      "Bay"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "of"
+    },
+    "senses": [
+      {
+        "definition": "(of the sea) koro ea leoatle.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_12e41f0b5f"
+  },
+  {
+    "headword_english": [
+      "Be"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho ba"
+    },
+    "senses": [
+      {
+        "definition": "ho ba.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_c80e7f4932"
+  },
+  {
+    "headword_english": [
+      "Beach"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lebopo"
+    },
+    "senses": [
+      {
+        "definition": "lebopo la leoatle le nang le lehlabathe.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_894822013b"
+  },
+  {
+    "headword_english": [
+      "Beacon"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mokoekootoane"
+    },
+    "senses": [
+      {
+        "definition": "mokoekootoane.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_da70b34d8b"
+  },
+  {
+    "headword_english": [
+      "Bead"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sefaha"
+    },
+    "senses": [
+      {
+        "definition": "sefaha, tona.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_703b1ea7f8"
+  },
+  {
+    "headword_english": [
+      "Beak"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "molomo"
+    },
+    "senses": [
+      {
+        "definition": "molomo oa nonyana.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2d5cc19859"
+  },
+  {
+    "headword_english": [
+      "Beam"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho benya"
+    },
+    "senses": [
+      {
+        "definition": "ho benya, ho khanya.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_987d99a64c"
+  },
+  {
+    "headword_english": [
+      "Beam"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "timber"
+    },
+    "senses": [
+      {
+        "definition": "(timber) balaka.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_79ae295571"
+  },
+  {
+    "headword_english": [
+      "Bean"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "naoa"
+    },
+    "senses": [
+      {
+        "definition": "naoa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_8ab53452b9"
+  },
+  {
+    "headword_english": [
+      "Bear"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "to"
+    },
+    "senses": [
+      {
+        "definition": "(to carry) ho jara; (to suffer) ho mamella; (to produce) ho tsoala, ho bea litholoana.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5cde479df9"
+  },
+  {
+    "headword_english": [
+      "Bearer"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mojari"
+    },
+    "senses": [
+      {
+        "definition": "mojari, lengosa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b3419dc103"
+  },
+  {
+    "headword_english": [
+      "Beast"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "phoofolo"
+    },
+    "senses": [
+      {
+        "definition": "phoofolo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5c68200a0e"
+  },
+  {
+    "headword_english": [
+      "Beat"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "to"
+    },
+    "senses": [
+      {
+        "definition": "(to knock) ho otla, ho bata, ho shapa; (to overcome) ho hlola.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_27c635473f"
+  },
+  {
+    "headword_english": [
+      "Beautiful"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e ntle.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_88a8d0fd21"
+  },
+  {
+    "headword_english": [
+      "Because"
+    ],
+    "pos": [
+      "conjunction"
+    ],
+    "headword_sesotho": {
+      "orthographic": "kahobane"
+    },
+    "senses": [
+      {
+        "definition": "kahobane.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7be2656244"
+  },
+  {
+    "headword_english": [
+      "Bed"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "malao"
+    },
+    "senses": [
+      {
+        "definition": "malao, liphate, bete.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_fc84f804b7"
+  },
+  {
+    "headword_english": [
+      "Bedding"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "bete"
+    },
+    "senses": [
+      {
+        "definition": "bete le ntho tsohle tsa eona, malao, mealo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5332dddd38"
+  },
+  {
+    "headword_english": [
+      "Bedroom"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "phaposi"
+    },
+    "senses": [
+      {
+        "definition": "phaposi, kemere.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_4b6a083804"
+  },
+  {
+    "headword_english": [
+      "Bedstead"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "bete"
+    },
+    "senses": [
+      {
+        "definition": "bete.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9ad5426743"
+  },
+  {
+    "headword_english": [
+      "Bee"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "notsi"
+    },
+    "senses": [
+      {
+        "definition": "notsi, semana.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5a9cbb8f5e"
+  },
+  {
+    "headword_english": [
+      "Before"
+    ],
+    "pos": [
+      "preposition"
+    ],
+    "headword_sesotho": {
+      "orthographic": "pel'a"
+    },
+    "senses": [
+      {
+        "definition": "pel'a, kapele ho.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_ccf023756d"
+  },
+  {
+    "headword_english": [
+      "Beginning"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "qalo"
+    },
+    "senses": [
+      {
+        "definition": "qalo, tšimololo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_f6d540badc"
+  },
+  {
+    "headword_english": [
+      "Below"
+    ],
+    "pos": [
+      "preposition"
+    ],
+    "headword_sesotho": {
+      "orthographic": "tlas'a"
+    },
+    "senses": [
+      {
+        "definition": "tlas'a, katlase.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a46da2fa39"
+  },
+  {
+    "headword_english": [
+      "Benediction"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "hlohonolofatso"
+    },
+    "senses": [
+      {
+        "definition": "hlohonolofatso.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_161974320a"
+  },
+  {
+    "headword_english": [
+      "Befriend"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho etsa"
+    },
+    "senses": [
+      {
+        "definition": "ho etsa e mong ka setsoalle, ho thusa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_cdd1b6dbb7"
+  },
+  {
+    "headword_english": [
+      "Beg"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "to"
+    },
+    "senses": [
+      {
+        "definition": "(to ask earnestly) ho rapela; (to ask alms) ho kopa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7dfdf6a30b"
+  },
+  {
+    "headword_english": [
+      "Beget"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tsoala"
+    },
+    "senses": [
+      {
+        "definition": "ho tsoala, ho beleha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_47dfcbec03"
+  },
+  {
+    "headword_english": [
+      "Beggar"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mokopi"
+    },
+    "senses": [
+      {
+        "definition": "mokopi, mokoki.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_fa1df020ed"
+  },
+  {
+    "headword_english": [
+      "Bell"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "tšepe"
+    },
+    "senses": [
+      {
+        "definition": "tšepe, tlelapa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9f52181e91"
+  },
+  {
+    "headword_english": [
+      "Bench"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "a"
+    },
+    "senses": [
+      {
+        "definition": "(a seat) setulo; (the court) baahloli; (a table) tafole ea ho betla.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a82c39472c"
+  },
+  {
+    "headword_english": [
+      "Beneath"
+    ],
+    "pos": [
+      "preposition"
+    ],
+    "headword_sesotho": {
+      "orthographic": "tlas'a"
+    },
+    "senses": [
+      {
+        "definition": "tlas'a, katlase.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_cff42c139e"
+  },
+  {
+    "headword_english": [
+      "Beneficent"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ea"
+    },
+    "senses": [
+      {
+        "definition": "ea molemo, ea fanang.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_63f01513cc"
+  },
+  {
+    "headword_english": [
+      "Benefit"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "molemo"
+    },
+    "senses": [
+      {
+        "definition": "molemo, thuso; v. (to do good) ho thusa; (to gain advantage) ho fumana molemo, ho tsoela pele.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_696c7edb22"
+  },
+  {
+    "headword_english": [
+      "Benevolence"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "molemo"
+    },
+    "senses": [
+      {
+        "definition": "molemo, mosa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7fb1ac20b8"
+  },
+  {
+    "headword_english": [
+      "Benighted"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "to"
+    },
+    "senses": [
+      {
+        "definition": "to be benighted, ho phirimeloa, ho ba lefifing.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_3728a033d7"
+  },
+  {
+    "headword_english": [
+      "Benumbed"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "to"
+    },
+    "senses": [
+      {
+        "definition": "to be benumbed, ho shoa bohatsu.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_25788f77d0"
+  },
+  {
+    "headword_english": [
+      "Bequeath"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho siela"
+    },
+    "senses": [
+      {
+        "definition": "ho siela motho lefa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_16244254d8"
+  },
+  {
+    "headword_english": [
+      "Bequest"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "neo"
+    },
+    "senses": [
+      {
+        "definition": "neo e sieloang motho.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a61dbf180c"
+  },
+  {
+    "headword_english": [
+      "Bereft"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "to"
+    },
+    "senses": [
+      {
+        "definition": "to be bereft, ho shueloa ke.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a7979f6109"
+  },
+  {
+    "headword_english": [
+      "Berry"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "khunoane"
+    },
+    "senses": [
+      {
+        "definition": "khunoane.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0002fbbd99"
+  },
+  {
+    "headword_english": [
+      "Berth"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "a"
+    },
+    "senses": [
+      {
+        "definition": "(a room in a ship) phaposi ea ho robala sekepeng; (an appointment) kabelo ea motho; to give a wide berth, ho kuekuetla haholo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_8861b70375"
+  },
+  {
+    "headword_english": [
+      "Beseech"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho rapelisisa"
+    },
+    "senses": [
+      {
+        "definition": "ho rapelisisa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_995ab2d043"
+  },
+  {
+    "headword_english": [
+      "Beside"
+    ],
+    "pos": [
+      "preposition"
+    ],
+    "headword_sesotho": {
+      "orthographic": "kathoko"
+    },
+    "senses": [
+      {
+        "definition": "kathoko ho, kantle ho, haufi le; to be beside one's self, ho ferekana haholo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_dd43e1bffd"
+  },
+  {
+    "headword_english": [
+      "Besides"
+    ],
+    "pos": [
+      "adverb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "kantle"
+    },
+    "senses": [
+      {
+        "definition": "kantle ho moo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_74ce17c32a"
+  },
+  {
+    "headword_english": [
+      "Bet"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho beha"
+    },
+    "senses": [
+      {
+        "definition": "ho beha kapele.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_ecedb57254"
+  },
+  {
+    "headword_english": [
+      "Bewilder"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho hlakanya"
+    },
+    "senses": [
+      {
+        "definition": "ho hlakanya, ho makatsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_ce93a7408b"
+  },
+  {
+    "headword_english": [
+      "Bewitch"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho loea"
+    },
+    "senses": [
+      {
+        "definition": "ho loea, ho nena.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2ae7d4b833"
+  },
+  {
+    "headword_english": [
+      "Bill"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "of"
+    },
+    "senses": [
+      {
+        "definition": "(of a bird) molomo oa nonyana; (an account) bele, lengolo la molato.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_15dcdb8f5b"
+  },
+  {
+    "headword_english": [
+      "Black"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "motšo"
+    },
+    "senses": [
+      {
+        "definition": "motšo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_93d4c208f8"
+  },
+  {
+    "headword_english": [
+      "Blacksmith"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "motleli"
+    },
+    "senses": [
+      {
+        "definition": "motleli.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_efd1d837fb"
+  },
+  {
+    "headword_english": [
+      "Blame"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho nyatsa"
+    },
+    "senses": [
+      {
+        "definition": "ho nyatsa, ho bea molato.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a3904cd38d"
+  },
+  {
+    "headword_english": [
+      "Blessing"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lehlohonolo"
+    },
+    "senses": [
+      {
+        "definition": "lehlohonolo, tshebeletso.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b73f376c8f"
+  },
+  {
+    "headword_english": [
+      "Bold"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "bohale"
+    },
+    "senses": [
+      {
+        "definition": "bohale, ea sa tšabeng.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0af52f1853"
+  },
+  {
+    "headword_english": [
+      "Bolt"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "a"
+    },
+    "senses": [
+      {
+        "definition": "(a pin) sepekere se seholo; (of a door) mofaka; v. ho koala ka mofaka.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2489b579aa"
+  },
+  {
+    "headword_english": [
+      "Bond"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "setlamo"
+    },
+    "senses": [
+      {
+        "definition": "setlamo, mofofatla.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b9f0c1e9dd"
+  },
+  {
+    "headword_english": [
+      "Border"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "moeli"
+    },
+    "senses": [
+      {
+        "definition": "moeli, thōko.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_6aef07f91a"
+  },
+  {
+    "headword_english": [
+      "Bore"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho phoola"
+    },
+    "senses": [
+      {
+        "definition": "ho phoola; (to annoy) ho khathatsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5a5f888f99"
+  },
+  {
+    "headword_english": [
+      "Bosom"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sefuba"
+    },
+    "senses": [
+      {
+        "definition": "sefuba.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a52408cc55"
+  },
+  {
+    "headword_english": [
+      "Both"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "beli"
+    },
+    "senses": [
+      {
+        "definition": "-beli, ka bobeli.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_04e03ad782"
+  },
+  {
+    "headword_english": [
+      "Bough"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lekala"
+    },
+    "senses": [
+      {
+        "definition": "lekala la sefate.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_46cd6f187b"
+  },
+  {
+    "headword_english": [
+      "Boundary"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "moeli"
+    },
+    "senses": [
+      {
+        "definition": "moeli.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_41745b4755"
+  },
+  {
+    "headword_english": [
+      "Bow"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "to"
+    },
+    "senses": [
+      {
+        "definition": "(to bend) ho koba; (to salute) ho inama; n. (for shooting) seqha; (of a ship) nko ea sekepe.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5fc9ebab7f"
+  },
+  {
+    "headword_english": [
+      "Box"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lepolanka"
+    },
+    "senses": [
+      {
+        "definition": "lepolanka, lebokose.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_f1966fb99c"
+  },
+  {
+    "headword_english": [
+      "Brief"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "khutšoa"
+    },
+    "senses": [
+      {
+        "definition": "khutšoa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b74fcdf9bb"
+  },
+  {
+    "headword_english": [
+      "Bull"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "poho"
+    },
+    "senses": [
+      {
+        "definition": "poho.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9a1cf580aa"
+  },
+  {
+    "headword_english": [
+      "Bump"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "a"
+    },
+    "senses": [
+      {
+        "definition": "(a swelling) borurusi, thuruho; (a thump) thulo; v. ho thesela.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_6dea3b308f"
+  },
+  {
+    "headword_english": [
+      "Bungle"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho etsa"
+    },
+    "senses": [
+      {
+        "definition": "ho etsa mosebetsi ka mokhoa o sa tsabisahaleng.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_cc14e27c3d"
+  },
+  {
+    "headword_english": [
+      "Burglar"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lesholu"
+    },
+    "senses": [
+      {
+        "definition": "lesholu (le phunyang matlo bosiu).",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_fa207ea96a"
+  },
+  {
+    "headword_english": [
+      "Burial"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "kepelo"
+    },
+    "senses": [
+      {
+        "definition": "kepelo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_aac8c5dbd3"
+  },
+  {
+    "headword_english": [
+      "Burweed"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sehlaba"
+    },
+    "senses": [
+      {
+        "definition": "sehlaba-hlabane, mokaōla.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7cddde5082"
+  },
+  {
+    "headword_english": [
+      "Burying-place"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "phupu"
+    },
+    "senses": [
+      {
+        "definition": "phupu.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_08093a91cd"
+  },
+  {
+    "headword_english": [
+      "Bushel"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "morula"
+    },
+    "senses": [
+      {
+        "definition": "morula.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_ae731e1366"
+  },
+  {
+    "headword_english": [
+      "Bushman"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mo"
+    },
+    "senses": [
+      {
+        "definition": "mo-Roa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_8ad0e2d89c"
+  },
+  {
+    "headword_english": [
+      "Bustle"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mofere"
+    },
+    "senses": [
+      {
+        "definition": "mofere-fere mosebetsiing.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_4c438da037"
+  },
+  {
+    "headword_english": [
+      "Busybody"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "shokhue"
+    },
+    "senses": [
+      {
+        "definition": "shokhue, lefenefene.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0cd76f1627"
+  },
+  {
+    "headword_english": [
+      "Butchery"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "p"
+    },
+    "senses": [
+      {
+        "definition": "pōlao e khōlō, mofēla.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_bfea388e40"
+  },
+  {
+    "headword_english": [
+      "Butt"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho thula"
+    },
+    "senses": [
+      {
+        "definition": "ho thula, thesela.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b674091c89"
+  },
+  {
+    "headword_english": [
+      "Butterfly"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "serurubele"
+    },
+    "senses": [
+      {
+        "definition": "serurubele.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_42d543ca54"
+  },
+  {
+    "headword_english": [
+      "Buttermilk"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mof"
+    },
+    "senses": [
+      {
+        "definition": "mofēhlo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2a6458f0aa"
+  },
+  {
+    "headword_english": [
+      "Buttocks"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "seb"
+    },
+    "senses": [
+      {
+        "definition": "sebōnō.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_44e6028dc7"
+  },
+  {
+    "headword_english": [
+      "Buzz"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho h"
+    },
+    "senses": [
+      {
+        "definition": "ho hōba.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_cc946bcc83"
+  },
+  {
+    "headword_english": [
+      "By-and-by"
+    ],
+    "pos": [
+      "adverb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "kapele"
+    },
+    "senses": [
+      {
+        "definition": "kapele, hamoronyana.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a98c4429b5"
+  },
+  {
+    "headword_english": [
+      "Banknote"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "chelete"
+    },
+    "senses": [
+      {
+        "definition": "chelete ea pampiri.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_c8de36f4f5"
+  },
+  {
+    "headword_english": [
+      "Bankrupt"
+    ],
+    "pos": [
+      "unknown"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ea"
+    },
+    "senses": [
+      {
+        "definition": "ea sitiloang ho lefa melato ea hae.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_22c483fa64"
+  },
+  {
+    "headword_english": [
+      "Banner"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "folaga"
+    },
+    "senses": [
+      {
+        "definition": "folaga.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_308746a79c"
+  },
+  {
+    "headword_english": [
+      "Banquet"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "seb"
+    },
+    "senses": [
+      {
+        "definition": "sebōka se seholo sa lijo, selallo se seholo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5d9aa234c7"
+  },
+  {
+    "headword_english": [
+      "Banter"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "litšeho"
+    },
+    "senses": [
+      {
+        "definition": "litšeho, mosuaso.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_272df8ec0f"
+  },
+  {
+    "headword_english": [
+      "Baptism"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "kolobetso"
+    },
+    "senses": [
+      {
+        "definition": "kolobetso.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_02e822381d"
+  },
+  {
+    "headword_english": [
+      "Baptise"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho kolobetsa"
+    },
+    "senses": [
+      {
+        "definition": "ho kolobetsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_cac65c813a"
+  },
+  {
+    "headword_english": [
+      "Bar"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho kualla"
+    },
+    "senses": [
+      {
+        "definition": "ho kualla, thibela.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0fb68e1d3f"
+  },
+  {
+    "headword_english": [
+      "Barbed"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e nang le lintlha tse hlabang, e meutloa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_d92c930236"
+  },
+  {
+    "headword_english": [
+      "Barber"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "’mendi"
+    },
+    "senses": [
+      {
+        "definition": "’mendi.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_f1a8325c17"
+  },
+  {
+    "headword_english": [
+      "Bare"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e hlobotseng, feela; v. ho hlobolisa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0122f72f1f"
+  },
+  {
+    "headword_english": [
+      "Barefooted"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ea"
+    },
+    "senses": [
+      {
+        "definition": "ea sa roaleng letho.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5a83dd36d2"
+  },
+  {
+    "headword_english": [
+      "Barely"
+    ],
+    "pos": [
+      "adverb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ke"
+    },
+    "senses": [
+      {
+        "definition": "ke batle ke se na (e.g., ke batle ke se na chelete e lekanang).",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_095f5c3ba0"
+  },
+  {
+    "headword_english": [
+      "Bark"
+    ],
+    "pos": [
+      "unknown"
+    ],
+    "headword_sesotho": {
+      "orthographic": "of"
+    },
+    "senses": [
+      {
+        "definition": "(of a dog) ho bohola; (of a tree) lekhapetla; (a ship) sekepe.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_3c8e83bf42"
+  },
+  {
+    "headword_english": [
+      "Barley"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "garese"
+    },
+    "senses": [
+      {
+        "definition": "garese.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_d7d900852f"
+  },
+  {
+    "headword_english": [
+      "Barrel"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "a"
+    },
+    "senses": [
+      {
+        "definition": "(a cask) faki; (of a gun) lopo, koto ea sethunya.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_024047569a"
+  },
+  {
+    "headword_english": [
+      "Barren"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "of"
+    },
+    "senses": [
+      {
+        "definition": "(of things) e nyopa; (of land) lehale.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5c1816a458"
+  },
+  {
+    "headword_english": [
+      "Barrenness"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "bonyopa"
+    },
+    "senses": [
+      {
+        "definition": "bonyopa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5da9c4a586"
+  },
+  {
+    "headword_english": [
+      "Barricade"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lerako"
+    },
+    "senses": [
+      {
+        "definition": "lerako le etselitsoeng ho loana, lehena.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_842e0e9106"
+  },
+  {
+    "headword_english": [
+      "Barter"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho reka"
+    },
+    "senses": [
+      {
+        "definition": "ho reka, rekisa, bapatsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0bbb23bd1b"
+  },
+  {
+    "headword_english": [
+      "Base"
+    ],
+    "pos": [
+      "unknown"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e nyatsehang; (foundation) motheo; (of voice) lentsue la tlase pineng; v. ho thea.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0de27f6e6e"
+  },
+  {
+    "headword_english": [
+      "Basin"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "morifi"
+    },
+    "senses": [
+      {
+        "definition": "morifi, mokeke, lefisoana.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_50b7339ad2"
+  },
+  {
+    "headword_english": [
+      "Bask"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho ora"
+    },
+    "senses": [
+      {
+        "definition": "ho ora letsatsing, ho nthamela.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a65bf3843f"
+  },
+  {
+    "headword_english": [
+      "Basket"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "seroto"
+    },
+    "senses": [
+      {
+        "definition": "seroto, setlatla; (large) sesiu; (with lid) sethala.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7eeedb2239"
+  },
+  {
+    "headword_english": [
+      "Bat"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "’mankhane"
+    },
+    "senses": [
+      {
+        "definition": "’mankhane.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a9dc4a4e66"
+  },
+  {
+    "headword_english": [
+      "Battle"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ntoa"
+    },
+    "senses": [
+      {
+        "definition": "ntoa, phapang, qabang.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_05568f1e94"
+  },
+  {
+    "headword_english": [
+      "Beef"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "nama"
+    },
+    "senses": [
+      {
+        "definition": "nama ea khomo ha e hlabiloe.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_f1693bae90"
+  },
+  {
+    "headword_english": [
+      "Beer"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "light"
+    },
+    "senses": [
+      {
+        "definition": "(light) leting; (strong) joala.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5749c35bfa"
+  },
+  {
+    "headword_english": [
+      "Besiege"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho thibella"
+    },
+    "senses": [
+      {
+        "definition": "ho thibella, patisetsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a8d3379904"
+  },
+  {
+    "headword_english": [
+      "Besmear"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tlotsa"
+    },
+    "senses": [
+      {
+        "definition": "ho tlotsa, ho faphatsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_6afb519405"
+  },
+  {
+    "headword_english": [
+      "Besom"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lefielo"
+    },
+    "senses": [
+      {
+        "definition": "lefielo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_993b5f7f7f"
+  },
+  {
+    "headword_english": [
+      "Best"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e fetang tsohle ka molemo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_82fdffe32e"
+  },
+  {
+    "headword_english": [
+      "Bestow"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho neha"
+    },
+    "senses": [
+      {
+        "definition": "ho neha, ho fana.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_6201ea2442"
+  },
+  {
+    "headword_english": [
+      "Betray"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho eka"
+    },
+    "senses": [
+      {
+        "definition": "ho eka.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2fcf99fd1d"
+  },
+  {
+    "headword_english": [
+      "Betroth"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho beeletsa"
+    },
+    "senses": [
+      {
+        "definition": "ho beeletsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5bc7262490"
+  },
+  {
+    "headword_english": [
+      "Better"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e fetang e ’ngoe ka molemo; (in health) ho chachamoha, ho ikutloa hamorenyana.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2099aadba6"
+  },
+  {
+    "headword_english": [
+      "Between"
+    ],
+    "pos": [
+      "preposition"
+    ],
+    "headword_sesotho": {
+      "orthographic": "pakeng"
+    },
+    "senses": [
+      {
+        "definition": "pakeng tsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_058fc6db16"
+  },
+  {
+    "headword_english": [
+      "Beware"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho hlokomela"
+    },
+    "senses": [
+      {
+        "definition": "ho hlokomela, ho itšireletsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9128b194fe"
+  },
+  {
+    "headword_english": [
+      "Bewail"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho lila"
+    },
+    "senses": [
+      {
+        "definition": "ho lila, ho bokolla.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_45fbb39422"
+  },
+  {
+    "headword_english": [
+      "Bible"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "Bibele"
+    },
+    "senses": [
+      {
+        "definition": "Bibele.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9b873118ef"
+  },
+  {
+    "headword_english": [
+      "Bicycle"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "baesekele"
+    },
+    "senses": [
+      {
+        "definition": "baesekele.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_d9179340cb"
+  },
+  {
+    "headword_english": [
+      "Bid"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho laela"
+    },
+    "senses": [
+      {
+        "definition": "ho laela.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_d567361b14"
+  },
+  {
+    "headword_english": [
+      "Big"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e khōlō.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_6de501eaf2"
+  },
+  {
+    "headword_english": [
+      "Bile"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "nyooko"
+    },
+    "senses": [
+      {
+        "definition": "nyooko.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_819981777a"
+  },
+  {
+    "headword_english": [
+      "Bind"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tlama"
+    },
+    "senses": [
+      {
+        "definition": "ho tlama, ho bōpa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_98fe606490"
+  },
+  {
+    "headword_english": [
+      "Bird"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "nonyana"
+    },
+    "senses": [
+      {
+        "definition": "nonyana.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b30dd2f5d0"
+  },
+  {
+    "headword_english": [
+      "Birth"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "tsoalo"
+    },
+    "senses": [
+      {
+        "definition": "tsoalo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_40bfcce24f"
+  },
+  {
+    "headword_english": [
+      "Bit"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "of"
+    },
+    "senses": [
+      {
+        "definition": "(of a bridle) koatlele; (a piece) sekotloana, sengoatho.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_3d27f0c496"
+  },
+  {
+    "headword_english": [
+      "Bite"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho loma"
+    },
+    "senses": [
+      {
+        "definition": "ho loma.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_48a15ed308"
+  },
+  {
+    "headword_english": [
+      "Bitter"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e utloang bohloko, e babang.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_71c08c0c2e"
+  },
+  {
+    "headword_english": [
+      "Blanket"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "kobo"
+    },
+    "senses": [
+      {
+        "definition": "kobo, kobo ea boya.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_173f29a7fd"
+  },
+  {
+    "headword_english": [
+      "Blaspheme"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho nyefola"
+    },
+    "senses": [
+      {
+        "definition": "ho nyefola Molimo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_42039aa9d5"
+  },
+  {
+    "headword_english": [
+      "Blast"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "of"
+    },
+    "senses": [
+      {
+        "definition": "(of wind) sefefo; (of a trumpet) molumo; v. (to blow up) ho qhōmisa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7576b3b98e"
+  },
+  {
+    "headword_english": [
+      "Blaze"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lelakabe"
+    },
+    "senses": [
+      {
+        "definition": "lelakabe; v. ho tuka haholo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_c942888527"
+  },
+  {
+    "headword_english": [
+      "Bleat"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho lla"
+    },
+    "senses": [
+      {
+        "definition": "ho lla (joalo ka nku kapa poli).",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_226d9c3818"
+  },
+  {
+    "headword_english": [
+      "Bleed"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tsoa"
+    },
+    "senses": [
+      {
+        "definition": "ho tsoa mali; (to let blood) ho pōtsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_187cf7af34"
+  },
+  {
+    "headword_english": [
+      "Bless"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho hlohonolofatsa"
+    },
+    "senses": [
+      {
+        "definition": "ho hlohonolofatsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9cc0b31a95"
+  },
+  {
+    "headword_english": [
+      "Blind"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sefofu"
+    },
+    "senses": [
+      {
+        "definition": "sefofu; v. ho fofafatsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b1ff421ad0"
+  },
+  {
+    "headword_english": [
+      "Bliss"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "thabo"
+    },
+    "senses": [
+      {
+        "definition": "thabo e khōlō.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0094735b3c"
+  },
+  {
+    "headword_english": [
+      "Blister"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "setšofoli"
+    },
+    "senses": [
+      {
+        "definition": "setšofoli, phallo; v. ho tšofola.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_58380b8e50"
+  },
+  {
+    "headword_english": [
+      "Blood"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mali"
+    },
+    "senses": [
+      {
+        "definition": "mali.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_ddd7a43a7d"
+  },
+  {
+    "headword_english": [
+      "Bloom"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "palesa"
+    },
+    "senses": [
+      {
+        "definition": "palesa; v. ho thunya.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_856424e471"
+  },
+  {
+    "headword_english": [
+      "Blow"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "as"
+    },
+    "senses": [
+      {
+        "definition": "(as wind) ho foka; (with the mouth) ho fofutsa; (one's nose) ho fula; n. (a stroke) seotlo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5cb0a3db87"
+  },
+  {
+    "headword_english": [
+      "Blue"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "putsoa"
+    },
+    "senses": [
+      {
+        "definition": "putsoa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5381c80165"
+  },
+  {
+    "headword_english": [
+      "Blunder"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho foša"
+    },
+    "senses": [
+      {
+        "definition": "ho foša, ho etsa phoso; n. phoso.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_4e627ad4c8"
+  },
+  {
+    "headword_english": [
+      "Board"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lepolanka"
+    },
+    "senses": [
+      {
+        "definition": "lepolanka.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_1d9268d829"
+  },
+  {
+    "headword_english": [
+      "Boast"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho ithorisa"
+    },
+    "senses": [
+      {
+        "definition": "ho ithorisa, ho ikgantšha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_c4e58d8a37"
+  },
+  {
+    "headword_english": [
+      "Body"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "’mele"
+    },
+    "senses": [
+      {
+        "definition": "’mele; (a corpse) setopo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_87d68c32ef"
+  },
+  {
+    "headword_english": [
+      "Boil"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "as"
+    },
+    "senses": [
+      {
+        "definition": "(as water) ho bela; (to cook) ho pheha; n. (a sore) sethupha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_4b995f718c"
+  },
+  {
+    "headword_english": [
+      "Bone"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lesapo"
+    },
+    "senses": [
+      {
+        "definition": "lesapo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_be971c3126"
+  },
+  {
+    "headword_english": [
+      "Book"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "buka"
+    },
+    "senses": [
+      {
+        "definition": "buka.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9b0373046a"
+  },
+  {
+    "headword_english": [
+      "Boot"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "seeta"
+    },
+    "senses": [
+      {
+        "definition": "seeta (se seholo).",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_66b4e12714"
+  },
+  {
+    "headword_english": [
+      "Borrow"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho adima"
+    },
+    "senses": [
+      {
+        "definition": "ho adima.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0bb64e861d"
+  },
+  {
+    "headword_english": [
+      "Bottle"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "botlelo"
+    },
+    "senses": [
+      {
+        "definition": "botlelo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_c8bca85efc"
+  },
+  {
+    "headword_english": [
+      "Bottom"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "tlas’a"
+    },
+    "senses": [
+      {
+        "definition": "tlas’a, katlase; (of a vessel) sebono.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_84a2932fff"
+  },
+  {
+    "headword_english": [
+      "Boy"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "moshanyana"
+    },
+    "senses": [
+      {
+        "definition": "moshanyana.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_afd51276b0"
+  },
+  {
+    "headword_english": [
+      "Brain"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "boboko"
+    },
+    "senses": [
+      {
+        "definition": "boboko.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9973ef8e65"
+  },
+  {
+    "headword_english": [
+      "Branch"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lekala"
+    },
+    "senses": [
+      {
+        "definition": "lekala.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0c0ae0ea26"
+  },
+  {
+    "headword_english": [
+      "Brand"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "of"
+    },
+    "senses": [
+      {
+        "definition": "(of fire) sekhong; (a mark) letšoao; v. ho tšoaea.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b8102c1de6"
+  },
+  {
+    "headword_english": [
+      "Brandy"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "boranti"
+    },
+    "senses": [
+      {
+        "definition": "boranti.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_e799bb9a9a"
+  },
+  {
+    "headword_english": [
+      "Brass"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lepoloto"
+    },
+    "senses": [
+      {
+        "definition": "lepoloto, tšoeu.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2841c1e939"
+  },
+  {
+    "headword_english": [
+      "Bread"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "borotho"
+    },
+    "senses": [
+      {
+        "definition": "borotho, bohobe.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_d7bdb82e2e"
+  },
+  {
+    "headword_english": [
+      "Breadth"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "bophara"
+    },
+    "senses": [
+      {
+        "definition": "bophara.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_0ea1dc1777"
+  },
+  {
+    "headword_english": [
+      "Break"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho roba"
+    },
+    "senses": [
+      {
+        "definition": "ho roba, ho pshatla, ho thuha; (as a law) ho tloha, ho tlola.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2c5c80baa9"
+  },
+  {
+    "headword_english": [
+      "Breakfast"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sefihlo"
+    },
+    "senses": [
+      {
+        "definition": "sefihlo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_55d6ddab42"
+  },
+  {
+    "headword_english": [
+      "Breast"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sefuba"
+    },
+    "senses": [
+      {
+        "definition": "sefuba; (of a woman) letsele.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_4fb0a864a7"
+  },
+  {
+    "headword_english": [
+      "Breath"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "moea"
+    },
+    "senses": [
+      {
+        "definition": "moea, phefumoloho.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2afaacd7eb"
+  },
+  {
+    "headword_english": [
+      "Breathe"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho phefumoloha"
+    },
+    "senses": [
+      {
+        "definition": "ho phefumoloha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_8aab358dd3"
+  },
+  {
+    "headword_english": [
+      "Breed"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tsoalisa"
+    },
+    "senses": [
+      {
+        "definition": "ho tsoalisa, ho hlahisa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_40f221c039"
+  },
+  {
+    "headword_english": [
+      "Breeze"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "moeanyana"
+    },
+    "senses": [
+      {
+        "definition": "moeanyana o pholileng.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2eaafad0f3"
+  },
+  {
+    "headword_english": [
+      "Brick"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "setene"
+    },
+    "senses": [
+      {
+        "definition": "setene.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_bd611cfadf"
+  },
+  {
+    "headword_english": [
+      "Bride"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ngoetsi"
+    },
+    "senses": [
+      {
+        "definition": "ngoetsi.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_8045770828"
+  },
+  {
+    "headword_english": [
+      "Bridegroom"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "monyali"
+    },
+    "senses": [
+      {
+        "definition": "monyali.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_c924a8503e"
+  },
+  {
+    "headword_english": [
+      "Bridge"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "borokho"
+    },
+    "senses": [
+      {
+        "definition": "borokho.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_415e8b9da7"
+  },
+  {
+    "headword_english": [
+      "Bridle"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "tomeletso"
+    },
+    "senses": [
+      {
+        "definition": "tomeletso, boritiri.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_bd6870bdad"
+  },
+  {
+    "headword_english": [
+      "Bright"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e khanyang, e benyang.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_1ce68a5573"
+  },
+  {
+    "headword_english": [
+      "Brim"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "molomo"
+    },
+    "senses": [
+      {
+        "definition": "molomo (oa ntho).",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2018e84663"
+  },
+  {
+    "headword_english": [
+      "Bring"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tlisa"
+    },
+    "senses": [
+      {
+        "definition": "ho tlisa; (bring forth) ho tsoala, ho hlahisa; (bring up) ho hōlisa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_3de0dad06b"
+  },
+  {
+    "headword_english": [
+      "Broad"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e phara, e sephara.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_e1006d388f"
+  },
+  {
+    "headword_english": [
+      "Broom"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lefielo"
+    },
+    "senses": [
+      {
+        "definition": "lefielo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_cc21799909"
+  },
+  {
+    "headword_english": [
+      "Broth"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "moro"
+    },
+    "senses": [
+      {
+        "definition": "moro.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_8b830fe4bd"
+  },
+  {
+    "headword_english": [
+      "Brother"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "moena"
+    },
+    "senses": [
+      {
+        "definition": "moena, moholo (of the same sex); kgaitseli (of the opposite sex).",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b56233e77c"
+  },
+  {
+    "headword_english": [
+      "Brow"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "phatla"
+    },
+    "senses": [
+      {
+        "definition": "phatla; (eyebrow) ntši.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2e1db3ccaf"
+  },
+  {
+    "headword_english": [
+      "Bruise"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho khoba"
+    },
+    "senses": [
+      {
+        "definition": "ho khoba, ho lita; n. ntho e khobileng.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_cb41d635fb"
+  },
+  {
+    "headword_english": [
+      "Brush"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "borasala"
+    },
+    "senses": [
+      {
+        "definition": "borasala, se-hloekisa-liaparo; v. ho hloekisa ka borasala.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_720d4de109"
+  },
+  {
+    "headword_english": [
+      "Brute"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sebatana"
+    },
+    "senses": [
+      {
+        "definition": "sebatana, phoofolo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_f932e1ff34"
+  },
+  {
+    "headword_english": [
+      "Bucket"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "emere"
+    },
+    "senses": [
+      {
+        "definition": "emere.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b9de256546"
+  },
+  {
+    "headword_english": [
+      "Bud"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "khana"
+    },
+    "senses": [
+      {
+        "definition": "khana; v. ho thunya.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a3696bd978"
+  },
+  {
+    "headword_english": [
+      "Buffalo"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "nare"
+    },
+    "senses": [
+      {
+        "definition": "nare.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_6962243532"
+  },
+  {
+    "headword_english": [
+      "Bug"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "tsitsiri"
+    },
+    "senses": [
+      {
+        "definition": "tsitsiri.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_8c948c5b56"
+  },
+  {
+    "headword_english": [
+      "Build"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho haha"
+    },
+    "senses": [
+      {
+        "definition": "ho haha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_747dc5660d"
+  },
+  {
+    "headword_english": [
+      "Builder"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mohahebi"
+    },
+    "senses": [
+      {
+        "definition": "mohahebi.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_61892e9056"
+  },
+  {
+    "headword_english": [
+      "Bullet"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lerolo"
+    },
+    "senses": [
+      {
+        "definition": "lerolo, kulo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_cc39d32092"
+  },
+  {
+    "headword_english": [
+      "Bullock"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "pholo"
+    },
+    "senses": [
+      {
+        "definition": "pholo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_dbbac48b98"
+  },
+  {
+    "headword_english": [
+      "Bunch"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "leshlapi"
+    },
+    "senses": [
+      {
+        "definition": "leshlapi, sehlopha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_d036ad70c4"
+  },
+  {
+    "headword_english": [
+      "Bundle"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ngata"
+    },
+    "senses": [
+      {
+        "definition": "ngata, se-faha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_750364f998"
+  },
+  {
+    "headword_english": [
+      "Burden"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "moroalo"
+    },
+    "senses": [
+      {
+        "definition": "moroalo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_e01045b986"
+  },
+  {
+    "headword_english": [
+      "Burn"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tuka"
+    },
+    "senses": [
+      {
+        "definition": "ho tuka; (to set on fire) ho chesa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_01206e8a1f"
+  },
+  {
+    "headword_english": [
+      "Burst"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho thunya"
+    },
+    "senses": [
+      {
+        "definition": "ho thunya, ho qhōma.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_70dd408899"
+  },
+  {
+    "headword_english": [
+      "Bury"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho pata"
+    },
+    "senses": [
+      {
+        "definition": "ho pata, ho epela.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_66ffef36b5"
+  },
+  {
+    "headword_english": [
+      "Bush"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sehlahla"
+    },
+    "senses": [
+      {
+        "definition": "sehlahla, moru.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_ac23c1aad8"
+  },
+  {
+    "headword_english": [
+      "Busy"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ea"
+    },
+    "senses": [
+      {
+        "definition": "ea maphathaphathe.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_dbd82469c6"
+  },
+  {
+    "headword_english": [
+      "But"
+    ],
+    "pos": [
+      "conjunction"
+    ],
+    "headword_sesotho": {
+      "orthographic": "empa"
+    },
+    "senses": [
+      {
+        "definition": "empa, athe.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2e5294e014"
+  },
+  {
+    "headword_english": [
+      "Butcher"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "moshuphi"
+    },
+    "senses": [
+      {
+        "definition": "moshuphi; (one who sells meat) morekisi oa nama.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a00794e685"
+  },
+  {
+    "headword_english": [
+      "Butter"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "se"
+    },
+    "senses": [
+      {
+        "definition": "se-tloolo sa lebese, botoro.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b6932bcc16"
+  },
+  {
+    "headword_english": [
+      "Button"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "konopo"
+    },
+    "senses": [
+      {
+        "definition": "konopo; v. ho konopa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7a9d1df61a"
+  },
+  {
+    "headword_english": [
+      "Buy"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho reka"
+    },
+    "senses": [
+      {
+        "definition": "ho reka.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_f48e88923c"
+  },
+  {
+    "headword_english": [
+      "By"
+    ],
+    "pos": [
+      "preposition"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ka"
+    },
+    "senses": [
+      {
+        "definition": "ka, pela, haufi le.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a493e23cdf"
+  },
+  {
+    "headword_english": [
+      "Beet"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sehoete"
+    },
+    "senses": [
+      {
+        "definition": "sehoete (se sefubelu).",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_3a316ec7bd"
+  },
+  {
+    "headword_english": [
+      "Befit"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho t"
+    },
+    "senses": [
+      {
+        "definition": "ho téuandla, l6kéla.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_755f084191"
+  },
+  {
+    "headword_english": [
+      "Bestir"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tsdsa"
+    },
+    "senses": [
+      {
+        "definition": "ho tsdsa, radsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_bb7ed57374"
+  },
+  {
+    "headword_english": [
+      "Blend"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho kopanya"
+    },
+    "senses": [
+      {
+        "definition": "ho kopanya, tsuu kanya.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b315a6a1df"
+  },
+  {
+    "headword_english": [
+      "Blindness"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "bofofu"
+    },
+    "senses": [
+      {
+        "definition": "bofofu.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_421da639d4"
+  },
+  {
+    "headword_english": [
+      "Blink"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho panya"
+    },
+    "senses": [
+      {
+        "definition": "ho panya, quatsi ma.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_6e91231b65"
+  },
+  {
+    "headword_english": [
+      "Blithe"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e thabileng.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_e8cb9ee075"
+  },
+  {
+    "headword_english": [
+      "Bloodshed"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "tsdl"
+    },
+    "senses": [
+      {
+        "definition": "tsdlého ea mali, 5 tSdllo ea mali.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9b31532071"
+  },
+  {
+    "headword_english": [
+      "Blur"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "letheba"
+    },
+    "senses": [
+      {
+        "definition": "letheba; v. ho sila1 fatsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_fb31ef10ac"
+  },
+  {
+    "headword_english": [
+      "Blush"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho fubela"
+    },
+    "senses": [
+      {
+        "definition": "ho fubela.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_edc23f8c54"
+  },
+  {
+    "headword_english": [
+      "Bluster"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tlerdha"
+    },
+    "senses": [
+      {
+        "definition": "ho tlerdha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_dd51251a9b"
+  },
+  {
+    "headword_english": [
+      "Boar"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "kolobe"
+    },
+    "senses": [
+      {
+        "definition": "kolobe ea raha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_de9054e653"
+  },
+  {
+    "headword_english": [
+      "Bee-hive"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mo"
+    },
+    "senses": [
+      {
+        "definition": "mo-aho oa linotši.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b3f503fdcb"
+  },
+  {
+    "headword_english": [
+      "Beetle"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "khukhwane"
+    },
+    "senses": [
+      {
+        "definition": "khukhwane.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_3b4b20aa92"
+  },
+  {
+    "headword_english": [
+      "Bent"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e khopameng, e kōbileng.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_04ea12f686"
+  },
+  {
+    "headword_english": [
+      "Beverage"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "seno"
+    },
+    "senses": [
+      {
+        "definition": "seno.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_dc3b004ae6"
+  },
+  {
+    "headword_english": [
+      "Blossom"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho thunya"
+    },
+    "senses": [
+      {
+        "definition": "ho thunya lipalesa; n. palesa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_5b5268387a"
+  },
+  {
+    "headword_english": [
+      "Blunt"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e thithibanyeng, e sa buleng.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_453c6ad653"
+  },
+  {
+    "headword_english": [
+      "Boat"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sekepe"
+    },
+    "senses": [
+      {
+        "definition": "sekepe, mokoro.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a1e6d76551"
+  },
+  {
+    "headword_english": [
+      "Bother"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tšoenya"
+    },
+    "senses": [
+      {
+        "definition": "ho tšoenya, ho khathatsa.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a081eef727"
+  },
+  {
+    "headword_english": [
+      "Bowl"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sekotlolo"
+    },
+    "senses": [
+      {
+        "definition": "sekotlolo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_4ebb75e952"
+  },
+  {
+    "headword_english": [
+      "Braid"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho loha"
+    },
+    "senses": [
+      {
+        "definition": "ho loha.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_06a4eb9d47"
+  },
+  {
+    "headword_english": [
+      "Broken-hearted"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ea"
+    },
+    "senses": [
+      {
+        "definition": "ea pshatlehileng pelo.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a7c9ad3d74"
+  },
+  {
+    "headword_english": [
+      "Brotherhood"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "boena"
+    },
+    "senses": [
+      {
+        "definition": "boena, mokhatlo oa bara ba motho.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_bbf0c298a1"
+  },
+  {
+    "headword_english": [
+      "Brown"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e sootho.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a55a5b4d15"
+  },
+  {
+    "headword_english": [
+      "Bully"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mohlapi"
+    },
+    "senses": [
+      {
+        "definition": "mohlapi; v. ho hlorisa ba banyenyane.",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_917a303566"
+  },
+  {
+    "headword_english": [
+      "Bane"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "selapa"
+    },
+    "senses": [
+      {
+        "definition": "selapa, ntho e kotsi",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_45fdabfb8d"
+  },
+  {
+    "headword_english": [
+      "Bedtime"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "nako"
+    },
+    "senses": [
+      {
+        "definition": "nako ea ho robala",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_94f1c0f084"
+  },
+  {
+    "headword_english": [
+      "Befall"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho hlahela"
+    },
+    "senses": [
+      {
+        "definition": "ho hlahela",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_efe500fac5"
+  },
+  {
+    "headword_english": [
+      "Bestiality"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "bolulo"
+    },
+    "senses": [
+      {
+        "definition": "bolulo ba liphoofolo",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_ba98c414ee"
+  },
+  {
+    "headword_english": [
+      "Birthday"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "letsatsi"
+    },
+    "senses": [
+      {
+        "definition": "letsatsi la tsoalo",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_4948b5f897"
+  },
+  {
+    "headword_english": [
+      "Bleach"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho soeufatsa"
+    },
+    "senses": [
+      {
+        "definition": "ho soeufatsa",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_700963fc69"
+  },
+  {
+    "headword_english": [
+      "Block"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "koto"
+    },
+    "senses": [
+      {
+        "definition": "koto la sefate; (v. obstruct) ho thibela",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_6aad59dd3c"
+  },
+  {
+    "headword_english": [
+      "Blood-thirsty"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ea"
+    },
+    "senses": [
+      {
+        "definition": "ea ratang mali",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_91294f3a2d"
+  },
+  {
+    "headword_english": [
+      "Boarding-house"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ntlo"
+    },
+    "senses": [
+      {
+        "definition": "ntlo ea lijo",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_3517ac18df"
+  },
+  {
+    "headword_english": [
+      "Boldly"
+    ],
+    "pos": [
+      "adverb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ka"
+    },
+    "senses": [
+      {
+        "definition": "ka sebete",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_04d671c8ba"
+  },
+  {
+    "headword_english": [
+      "Booty"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "khapo"
+    },
+    "senses": [
+      {
+        "definition": "khapo",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_28605f4910"
+  },
+  {
+    "headword_english": [
+      "Bound"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tlola"
+    },
+    "senses": [
+      {
+        "definition": "ho tlola; (limit) n. moeli",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_d383f0784c"
+  },
+  {
+    "headword_english": [
+      "Bowels"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mala"
+    },
+    "senses": [
+      {
+        "definition": "mala",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_219baa10e8"
+  },
+  {
+    "headword_english": [
+      "Bracelet"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lefuhela"
+    },
+    "senses": [
+      {
+        "definition": "lefuhela, se-faha-sa-letsoho",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_fe876ca8cc"
+  },
+  {
+    "headword_english": [
+      "Brag"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho ithorisa"
+    },
+    "senses": [
+      {
+        "definition": "ho ithorisa, ho ikhantša",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7fdf1909e2"
+  },
+  {
+    "headword_english": [
+      "Breach"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lekhalo"
+    },
+    "senses": [
+      {
+        "definition": "lekhalo",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_2fee440569"
+  },
+  {
+    "headword_english": [
+      "Breeches"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "borikhoe"
+    },
+    "senses": [
+      {
+        "definition": "borikhoe",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_17df3a47b8"
+  },
+  {
+    "headword_english": [
+      "Brew"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho ritela"
+    },
+    "senses": [
+      {
+        "definition": "ho ritela",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_9903da0622"
+  },
+  {
+    "headword_english": [
+      "Brink"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mosebe"
+    },
+    "senses": [
+      {
+        "definition": "mosebe, nst'i",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_efd8583fff"
+  },
+  {
+    "headword_english": [
+      "Brooch"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sekela"
+    },
+    "senses": [
+      {
+        "definition": "sekela",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_db13f41640"
+  },
+  {
+    "headword_english": [
+      "Bubble"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "lefulo"
+    },
+    "senses": [
+      {
+        "definition": "lefulo; (v.) ho belabela",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_76fd3cab4f"
+  },
+  {
+    "headword_english": [
+      "Buckle"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "paka"
+    },
+    "senses": [
+      {
+        "definition": "paka; (v.) ho pakela",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_3e4abc3627"
+  },
+  {
+    "headword_english": [
+      "Bulb"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "topola"
+    },
+    "senses": [
+      {
+        "definition": "topola",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_f90c83844e"
+  },
+  {
+    "headword_english": [
+      "Bulky"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "kh"
+    },
+    "senses": [
+      {
+        "definition": "khōlō-khōlō",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_a7416751c2"
+  },
+  {
+    "headword_english": [
+      "Back"
+    ],
+    "pos": [
+      "unknown"
+    ],
+    "headword_sesotho": {
+      "orthographic": "morao"
+    },
+    "senses": [
+      {
+        "definition": "morao; (part of body) mokokotlo",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_b3d2c5d4bb"
+  },
+  {
+    "headword_english": [
+      "Bad"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e mpe",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_da081c300d"
+  },
+  {
+    "headword_english": [
+      "Bashful"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ea"
+    },
+    "senses": [
+      {
+        "definition": "ea lihlong, lihlong",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_e4e06314a0"
+  },
+  {
+    "headword_english": [
+      "Basis"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "motheo"
+    },
+    "senses": [
+      {
+        "definition": "motheo",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_c0885c0f77"
+  },
+  {
+    "headword_english": [
+      "Beforehand"
+    ],
+    "pos": [
+      "adverb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "e"
+    },
+    "senses": [
+      {
+        "definition": "e sa le pele",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_cb8cd544c7"
+  },
+  {
+    "headword_english": [
+      "Begrudge"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho tsona"
+    },
+    "senses": [
+      {
+        "definition": "ho tsona",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_97e8942dca"
+  },
+  {
+    "headword_english": [
+      "Bellow"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho bokolla"
+    },
+    "senses": [
+      {
+        "definition": "ho bokolla, ho rora",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_28f24aee32"
+  },
+  {
+    "headword_english": [
+      "Bend"
+    ],
+    "pos": [
+      "verb"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ho khopama"
+    },
+    "senses": [
+      {
+        "definition": "ho khopama, ho kōba",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7854cf5aad"
+  },
+  {
+    "headword_english": [
+      "Beyond"
+    ],
+    "pos": [
+      "unknown"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ka"
+    },
+    "senses": [
+      {
+        "definition": "ka n'ane, n'ane ho",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_18a813b30b"
+  },
+  {
+    "headword_english": [
+      "Boiling-house"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ntlo"
+    },
+    "senses": [
+      {
+        "definition": "ntlo ea ho phehela",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_87be9df4c3"
+  },
+  {
+    "headword_english": [
+      "Brave"
+    ],
+    "pos": [
+      "adjective"
+    ],
+    "headword_sesotho": {
+      "orthographic": "ea"
+    },
+    "senses": [
+      {
+        "definition": "ea sebete",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_65a1d936d0"
+  },
+  {
+    "headword_english": [
+      "Bravery"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "sebete"
+    },
+    "senses": [
+      {
+        "definition": "sebete",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_4f1d7083ea"
+  },
+  {
+    "headword_english": [
+      "Bribe"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "phephetso"
+    },
+    "senses": [
+      {
+        "definition": "phephetso; (modern) tjotjo",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_c0c114bcad"
+  },
+  {
+    "headword_english": [
+      "Business"
+    ],
+    "pos": [
+      "noun"
+    ],
+    "headword_sesotho": {
+      "orthographic": "mosebetsi"
+    },
+    "senses": [
+      {
+        "definition": "mosebetsi, taba",
+        "usage_examples": []
+      }
+    ],
+    "entry_id": "st_CAS_B_7f82563943"
+  }
 ]

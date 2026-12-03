@@ -63,18 +63,23 @@ def inject_staged_entries_split(
         _headword_key(entry) for entry in lexicon if isinstance(entry, dict)
     }
     existing_entry_by_en = {}
+    existing_entry_by_key = {}
     entries_by_st = {}
     for entry in lexicon:
         if not isinstance(entry, dict):
             continue
         en = str(entry.get("headword_english", "")).strip().lower()
-        if en and en not in existing_entry_by_en:
-            existing_entry_by_en[en] = entry
+        st = ""
         st_list = entry.get("headword_sesotho", [])
         if st_list and isinstance(st_list[0], dict):
             st = str(st_list[0].get("orthographic", "")).strip().lower()
             if st:
                 entries_by_st.setdefault(st, []).append(entry)
+        if en and en not in existing_entry_by_en:
+            existing_entry_by_en[en] = entry
+        # Exact (english, sesotho) target: two homographs share an English
+        # headword but must not absorb each other's senses.
+        existing_entry_by_key.setdefault((en, st), entry)
     existing_corpus_ids = {
         row.get("corpus_id")
         for row in corpus
@@ -156,7 +161,7 @@ def inject_staged_entries_split(
                     continue
             elif key in existing_headword_keys:
                 # Same English and Sesotho headword: merge new senses into it.
-                target = existing_entry_by_en.get(en_key)
+                target = existing_entry_by_key.get(key) or existing_entry_by_en.get(en_key)
                 if target is not None:
                     target_senses = target.setdefault("senses", [])
                     existing_defs = {
@@ -200,6 +205,7 @@ def inject_staged_entries_split(
             lexicon.append(entry)
             accepted_entry_ids.add(entry["entry_id"])
             existing_headword_keys.add(key)
+            existing_entry_by_key.setdefault(key, entry)
             if en_key:
                 existing_entry_by_en.setdefault(en_key, entry)
                 if checker is not None:
