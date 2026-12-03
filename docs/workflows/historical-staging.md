@@ -33,3 +33,9 @@ make inject-historical
   cleanup path too early
 - Validate staged files before injection
 - Inject in small batches when a source is still noisy
+
+## Corpus-Specific Lessons
+
+- [Casalis staging lessons](casalis-staging-lessons.md) — unique IDs, exact
+  merge keys, and why a headword is the whole phrase, not its first token.
+
