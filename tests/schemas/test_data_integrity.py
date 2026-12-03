@@ -57,6 +57,65 @@ class DataIntegrityTests(unittest.TestCase):
         self.assertEqual(dups, [], f"{len(dups)} shared pairs, e.g. {dups[:5]}")
 
 
+class CasalisHeadwordQualityTests(unittest.TestCase):
+    """Casalis A-F entries must keep full Sesotho phrases, not fragments."""
+
+    def test_injected_af_headwords_are_complete(self):
+        import re
+        from pipeline.historical.repair_casalis_headwords import is_clean_headword
+
+        bad = []
+        for entry in _load("lexicon.json"):
+            if not re.match(r"st_CAS_(AF|B|C|D|E|F)_", entry.get("entry_id", "")):
+                continue
+            headword = entry["headword_sesotho"][0]["orthographic"]
+            if not is_clean_headword(headword):
+                bad.append((entry["entry_id"], entry["headword_english"], headword))
+        self.assertEqual(
+            bad, [], f"{len(bad)} truncated/garbled Casalis A-F headwords: {bad[:5]}"
+        )
+
+    def test_staged_af_headwords_are_complete(self):
+        import glob
+        import re
+        from pipeline.historical.repair_casalis_headwords import (
+            _orthographic,
+            is_clean_headword,
+        )
+
+        bad = []
+        for path in sorted(glob.glob("historical/staged/staged_casalis_*_final.json")):
+            letter = re.search(r"_casalis_([a-z]+)_final", path)
+            if not letter or letter.group(1) not in {"a", "b", "c", "d", "e", "f"}:
+                continue
+            with open(path, encoding="utf-8") as f:
+                for entry in json.load(f):
+                    headword = _orthographic(entry)
+                    if not is_clean_headword(headword):
+                        bad.append((path, entry.get("entry_id"), headword))
+        self.assertEqual(
+            bad, [], f"{len(bad)} truncated/garbled staged A-F headwords: {bad[:5]}"
+        )
+
+    def test_held_fragments_are_not_injected(self):
+        from pipeline.historical.repair_casalis_headwords import is_clean_headword
+
+        held = json.loads(
+            (Path(__file__).resolve().parents[2] / "historical/staged/staged_casalis_af_held.json")
+            .read_text(encoding="utf-8")
+        )
+        lexicon = {entry["entry_id"]: entry for entry in _load("lexicon.json")}
+        leaked = []
+        for entry in held:
+            injected = lexicon.get(entry["entry_id"])
+            if injected is None:
+                continue
+            headword = injected["headword_sesotho"][0]["orthographic"]
+            if not is_clean_headword(headword):
+                leaked.append((entry["entry_id"], headword))
+        self.assertEqual(leaked, [], f"{len(leaked)} held fragments were injected: {leaked[:5]}")
+
+
 class UniqueSenseIdTests(unittest.TestCase):
     def test_qualifies_and_avoids_taken(self):
         taken = {"e1.act_01"}
