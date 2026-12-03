@@ -1,34 +1,13 @@
 [
   {
     "headword_english": [
-      "Fable"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "t&mo."
-    },
-    "senses": [
-      {
-        "definition": "t&mo.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "t&mo."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_bddb2f0970"
-  },
-  {
-    "headword_english": [
       "Fabulous"
     ],
     "pos": [
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "ea litsémo."
+      "orthographic": "ea litsémo"
     },
     "senses": [
       {
@@ -40,28 +19,6 @@
       }
     ],
     "entry_id": "st_CAS_F_493afba1b0"
-  },
-  {
-    "headword_english": [
-      "Face"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "sefahleho to be face ‘o face"
-    },
-    "senses": [
-      {
-        "definition": "sefahleho to be face ‘o face, ho talimana ka li-",
-        "usage_examples": [],
-        "sesotho_term": [
-          "sefahleho to be face ‘o face",
-          "ho talimana ka li-"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_0e1c3e8179"
   },
   {
     "headword_english": [
@@ -84,27 +41,6 @@
       }
     ],
     "entry_id": "st_CAS_F_5d70da9685"
-  },
-  {
-    "headword_english": [
-      "Facilitate"
-    ],
-    "pos": [
-      "verb"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ho nolofatsn."
-    },
-    "senses": [
-      {
-        "definition": "ho nolofatsn.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ho nolofatsn."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_2918ef8d9e"
   },
   {
     "headword_english": [
@@ -170,27 +106,6 @@
       }
     ],
     "entry_id": "st_CAS_F_72b5d1ef7e"
-  },
-  {
-    "headword_english": [
-      "Fail"
-    ],
-    "pos": [
-      "verb"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ho hlo-"
-    },
-    "senses": [
-      {
-        "definition": "(to be wanting) ho hlo-",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ho hlo-"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_c34bfb5e1c"
   },
   {
     "headword_english": [
@@ -267,7 +182,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "hantle."
+      "orthographic": "hantle"
     },
     "senses": [
       {
@@ -358,7 +273,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "phororo."
+      "orthographic": "phororo"
     },
     "senses": [
       {
@@ -423,35 +338,13 @@
   },
   {
     "headword_english": [
-      "Falsehood"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "leshand"
-    },
-    "senses": [
-      {
-        "definition": "leshand, boha-",
-        "usage_examples": [],
-        "sesotho_term": [
-          "leshand",
-          "boha-"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_e45e4c9510"
-  },
-  {
-    "headword_english": [
       "Falter"
     ],
     "pos": [
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho lika-lika ho bueng."
+      "orthographic": "ho lika-lika ho bueng"
     },
     "senses": [
       {
@@ -618,34 +511,13 @@
   },
   {
     "headword_english": [
-      "Fang"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "leino le nchocl"
-    },
-    "senses": [
-      {
-        "definition": "leino le nchocl",
-        "usage_examples": [],
-        "sesotho_term": [
-          "leino le nchocl"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_67fe246680"
-  },
-  {
-    "headword_english": [
       "Farewell"
     ],
     "pos": [
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "u phele han sala hantle."
+      "orthographic": "u phele han sala hantle"
     },
     "senses": [
       {
@@ -687,7 +559,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "mong a polasi."
+      "orthographic": "mong a polasi"
     },
     "senses": [
       {
@@ -723,35 +595,13 @@
   },
   {
     "headword_english": [
-      "Farthest"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "© hole hahé e héle-héle Farthing"
-    },
-    "senses": [
-      {
-        "definition": "© hole hahé e héle-héle Farthing, 1. chelete e ‘n nyane.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "© hole hahé e héle-héle Farthing",
-          "1. chelete e ‘n nyane."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_fc0bf21324"
-  },
-  {
-    "headword_english": [
       "Fascinate"
     ],
     "pos": [
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho hahela."
+      "orthographic": "ho hahela"
     },
     "senses": [
       {
@@ -772,7 +622,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "mokhoa (hah"
+      "orthographic": "mokhoa"
     },
     "senses": [
       {
@@ -828,29 +678,6 @@
       }
     ],
     "entry_id": "st_CAS_F_1bda45f217"
-  },
-  {
-    "headword_english": [
-      "Fastness"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "seqhobo. to Fat"
-    },
-    "senses": [
-      {
-        "definition": "seqhobo. to Fat, n. lefura, oftener mafura,",
-        "usage_examples": [],
-        "sesotho_term": [
-          "seqhobo. to Fat",
-          "n. lefura",
-          "oftener mafura"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_4a2ecb47d4"
   },
   {
     "headword_english": [
@@ -1061,29 +888,6 @@
   },
   {
     "headword_english": [
-      "Fearful"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "e t&8abang"
-    },
-    "senses": [
-      {
-        "definition": "e t&8abang, booi, t&dhileng.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "e t&8abang",
-          "booi",
-          "t&dhileng."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_85226bb888"
-  },
-  {
-    "headword_english": [
       "Feast"
     ],
     "pos": [
@@ -1129,55 +933,13 @@
   },
   {
     "headword_english": [
-      "Feather"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "\\esiba ."
-    },
-    "senses": [
-      {
-        "definition": "\\esiba (pl. litsiba).",
-        "usage_examples": [],
-        "sesotho_term": [
-          "\\esiba ."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_4636dae450"
-  },
-  {
-    "headword_english": [
-      "Feature"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "sebépeho sa sefa-"
-    },
-    "senses": [
-      {
-        "definition": "sebépeho sa sefa-",
-        "usage_examples": [],
-        "sesotho_term": [
-          "sebépeho sa sefa-"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_9b462b7e39"
-  },
-  {
-    "headword_english": [
       "February"
     ],
     "pos": [
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "Hiakéla."
+      "orthographic": "Hiakéla"
     },
     "senses": [
       {
@@ -1243,7 +1005,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e fokotseng."
+      "orthographic": "e fokotseng"
     },
     "senses": [
       {
@@ -1264,7 +1026,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "phokolo."
+      "orthographic": "phokolo"
     },
     "senses": [
       {
@@ -1285,7 +1047,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho fépa."
+      "orthographic": "ho fépa"
     },
     "senses": [
       {
@@ -1341,27 +1103,6 @@
       }
     ],
     "entry_id": "st_CAS_F_aed515532b"
-  },
-  {
-    "headword_english": [
-      "Feign"
-    ],
-    "pos": [
-      "verb"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ho etsa yualoka ho-"
-    },
-    "senses": [
-      {
-        "definition": "ho etsa yualoka ho-",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ho etsa yualoka ho-"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_2fc61eaac5"
   },
   {
     "headword_english": [
@@ -1442,49 +1183,6 @@
   },
   {
     "headword_english": [
-      "Feminine"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "e t8ehali."
-    },
-    "senses": [
-      {
-        "definition": "e t8ehali.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "e t8ehali."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_0882df003c"
-  },
-  {
-    "headword_english": [
-      "Fence"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "motéro: v. ho etsa motéro"
-    },
-    "senses": [
-      {
-        "definition": "motéro: v. ho etsa motéro, sireletsa.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "motéro: v. ho etsa motéro",
-          "sireletsa."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_f72851e401"
-  },
-  {
-    "headword_english": [
       "Ferment"
     ],
     "pos": [
@@ -1503,29 +1201,6 @@
       }
     ],
     "entry_id": "st_CAS_F_b8aaf2149d"
-  },
-  {
-    "headword_english": [
-      "Ferocity"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "bohale bo tad. Nang mali"
-    },
-    "senses": [
-      {
-        "definition": ", bohale bo tad. Nang mali, sehlohé, soré",
-        "usage_examples": [],
-        "sesotho_term": [
-          "bohale bo tad. Nang mali",
-          "sehlohé",
-          "soré"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_2c069c7baf"
   },
   {
     "headword_english": [
@@ -1557,7 +1232,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "cheseho."
+      "orthographic": "cheseho"
     },
     "senses": [
       {
@@ -1578,7 +1253,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho lata."
+      "orthographic": "ho lata"
     },
     "senses": [
       {
@@ -1590,27 +1265,6 @@
       }
     ],
     "entry_id": "st_CAS_F_97c2ba2a76"
-  },
-  {
-    "headword_english": [
-      "Fetters"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "mahlaahlela a ho tlama ma6été"
-    },
-    "senses": [
-      {
-        "definition": "mahlaahlela a ho tlama ma6été; v. ho tla-",
-        "usage_examples": [],
-        "sesotho_term": [
-          "mahlaahlela a ho tlama ma6été"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_b364fdf2d7"
   },
   {
     "headword_english": [
@@ -1701,29 +1355,6 @@
   },
   {
     "headword_english": [
-      "Fiction"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "t&dmo. Fidelity"
-    },
-    "senses": [
-      {
-        "definition": "t&dmo. Fidelity, 1 botaepehi, bokha-bane.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "t&dmo. Fidelity",
-          "1 botaepehi",
-          "bokha-bane."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_f5b30ee151"
-  },
-  {
-    "headword_english": [
       "Fidget"
     ],
     "pos": [
@@ -1790,35 +1421,13 @@
   },
   {
     "headword_english": [
-      "Field-mouse"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "\\eboli"
-    },
-    "senses": [
-      {
-        "definition": "\\eboli, tali.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "\\eboli",
-          "tali."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_49a19595f7"
-  },
-  {
-    "headword_english": [
       "Fiend"
     ],
     "pos": [
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "sera se befileng."
+      "orthographic": "sera se befileng"
     },
     "senses": [
       {
@@ -1861,7 +1470,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "leshome le m tso e mehlano."
+      "orthographic": "leshome le m tso e mehlano"
     },
     "senses": [
       {
@@ -1882,7 +1491,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "ea bohlano."
+      "orthographic": "ea bohlano"
     },
     "senses": [
       {
@@ -1909,7 +1518,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "mashome a m hlano."
+      "orthographic": "mashome a m hlano"
     },
     "senses": [
       {
@@ -1930,7 +1539,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "feiga."
+      "orthographic": "feiga"
     },
     "senses": [
       {
@@ -1995,7 +1604,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "lethatham mokoloko."
+      "orthographic": "lethatham mokoloko"
     },
     "senses": [
       {
@@ -2016,7 +1625,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "e loketseng m ra kapa-morali motho."
+      "orthographic": "e loketseng m ra kapa-morali motho"
     },
     "senses": [
       {
@@ -2070,7 +1679,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "leloapi."
+      "orthographic": "leloapi"
     },
     "senses": [
       {
@@ -2082,28 +1691,6 @@
       }
     ],
     "entry_id": "st_CAS_F_d479b6e8cd"
-  },
-  {
-    "headword_english": [
-      "Fin"
-    ],
-    "pos": [
-      "unknown"
-    ],
-    "headword_sesotho": {
-      "orthographic": "lepheo la hispi. ‘aFinal"
-    },
-    "senses": [
-      {
-        "definition": "lepheo la hispi. ‘aFinal, adj. en yetello.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "lepheo la hispi. ‘aFinal",
-          "adj. en yetello."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_a85c8bbd6d"
   },
   {
     "headword_english": [
@@ -2224,27 +1811,6 @@
   },
   {
     "headword_english": [
-      "Firmament"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "sebaka sa le-"
-    },
-    "senses": [
-      {
-        "definition": "sebaka sa le-",
-        "usage_examples": [],
-        "sesotho_term": [
-          "sebaka sa le-"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_56e9335402"
-  },
-  {
-    "headword_english": [
       "Firiuly"
     ],
     "pos": [
@@ -2328,7 +1894,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "letsibolo."
+      "orthographic": "letsibolo"
     },
     "senses": [
       {
@@ -2349,7 +1915,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "lithakangua."
+      "orthographic": "lithakangua"
     },
     "senses": [
       {
@@ -2370,7 +1936,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "letsibolo la phoofolo."
+      "orthographic": "letsibolo la phoofolo"
     },
     "senses": [
       {
@@ -2423,7 +1989,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "motšoasi oa lihlapi."
+      "orthographic": "motšoasi oa lihlapi"
     },
     "senses": [
       {
@@ -2444,7 +2010,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "selope."
+      "orthographic": "selope"
     },
     "senses": [
       {
@@ -2465,7 +2031,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "setebele."
+      "orthographic": "setebele"
     },
     "senses": [
       {
@@ -2508,7 +2074,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "to have a fit"
+      "orthographic": "ho hlaheloa ke bohloko bo bong ka mokhoa o sa hloleheng"
     },
     "senses": [
       {
@@ -2553,7 +2119,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "hlano."
+      "orthographic": "hlano"
     },
     "senses": [
       {
@@ -2597,7 +2163,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "pali ea lehloa."
+      "orthographic": "pali ea lehloa"
     },
     "senses": [
       {
@@ -2662,7 +2228,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "lesela la boea."
+      "orthographic": "lesela la boea"
     },
     "senses": [
       {
@@ -2704,7 +2270,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho benya ho se ho-kae."
+      "orthographic": "ho benya ho se ho-kae"
     },
     "senses": [
       {
@@ -2791,7 +2357,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "ka mokhoa o hlakileng."
+      "orthographic": "ka mokhoa o hlakileng"
     },
     "senses": [
       {
@@ -2803,28 +2369,6 @@
       }
     ],
     "entry_id": "st_CAS_F_c68114146f"
-  },
-  {
-    "headword_english": [
-      "Flats"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "plur. thota"
-    },
-    "senses": [
-      {
-        "definition": "plur. thota, lehotata.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "plur. thota",
-          "lehotata."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_d0c56ef414"
   },
   {
     "headword_english": [
@@ -2856,7 +2400,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho khahlisa ka."
+      "orthographic": "ho khahlisa ka"
     },
     "senses": [
       {
@@ -2877,7 +2421,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "leseaqheme."
+      "orthographic": "leseaqheme"
     },
     "senses": [
       {
@@ -2914,27 +2458,6 @@
   },
   {
     "headword_english": [
-      "Flatulency"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "to suffer from pipitlelo."
-    },
-    "senses": [
-      {
-        "definition": "to suffer from pipitlelo.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "to suffer from pipitlelo."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_0947cce5ce"
-  },
-  {
-    "headword_english": [
       "Flavour"
     ],
     "pos": [
@@ -2962,7 +2485,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e bosula."
+      "orthographic": "e bosula"
     },
     "senses": [
       {
@@ -3005,7 +2528,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "setlama sa ho etsa masela."
+      "orthographic": "setlama sa ho etsa masela"
     },
     "senses": [
       {
@@ -3026,7 +2549,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho bua letlalo."
+      "orthographic": "ho bua letlalo"
     },
     "senses": [
       {
@@ -3047,7 +2570,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "letsetse."
+      "orthographic": "letsetse"
     },
     "senses": [
       {
@@ -3112,7 +2635,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "sehlopha sa lisepe."
+      "orthographic": "sehlopha sa lisepe"
     },
     "senses": [
       {
@@ -3133,7 +2656,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e lebelo."
+      "orthographic": "e lebelo"
     },
     "senses": [
       {
@@ -3219,7 +2742,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "to be flexible"
+      "orthographic": "ho temeka"
     },
     "senses": [
       {
@@ -3350,7 +2873,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "liplanka tsa ho kata fatshe ho ntlo."
+      "orthographic": "liplanka tsa ho kata fatshe ho ntlo"
     },
     "senses": [
       {
@@ -3371,7 +2894,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "tsebo ea ho melisa lipalesa."
+      "orthographic": "tsebo ea ho melisa lipalesa"
     },
     "senses": [
       {
@@ -3392,7 +2915,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e mokhunoana."
+      "orthographic": "e mokhunoana"
     },
     "senses": [
       {
@@ -3407,34 +2930,13 @@
   },
   {
     "headword_english": [
-      "Florin"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "chelete e etsang 2/."
-    },
-    "senses": [
-      {
-        "definition": "chelete e etsang 2/.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "chelete e etsang 2/."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_a5a024343e"
-  },
-  {
-    "headword_english": [
       "Flounder"
     ],
     "pos": [
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho poqa seretseng."
+      "orthographic": "ho poqa seretseng"
     },
     "senses": [
       {
@@ -3477,7 +2979,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho atleha."
+      "orthographic": "ho atleha"
     },
     "senses": [
       {
@@ -3498,7 +3000,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho ea kuana le mona."
+      "orthographic": "ho ea kuana le mona"
     },
     "senses": [
       {
@@ -3519,7 +3021,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "ho bua ka bonolo."
+      "orthographic": "ho bua ka bonolo"
     },
     "senses": [
       {
@@ -3540,7 +3042,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "ntho e kang metsi."
+      "orthographic": "ntho e kang metsi"
     },
     "senses": [
       {
@@ -3583,7 +3085,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "lekoliloe."
+      "orthographic": "lekoliloe"
     },
     "senses": [
       {
@@ -3677,7 +3179,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "ntsi."
+      "orthographic": "ntsi"
     },
     "senses": [
       {
@@ -3746,7 +3248,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "furu."
+      "orthographic": "furu"
     },
     "senses": [
       {
@@ -3921,7 +3423,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho thoba."
+      "orthographic": "ho thoba"
     },
     "senses": [
       {
@@ -3963,7 +3465,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho phaphatha."
+      "orthographic": "ho phaphatha"
     },
     "senses": [
       {
@@ -3984,7 +3486,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "lerato."
+      "orthographic": "lerato"
     },
     "senses": [
       {
@@ -4105,28 +3607,6 @@
   },
   {
     "headword_english": [
-      "Foolishly"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ha sethoto you speak foolishly"
-    },
-    "senses": [
-      {
-        "definition": "ha sethoto you speak foolishly, u bua kapepe.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ha sethoto you speak foolishly",
-          "u bua kapepe."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_aed3d2baef"
-  },
-  {
-    "headword_english": [
       "Foolishness"
     ],
     "pos": [
@@ -4155,7 +3635,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "leoto."
+      "orthographic": "leoto"
     },
     "senses": [
       {
@@ -4199,7 +3679,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "tsela ea batho ba maoto."
+      "orthographic": "tsela ea batho ba maoto"
     },
     "senses": [
       {
@@ -4243,7 +3723,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "lekako."
+      "orthographic": "lekako"
     },
     "senses": [
       {
@@ -4264,7 +3744,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "bokako."
+      "orthographic": "bokako"
     },
     "senses": [
       {
@@ -4583,7 +4063,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho noha."
+      "orthographic": "ho noha"
     },
     "senses": [
       {
@@ -4604,7 +4084,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho bona pele."
+      "orthographic": "ho bona pele"
     },
     "senses": [
       {
@@ -4625,7 +4105,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "ntate moholo-holo."
+      "orthographic": "ntate moholo-holo"
     },
     "senses": [
       {
@@ -4778,7 +4258,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho bolela pele."
+      "orthographic": "ho bolela pele"
     },
     "senses": [
       {
@@ -4848,7 +4328,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho senyeheloa ke ntho ka molato."
+      "orthographic": "ho senyeheloa ke ntho ka molato"
     },
     "senses": [
       {
@@ -5042,28 +4522,6 @@
   },
   {
     "headword_english": [
-      "Furaletsoeny"
-    ],
-    "pos": [
-      "unknown"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ng. Form"
-    },
-    "senses": [
-      {
-        "definition": "ng. Form, 1 \"mép6. sebopeho,",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ng. Form",
-          "1 \"mép6. sebopeho"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_0aa41dfd88"
-  },
-  {
-    "headword_english": [
       "Former"
     ],
     "pos": [
@@ -5108,34 +4566,13 @@
   },
   {
     "headword_english": [
-      "Formidable"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "e khéloha-"
-    },
-    "senses": [
-      {
-        "definition": "e khéloha-",
-        "usage_examples": [],
-        "sesotho_term": [
-          "e khéloha-"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_f6b276f201"
-  },
-  {
-    "headword_english": [
       "Fornication"
     ],
     "pos": [
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "bohtola."
+      "orthographic": "bohtola"
     },
     "senses": [
       {
@@ -5179,7 +4616,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "ka ‘nete."
+      "orthographic": "ka ‘nete"
     },
     "senses": [
       {
@@ -5250,7 +4687,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "en tla hia-ha hona yuale."
+      "orthographic": "en tla hia-ha hona yuale"
     },
     "senses": [
       {
@@ -5271,7 +4708,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "honu yuale."
+      "orthographic": "honu yuale"
     },
     "senses": [
       {
@@ -5336,7 +4773,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "veke tse peli."
+      "orthographic": "veke tse peli"
     },
     "senses": [
       {
@@ -5373,27 +4810,6 @@
   },
   {
     "headword_english": [
-      "Fortunate"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "e malimatle. e lehlohonolo."
-    },
-    "senses": [
-      {
-        "definition": "e malimatle. e lehlohonolo.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "e malimatle. e lehlohonolo."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_5d15befa44"
-  },
-  {
-    "headword_english": [
       "Fortune"
     ],
     "pos": [
@@ -5421,7 +4837,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "mashome mane."
+      "orthographic": "mashome mane"
     },
     "senses": [
       {
@@ -5433,27 +4849,6 @@
       }
     ],
     "entry_id": "st_CAS_F_e227124135"
-  },
-  {
-    "headword_english": [
-      "Forward"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ea ka pele ho ba bang. ea hlaha"
-    },
-    "senses": [
-      {
-        "definition": "ea ka pele ho ba bang. ea hlaha; v. ho utsetsa pele. Foster, ¥. ho fépa, hdlisa, rata. Foster-child, 0 nguana ea hé-lisoang ke basele ho ba-holo ba hae.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ea ka pele ho ba bang. ea hlaha"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_8e979c99f1"
   },
   {
     "headword_english": [
@@ -5528,7 +4923,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "moghibilihis mothei."
+      "orthographic": "moghibilihis mothei"
     },
     "senses": [
       {
@@ -5549,7 +4944,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho teba ha se képé ha se senyeha."
+      "orthographic": "ho teba ha se képé ha se senyeha"
     },
     "senses": [
       {
@@ -5564,34 +4959,13 @@
   },
   {
     "headword_english": [
-      "Foundling"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "nguana ea la hliloeng ke bahdlé b"
-    },
-    "senses": [
-      {
-        "definition": "nguana ea la hliloeng ke bahdlé b",
-        "usage_examples": [],
-        "sesotho_term": [
-          "nguana ea la hliloeng ke bahdlé b"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_f0caa9f455"
-  },
-  {
-    "headword_english": [
       "Fountain"
     ],
     "pos": [
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "seliba."
+      "orthographic": "seliba"
     },
     "senses": [
       {
@@ -5606,61 +4980,13 @@
   },
   {
     "headword_english": [
-      "Four"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "\"ne."
-    },
-    "senses": [
-      {
-        "definition": "\"ne.",
-        "usage_examples": [
-          {
-            "sesotho": "Ho ne ho e-na le noka e tsoang Edene e nosetsang serapa seo 'me ho tloha moo e ne e arohana e e-ba linoka tse 'nè.",
-            "english": "Now there was a river flowing out of Eʹden to water the garden, and from there it divided into four rivers.",
-            "source": "Gen2 (v1002010)"
-          }
-        ],
-        "sesotho_term": [
-          "\"ne."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_5df2d66b1b"
-  },
-  {
-    "headword_english": [
-      "Fourfooted"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "e madto | mane."
-    },
-    "senses": [
-      {
-        "definition": "e madto | mane.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "e madto | mane."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_004d5ce270"
-  },
-  {
-    "headword_english": [
       "Fourteen"
     ],
     "pos": [
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "leshome le me tso e mene."
+      "orthographic": "leshome le me tso e mene"
     },
     "senses": [
       {
@@ -5675,35 +5001,13 @@
   },
   {
     "headword_english": [
-      "Fowl"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "khoh6"
-    },
-    "senses": [
-      {
-        "definition": "khoh6, nonyana.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "khoh6",
-          "nonyana."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_b5cb14091c"
-  },
-  {
-    "headword_english": [
       "Fuivler"
     ],
     "pos": [
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "motsuasi oa lino nyana."
+      "orthographic": "motsuasi oa lino nyana"
     },
     "senses": [
       {
@@ -5724,7 +5028,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "phikoyoe."
+      "orthographic": "phikoyoe"
     },
     "senses": [
       {
@@ -5766,7 +5070,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e vobehang ha bonolo feela."
+      "orthographic": "e vobehang ha bonolo feela"
     },
     "senses": [
       {
@@ -5799,27 +5103,6 @@
       }
     ],
     "entry_id": "st_CAS_F_f44d2b3290"
-  },
-  {
-    "headword_english": [
-      "Fragrance"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "monko o mo. nate."
-    },
-    "senses": [
-      {
-        "definition": "monko o mo. nate.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "monko o mo. nate."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_2378d269d6"
   },
   {
     "headword_english": [
@@ -5895,7 +5178,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "boena."
+      "orthographic": "boena"
     },
     "senses": [
       {
@@ -5957,40 +5240,13 @@
   },
   {
     "headword_english": [
-      "Free"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "© lokdlohileng"
-    },
-    "senses": [
-      {
-        "definition": "© lokdlohileng; v. ho lok6lla, naméla, loela,; tlamélla, holla.",
-        "usage_examples": [
-          {
-            "sesotho": "Balaoli ha ba tšajoe ke batho ba etsang lintho tse ntle empa ba tšajoa ke ba etsang lintho tse mpe. Ha u sa batle ho tšaba balaoli, u 'ne u etse lintho tse ntle 'me ba tla u rorisa.",
-            "english": "For those rulers are an object of fear, not to the good deed, but to the bad. Do you want to be free of fear of the authority? Keep doing good, and you will have praise from it;",
-            "source": "Rom13 (v45013003)"
-          }
-        ],
-        "sesotho_term": [
-          "© lokdlohileng"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_d4e4221720"
-  },
-  {
-    "headword_english": [
       "Freedom"
     ],
     "pos": [
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "tokélého."
+      "orthographic": "tokélého"
     },
     "senses": [
       {
@@ -6099,7 +5355,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e atileng."
+      "orthographic": "e atileng"
     },
     "senses": [
       {
@@ -6186,7 +5442,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e ka thuhoang habonolo."
+      "orthographic": "e ka thuhoang habonolo"
     },
     "senses": [
       {
@@ -6198,27 +5454,6 @@
       }
     ],
     "entry_id": "st_CAS_F_b413e838e8"
-  },
-  {
-    "headword_english": [
-      "Friday"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "‘etsatsi la bohland."
-    },
-    "senses": [
-      {
-        "definition": "‘etsatsi la bohland.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "‘etsatsi la bohland."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_a41d351883"
   },
   {
     "headword_english": [
@@ -6310,52 +5545,6 @@
   },
   {
     "headword_english": [
-      "Frightened"
-    ],
-    "pos": [
-      "unknown"
-    ],
-    "headword_sesotho": {
-      "orthographic": "t&oha"
-    },
-    "senses": [
-      {
-        "definition": "t&oha, fe-hla mahlo, neneta. Fright{ul, adj e t&abehang, tha bisang.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "t&oha",
-          "fe-hla mahlo",
-          "neneta. Fright{ul",
-          "adj e t&abehang",
-          "tha bisang."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_87cfb2c024"
-  },
-  {
-    "headword_english": [
-      "Fringe"
-    ],
-    "pos": [
-      "unknown"
-    ],
-    "headword_sesotho": {
-      "orthographic": "phello ea ntho e kang lexela. lintsi tea eonn"
-    },
-    "senses": [
-      {
-        "definition": "phello ea ntho e kang lexela. lintsi tea eonn,",
-        "usage_examples": [],
-        "sesotho_term": [
-          "phello ea ntho e kang lexela. lintsi tea eonn"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_954a68084b"
-  },
-  {
-    "headword_english": [
       "Frisk"
     ],
     "pos": [
@@ -6383,7 +5572,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e hlokomelang litaba tse nyenyane."
+      "orthographic": "e hlokomelang litaba tse nyenyane"
     },
     "senses": [
       {
@@ -6404,7 +5593,7 @@
       "unknown"
     ],
     "headword_sesotho": {
-      "orthographic": "roko."
+      "orthographic": "roko"
     },
     "senses": [
       {
@@ -6552,7 +5741,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "moeli oa naha."
+      "orthographic": "moeli oa naha"
     },
     "senses": [
       {
@@ -6654,27 +5843,6 @@
   },
   {
     "headword_english": [
-      "Frugal"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ea yang hanye-"
-    },
-    "senses": [
-      {
-        "definition": "ea yang hanye-",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ea yang hanye-"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_13acc7668c"
-  },
-  {
-    "headword_english": [
       "Fruit"
     ],
     "pos": [
@@ -6741,7 +5909,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "sefate se beang lithdloana tae yeoang."
+      "orthographic": "sefate se beang lithdloana tae yeoang"
     },
     "senses": [
       {
@@ -6756,34 +5924,13 @@
   },
   {
     "headword_english": [
-      "Frustrate"
-    ],
-    "pos": [
-      "verb"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ho améha. tima"
-    },
-    "senses": [
-      {
-        "definition": "ho améha. tima,",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ho améha. tima"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_60dc3bf6f1"
-  },
-  {
-    "headword_english": [
       "Fry"
     ],
     "pos": [
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho pheha ka mafm halika."
+      "orthographic": "ho pheha ka mafm halika"
     },
     "senses": [
       {
@@ -6908,28 +6055,6 @@
   },
   {
     "headword_english": [
-      "Fulminate"
-    ],
-    "pos": [
-      "verb"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ho qhéma } matla a mahdlé"
-    },
-    "senses": [
-      {
-        "definition": "ho qhéma } matla a mahdlé, ho lum",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ho qhéma } matla a mahdlé",
-          "ho lum"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_37b94eba25"
-  },
-  {
-    "headword_english": [
       "Fume"
     ],
     "pos": [
@@ -6982,7 +6107,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "kabelo."
+      "orthographic": "kabelo"
     },
     "senses": [
       {
@@ -7018,78 +6143,13 @@
   },
   {
     "headword_english": [
-      "Funds"
-    ],
-    "pos": [
-      "unknown"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ke na chelet"
-    },
-    "senses": [
-      {
-        "definition": "ke na chelet",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ke na chelet"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_4b0e5cbead"
-  },
-  {
-    "headword_english": [
-      "Funeral"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "képélo. Funnel"
-    },
-    "senses": [
-      {
-        "definition": "képélo. Funnel, 1 set8elo, moo mé o fetang.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "képélo. Funnel",
-          "1 set8elo",
-          "moo mé o fetang."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_159624288b"
-  },
-  {
-    "headword_english": [
-      "Funny"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "e t8ehisang."
-    },
-    "senses": [
-      {
-        "definition": "e t8ehisang.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "e t8ehisang."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_be7cc0e36c"
-  },
-  {
-    "headword_english": [
       "Fur"
     ],
     "pos": [
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "letlalo le boéa."
+      "orthographic": "letlalo le boéa"
     },
     "senses": [
       {
@@ -7132,34 +6192,6 @@
   },
   {
     "headword_english": [
-      "Furniture"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "mesebetsi ea a. _ ntld"
-    },
-    "senses": [
-      {
-        "definition": "mesebetsi ea a. _ ntld, (ynaleka taféle, li-be tulo, ete. ) a, Furrow, n. moeli oa metsi, moeli o etsoang ka pluu, 10 ford.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "mesebetsi ea a. _ ntld",
-          "(ynaleka taféle",
-          "li-be tulo",
-          "ete. ) a",
-          "Furrow",
-          "n. moeli oa metsi",
-          "moeli o etsoang ka pluu",
-          "10 ford."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_4b6e3b8ddc"
-  },
-  {
-    "headword_english": [
       "Further"
     ],
     "pos": [
@@ -7196,32 +6228,10 @@
       "Fuss"
     ],
     "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "khathatso tabeng to tse nyenyane"
-    },
-    "senses": [
-      {
-        "definition": "khathatso tabeng to tse nyenyane, ho tlaka-D. lla; do not make such a",
-        "usage_examples": [],
-        "sesotho_term": [
-          "khathatso tabeng to tse nyenyane",
-          "ho tlaka-D. lla"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_65e1688f1f"
-  },
-  {
-    "headword_english": [
-      "Fuss"
-    ],
-    "pos": [
       "unknown"
     ],
     "headword_sesotho": {
-      "orthographic": "ke ua tlakalla LO hakalo."
+      "orthographic": "ke ua tlakalla LO hakalo"
     },
     "senses": [
       {
@@ -7276,26 +6286,5 @@
       }
     ],
     "entry_id": "st_CAS_F_503c96fb2a"
-  },
-  {
-    "headword_english": [
-      "Fy"
-    ],
-    "pos": [
-      "unknown"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ea nyatso. ue! ao!"
-    },
-    "senses": [
-      {
-        "definition": "ea nyatso. ue! ao!",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ea nyatso. ue! ao!"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_0d57810108"
   }
 ]

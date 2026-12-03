@@ -79,7 +79,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho makala ke"
     },
     "senses": [
       {
@@ -97,7 +97,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho amohela"
     },
     "senses": [
       {
@@ -151,7 +151,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho thola ngoana"
     },
     "senses": [
       {
@@ -241,7 +241,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho tsoela"
+      "orthographic": "ho tsoela pele"
     },
     "senses": [
       {
@@ -277,7 +277,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "ntho"
+      "orthographic": "ntho e tsohang e hlahela motho"
     },
     "senses": [
       {
@@ -439,7 +439,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho ama pelo"
     },
     "senses": [
       {
@@ -583,7 +583,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "ka"
+      "orthographic": "ka maoto"
     },
     "senses": [
       {
@@ -619,7 +619,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e tsohileng"
     },
     "senses": [
       {
@@ -673,7 +673,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "motšehare"
+      "orthographic": "motšehare oa mantsibōeng"
     },
     "senses": [
       {
@@ -709,7 +709,7 @@
       "preposition"
     ],
     "headword_sesotho": {
-      "orthographic": "opposition"
+      "orthographic": "ho loantsa"
     },
     "senses": [
       {
@@ -727,7 +727,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "time"
+      "orthographic": "lilemo"
     },
     "senses": [
       {
@@ -781,7 +781,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho tsukutla"
     },
     "senses": [
       {
@@ -817,7 +817,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "mahlomola"
+      "orthographic": "mahlomola a letsoalo"
     },
     "senses": [
       {
@@ -853,7 +853,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "pleasing"
+      "orthographic": "e khahlelang"
     },
     "senses": [
       {
@@ -907,7 +907,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "ka"
+      "orthographic": "ka pele"
     },
     "senses": [
       {
@@ -979,7 +979,7 @@
       "unknown"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho pheella"
     },
     "senses": [
       {
@@ -997,7 +997,7 @@
       "unknown"
     ],
     "headword_sesotho": {
-      "orthographic": "wind"
+      "orthographic": "moea"
     },
     "senses": [
       {
@@ -1027,24 +1027,6 @@
   },
   {
     "headword_english": [
-      "Alas"
-    ],
-    "pos": [
-      "unknown"
-    ],
-    "headword_sesotho": {
-      "orthographic": "yo"
-    },
-    "senses": [
-      {
-        "definition": "yo! khele!",
-        "usage_examples": []
-      }
-    ],
-    "entry_id": "st_CAS_AF_90b88aaa72"
-  },
-  {
-    "headword_english": [
       "Albino"
     ],
     "pos": [
@@ -1069,7 +1051,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e phakisang"
     },
     "senses": [
       {
@@ -1105,7 +1087,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho aelefatsa"
     },
     "senses": [
       {
@@ -1123,7 +1105,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e utloang"
     },
     "senses": [
       {
@@ -1159,7 +1141,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho khutsisa"
     },
     "senses": [
       {
@@ -1177,7 +1159,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho hlahisa"
+      "orthographic": "ho hlahisa motatolo"
     },
     "senses": [
       {
@@ -1267,7 +1249,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "salary"
+      "orthographic": "moputso"
     },
     "senses": [
       {
@@ -1303,7 +1285,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "ea"
+      "orthographic": "ea matla 'ohle"
     },
     "senses": [
       {
@@ -1321,7 +1303,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e batlile ho"
     },
     "senses": [
       {
@@ -1429,7 +1411,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "ka"
+      "orthographic": "ka lentsoe le phahamileng"
     },
     "senses": [
       {
@@ -1681,7 +1663,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho bakisa"
     },
     "senses": [
       {
@@ -1699,7 +1681,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e latehang"
     },
     "senses": [
       {
@@ -1735,7 +1717,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "limbu"
+      "orthographic": "limbu tsa ntoa"
     },
     "senses": [
       {
@@ -1789,7 +1771,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho poua"
+      "orthographic": "ho poua setho"
     },
     "senses": [
       {
@@ -1843,7 +1825,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "ntata"
+      "orthographic": "ntata-moholo"
     },
     "senses": [
       {
@@ -1861,7 +1843,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "ea"
+      "orthographic": "ea khale"
     },
     "senses": [
       {
@@ -1951,7 +1933,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e halefang"
     },
     "senses": [
       {
@@ -1969,7 +1951,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "seb"
+      "orthographic": "sebōpuoa"
     },
     "senses": [
       {
@@ -2095,7 +2077,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "ka"
+      "orthographic": "ka selemo le selemo"
     },
     "senses": [
       {
@@ -2113,7 +2095,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "ea"
+      "orthographic": "ea hanyetsang"
     },
     "senses": [
       {
@@ -2203,7 +2185,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "troubled"
+      "orthographic": "e belaelang"
     },
     "senses": [
       {
@@ -2221,7 +2203,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "mang"
+      "orthographic": "mang le mang"
     },
     "senses": [
       {
@@ -2239,7 +2221,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "kae"
+      "orthographic": "kae le kae"
     },
     "senses": [
       {
@@ -2365,7 +2347,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e bonahalang"
     },
     "senses": [
       {
@@ -2419,7 +2401,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "visible"
+      "orthographic": "ho bonahala"
     },
     "senses": [
       {
@@ -2473,7 +2455,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "takatso"
+      "orthographic": "takatso ea lijo"
     },
     "senses": [
       {
@@ -2491,7 +2473,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho etsa"
+      "orthographic": "ho etsa lehofi"
     },
     "senses": [
       {
@@ -2599,7 +2581,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "seize"
+      "orthographic": "ho tšoara"
     },
     "senses": [
       {
@@ -2635,7 +2617,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "ho chaela"
+      "orthographic": "ho chaela boka"
     },
     "senses": [
       {
@@ -2671,7 +2653,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho kholoa"
+      "orthographic": "ho kholoa ke"
     },
     "senses": [
       {
@@ -2707,7 +2689,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "pinafore"
+      "orthographic": "forokoto"
     },
     "senses": [
       {
@@ -2725,7 +2707,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho tseka"
+      "orthographic": "ho tseka taba ka lipolelo"
     },
     "senses": [
       {
@@ -2851,7 +2833,7 @@
       "unknown"
     ],
     "headword_sesotho": {
-      "orthographic": "ka"
+      "orthographic": "ka ho pota kahohle"
     },
     "senses": [
       {
@@ -2959,7 +2941,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "mothapo"
+      "orthographic": "mothapo oa mali"
     },
     "senses": [
       {
@@ -2977,7 +2959,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "oa"
+      "orthographic": "oa masene"
     },
     "senses": [
       {
@@ -2995,7 +2977,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e se nang bohlatsoa"
     },
     "senses": [
       {
@@ -3085,7 +3067,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e lihlong"
     },
     "senses": [
       {
@@ -3139,7 +3121,7 @@
       "unknown"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e robetseng"
     },
     "senses": [
       {
@@ -3157,7 +3139,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "slander"
+      "orthographic": "ho etselletsa"
     },
     "senses": [
       {
@@ -3337,7 +3319,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho beea"
+      "orthographic": "ho beea ka lihlopha"
     },
     "senses": [
       {
@@ -3373,7 +3355,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho inkela"
     },
     "senses": [
       {
@@ -3481,7 +3463,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "ho makatsa"
+      "orthographic": "ho makatsa haholo"
     },
     "senses": [
       {
@@ -3499,7 +3481,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "ka"
+      "orthographic": "ka ho kheloha"
     },
     "senses": [
       {
@@ -3517,7 +3499,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "ka"
+      "orthographic": "ka ho khaohanya"
     },
     "senses": [
       {
@@ -3553,7 +3535,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e nyoriloeng"
     },
     "senses": [
       {
@@ -3571,7 +3553,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho inyatsa"
     },
     "senses": [
       {
@@ -3589,7 +3571,7 @@
       "unknown"
     ],
     "headword_sesotho": {
-      "orthographic": "ho qala"
+      "orthographic": "ho qala motho"
     },
     "senses": [
       {
@@ -3679,7 +3661,7 @@
       "verb"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho hohela"
     },
     "senses": [
       {
@@ -3697,7 +3679,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "ea"
+      "orthographic": "ea sa tšabeng letho"
     },
     "senses": [
       {
@@ -3841,7 +3823,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "ea"
+      "orthographic": "ea lekhonatla"
     },
     "senses": [
       {
@@ -3985,7 +3967,7 @@
       "unknown"
     ],
     "headword_sesotho": {
-      "orthographic": "to"
+      "orthographic": "ho tsosa boroko"
     },
     "senses": [
       {
@@ -4021,7 +4003,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "h"
+      "orthographic": "hōle"
     },
     "senses": [
       {
@@ -4039,7 +4021,7 @@
       "noun"
     ],
     "headword_sesotho": {
-      "orthographic": "tšabo"
+      "orthographic": "tšabo e kopaneng le hlompho"
     },
     "senses": [
       {
@@ -4057,7 +4039,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e tšabehang"
     },
     "senses": [
       {
@@ -4075,7 +4057,7 @@
       "adverb"
     ],
     "headword_sesotho": {
-      "orthographic": "motsotso"
+      "orthographic": "motsotso o se okae"
     },
     "senses": [
       {
@@ -4093,7 +4075,7 @@
       "adjective"
     ],
     "headword_sesotho": {
-      "orthographic": "e"
+      "orthographic": "e thata"
     },
     "senses": [
       {

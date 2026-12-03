@@ -15168,5 +15168,229 @@
     ],
     "score": 1001.98,
     "method": "enricher_split_v1"
+  },
+  {
+    "attestation_id": "att_7c9b97b06177f375",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_45260ba00ca54f13",
+    "source_raw": "Gen1 (v1001004)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_9c1e7516e4dc5d19",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_a07326e873846d1d",
+    "source_raw": "Gen1 (v1001007)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_deb896b64912047a",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_2418bd4926a8b8c8",
+    "source_raw": "Gen2 (v1002002)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_8a54284ea157100a",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_536ec020f3d52366",
+    "source_raw": "Gen2 (v1002003)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_f682782e91921445",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_962ce4834857d9d7",
+    "source_raw": "Gen2 (v1002006)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_700ed032c774569f",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_de95ae0321c4e6e9",
+    "source_raw": "Gen2 (v1002007)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_4e2529b356c37610",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_ee7e75d1d0d43e9a",
+    "source_raw": "Gen2 (v1002010)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_ace1d3a426a69adb",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_6e6ffb1f4aec2050",
+    "source_raw": "Gen2 (v1002016)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_9446cfe5b7c1f755",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_2b26a4469a8cd84c",
+    "source_raw": "Gen2 (v1002017)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_2c026e800ab98f61",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_4b4bcd5a9221ad1f",
+    "source_raw": "Gen2 (v1002019)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_5585ef1fd18d65c6",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_db3bbb85fdc2e072",
+    "source_raw": "Gen2 (v1002022)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_7eb6f020e0a22ab8",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_c680219c79691ec0",
+    "source_raw": "Gen2 (v1002023)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_2967f6826379a739",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_ec44a9f0903dc125",
+    "source_raw": "Ps103 (v19103004)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_4cdd2cd8d1b0d0c3",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_f607a6b029285501",
+    "source_raw": "Ps103 (v19103012)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_a44fa53cb8d3a50a",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_ce537b78c90e2384",
+    "source_raw": "Rom13 (v45013003)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_eea3187c356c1ba6",
+    "sense_id": "st_CAS_F_10165ec6b9.sense_1",
+    "corpus_id": "corpus_515f55fb13ddf036",
+    "source_raw": "Rom13 (v45013011)",
+    "match_terms": [
+      "ho",
+      "ho tloha ho. Front",
+      "» —sefahleho",
+      "kapa karolo ea” sefahleho"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
   }
 ]

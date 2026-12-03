@@ -65,6 +65,43 @@ source page before re-injecting.
 spelling fixes); the draft's 17 unique keys were junk fragments. Inject only
 `_final` when both exist.
 
+## 5. Recover the headword from the definition before re-OCRing
+
+Because the full phrase is still in `senses[0].definition`, the truncated
+headwords can be recovered without another OCR pass:
+
+1. strip balanced parenthetical English glosses,
+2. take the first phrase (up to `;` or `,`),
+3. if that phrase is an English gloss (`to ...`, `pinafore`), take the next
+   phrase,
+4. keep it only if it looks like Sesotho (letters/spaces/apostrophes/hyphens,
+   ending in a vowel or `-ng`, no English words anywhere).
+
+`pipeline/historical/repair_casalis_headwords.py` implements this and writes
+unrecoverable entries to `historical/staged/staged_casalis_af_held.json`.
+Run it before injection, then sync already-injected entries with
+`--lexicon data/lexicon.json`.
+
+## 6. Merging is part of the repair
+
+Recovering a headword can turn a truncated entry into an exact duplicate of an
+entry that already exists with the full form (e.g. `Earnings`). After the sync,
+run the duplicate merger so the senses are consolidated instead of leaving two
+entries with the same `(english, sesotho)` pair:
+
+```bash
+python pipeline/export/merge_duplicate_entries.py
+```
+
+## Recovery outcome (A–F)
+
+- 1,912 of 1,977 staged A–F entries had a recoverable headword; 65 OCR-garbled
+  or truncated entries were held in `staged_casalis_af_held.json`.
+- Injection added 482 entries; 48 earlier-injected headwords were synced to
+  their full phrase; 45 now-duplicate entries were absorbed by the merger.
+- Lexicon: 8,737 → 9,174 entries; Casalis: 1,998 → 2,435.
+- `make test` 222/222; `make validate-all` reports the lexicon normalized.
+
 ## Verification checklist
 
 ```bash
