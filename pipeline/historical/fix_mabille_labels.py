@@ -11,11 +11,11 @@ source_tag takes its staged label here:
 The label is kept as source_tag, spaced as the book prints it ("v. t.", not
 "v.t."). Lines with no label that read "ho re X, ..." are idiom verbs, as in
 batch 12. Entries that hold senses from other dictionaries keep their tags.
-Batches 4 to 12 are left out: they are re-read on the page images, labels
-included (fix_mabille_batch_4.py, fix_mabille_batch_5.py,
-fix_mabille_batch_6.py, fix_mabille_batch_7.py,
-fix_mabille_batches_8_9.py, fix_mabille_batch_10.py,
-fix_mabille_batch_11.py, fix_mabille_batch_12.py).
+Batches 3 to 12 are left out: they are re-read on the page images, labels
+included (fix_mabille_batch_3.py, fix_mabille_batch_4.py,
+fix_mabille_batch_5.py, fix_mabille_batch_6.py,
+fix_mabille_batch_7.py, fix_mabille_batches_8_9.py,
+fix_mabille_batch_10.py, fix_mabille_batch_11.py, fix_mabille_batch_12.py).
 
 Also:
   - BATLA repeats Mabille's Batla (already a sense of batla) and is removed;
@@ -45,9 +45,8 @@ from fix_jacottet_headwords import _set_headword  # noqa: E402
 from fix_paroz_pos import _item  # noqa: E402
 
 STAGED = ["historical/staged/staged_demo*.json", "historical/staged/staged_mabille_a*.json",
-          "historical/staged/staged_mabille_batch_3.json",
           "historical/staged/staged_mabille_batch_1[013].json"]
-SKIP = ("st_MAB_B4_", "st_MAB_B5_", "st_MAB_B6_", "st_MAB_B7_", "st_MAB_B8_", "st_MAB_B9_", "st_MAB_B10_", "st_MAB_B11_", "st_MAB_B12_")
+SKIP = ("st_MAB_B3_", "st_MAB_B4_", "st_MAB_B5_", "st_MAB_B6_", "st_MAB_B7_", "st_MAB_B8_", "st_MAB_B9_", "st_MAB_B10_", "st_MAB_B11_", "st_MAB_B12_")
 REASON = "mabille_fragment"
 
 _POS = {
