@@ -117,6 +117,7 @@ LEX_DUPLICATES = {
     "st_CAS_L_d2516153": "st_CAS_L_4fffe46f",  # "Lade" = Laden
     "st_CAS_L_c8721f0b": "st_CAS_L_0547163f",  # "Lad'it" = Laxity
     "st_CAS_L_71b8c3d6": "st_CAS_L_857e4ce1",  # "Label" = Libel
+    "st_CAS_L_39fbd34e": "st_CAS_L_c40edecc",  # Luminary (held 'Luminarij', injected as re-read duplicate)
 }
 REASON = "casalis_duplicate"
 
@@ -175,6 +176,8 @@ def apply(lexicon, rows, held):
     senses = {s["sense_id"]: s for e in lexicon for s in e["senses"]}
     for r in rows:
         eid = r["entry_id"]
+        if eid in LEX_DUPLICATES:  # already removed from lexicon; nothing to do
+            continue
         if eid.endswith("_s1"):  # a Casalis sense merged into another entry
             s = senses[eid[:-3] + ".sense_1"]
             new = dict(s, definition_en=r["gloss"], sesotho_term=[r["sesotho"]], gloss_source=SOURCE.format(r["page"]))

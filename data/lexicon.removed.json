@@ -20775,5 +20775,49 @@
       "antonyms_st": []
     },
     "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_L_39fbd34e",
+    "headword_english": "Luminary",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntho efe le efe e bonesang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntho efe le efe e bonesang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_L_39fbd34e.sense_1",
+        "definition_en": "ntho efe le efe e bonesang.",
+        "sesotho_term": [
+          "ntho efe le efe e bonesang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.143"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
   }
 ]

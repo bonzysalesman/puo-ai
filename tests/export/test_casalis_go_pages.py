@@ -32,6 +32,8 @@ class CasalisGoPagesTests(unittest.TestCase):
         senses = {s["sense_id"]: s for e in self.lex.values() for s in e["senses"]}
         for r in self.rows:
             eid = r["entry_id"]
+            if eid in cg.LEX_DUPLICATES:  # removed from lexicon intentionally
+                continue
             s = senses[eid[:-3] + ".sense_1"] if eid.endswith("_s1") else self.lex[eid]["senses"][0]
             self.assertEqual(s["gloss_source"], cg.SOURCE.format(r["page"]))
 
