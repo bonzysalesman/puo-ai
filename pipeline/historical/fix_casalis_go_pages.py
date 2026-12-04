@@ -12,6 +12,10 @@ read so far, one row each:
 
     entry_id  PDF page  English headword  POS as printed  Sesotho headword  gloss
 
+A POS the book omits is given as "=tag" (Heretic, "=noun"); a misprinted
+label as the one meant (Hemlock, "a." -> "n."). "n. and v." (Issue, Itch)
+gives a noun and a verb item.
+
 The gloss is the whole Sesotho side as printed, its English sub-headwords in
 plain text; words broken at a line end are joined, misprints are kept
 ("hlōlōheloa,"), and so are the 1915 letters (š, ō, è). The Sesotho headword
@@ -20,7 +24,11 @@ is the first equivalent, without an English gloss in brackets.
 Row IDs:
   - an entry of the lexicon -> that entry is corrected (it must have one sense);
   - a held G-O entry (casalis_go_held.json) -> it is added under its staged ID;
-  - st_CAS_P<page>_<hash> -> an entry the OCR lost, added.
+  - st_CAS_P<page>_<hash> -> an entry the OCR lost, added;
+  - <staged ID>_s1 -> a Casalis entry merged as a sense of another entry
+    (Harp, n. inside the general Harp): only that sense is corrected.
+Held entries that repeat an entry are listed in DUPLICATES; injected entries
+that repeat one in LEX_DUPLICATES, and are recorded as removed.
 
 Usage:
   python pipeline/historical/fix_casalis_go_pages.py [--dry-run]
@@ -44,16 +52,80 @@ DERIVATION = "Historical Entry (Casalis, re-read)"
 _POS = {
     "n.": ("noun", []),
     "v.": ("verb", []),
+    "v. n.": ("verb", ["intransitive"]),
     "adj.": ("adjective", []),
     "adv.": ("adverb", []),
     "prep.": ("preposition", []),
     "conj.": ("conjunction", []),
     "interj.": ("interjection", []),
+    "int": ("interjection", []),
     "pron.": ("pronoun", []),
+    "pron. poss.": ("pronoun", ["possessive"]),
+    "pron. pers. sing.": ("pronoun", []),  # the lexicon keeps no person or number
 }
+
+# held entry: the entry it repeats. The I batch was staged from two
+# overlapping OCR passes, so some held entries are second copies of an entry
+# already in the lexicon; they go into its merged_from instead of being added.
+DUPLICATES = {
+    "st_CAS_I_2bf6f89a": "st_CAS_I_b8e0ddb3",  # "Ihisy, mokhotlo" = Ibis
+    "st_CAS_I_53e32691": "st_CAS_I_fbafc065",  # Illbred
+    "st_CAS_I_d475a35c": "st_CAS_I_64ee6b07",  # Immunity
+    "st_CAS_I_9a590e0e": "st_CAS_I_95234642",  # Impassable
+    "st_CAS_I_3bb6bc1d": "st_CAS_I_d861b171",  # Impotency
+    "st_CAS_I_43f140c2": "st_CAS_I_59b1e4d6",  # Inanition
+    "st_CAS_I_b2eec219": "st_CAS_I_8e035db4",  # Incertitude
+    "st_CAS_I_7b055948": "st_CAS_I_a4491163",  # Inch
+    "st_CAS_I_d8cd8e90": "st_CAS_I_8cbd8054",  # Inconvenient
+    "st_CAS_I_99940ab4": "st_CAS_I_65032756",  # Indebted
+    "st_CAS_I_677d2e3d": "st_CAS_I_759022c9",  # Indigestion
+    "st_CAS_I_d63c84e8": "st_CAS_I_493c4f34",  # Indispensable
+    "st_CAS_I_7e878935": "st_CAS_I_c9e22526",  # Indissoluble
+    "st_CAS_I_d2fb40b2": "st_CAS_I_a989c868",  # Inexpensive
+    "st_CAS_I_ada71bbf": "st_CAS_I_c8b659ff",  # Infection
+    "st_CAS_I_9658a2cb": "st_CAS_I_e723a2b1",  # Instruction
+    "st_CAS_I_77664ed6": "st_CAS_I_31bf3289",  # Insubordination
+    "st_CAS_I_5b02c387": "st_CAS_I_8c1a04a7",  # Interpellation
+    "st_CAS_I_f9a7a06f": "st_CAS_I_0c8b380d",  # Intolerance
+    "st_CAS_I_08fecce3": "st_CAS_I_f5679601",  # Irritation
+    "st_CAS_J_702b1da7": "st_CAS_J_ba7108b6",  # Jewel
+    "st_CAS_J_dd14d500": "st_CAS_J_a440b49b",  # June
+    "st_CAS_K_d5a3048d": "st_CAS_K_dfe3e3ba",  # Know
+    "st_CAS_K_aa36ead6": "st_CAS_K_542eb37e",  # Knowing
+    "st_CAS_L_7b63d1ae": "st_CAS_L_fc08ec73",  # Lachrymose
+    "st_CAS_L_c6dccb42": "st_CAS_L_40a61eec",  # Landlord
+    "st_CAS_L_7de3c3e1": "st_CAS_L_6a91be4a",  # Latin
+    "st_CAS_L_72a2e995": "st_CAS_L_d45fc9a2",  # Laughter
+    "st_CAS_L_13229194": "st_CAS_L_b0922c0a",  # League
+    "st_CAS_L_0d2be67e": "st_CAS_L_1c6d9d6a",  # Least
+    "st_CAS_L_191261af": "st_CAS_L_8d01ecec",  # Left-handed
+    "st_CAS_L_a6cab107": "st_CAS_L_6386cfab",  # Lenient
+    "st_CAS_L_957ce04f": "st_CAS_L_576df922",  # Lens
+    "st_CAS_L_47cd09fc": "st_CAS_L_4b493354",  # Lessen
+}
+# injected entry: the entry it repeats. Both copies reached the lexicon; the
+# second is folded into the first's merged_from and recorded as removed.
+LEX_DUPLICATES = {
+    "st_CAS_I_91ce86c3": "st_CAS_I_8f4925f3",  # Inaccuracy
+    "st_CAS_I_8106b348": "st_CAS_I_2768142c",  # Incriminate
+    "st_CAS_I_4bd2e164": "st_CAS_I_cebcfaf1",  # Indolence
+    "st_CAS_I_52e75fbf": "st_CAS_I_26d53b61",  # "In, n." = Inn
+    "st_CAS_I_7182b080": "st_CAS_I_9e14bd44",  # Intoxicate
+    "st_CAS_K_d0b338a8": "st_CAS_K_ef8368fc",  # Keeper
+    "st_CAS_K_2c260823": "st_CAS_K_9935a93a",  # "Ki" = Kin
+    "st_CAS_L_7ce12438": "st_CAS_L_a7d76880",  # "Lucky, ho hloka" = Lack
+    "st_CAS_L_d2516153": "st_CAS_L_4fffe46f",  # "Lade" = Laden
+    "st_CAS_L_c8721f0b": "st_CAS_L_0547163f",  # "Lad'it" = Laxity
+    "st_CAS_L_71b8c3d6": "st_CAS_L_857e4ce1",  # "Label" = Libel
+}
+REASON = "casalis_duplicate"
 
 
 def pos_items(label):
+    if label.startswith("="):  # no label printed: "=noun" gives the tag alone
+        return [_item(label[1:], [], None)]
+    if " and " in label:  # "n. and v.": one item per class
+        return [it for part in label.split(" and ") for it in pos_items(part)]
     tag, feats = _POS[label]
     return [_item(tag, feats, label)]
 
@@ -100,8 +172,16 @@ def apply(lexicon, rows, held):
     by_id = {e["entry_id"]: e for e in lexicon}
     changed, after = [], {}
     prev = None
+    senses = {s["sense_id"]: s for e in lexicon for s in e["senses"]}
     for r in rows:
         eid = r["entry_id"]
+        if eid.endswith("_s1"):  # a Casalis sense merged into another entry
+            s = senses[eid[:-3] + ".sense_1"]
+            new = dict(s, definition_en=r["gloss"], sesotho_term=[r["sesotho"]], gloss_source=SOURCE.format(r["page"]))
+            if new != s:
+                s.update(new)
+                changed.append(eid)
+            continue
         e = by_id.get(eid)
         if e is None:
             if not (eid in held or eid.startswith("st_CAS_P")):
@@ -118,6 +198,16 @@ def apply(lexicon, rows, held):
             if json.dumps(e, sort_keys=True) != before:
                 changed.append(eid)
         prev = eid
+    for dup, host in LEX_DUPLICATES.items():
+        if dup in by_id:
+            by_id[host].setdefault("merged_from", []).append(dup)
+            changed.append(dup)
+    lexicon = [e for e in lexicon if e["entry_id"] not in LEX_DUPLICATES]
+    for dup, host in DUPLICATES.items():
+        e = by_id[host]
+        if dup not in e.get("merged_from", []):
+            e.setdefault("merged_from", []).append(dup)
+            changed.append(dup)
     if not after:
         return lexicon, changed
     out = []
@@ -137,12 +227,14 @@ def apply(lexicon, rows, held):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--lexicon", default="data/lexicon.json")
+    p.add_argument("--removed", default="data/lexicon.removed.json")
     p.add_argument("--backup-dir", default="backups")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
     with open(args.lexicon, encoding="utf-8") as f:
         lexicon = json.load(f)
     n = len(lexicon)
+    dropped = [dict(e, removed_reason=REASON) for e in lexicon if e["entry_id"] in LEX_DUPLICATES]
     lexicon, changed = apply(lexicon, load_rows(), held_ids())
     print(f"Lexicon {n} -> {len(lexicon)}; wrote {len(changed)} entries.")
     if args.dry_run:
@@ -154,6 +246,14 @@ def main():
     with open(args.lexicon, "w", encoding="utf-8") as f:
         json.dump(lexicon, f, indent=2, ensure_ascii=False)
         f.write("\n")
+    if dropped:
+        with open(args.removed, encoding="utf-8") as f:
+            removed = json.load(f)
+        shutil.copy2(args.removed, bdir)
+        with open(args.removed, "w", encoding="utf-8") as f:
+            json.dump(removed + dropped, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+        print(f"Recorded {len(dropped)} duplicates in {args.removed}.")
     print(f"Backed up to {bdir}; wrote {args.lexicon}.")
 
 

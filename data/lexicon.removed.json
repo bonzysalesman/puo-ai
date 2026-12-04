@@ -20311,5 +20311,469 @@
       "antonyms_st": []
     },
     "removed_reason": "mabille_b11_fragment"
+  },
+  {
+    "entry_id": "st_CAS_I_91ce86c3",
+    "headword_english": "Inaccuracy",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho se tiepe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho se tiepe"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_I_91ce86c3.sense_1",
+        "definition_en": "ho se tiepe, phoso.",
+        "sesotho_term": [
+          "ho se tiepe"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_I_8106b348",
+    "headword_english": "Incriminate",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho n^osa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho n^osa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_I_8106b348.sense_1",
+        "definition_en": "ho n^osa, tla-leha, bea molato.",
+        "sesotho_term": [
+          "ho n^osa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_I_4bd2e164",
+    "headword_english": "Indolence",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "botsua",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "botsua"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_I_4bd2e164.sense_1",
+        "definition_en": "botsua.",
+        "sesotho_term": [
+          "botsua"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_I_52e75fbf",
+    "headword_english": "In",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "II. ntio ea phapohelo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "II. ntio ea phapohelo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_I_52e75fbf.sense_1",
+        "definition_en": "II. ntio ea phapohelo, hotele.",
+        "sesotho_term": [
+          "II. ntio ea phapohelo"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_I_7182b080",
+    "headword_english": "Intoxicate",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho tahisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho tahisa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_I_7182b080.sense_1",
+        "definition_en": "ho tahisa, taha ;",
+        "sesotho_term": [
+          "ho tahisa"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_K_d0b338a8",
+    "headword_english": "Keeper-",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "'nioh\")ki",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "'nioh\")ki"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_K_d0b338a8.sense_1",
+        "definition_en": "'nioh\")ki, 'maballi, moalosi.",
+        "sesotho_term": [
+          "'nioh\")ki"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_K_2c260823",
+    "headword_english": "Ki",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mofuta. leloko Kind",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mofuta. leloko Kind"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_K_2c260823.sense_1",
+        "definition_en": "11. mofuta. leloko Kind, adj e mosa, honolo. iiiolemo",
+        "sesotho_term": [
+          "mofuta. leloko Kind"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_L_7ce12438",
+    "headword_english": "Lucky",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho hloka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho hloka"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_L_7ce12438.sense_1",
+        "definition_en": "ho hloka.",
+        "sesotho_term": [
+          "ho hloka"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_L_d2516153",
+    "headword_english": "Lade",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "fiiVy e yai*aii?. o \\mv-loang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "fiiVy e yai*aii?. o \\mv-loang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_L_d2516153.sense_1",
+        "definition_en": "fiiVy e yai*aii?. o \\mv-loang",
+        "sesotho_term": [
+          "fiiVy e yai*aii?. o \\mv-loang"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_L_c8721f0b",
+    "headword_english": "Lad'it",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ii ho se tiee. ^yay",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ii ho se tiee. ^yay"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_L_c8721f0b.sense_1",
+        "definition_en": "ii ho se tiee. ^yay, V. ho bea, hlahisa, the^i ; to lay on the grou-nd, ho bea fut^e ; to lay a foundation, \\\\o thea ; to lay the table, ho teka tafole ; to lay eggs, ho beaniahe; to lay a.side, ho bea ka thoko, ho tio-hela ; to lay bare, ho senola, kuaholla ; to lay hold of, ho tsaara. Lazy adj e botsua, ca sebo-lu, sekhoba, serepha.",
+        "sesotho_term": [
+          "ii ho se tiee. ^yay"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_L_71b8c3d6",
+    "headword_english": "Label",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lengolo la ho séba motho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lengolo la ho séba motho"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_L_71b8c3d6.sense_1",
+        "definition_en": "lengolo la ho séba motho.",
+        "sesotho_term": [
+          "lengolo la ho séba motho"
+        ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
   }
 ]

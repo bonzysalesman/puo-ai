@@ -29,8 +29,11 @@ class CasalisGoPagesTests(unittest.TestCase):
         lexicon = load("lexicon.json")
         _, changed = cg.apply(lexicon, self.rows, set())
         self.assertEqual(changed, [])
+        senses = {s["sense_id"]: s for e in self.lex.values() for s in e["senses"]}
         for r in self.rows:
-            self.assertEqual(self.lex[r["entry_id"]]["senses"][0]["gloss_source"], cg.SOURCE.format(r["page"]))
+            eid = r["entry_id"]
+            s = senses[eid[:-3] + ".sense_1"] if eid.endswith("_s1") else self.lex[eid]["senses"][0]
+            self.assertEqual(s["gloss_source"], cg.SOURCE.format(r["page"]))
 
     def test_read_entries_are_no_longer_held(self):
         held = json.loads((ROOT / cg.HELD).read_text(encoding="utf-8"))
@@ -43,6 +46,9 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertEqual(halt, "(to stop) ho èma, ho re futla; n. kèmo, kemiso.")
         self.assertEqual(self.lex["st_CAS_H_4dce726d"]["headword_english"], "Hallucination")  # was held
         self.assertNotIn("Hark", self.lex["st_CAS_H_245f11bc"]["senses"][0]["definition_en"])
+        harvest = [s for s in self.lex["st_G8_003"]["senses"] if s["sense_id"] == "st_CAS_H_d8e4c44c.sense_1"]
+        self.assertEqual(harvest[0]["definition_en"], "kotulo, nako ea kotulo; v. ho kotula.")  # Hash split off
+        self.assertEqual(self.lex["st_CAS_H_48d34b44"]["headword_english"], "Haughtiness")  # was held
 
 
 if __name__ == "__main__":
