@@ -15392,5 +15392,16 @@
     ],
     "score": null,
     "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_bccf2b6ec4b0dc8d",
+    "sense_id": "st_CAS_F_5df2d66b1b.sense_1",
+    "corpus_id": "corpus_ee7e75d1d0d43e9a",
+    "source_raw": "Gen2 (v1002010)",
+    "match_terms": [
+      "'ne"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
   }
 ]

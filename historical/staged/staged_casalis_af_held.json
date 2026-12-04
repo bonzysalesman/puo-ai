@@ -47,52 +47,6 @@
   },
   {
     "headword_english": [
-      "Embroil"
-    ],
-    "pos": [
-      "verb"
-    ],
-    "headword_sesotho": {
-      "orthographic": "to"
-    },
-    "senses": [
-      {
-        "definition": "to embroil onesely ho itharetsa..",
-        "usage_examples": []
-      }
-    ],
-    "entry_id": "st_CAS_E_9ba16ba62e",
-    "recovery": {
-      "old_headword_sesotho": "to",
-      "recovered_headword_sesotho": "to embroil onesely ho itharetsa",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
-      "Emperor"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "morena"
-    },
-    "senses": [
-      {
-        "definition": "morena oa 'musc¢ _ 0 moholo.",
-        "usage_examples": []
-      }
-    ],
-    "entry_id": "st_CAS_E_c5a53e1ddf",
-    "recovery": {
-      "old_headword_sesotho": "morena",
-      "recovered_headword_sesotho": "morena oa 'musc¢ _ 0 moholo",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
       "Energetic"
     ],
     "pos": [
@@ -185,29 +139,6 @@
   },
   {
     "headword_english": [
-      "Estimate"
-    ],
-    "pos": [
-      "verb"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ho lekanya"
-    },
-    "senses": [
-      {
-        "definition": "ho lekanya thé-",
-        "usage_examples": []
-      }
-    ],
-    "entry_id": "st_CAS_E_57005b6e88",
-    "recovery": {
-      "old_headword_sesotho": "ho lekanya",
-      "recovered_headword_sesotho": "ho lekanya thé-",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
       "Even"
     ],
     "pos": [
@@ -226,29 +157,6 @@
     "recovery": {
       "old_headword_sesotho": "wdj",
       "recovered_headword_sesotho": "wdj. e lekaneng",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
-      "Eventful"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "an"
-    },
-    "senses": [
-      {
-        "definition": "an eventful da tsatsi la taba tse ngat",
-        "usage_examples": []
-      }
-    ],
-    "entry_id": "st_CAS_E_a223440970",
-    "recovery": {
-      "old_headword_sesotho": "an",
-      "recovered_headword_sesotho": "an eventful da tsatsi la taba tse ngat",
       "reason": "headword_not_recoverable_from_definition"
     }
   },
@@ -674,32 +582,6 @@
     "recovery": {
       "old_headword_sesotho": "e t&8abang",
       "recovered_headword_sesotho": "e t&8abang",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
-      "Feather"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "\\esiba ."
-    },
-    "senses": [
-      {
-        "definition": "\\esiba (pl. litsiba).",
-        "usage_examples": [],
-        "sesotho_term": [
-          "\\esiba ."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_4636dae450",
-    "recovery": {
-      "old_headword_sesotho": "\\esiba .",
-      "recovered_headword_sesotho": "\\esiba",
       "reason": "headword_not_recoverable_from_definition"
     }
   },
@@ -1157,32 +1039,6 @@
   },
   {
     "headword_english": [
-      "Forward"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "ea ka pele ho ba bang. ea hlaha"
-    },
-    "senses": [
-      {
-        "definition": "ea ka pele ho ba bang. ea hlaha; v. ho utsetsa pele. Foster, ¥. ho fépa, hdlisa, rata. Foster-child, 0 nguana ea hé-lisoang ke basele ho ba-holo ba hae.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "ea ka pele ho ba bang. ea hlaha"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_8e979c99f1",
-    "recovery": {
-      "old_headword_sesotho": "ea ka pele ho ba bang. ea hlaha",
-      "recovered_headword_sesotho": "ea ka pele ho ba bang. ea hlaha",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
       "Foundling"
     ],
     "pos": [
@@ -1209,38 +1065,6 @@
   },
   {
     "headword_english": [
-      "Four"
-    ],
-    "pos": [
-      "adjective"
-    ],
-    "headword_sesotho": {
-      "orthographic": "\"ne."
-    },
-    "senses": [
-      {
-        "definition": "\"ne.",
-        "usage_examples": [
-          {
-            "sesotho": "Ho ne ho e-na le noka e tsoang Edene e nosetsang serapa seo 'me ho tloha moo e ne e arohana e e-ba linoka tse 'nè.",
-            "english": "Now there was a river flowing out of Eʹden to water the garden, and from there it divided into four rivers.",
-            "source": "Gen2 (v1002010)"
-          }
-        ],
-        "sesotho_term": [
-          "\"ne."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_5df2d66b1b",
-    "recovery": {
-      "old_headword_sesotho": "\"ne.",
-      "recovered_headword_sesotho": "\"ne",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
       "Fourfooted"
     ],
     "pos": [
@@ -1262,33 +1086,6 @@
     "recovery": {
       "old_headword_sesotho": "e madto | mane.",
       "recovered_headword_sesotho": "e madto | mane",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
-      "Fowl"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "khoh6"
-    },
-    "senses": [
-      {
-        "definition": "khoh6, nonyana.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "khoh6",
-          "nonyana."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_b5cb14091c",
-    "recovery": {
-      "old_headword_sesotho": "khoh6",
-      "recovered_headword_sesotho": "khoh6",
       "reason": "headword_not_recoverable_from_definition"
     }
   },
@@ -1347,32 +1144,6 @@
     "recovery": {
       "old_headword_sesotho": "© lokdlohileng",
       "recovered_headword_sesotho": "© lokdlohileng",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
-      "Friday"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "‘etsatsi la bohland."
-    },
-    "senses": [
-      {
-        "definition": "‘etsatsi la bohland.",
-        "usage_examples": [],
-        "sesotho_term": [
-          "‘etsatsi la bohland."
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_a41d351883",
-    "recovery": {
-      "old_headword_sesotho": "‘etsatsi la bohland.",
-      "recovered_headword_sesotho": "‘etsatsi la bohland",
       "reason": "headword_not_recoverable_from_definition"
     }
   },
@@ -1621,33 +1392,6 @@
     "recovery": {
       "old_headword_sesotho": "mesebetsi ea a. _ ntld",
       "recovered_headword_sesotho": "mesebetsi ea a. _ ntld",
-      "reason": "headword_not_recoverable_from_definition"
-    }
-  },
-  {
-    "headword_english": [
-      "Fuss"
-    ],
-    "pos": [
-      "noun"
-    ],
-    "headword_sesotho": {
-      "orthographic": "khathatso tabeng to tse nyenyane"
-    },
-    "senses": [
-      {
-        "definition": "khathatso tabeng to tse nyenyane, ho tlaka-D. lla; do not make such a",
-        "usage_examples": [],
-        "sesotho_term": [
-          "khathatso tabeng to tse nyenyane",
-          "ho tlaka-D. lla"
-        ]
-      }
-    ],
-    "entry_id": "st_CAS_F_65e1688f1f",
-    "recovery": {
-      "old_headword_sesotho": "khathatso tabeng to tse nyenyane",
-      "recovered_headword_sesotho": "khathatso tabeng to tse nyenyane",
       "reason": "headword_not_recoverable_from_definition"
     }
   },
