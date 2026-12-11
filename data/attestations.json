@@ -1,7 +1,7 @@
 [
   {
     "attestation_id": "att_42ea46437c9247ab",
-    "sense_id": "heaven_01",
+    "sense_id": "st_L_0102.heaven_01",
     "corpus_id": "corpus_af9c9645c5999e16",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001008)",
     "match_terms": [
@@ -12,7 +12,7 @@
   },
   {
     "attestation_id": "att_a67023a981059857",
-    "sense_id": "expansion_01",
+    "sense_id": "st_S_0312.expansion_01",
     "corpus_id": "corpus_e27b8b1add2f5139",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001006)",
     "match_terms": [
@@ -23,7 +23,7 @@
   },
   {
     "attestation_id": "att_9ce33b4896d6a282",
-    "sense_id": "land_01",
+    "sense_id": "st_N_0014.land_01",
     "corpus_id": "corpus_e676a9bef91e986a",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001009)",
     "match_terms": [
@@ -34,7 +34,7 @@
   },
   {
     "attestation_id": "att_b9b3266228f7d0b4",
-    "sense_id": "sea_01",
+    "sense_id": "st_L_0215.sea_01",
     "corpus_id": "corpus_c0f62ecb0100a01c",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001021)",
     "match_terms": [
@@ -45,7 +45,7 @@
   },
   {
     "attestation_id": "att_83e2ea17d3745cb1",
-    "sense_id": "seed_01",
+    "sense_id": "st_P_0182.seed_01",
     "corpus_id": "corpus_ac95141977fd61ab",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001011)",
     "match_terms": [
@@ -56,7 +56,7 @@
   },
   {
     "attestation_id": "att_b2edf19c30578033",
-    "sense_id": "kind_01",
+    "sense_id": "st_M_0403.kind_01",
     "corpus_id": "corpus_bd6fd1c5f6f102b4",
     "source_raw": "NKJV (Romans v45013007)",
     "match_terms": [
@@ -67,7 +67,7 @@
   },
   {
     "attestation_id": "att_2f813698870363a3",
-    "sense_id": "light_source_01",
+    "sense_id": "st_M_0488.light_source_01",
     "corpus_id": "corpus_4311853eaae47d37",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001014)",
     "match_terms": [
@@ -78,7 +78,7 @@
   },
   {
     "attestation_id": "att_c0c7091c792a139b",
-    "sense_id": "sign_01",
+    "sense_id": "st_P_0301.sign_01",
     "corpus_id": "corpus_a11b67da6f08aff7",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001014)",
     "match_terms": [
@@ -89,7 +89,7 @@
   },
   {
     "attestation_id": "att_8d3e8d0fafdade83",
-    "sense_id": "star_01",
+    "sense_id": "st_N_0022.star_01",
     "corpus_id": "corpus_cee096e7744ea1c9",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001016)",
     "match_terms": [
@@ -100,7 +100,7 @@
   },
   {
     "attestation_id": "att_d3cadfedb5e8787d",
-    "sense_id": "monster_01",
+    "sense_id": "st_T_0814.monster_01",
     "corpus_id": "corpus_c0f62ecb0100a01c",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001021)",
     "match_terms": [
@@ -111,7 +111,7 @@
   },
   {
     "attestation_id": "att_dac154bac5a81d54",
-    "sense_id": "bird_01",
+    "sense_id": "st_F_0210.bird_01",
     "corpus_id": "corpus_f0a2c589897ab62a",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001020)",
     "match_terms": [
@@ -122,7 +122,7 @@
   },
   {
     "attestation_id": "att_551b30dfea908586",
-    "sense_id": "reptile_01",
+    "sense_id": "st_C_0912.reptile_01",
     "corpus_id": "corpus_a20cc4c30f386b4d",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001024)",
     "match_terms": [
@@ -133,7 +133,7 @@
   },
   {
     "attestation_id": "att_999ea6ee58dd8ac1",
-    "sense_id": "beast_01",
+    "sense_id": "st_B_0145.beast_01",
     "corpus_id": "corpus_a20cc4c30f386b4d",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001024)",
     "match_terms": [
@@ -144,7 +144,7 @@
   },
   {
     "attestation_id": "att_7beecd68e2b6a6af",
-    "sense_id": "human_01",
+    "sense_id": "st_M_0512.human_01",
     "corpus_id": "corpus_5bce7f844bf77cc3",
     "source_raw": "NKJV (Psalms v19103015)",
     "match_terms": [
@@ -155,7 +155,7 @@
   },
   {
     "attestation_id": "att_725c6198d9375556",
-    "sense_id": "image_01",
+    "sense_id": "st_I_0041.image_01",
     "corpus_id": "corpus_4933a5acac4926a3",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001026)",
     "match_terms": [
@@ -166,7 +166,7 @@
   },
   {
     "attestation_id": "att_6b2dc4c6b672011b",
-    "sense_id": "male_01",
+    "sense_id": "st_M_0082.male_01",
     "corpus_id": "corpus_6bf6a54687b0a470",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001027)",
     "match_terms": [
@@ -177,7 +177,7 @@
   },
   {
     "attestation_id": "att_9275b383bbd0bb4a",
-    "sense_id": "female_01",
+    "sense_id": "st_F_0119.female_01",
     "corpus_id": "corpus_6bf6a54687b0a470",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001027)",
     "match_terms": [
@@ -188,7 +188,7 @@
   },
   {
     "attestation_id": "att_5055dca6444527ac",
-    "sense_id": "good_01",
+    "sense_id": "st_G_0441.good_01",
     "corpus_id": "corpus_9463cc76e385ddf1",
     "source_raw": "JW Bible - Genesis 1 (Verse v1001004)",
     "match_terms": [
@@ -199,7 +199,7 @@
   },
   {
     "attestation_id": "att_a18545d0c36a00b5",
-    "sense_id": "void_01",
+    "sense_id": "st_L_0001.void_01",
     "corpus_id": "corpus_2e9bfce5791ec935",
     "source_raw": "NKJV (Romans v45013008)",
     "match_terms": [
@@ -210,7 +210,7 @@
   },
   {
     "attestation_id": "att_aa4e5ee36851a7bf",
-    "sense_id": "darkness_01",
+    "sense_id": "st_L_0002.darkness_01",
     "corpus_id": "corpus_ed10bf6b48c5d08c",
     "source_raw": "NKJV (Romans v45013012)",
     "match_terms": [
@@ -221,7 +221,7 @@
   },
   {
     "attestation_id": "att_4737b33c965cebba",
-    "sense_id": "day_01",
+    "sense_id": "st_M_0001.day_01",
     "corpus_id": "corpus_0c86744ea26d8702",
     "source_raw": "NKJV (Romans v45013013)",
     "match_terms": [
@@ -256,7 +256,7 @@
   },
   {
     "attestation_id": "att_e7d3c37f662b8833",
-    "sense_id": "sleep_01",
+    "sense_id": "st_G2_023.sleep_01",
     "corpus_id": "corpus_68fea91f85478e67",
     "source_raw": "JW Bible - Gen2 (2:21)",
     "match_terms": [
@@ -268,7 +268,7 @@
   },
   {
     "attestation_id": "att_a439caea4156e5fe",
-    "sense_id": "woman_01",
+    "sense_id": "st_G2_026.woman_01",
     "corpus_id": "corpus_6fdce7983de469e5",
     "source_raw": "JW Bible - Gen2 (2:22)",
     "match_terms": [
@@ -279,7 +279,7 @@
   },
   {
     "attestation_id": "att_dc61d95c91f2248f",
-    "sense_id": "bone_01",
+    "sense_id": "st_G2_027.bone_01",
     "corpus_id": "corpus_5eafc1779aed9278",
     "source_raw": "JW Bible - Gen2 (2:23)",
     "match_terms": [
@@ -290,7 +290,7 @@
   },
   {
     "attestation_id": "att_069d7c9146d9359c",
-    "sense_id": "leave_01",
+    "sense_id": "st_G2_028.leave_01",
     "corpus_id": "corpus_e43457c0a9b52fe9",
     "source_raw": "JW Bible - Gen2 (2:24)",
     "match_terms": [
@@ -301,7 +301,7 @@
   },
   {
     "attestation_id": "att_b911a8d5f65e81bd",
-    "sense_id": "entry_2dc7694b0e27e235.sense_1",
+    "sense_id": "entry_df9098425e46b4a2.sense_1_2",
     "corpus_id": "corpus_77546c16e6d11573",
     "source_raw": "JW Bible - Gen1 (Verse v1001001)",
     "match_terms": [
@@ -312,7 +312,7 @@
   },
   {
     "attestation_id": "att_63761b5cfc3ae49e",
-    "sense_id": "entry_c3cc66ef4394db9f.sense_1",
+    "sense_id": "entry_dc1992ecf9d43782.sense_1_2",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -323,7 +323,7 @@
   },
   {
     "attestation_id": "att_3b7ac075d27e4ce5",
-    "sense_id": "entry_b099c89ea14be469.sense_1",
+    "sense_id": "st_L_0002.sense_1",
     "corpus_id": "corpus_872a49f0943bc930",
     "source_raw": "JW Bible - Gen1 (Verse v1001004)",
     "match_terms": [
@@ -378,7 +378,7 @@
   },
   {
     "attestation_id": "att_885ee43b8c538777",
-    "sense_id": "entry_93a4464613395f77.sense_1",
+    "sense_id": "9f03664f-7fa6-4ea9-bcc8-bda576ddafbd.sense_1_2",
     "corpus_id": "corpus_560872f177edb4c6",
     "source_raw": "JW Bible - Gen1 (Verse v1001005)",
     "match_terms": [
@@ -400,7 +400,7 @@
   },
   {
     "attestation_id": "att_86c1c5e3b8c8196c",
-    "sense_id": "entry_b9625af21c5aedeb.sense_1",
+    "sense_id": "2eda52c3-01d2-4113-a44d-9a39ec726c89.sense_1_2",
     "corpus_id": "corpus_caa35d4db8b1dc39",
     "source_raw": "JW Bible - Gen1 (Verse v1001009)",
     "match_terms": [
@@ -554,7 +554,7 @@
   },
   {
     "attestation_id": "att_8fb6ed0c0689479c",
-    "sense_id": "entry_530ea76a62dc8910.sense_1",
+    "sense_id": "entry_6d584d4ef3182f9c.sense_1_2",
     "corpus_id": "corpus_872a49f0943bc930",
     "source_raw": "JW Bible - Gen1 (Verse v1001004)",
     "match_terms": [
@@ -642,7 +642,7 @@
   },
   {
     "attestation_id": "att_eeba5adda58aaa6d",
-    "sense_id": "entry_674d2bb3620875c5.sense_1",
+    "sense_id": "entry_a2f20ce8f5ba3a3f.sense_1_2",
     "corpus_id": "corpus_872a49f0943bc930",
     "source_raw": "JW Bible - Gen1 (Verse v1001004)",
     "match_terms": [
@@ -675,7 +675,7 @@
   },
   {
     "attestation_id": "att_c6e982ad28cbc86f",
-    "sense_id": "entry_5fadfc456fd8e9c7.sense_1",
+    "sense_id": "entry_a8b79a95e94fd315.sense_1_2",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -708,7 +708,7 @@
   },
   {
     "attestation_id": "att_a7c753abefa8e9b3",
-    "sense_id": "entry_4782d31a4a23bb36.sense_1",
+    "sense_id": "entry_8f222243cfd2e315.sense_1_2",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -1027,7 +1027,7 @@
   },
   {
     "attestation_id": "att_d4267c7b9863a3da",
-    "sense_id": "entry_6eebde5f7963fe80.sense_1",
+    "sense_id": "entry_ac84d9de4f8e7efc.sense_1_2",
     "corpus_id": "corpus_560872f177edb4c6",
     "source_raw": "JW Bible - Gen1 (Verse v1001005)",
     "match_terms": [
@@ -1280,7 +1280,7 @@
   },
   {
     "attestation_id": "att_dc16185f49b217c1",
-    "sense_id": "entry_fc5664838e27d347.sense_1",
+    "sense_id": "entry_0b9d08ff9c65e6b7.sense_1_2",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -1335,7 +1335,7 @@
   },
   {
     "attestation_id": "att_5dc7b5ec6cef09a5",
-    "sense_id": "entry_46cc451b304a4666.sense_1",
+    "sense_id": "entry_26f776c71d072e46.sense_1_2",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -1357,7 +1357,7 @@
   },
   {
     "attestation_id": "att_87d54bacbffbae46",
-    "sense_id": "entry_c27e37c306594356.sense_1",
+    "sense_id": "entry_fa3d3e8be0fcbfe5.sense_1_2",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -1379,7 +1379,7 @@
   },
   {
     "attestation_id": "att_34c6ab6c94182bad",
-    "sense_id": "entry_d912177dfc720d14.sense_1",
+    "sense_id": "entry_70bd75192aa98ab3.sense_1_2",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -1401,7 +1401,7 @@
   },
   {
     "attestation_id": "att_00f9d7c06e2dd6a3",
-    "sense_id": "entry_ec1a682e424cf493.sense_1",
+    "sense_id": "entry_e71b52622d3f567b.sense_1_2",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -1445,7 +1445,7 @@
   },
   {
     "attestation_id": "att_d41bbf8ff18999f2",
-    "sense_id": "entry_728fe0a87a2689b6.sense_1",
+    "sense_id": "entry_412f11ce2c075e88.sense_1_2",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -2952,7 +2952,7 @@
   },
   {
     "attestation_id": "att_1b72c0d3dd4ebe4f",
-    "sense_id": "sense_3fb66c6a4ad24ca6",
+    "sense_id": "entry_7b232aa31f0b4b98.sense_3fb66c6a4ad24ca6",
     "corpus_id": "corpus_3aff48a28b894b5e",
     "source_raw": "JW Bible - Gen1 (Verse v1001019)",
     "match_terms": [
@@ -2963,7 +2963,7 @@
   },
   {
     "attestation_id": "att_a2219b4bb0af28e7",
-    "sense_id": "entry_3f618d2a223541f3.sense_1",
+    "sense_id": "afa301c4-9a41-4f08-8ec5-4a1dbd7a3507.sense_1_2",
     "corpus_id": "corpus_f66446c7b8b598cd",
     "source_raw": "JW Bible - Gen2 (Verse v1002013)",
     "match_terms": [
@@ -2996,7 +2996,7 @@
   },
   {
     "attestation_id": "att_506ceb63998577eb",
-    "sense_id": "entry_9fae26896d370da0.sense_1",
+    "sense_id": "st_G2_027.sense_1",
     "corpus_id": "corpus_83d0a7127dc62076",
     "source_raw": "JW Bible - Gen2 (Verse v1002023)",
     "match_terms": [
@@ -3018,7 +3018,7 @@
   },
   {
     "attestation_id": "att_65127476be6c58d8",
-    "sense_id": "entry_1dbbbea99e25956e.sense_1",
+    "sense_id": "entry_230bcde8493c0c61.sense_1_2",
     "corpus_id": "corpus_f10fcc078bb6f41e",
     "source_raw": "JW Bible - Gen2 (Verse v1002003)",
     "match_terms": [
@@ -3029,7 +3029,7 @@
   },
   {
     "attestation_id": "att_4d839db09cc9cba5",
-    "sense_id": "entry_ed0b4f9ceab50843.sense_1",
+    "sense_id": "entry_230bcde8493c0c61.sense_1_3",
     "corpus_id": "corpus_f10fcc078bb6f41e",
     "source_raw": "JW Bible - Gen2 (Verse v1002003)",
     "match_terms": [
@@ -3348,7 +3348,7 @@
   },
   {
     "attestation_id": "att_a0b02487a4277d0d",
-    "sense_id": "entry_e1d0cdbc480c3efb.sense_1",
+    "sense_id": "entry_b92912ef1c7933f5.sense_1_2",
     "corpus_id": "corpus_39b8ecb6bc5250b5",
     "source_raw": "JW Bible - Ps103 (Verse v19103004)",
     "match_terms": [
@@ -3524,7 +3524,7 @@
   },
   {
     "attestation_id": "att_f66cfba6a75e9d2d",
-    "sense_id": "sense_569c34a5c155421c",
+    "sense_id": "entry_7b4077e9a04e48b1.sense_569c34a5c155421c",
     "corpus_id": "corpus_6bd30925498bcc0e",
     "source_raw": "JW Bible - Ps103 (Verse v19103006)",
     "match_terms": [
@@ -3535,7 +3535,7 @@
   },
   {
     "attestation_id": "att_0e910fe2277ce7fc",
-    "sense_id": "sense_a1f64df7eb094e0b",
+    "sense_id": "entry_853b0b526f7a4444.sense_a1f64df7eb094e0b",
     "corpus_id": "corpus_3a416250e3d084ee",
     "source_raw": "JW Bible - Ps103 (Verse v19103014)",
     "match_terms": [
@@ -3807,7 +3807,7 @@
   },
   {
     "attestation_id": "att_b429a3da5375cada",
-    "sense_id": "entry_e606d486008e6de0.sense_1",
+    "sense_id": "entry_32f9e2deadd9e417.sense_1_2",
     "corpus_id": "corpus_f66446c7b8b598cd",
     "source_raw": "JW Bible - Gen2 (Verse v1002013)",
     "match_terms": [
@@ -3961,7 +3961,7 @@
   },
   {
     "attestation_id": "att_4ddaf84427b6b347",
-    "sense_id": "entry_7689530cf27a9f49.sense_1",
+    "sense_id": "f763e5b7-78d0-4701-b75e-a4af99c2dd0b.sense_1_2",
     "corpus_id": "corpus_ed10bf6b48c5d08c",
     "source_raw": "NKJV (Romans v45013012)",
     "match_terms": [
@@ -4514,7 +4514,7 @@
   },
   {
     "attestation_id": "att_e83c495e4b02cb0a",
-    "sense_id": "entry_f720ddc47f17325d.sense_2",
+    "sense_id": "entry_8ebafd91b758cb83.sense_2_2",
     "corpus_id": "corpus_d88d92353f98cafd",
     "score": 1.0,
     "timestamp": "2026-03-15T14:25:33.126174"
@@ -4563,7 +4563,7 @@
   },
   {
     "attestation_id": "att_95bf96bcb728b13c",
-    "sense_id": "heaven_01",
+    "sense_id": "st_L_0102.heaven_01",
     "corpus_id": "corpus_8a254390778bd1c7",
     "score": 1.0,
     "timestamp": "2026-03-18T05:54:38.394740",
@@ -4601,7 +4601,7 @@
   },
   {
     "attestation_id": "att_4b928b3407a07008",
-    "sense_id": "expansion_01",
+    "sense_id": "st_S_0312.expansion_01",
     "corpus_id": "corpus_7c67cd7f317459e2",
     "score": 1.0,
     "timestamp": "2026-03-18T06:03:32.310224",
@@ -4609,7 +4609,7 @@
   },
   {
     "attestation_id": "att_d5ad906175c011bd",
-    "sense_id": "land_01",
+    "sense_id": "st_N_0014.land_01",
     "corpus_id": "corpus_fd418c81e0f2b30f",
     "score": 1.0,
     "timestamp": "2026-03-18T06:25:45.686247",
@@ -4617,7 +4617,7 @@
   },
   {
     "attestation_id": "att_08dd4ba9a2a932a8",
-    "sense_id": "sea_01",
+    "sense_id": "st_L_0215.sea_01",
     "corpus_id": "corpus_1c8867b1ae825fbb",
     "score": 1.0,
     "timestamp": "2026-03-18T06:25:45.686258",
@@ -4625,7 +4625,7 @@
   },
   {
     "attestation_id": "att_7367a0b28a49669d",
-    "sense_id": "seed_01",
+    "sense_id": "st_P_0182.seed_01",
     "corpus_id": "corpus_693adb6be76112fa",
     "score": 1.0,
     "timestamp": "2026-03-18T06:27:25.916070",
@@ -4633,7 +4633,7 @@
   },
   {
     "attestation_id": "att_e32e570ab257dd8f",
-    "sense_id": "kind_01",
+    "sense_id": "st_M_0403.kind_01",
     "corpus_id": "corpus_6d0707ca16ca1e23",
     "score": 1.0,
     "timestamp": "2026-03-18T06:27:25.916085",
@@ -4641,7 +4641,7 @@
   },
   {
     "attestation_id": "att_f0a3dd34774fa5a8",
-    "sense_id": "light_source_01",
+    "sense_id": "st_M_0488.light_source_01",
     "corpus_id": "corpus_6cb19b2cca599ca0",
     "score": 1.0,
     "timestamp": "2026-03-18T06:28:35.556586",
@@ -4649,7 +4649,7 @@
   },
   {
     "attestation_id": "att_fcc9111dc0040dbf",
-    "sense_id": "sign_01",
+    "sense_id": "st_P_0301.sign_01",
     "corpus_id": "corpus_682e8ec0a7efbcc1",
     "score": 1.0,
     "timestamp": "2026-03-18T06:28:35.556596",
@@ -4664,7 +4664,7 @@
   },
   {
     "attestation_id": "att_4b2219bb1f27b842",
-    "sense_id": "star_01",
+    "sense_id": "st_N_0022.star_01",
     "corpus_id": "corpus_cdba2031543b5e6e",
     "score": 1.0,
     "timestamp": "2026-03-18T06:28:35.556616",
@@ -4672,7 +4672,7 @@
   },
   {
     "attestation_id": "att_55005f293cd5aedf",
-    "sense_id": "monster_01",
+    "sense_id": "st_T_0814.monster_01",
     "corpus_id": "corpus_2af7dd89b9fa5ff0",
     "score": 1.0,
     "timestamp": "2026-03-18T06:29:51.506667",
@@ -4680,7 +4680,7 @@
   },
   {
     "attestation_id": "att_917e1df506b83e0a",
-    "sense_id": "bird_01",
+    "sense_id": "st_F_0210.bird_01",
     "corpus_id": "corpus_f3c6b622b128498f",
     "score": 1.0,
     "timestamp": "2026-03-18T06:29:51.506680",
@@ -4688,7 +4688,7 @@
   },
   {
     "attestation_id": "att_3db86820f188920d",
-    "sense_id": "reptile_01",
+    "sense_id": "st_C_0912.reptile_01",
     "corpus_id": "corpus_63ef5651b6540cf3",
     "score": 1.0,
     "timestamp": "2026-03-18T06:29:51.506723",
@@ -4696,7 +4696,7 @@
   },
   {
     "attestation_id": "att_d5684cfd7e24abed",
-    "sense_id": "beast_01",
+    "sense_id": "st_B_0145.beast_01",
     "corpus_id": "corpus_e0f19520259ddf70",
     "score": 1.0,
     "timestamp": "2026-03-18T06:29:51.506738",
@@ -4704,7 +4704,7 @@
   },
   {
     "attestation_id": "att_e3253e323e2da6c4",
-    "sense_id": "human_01",
+    "sense_id": "st_M_0512.human_01",
     "corpus_id": "corpus_9dafa79458605eae",
     "score": 1.0,
     "timestamp": "2026-03-18T06:30:50.511389",
@@ -4712,7 +4712,7 @@
   },
   {
     "attestation_id": "att_f71dd3934a1ac60c",
-    "sense_id": "image_01",
+    "sense_id": "st_I_0041.image_01",
     "corpus_id": "corpus_086fbf4af5bea404",
     "score": 1.0,
     "timestamp": "2026-03-18T06:30:50.511402",
@@ -4720,7 +4720,7 @@
   },
   {
     "attestation_id": "att_baed2dae2b984f8b",
-    "sense_id": "male_01",
+    "sense_id": "st_M_0082.male_01",
     "corpus_id": "corpus_2c9d66f14a6086ff",
     "score": 1.0,
     "timestamp": "2026-03-18T06:30:50.511410",
@@ -4728,7 +4728,7 @@
   },
   {
     "attestation_id": "att_a31c443af56fbd37",
-    "sense_id": "female_01",
+    "sense_id": "st_F_0119.female_01",
     "corpus_id": "corpus_971af4a1bdb124c2",
     "score": 1.0,
     "timestamp": "2026-03-18T06:30:50.511418",
@@ -4736,7 +4736,7 @@
   },
   {
     "attestation_id": "att_a07c963dacf52993",
-    "sense_id": "good_01",
+    "sense_id": "st_G_0441.good_01",
     "corpus_id": "corpus_70273581a3fc2d6a",
     "score": 1.0,
     "timestamp": "2026-03-18T06:30:50.511433",
@@ -4751,7 +4751,7 @@
   },
   {
     "attestation_id": "att_9233478a051ff0f8",
-    "sense_id": "entry_46660ac425f172fd.sense_1",
+    "sense_id": "st_L_0102.sense_1",
     "corpus_id": "corpus_e3869c1fa6f211eb",
     "score": 1.0,
     "timestamp": "2026-03-18T06:33:02.420441"
@@ -4774,35 +4774,35 @@
   },
   {
     "attestation_id": "att_960452e6ce427ea6",
-    "sense_id": "entry_d887a2986d5f801f.sense_1",
+    "sense_id": "st_G1_005.sense_1_2",
     "corpus_id": "corpus_b06ee7743640cfcc",
     "score": 1.0,
     "timestamp": "2026-03-18T06:33:02.420478"
   },
   {
     "attestation_id": "att_d2ee1c3a6fae55a1",
-    "sense_id": "entry_9ffaa61a4dddda2d.sense_1",
+    "sense_id": "st_S_0312.sense_1",
     "corpus_id": "corpus_e68664696ed5caa7",
     "score": 1.0,
     "timestamp": "2026-03-18T06:33:02.420486"
   },
   {
     "attestation_id": "att_4119d5c4f66e20e0",
-    "sense_id": "entry_4dcc62fde5459cdb.sense_1",
+    "sense_id": "st_L_0215.sense_1",
     "corpus_id": "corpus_ade23f97cce71a87",
     "score": 1.0,
     "timestamp": "2026-03-18T06:33:02.420494"
   },
   {
     "attestation_id": "att_132134abb26b6793",
-    "sense_id": "entry_70ccac430f244d96.sense_1",
+    "sense_id": "st_P_0182.sense_1",
     "corpus_id": "corpus_3335f1f46b04f37d",
     "score": 1.0,
     "timestamp": "2026-03-18T06:33:02.420502"
   },
   {
     "attestation_id": "att_893388b920da853f",
-    "sense_id": "entry_ad6da2be6a6e0d9d.sense_1",
+    "sense_id": "st_T_0814.sense_1",
     "corpus_id": "corpus_da6b6035ad5d5f23",
     "score": 1.0,
     "timestamp": "2026-03-18T06:33:02.420511"
@@ -4816,7 +4816,7 @@
   },
   {
     "attestation_id": "att_d1816f0d7ddb5d8e",
-    "sense_id": "entry_c716b6608e051969.sense_1",
+    "sense_id": "st_G_0441.sense_1",
     "corpus_id": "corpus_405573a5e2434c47",
     "score": 1.0,
     "timestamp": "2026-03-18T06:33:02.420528"
@@ -4830,14 +4830,14 @@
   },
   {
     "attestation_id": "att_4f967fb88e05296f",
-    "sense_id": "entry_4e52e05216ae450f.sense_1",
+    "sense_id": "entry_ee7adef815ad7126.sense_1_2",
     "corpus_id": "corpus_81549916a1393fe2",
     "score": 1.0,
     "timestamp": "2026-03-18T06:37:23.542290"
   },
   {
     "attestation_id": "att_c9ad96ec0c91ff03",
-    "sense_id": "entry_3973162b490aac19.sense_1",
+    "sense_id": "st_G2_027.sense_1_2",
     "corpus_id": "corpus_72cc5258eabcd2b4",
     "score": 1.0,
     "timestamp": "2026-03-18T06:37:23.542304"
@@ -4859,7 +4859,7 @@
   },
   {
     "attestation_id": "att_91ff860613f6172e",
-    "sense_id": "entry_1ba7c1f8ab792bc3.sense_1",
+    "sense_id": "entry_419415cdae748f40.sense_1_2",
     "corpus_id": "corpus_4d1475a15102e739",
     "score": 1.0,
     "timestamp": "2026-03-18T06:39:06.684572"
@@ -4888,7 +4888,7 @@
   },
   {
     "attestation_id": "att_93f6cc71b35c45ba",
-    "sense_id": "entry_dc512dde19aed93e.sense_1",
+    "sense_id": "entry_884f7396f2187acb.sense_1_3",
     "corpus_id": "corpus_58aa280c51c84124",
     "score": 1.0,
     "timestamp": "2026-03-18T06:42:24.402019"
@@ -4916,7 +4916,7 @@
   },
   {
     "attestation_id": "att_21486c5b1e68078c",
-    "sense_id": "entry_7548da6072d1c9bd.sense_1",
+    "sense_id": "entry_dd49900daa6f2752.sense_1_2",
     "corpus_id": "corpus_8941d603ae1cedfd",
     "score": 1.0,
     "timestamp": "2026-03-18T06:42:24.402058"
@@ -4993,14 +4993,14 @@
   },
   {
     "attestation_id": "att_91992b4ce7e91181",
-    "sense_id": "entry_f69b433cc76f6b73.sense_1",
+    "sense_id": "st_G2_011.sense_1_2",
     "corpus_id": "corpus_4c1bd85f73b08c57",
     "score": 1.0,
     "timestamp": "2026-03-18T06:48:46.989683"
   },
   {
     "attestation_id": "att_f028b67a4860e041",
-    "sense_id": "cultivate_01",
+    "sense_id": "st_G2_009.cultivate_01",
     "corpus_id": "corpus_dcab42e8654ea281",
     "score": 1.0,
     "timestamp": "2026-03-18T06:51:30.858679",
@@ -5043,14 +5043,14 @@
   },
   {
     "attestation_id": "att_0a416531e34e6eb5",
-    "sense_id": "st_G2_015.sense_1",
+    "sense_id": "st_G2_027.sense_1_3",
     "corpus_id": "corpus_6e12c630584fbbb1",
     "score": 1.0,
     "timestamp": "2026-03-18T06:54:03.955006"
   },
   {
     "attestation_id": "att_9374c5e53bbd4bbb",
-    "sense_id": "shame_01",
+    "sense_id": "st_G2_016.shame_01",
     "corpus_id": "corpus_ac65136891f2157c",
     "score": 1.0,
     "timestamp": "2026-03-18T06:54:03.955153",
@@ -5094,7 +5094,7 @@
   },
   {
     "attestation_id": "att_52dd690777ee9884",
-    "sense_id": "serpent_01",
+    "sense_id": "st_G3_001.serpent_01",
     "corpus_id": "corpus_ca122ea23006c7c3",
     "score": 1.0,
     "timestamp": "2026-03-18T07:01:14.405602",
@@ -5130,7 +5130,7 @@
   },
   {
     "attestation_id": "att_aef49b42b09df65a",
-    "sense_id": "curse_01",
+    "sense_id": "st_G3_006.curse_01",
     "corpus_id": "corpus_ef4d52e8baca9d4c",
     "score": 1.0,
     "timestamp": "2026-03-18T07:01:14.407015",
@@ -5292,7 +5292,7 @@
   },
   {
     "attestation_id": "att_dc7ffb0eee9e7485",
-    "sense_id": "beget_01",
+    "sense_id": "st_G5_002.beget_01",
     "corpus_id": "corpus_08784a316be26ca5",
     "score": 1.0,
     "timestamp": "2026-03-18T07:12:33.035553",
@@ -5321,7 +5321,7 @@
   },
   {
     "attestation_id": "att_1cb12733859df1eb",
-    "sense_id": "flood_01",
+    "sense_id": "st_G6_002.flood_01",
     "corpus_id": "corpus_a1b464cb2280e28d",
     "score": 1.0,
     "timestamp": "2026-03-18T07:13:30.330265",
@@ -5441,7 +5441,7 @@
   },
   {
     "attestation_id": "att_392c854e2aaccd51",
-    "sense_id": "harvest_01",
+    "sense_id": "st_G8_003.harvest_01",
     "corpus_id": "corpus_cb08f50e6f6e9f45",
     "score": 1.0,
     "timestamp": "2026-03-18T07:21:20.259563",
@@ -5561,7 +5561,7 @@
   },
   {
     "attestation_id": "att_e59cf244bf6a4850",
-    "sense_id": "border_01",
+    "sense_id": "st_G10_004.border_01",
     "corpus_id": "corpus_ab2cff8b055d4f66",
     "score": 1.0,
     "timestamp": "2026-03-20T13:16:02.462945",
@@ -5660,7 +5660,7 @@
   },
   {
     "attestation_id": "att_1b360e738835050b",
-    "sense_id": "sojourner_01",
+    "sense_id": "st_G12_003.sojourner_01",
     "corpus_id": "corpus_45049807fd97c11f",
     "score": 1.0,
     "timestamp": "2026-03-20T13:25:47.616177",
@@ -5724,7 +5724,7 @@
   },
   {
     "attestation_id": "att_8d5dfa7dc8fedeb1",
-    "sense_id": "kin_01",
+    "sense_id": "st_G13_004.kin_01",
     "corpus_id": "corpus_11d99e8a7489e31d",
     "score": 1.0,
     "timestamp": "2026-03-20T13:37:50.750694",
@@ -5739,7 +5739,7 @@
   },
   {
     "attestation_id": "att_e280a3db90e5f10b",
-    "sense_id": "direction_01",
+    "sense_id": "st_G13_006.direction_01",
     "corpus_id": "corpus_f0190ae44eae03ff",
     "score": 1.0,
     "timestamp": "2026-03-20T13:37:50.751362",
@@ -5754,7 +5754,7 @@
   },
   {
     "attestation_id": "att_cb81633f3319c9b4",
-    "sense_id": "metal_01",
+    "sense_id": "st_G13_008.metal_01",
     "corpus_id": "corpus_f63645ff814e8297",
     "score": 1.0,
     "timestamp": "2026-03-20T13:37:50.752053",
@@ -5776,7 +5776,7 @@
   },
   {
     "attestation_id": "att_6a5b78762578aeed",
-    "sense_id": "st_G13_011.sense_1",
+    "sense_id": "entry_884f7396f2187acb.sense_1_4",
     "corpus_id": "corpus_3ad75919946319c8",
     "score": 1.0,
     "timestamp": "2026-03-20T13:37:50.753864"
@@ -5952,7 +5952,7 @@
   },
   {
     "attestation_id": "att_eb3ae0021083adb0",
-    "sense_id": "symbol_01",
+    "sense_id": "st_G15_EX_007.symbol_01",
     "corpus_id": "corpus_f20dffc8edae6da2",
     "score": 1.0,
     "timestamp": "2026-03-20T14:23:45.603458",
@@ -6430,7 +6430,7 @@
   },
   {
     "attestation_id": "att_b4278fa2c02bf89f",
-    "sense_id": "euphemism_01",
+    "sense_id": "st_G19_EX_03.euphemism_01",
     "corpus_id": "corpus_3a5f1e4fcdbc7e57",
     "source_raw": "Genese 19:5 (JW/NKJV)",
     "match_terms": [
@@ -6480,7 +6480,7 @@
   },
   {
     "attestation_id": "att_1e0921dcf489c578",
-    "sense_id": "action_02",
+    "sense_id": "st_G20_EX_07.action_02",
     "corpus_id": "corpus_d179905574ed0a0c",
     "source_raw": "Genesis 22",
     "match_terms": [
@@ -6491,7 +6491,7 @@
   },
   {
     "attestation_id": "att_e5f9a3251666baac",
-    "sense_id": "domestic_01",
+    "sense_id": "st_G19_EX_02.domestic_01",
     "corpus_id": "corpus_7334463ab361e8d1",
     "source_raw": "Genese 19:3 (JW/NKJV)",
     "match_terms": [
@@ -6516,7 +6516,7 @@
   },
   {
     "attestation_id": "att_e784954f63409307",
-    "sense_id": "medical_01",
+    "sense_id": "st_G19_EX_05.medical_01",
     "corpus_id": "corpus_5da638ee5c822310",
     "source_raw": "Genese 19:11 (JW/NKJV)",
     "match_terms": [
@@ -6540,7 +6540,7 @@
   },
   {
     "attestation_id": "att_a08389f935f757c9",
-    "sense_id": "geography_01",
+    "sense_id": "st_G19_EX_08.geography_01",
     "corpus_id": "corpus_e6b2bff7b55639df",
     "source_raw": "Genese 19:17 (JW/NKJV)",
     "match_terms": [
@@ -6564,7 +6564,7 @@
   },
   {
     "attestation_id": "att_f2361e2e90e27145",
-    "sense_id": "family_01",
+    "sense_id": "st_G19_EX_11.family_01",
     "corpus_id": "corpus_e7274ba8f3b5bfb4",
     "source_raw": "Genese 19:37 (JW/NKJV)",
     "match_terms": [
@@ -6600,7 +6600,7 @@
   },
   {
     "attestation_id": "att_98e50ed113f2d4bc",
-    "sense_id": "anatomy_01",
+    "sense_id": "st_G20_EX_09.anatomy_01",
     "corpus_id": "corpus_5d742c47003991f6",
     "source_raw": "Genese 20:18 (JW/NKJV)",
     "match_terms": [
@@ -6635,7 +6635,7 @@
   },
   {
     "attestation_id": "att_aafde65105eca2d5",
-    "sense_id": "moral_02",
+    "sense_id": "st_G20_EX_06.moral_02",
     "corpus_id": "corpus_d0ac615daa1676a9",
     "source_raw": "Genese 20:11 (JW/NKJV)",
     "match_terms": [
@@ -6659,7 +6659,7 @@
   },
   {
     "attestation_id": "att_c1596b67856fef6d",
-    "sense_id": "milestone_01",
+    "sense_id": "st_G21_EX_02.milestone_01",
     "corpus_id": "corpus_e28d1ec8aac91167",
     "source_raw": "Genesis 21",
     "match_terms": [
@@ -6670,7 +6670,7 @@
   },
   {
     "attestation_id": "att_4562db90a2d9247a",
-    "sense_id": "skill_01",
+    "sense_id": "st_G21_EX_07.skill_01",
     "corpus_id": "corpus_e65302c0cf7060a2",
     "source_raw": "Genesis 21",
     "match_terms": [
@@ -6758,7 +6758,7 @@
   },
   {
     "attestation_id": "att_d22e24019cfa5c2d",
-    "sense_id": "entry_3c3519054fcb3e56.sense_1",
+    "sense_id": "st_G2_002.sense_1_2",
     "corpus_id": "corpus_0260da01db193f7f",
     "source_raw": "JW Bible - Gen2 (Verse v1002006)",
     "match_terms": [
@@ -6824,7 +6824,7 @@
   },
   {
     "attestation_id": "att_194c205d8989371d",
-    "sense_id": "entry_541fc8b908565b12.sense_1",
+    "sense_id": "entry_4c14329cb4d5fd8a.sense_1_2",
     "corpus_id": "corpus_f10fcc078bb6f41e",
     "source_raw": "JW Bible - Gen2 (Verse v1002003)",
     "match_terms": [
@@ -6835,7 +6835,7 @@
   },
   {
     "attestation_id": "att_5d1d03cabd48e838",
-    "sense_id": "commerce_01",
+    "sense_id": "st_G23_EX_05.commerce_01",
     "corpus_id": "corpus_8f07c23da204fa79",
     "source_raw": "Genesis 23",
     "match_terms": [
@@ -6846,7 +6846,7 @@
   },
   {
     "attestation_id": "att_0ab299115cd505e3",
-    "sense_id": "legal_03",
+    "sense_id": "st_G23_EX_06.legal_03",
     "corpus_id": "corpus_890cf200e8e314cb",
     "source_raw": "Genesis 23",
     "match_terms": [
@@ -6905,7 +6905,7 @@
   },
   {
     "attestation_id": "att_782d9072367d6a6c",
-    "sense_id": "agr_01",
+    "sense_id": "st_G24_EX_07.agr_01",
     "corpus_id": "corpus_620022b12ecfea34",
     "source_raw": "Genesis 24",
     "match_terms": [
@@ -6928,7 +6928,7 @@
   },
   {
     "attestation_id": "att_a21b80a395ad2211",
-    "sense_id": "psy_01",
+    "sense_id": "st_G24_EX_09.psy_01",
     "corpus_id": "corpus_33f53b1a2a394001",
     "source_raw": "Genesis 24",
     "match_terms": [
@@ -6939,7 +6939,7 @@
   },
   {
     "attestation_id": "att_9fdda5de8fdeb40d",
-    "sense_id": "obj_04",
+    "sense_id": "st_G24_EX_10.obj_04",
     "corpus_id": "corpus_b14d0cc7ed3209f0",
     "source_raw": "Genesis 24",
     "match_terms": [
@@ -7010,7 +7010,7 @@
   },
   {
     "attestation_id": "att_cd1b0d47c3dea988",
-    "sense_id": "nat_02",
+    "sense_id": "st_G26_EX_03.nat_02",
     "corpus_id": "corpus_b152ce5978c439a8",
     "source_raw": "Genesis 29",
     "match_terms": [
@@ -7021,7 +7021,7 @@
   },
   {
     "attestation_id": "att_8a1cfed7984b9714",
-    "sense_id": "sens_01",
+    "sense_id": "st_G27_EX_01.sens_01",
     "corpus_id": "corpus_004ef8361428cd6a",
     "source_raw": "Genesis 29",
     "match_terms": [
@@ -7068,7 +7068,7 @@
   },
   {
     "attestation_id": "att_05a361ceaf3b1fa3",
-    "sense_id": "met_02",
+    "sense_id": "st_G28_EX_06.met_02",
     "corpus_id": "corpus_8fb40bd41daeb41f",
     "source_raw": "Genesis 29",
     "match_terms": [
@@ -7079,7 +7079,7 @@
   },
   {
     "attestation_id": "att_71d53fbd2f78ba2a",
-    "sense_id": "loc_01",
+    "sense_id": "st_G28_EX_08.loc_01",
     "corpus_id": "corpus_d4e916c6b25c2289",
     "source_raw": "Genesis 29",
     "match_terms": [
@@ -7090,7 +7090,7 @@
   },
   {
     "attestation_id": "att_58b66b334d8f00fe",
-    "sense_id": "quant_02",
+    "sense_id": "st_G28_EX_10.quant_02",
     "corpus_id": "corpus_d08000bd41b8db44",
     "source_raw": "Genesis 29",
     "match_terms": [
@@ -7125,7 +7125,7 @@
   },
   {
     "attestation_id": "att_a9e295959502db03",
-    "sense_id": "soc_03",
+    "sense_id": "st_G29_EX_05.soc_03",
     "corpus_id": "corpus_df7398d47134bf85",
     "source_raw": "Genesis 29",
     "match_terms": [
@@ -7171,20 +7171,8 @@
     "relinked_from": "state_01"
   },
   {
-    "attestation_id": "att_f56ecab0af11e97e",
-    "sense_id": "st_G22_EX_04.rel_02",
-    "corpus_id": "corpus_23276d56600a4b58",
-    "source_raw": "Genesis 22",
-    "match_terms": [
-      "aletare"
-    ],
-    "score": 1.0,
-    "method": "manual_injection_v1",
-    "relinked_from": "rel_02"
-  },
-  {
     "attestation_id": "att_6a9baed43c26222e",
-    "sense_id": "ani_01",
+    "sense_id": "st_G22_EX_06.ani_01",
     "corpus_id": "corpus_38c96eeae206af7d",
     "source_raw": "Genesis 22",
     "match_terms": [
@@ -7219,7 +7207,7 @@
   },
   {
     "attestation_id": "att_70929bc78dc66610",
-    "sense_id": "obj_03",
+    "sense_id": "st_G24_EX_06.obj_03",
     "corpus_id": "corpus_51851410cd9be57b",
     "source_raw": "Genesis 24",
     "match_terms": [
@@ -7230,7 +7218,7 @@
   },
   {
     "attestation_id": "att_5e9300e87bb4c9ec",
-    "sense_id": "create_01",
+    "sense_id": "st_C_0088.create_01",
     "corpus_id": "corpus_4897c2e048f998f3",
     "source_raw": "",
     "match_terms": [
@@ -7241,7 +7229,7 @@
   },
   {
     "attestation_id": "att_adfec5ca34d73d45",
-    "sense_id": "cultivate_01",
+    "sense_id": "st_G2_009.cultivate_01",
     "corpus_id": "corpus_4c14caaf815c878d",
     "source_raw": "",
     "match_terms": [
@@ -7252,7 +7240,7 @@
   },
   {
     "attestation_id": "att_edc9244a95a8131f",
-    "sense_id": "shame_01",
+    "sense_id": "st_G2_016.shame_01",
     "corpus_id": "corpus_a52f1669d23e2dfd",
     "source_raw": "",
     "match_terms": [
@@ -7263,7 +7251,7 @@
   },
   {
     "attestation_id": "att_fbfd424304f0688a",
-    "sense_id": "serpent_01",
+    "sense_id": "st_G3_001.serpent_01",
     "corpus_id": "corpus_c151b8f1cb2a002e",
     "source_raw": "",
     "match_terms": [
@@ -7274,7 +7262,7 @@
   },
   {
     "attestation_id": "att_72529bae4d30d85d",
-    "sense_id": "curse_01",
+    "sense_id": "st_G3_006.curse_01",
     "corpus_id": "corpus_1de1b09a619e7722",
     "source_raw": "",
     "match_terms": [
@@ -7285,7 +7273,7 @@
   },
   {
     "attestation_id": "att_b0e0e990c112a4a0",
-    "sense_id": "beget_01",
+    "sense_id": "st_G5_002.beget_01",
     "corpus_id": "corpus_4748121b38532376",
     "source_raw": "",
     "match_terms": [
@@ -7308,7 +7296,7 @@
   },
   {
     "attestation_id": "att_979bbe85a50effb0",
-    "sense_id": "flood_01",
+    "sense_id": "st_G6_002.flood_01",
     "corpus_id": "corpus_21370eed1cdbbe64",
     "source_raw": "",
     "match_terms": [
@@ -7319,7 +7307,7 @@
   },
   {
     "attestation_id": "att_fb98af8e25470f42",
-    "sense_id": "cubit_01",
+    "sense_id": "st_G6_004.cubit_01",
     "corpus_id": "corpus_9e9f7b471004517e",
     "source_raw": "",
     "match_terms": [
@@ -7330,7 +7318,7 @@
   },
   {
     "attestation_id": "att_5b6f3eb2c39d958a",
-    "sense_id": "harvest_01",
+    "sense_id": "st_G8_003.harvest_01",
     "corpus_id": "corpus_09527023c1d4f249",
     "source_raw": "",
     "match_terms": [
@@ -7341,7 +7329,7 @@
   },
   {
     "attestation_id": "att_7362e0c9cd6ab404",
-    "sense_id": "border_01",
+    "sense_id": "st_G10_004.border_01",
     "corpus_id": "corpus_e9bceaf7fbd32cfd",
     "source_raw": "",
     "match_terms": [
@@ -7352,7 +7340,7 @@
   },
   {
     "attestation_id": "att_690222bbe9de6487",
-    "sense_id": "sojourner_01",
+    "sense_id": "st_G12_003.sojourner_01",
     "corpus_id": "corpus_94f9c4bf273d88d6",
     "source_raw": "",
     "match_terms": [
@@ -7363,7 +7351,7 @@
   },
   {
     "attestation_id": "att_4f034a4bce21137a",
-    "sense_id": "kin_01",
+    "sense_id": "st_G13_004.kin_01",
     "corpus_id": "corpus_121b2ec0410a8b3a",
     "source_raw": "",
     "match_terms": [
@@ -7386,7 +7374,7 @@
   },
   {
     "attestation_id": "att_6f4834d55e8c846c",
-    "sense_id": "direction_01",
+    "sense_id": "st_G13_006.direction_01",
     "corpus_id": "corpus_51b2d34a1495edb9",
     "source_raw": "",
     "match_terms": [
@@ -7397,7 +7385,7 @@
   },
   {
     "attestation_id": "att_faf512b358ec5410",
-    "sense_id": "metal_01",
+    "sense_id": "st_G13_008.metal_01",
     "corpus_id": "corpus_b7c5c3723a7db76d",
     "source_raw": "",
     "match_terms": [
@@ -7408,7 +7396,7 @@
   },
   {
     "attestation_id": "att_2643e816f0be9eb5",
-    "sense_id": "ruler_01",
+    "sense_id": "st_G14_EX_001.ruler_01",
     "corpus_id": "corpus_7181e24d872dc90b",
     "source_raw": "",
     "match_terms": [
@@ -7419,7 +7407,7 @@
   },
   {
     "attestation_id": "att_adef1e4e26b24acc",
-    "sense_id": "treaty_01",
+    "sense_id": "st_G14_EX_002.treaty_01",
     "corpus_id": "corpus_123238ac35a79d37",
     "source_raw": "",
     "match_terms": [
@@ -7442,7 +7430,7 @@
   },
   {
     "attestation_id": "att_a019e435d88a93e0",
-    "sense_id": "redeem_01",
+    "sense_id": "st_G14_EX_005.redeem_01",
     "corpus_id": "corpus_015169337268ad0c",
     "source_raw": "",
     "match_terms": [
@@ -7453,7 +7441,7 @@
   },
   {
     "attestation_id": "att_92e590e038674005",
-    "sense_id": "tithe_01",
+    "sense_id": "st_G14_EX_007.tithe_01",
     "corpus_id": "corpus_45c2c453a89d0d65",
     "source_raw": "",
     "match_terms": [
@@ -7464,7 +7452,7 @@
   },
   {
     "attestation_id": "att_e7aa11b9b5148281",
-    "sense_id": "inheritance_01",
+    "sense_id": "st_G15_003.inheritance_01",
     "corpus_id": "corpus_b68bdc826792a1d0",
     "source_raw": "",
     "match_terms": [
@@ -7475,7 +7463,7 @@
   },
   {
     "attestation_id": "att_a486d1cb1809f406",
-    "sense_id": "oppression_01",
+    "sense_id": "st_G15_004.oppression_01",
     "corpus_id": "corpus_af7ea2b4e9299750",
     "source_raw": "",
     "match_terms": [
@@ -7498,7 +7486,7 @@
   },
   {
     "attestation_id": "att_771ec6ea7d1093be",
-    "sense_id": "symbol_01",
+    "sense_id": "st_G15_EX_007.symbol_01",
     "corpus_id": "corpus_d1b3758f630da081",
     "source_raw": "",
     "match_terms": [
@@ -7521,7 +7509,7 @@
   },
   {
     "attestation_id": "att_a675e0b4b8787b80",
-    "sense_id": "reward_01",
+    "sense_id": "st_G15_C04.reward_01",
     "corpus_id": "corpus_9bfd04eb25157518",
     "source_raw": "",
     "match_terms": [
@@ -7532,7 +7520,7 @@
   },
   {
     "attestation_id": "att_370493cad0aa4a3e",
-    "sense_id": "authority_01",
+    "sense_id": "st_G15_C05.authority_01",
     "corpus_id": "corpus_7fbc7e3ddf306034",
     "source_raw": "",
     "match_terms": [
@@ -7591,7 +7579,7 @@
   },
   {
     "attestation_id": "att_95c1dc6ec8dd38c8",
-    "sense_id": "symbol_02",
+    "sense_id": "st_G15_C25.symbol_02",
     "corpus_id": "corpus_6e6608356b55e7b2",
     "source_raw": "",
     "match_terms": [
@@ -7602,7 +7590,7 @@
   },
   {
     "attestation_id": "att_f47abe8fd34965a4",
-    "sense_id": "servant_01",
+    "sense_id": "st_G16_001.servant_01",
     "corpus_id": "corpus_210d1338a98ec22b",
     "source_raw": "",
     "match_terms": [
@@ -7613,7 +7601,7 @@
   },
   {
     "attestation_id": "att_9be5479ac32b0f92",
-    "sense_id": "contempt_01",
+    "sense_id": "st_G16_002.contempt_01",
     "corpus_id": "corpus_f94756e26aa63903",
     "source_raw": "",
     "match_terms": [
@@ -7624,7 +7612,7 @@
   },
   {
     "attestation_id": "att_864a97c3a8f34801",
-    "sense_id": "harshness_01",
+    "sense_id": "st_G16_003.harshness_01",
     "corpus_id": "corpus_6639fab9cc78fcd8",
     "source_raw": "",
     "match_terms": [
@@ -7635,7 +7623,7 @@
   },
   {
     "attestation_id": "att_8fc8ee8e82c4a356",
-    "sense_id": "submission_01",
+    "sense_id": "st_G16_004.submission_01",
     "corpus_id": "corpus_d70520dbc84224c8",
     "source_raw": "",
     "match_terms": [
@@ -7646,7 +7634,7 @@
   },
   {
     "attestation_id": "att_cc5d58c57e6a675a",
-    "sense_id": "title_01",
+    "sense_id": "st_G16_006.title_01",
     "corpus_id": "corpus_b2aca3ccc4e12d93",
     "source_raw": "",
     "match_terms": [
@@ -7705,7 +7693,7 @@
   },
   {
     "attestation_id": "att_be885fa444fad014",
-    "sense_id": "political_01",
+    "sense_id": "st_G17_C10.political_01",
     "corpus_id": "corpus_ffbff255525a741b",
     "source_raw": "",
     "match_terms": [
@@ -7776,7 +7764,7 @@
   },
   {
     "attestation_id": "att_ba9e0276578c9720",
-    "sense_id": "euphemism_01",
+    "sense_id": "st_G19_EX_03.euphemism_01",
     "corpus_id": "corpus_51bb79ffebcff469",
     "source_raw": "",
     "match_terms": [
@@ -7835,7 +7823,7 @@
   },
   {
     "attestation_id": "att_59a3c011839da3b2",
-    "sense_id": "abstract_01",
+    "sense_id": "st_G22_EX_07.abstract_01",
     "corpus_id": "corpus_a9b7a263a7dcb280",
     "source_raw": "",
     "match_terms": [
@@ -7870,7 +7858,7 @@
   },
   {
     "attestation_id": "att_8e3a1535d38a9013",
-    "sense_id": "psy_01",
+    "sense_id": "st_G24_EX_09.psy_01",
     "corpus_id": "corpus_ca088662951777e5",
     "source_raw": "",
     "match_terms": [
@@ -8002,7 +7990,7 @@
   },
   {
     "attestation_id": "att_a911c2a9db7cf7db",
-    "sense_id": "meta_01",
+    "sense_id": "st_G35_EX_04.meta_01",
     "corpus_id": "corpus_c563e1f0759ae32d",
     "source_raw": "",
     "match_terms": [
@@ -8049,7 +8037,7 @@
   },
   {
     "attestation_id": "att_e20da99609d20c90",
-    "sense_id": "pol_01",
+    "sense_id": "st_G36_EX_04.pol_01",
     "corpus_id": "corpus_534f594e0e57101a",
     "source_raw": "",
     "match_terms": [
@@ -8060,7 +8048,7 @@
   },
   {
     "attestation_id": "att_baa5f70507776128",
-    "sense_id": "geo_02",
+    "sense_id": "st_G36_EX_05.geo_02",
     "corpus_id": "corpus_1b2bc2e42c4e089b",
     "source_raw": "",
     "match_terms": [
@@ -8107,7 +8095,7 @@
   },
   {
     "attestation_id": "att_d60ccc7e01396a0b",
-    "sense_id": "perc_01",
+    "sense_id": "st_G37_EX_04.perc_01",
     "corpus_id": "corpus_08ba3a5ffe2f1fe1",
     "source_raw": "",
     "match_terms": [
@@ -8310,7 +8298,7 @@
   },
   {
     "attestation_id": "att_68898df915883f7b",
-    "sense_id": "arch_02",
+    "sense_id": "st_G41_EX_05.arch_02",
     "corpus_id": "corpus_7c22b347208287d1",
     "source_raw": "",
     "match_terms": [
@@ -8465,7 +8453,7 @@
   },
   {
     "attestation_id": "att_eb9617a76a0c449d",
-    "sense_id": "emot_03",
+    "sense_id": "st_G44_EX_05.emot_03",
     "corpus_id": "corpus_24594f1c517f6529",
     "source_raw": "",
     "match_terms": [
@@ -8560,7 +8548,7 @@
   },
   {
     "attestation_id": "att_71bccf474aa09f4e",
-    "sense_id": "fam_02",
+    "sense_id": "st_G46_EX_05.fam_02",
     "corpus_id": "corpus_c354c115d903c18a",
     "source_raw": "",
     "match_terms": [
@@ -8787,7 +8775,7 @@
   },
   {
     "attestation_id": "att_2ece2a38e6c0fa7a",
-    "sense_id": "pop_01",
+    "sense_id": "st_EX1_01.pop_01",
     "corpus_id": "corpus_717c2be28717eee9",
     "source_raw": "",
     "match_terms": [
@@ -8810,7 +8798,7 @@
   },
   {
     "attestation_id": "att_e719ef6bffa0203e",
-    "sense_id": "cons_01",
+    "sense_id": "st_EX1_03.cons_01",
     "corpus_id": "corpus_bcc2afcaaf9fe2b3",
     "source_raw": "",
     "match_terms": [
@@ -9061,7 +9049,7 @@
   },
   {
     "attestation_id": "att_047acc90b9cabdd1",
-    "sense_id": "state_02",
+    "sense_id": "st_EX6_03.state_02",
     "corpus_id": "corpus_911acd2b8c6b2ea6",
     "source_raw": "",
     "match_terms": [
@@ -9180,7 +9168,7 @@
   },
   {
     "attestation_id": "att_a698549bcc379e0b",
-    "sense_id": "tech_01",
+    "sense_id": "st_EX9_01.tech_01",
     "corpus_id": "corpus_faa5ba37999c87dd",
     "source_raw": "",
     "match_terms": [
@@ -9287,7 +9275,7 @@
   },
   {
     "attestation_id": "att_ce3282f3ed000772",
-    "sense_id": "food_01",
+    "sense_id": "st_EX12_01.food_01",
     "corpus_id": "corpus_90b55233d35edbe1",
     "source_raw": "",
     "match_terms": [
@@ -9526,7 +9514,7 @@
   },
   {
     "attestation_id": "att_7282771e0f968780",
-    "sense_id": "lit_01",
+    "sense_id": "st_EX17_03.lit_01",
     "corpus_id": "corpus_f6d30fa9480ebeb1",
     "source_raw": "",
     "match_terms": [
@@ -9705,7 +9693,7 @@
   },
   {
     "attestation_id": "att_ce554a2e6bfa46fd",
-    "sense_id": "fin_01",
+    "sense_id": "st_EX22_03.fin_01",
     "corpus_id": "corpus_cf35b479fed39032",
     "source_raw": "",
     "match_terms": [
@@ -9777,7 +9765,7 @@
   },
   {
     "attestation_id": "att_7ce23e7650455a91",
-    "sense_id": "desc_01",
+    "sense_id": "st_EX24_03.desc_01",
     "corpus_id": "corpus_be0f6fef0965aada",
     "source_raw": "",
     "match_terms": [
@@ -9968,7 +9956,7 @@
   },
   {
     "attestation_id": "att_d09cf306084193ab",
-    "sense_id": "rit_01",
+    "sense_id": "st_EX29_02.rit_01",
     "corpus_id": "corpus_644edd671455cab7",
     "source_raw": "",
     "match_terms": [
@@ -10003,7 +9991,7 @@
   },
   {
     "attestation_id": "att_1817be609b2a1bf5",
-    "sense_id": "unit_01",
+    "sense_id": "st_EX30_03.unit_01",
     "corpus_id": "corpus_4e0e74adbb266178",
     "source_raw": "",
     "match_terms": [
@@ -10074,7 +10062,7 @@
   },
   {
     "attestation_id": "att_2925c11ed2f92778",
-    "sense_id": "jud_01",
+    "sense_id": "st_EX32_02.jud_01",
     "corpus_id": "corpus_32988504cd162535",
     "source_raw": "",
     "match_terms": [
@@ -10133,7 +10121,7 @@
   },
   {
     "attestation_id": "att_6d521da7646a8d97",
-    "sense_id": "geog_01",
+    "sense_id": "st_EX33_03.geog_01",
     "corpus_id": "corpus_93e738ca69f76c95",
     "source_raw": "",
     "match_terms": [
@@ -10168,7 +10156,7 @@
   },
   {
     "attestation_id": "att_f6b33d6f0ee045bd",
-    "sense_id": "attr_01",
+    "sense_id": "st_EX34_03.attr_01",
     "corpus_id": "corpus_f68172c8576ec434",
     "source_raw": "",
     "match_terms": [
@@ -10179,7 +10167,7 @@
   },
   {
     "attestation_id": "att_b7e32f5539f0cb2b",
-    "sense_id": "tex_01",
+    "sense_id": "st_EX35_01.tex_01",
     "corpus_id": "corpus_283fe91b387fefc4",
     "source_raw": "",
     "match_terms": [
@@ -10202,7 +10190,7 @@
   },
   {
     "attestation_id": "att_20e602ce6f93ed59",
-    "sense_id": "job_01",
+    "sense_id": "st_EX35_03.job_01",
     "corpus_id": "corpus_5421120f168e56e9",
     "source_raw": "",
     "match_terms": [
@@ -10249,7 +10237,7 @@
   },
   {
     "attestation_id": "att_2347e890d583b38e",
-    "sense_id": "dec_01",
+    "sense_id": "st_EX37_02.dec_01",
     "corpus_id": "corpus_494629b84264e0dc",
     "source_raw": "",
     "match_terms": [
@@ -10284,7 +10272,7 @@
   },
   {
     "attestation_id": "att_ca22fbcc821231fc",
-    "sense_id": "admin_01",
+    "sense_id": "st_EX38_02.admin_01",
     "corpus_id": "corpus_7aeb4c6a49d5f92d",
     "source_raw": "",
     "match_terms": [
@@ -10307,7 +10295,7 @@
   },
   {
     "attestation_id": "att_d1c33849c653a984",
-    "sense_id": "mus_01",
+    "sense_id": "st_EX39_01.mus_01",
     "corpus_id": "corpus_7fa295ce8aa55c20",
     "source_raw": "",
     "match_terms": [
@@ -10318,7 +10306,7 @@
   },
   {
     "attestation_id": "att_1b513a470f7ff07d",
-    "sense_id": "orn_01",
+    "sense_id": "st_EX39_02.orn_01",
     "corpus_id": "corpus_961d0e575fd98e41",
     "source_raw": "",
     "match_terms": [
@@ -10353,7 +10341,7 @@
   },
   {
     "attestation_id": "att_8f55d7ca9ae135f1",
-    "sense_id": "trav_01",
+    "sense_id": "st_EX40_02.trav_01",
     "corpus_id": "corpus_8bf2820eb3b47bdd",
     "source_raw": "",
     "match_terms": [
@@ -10401,7 +10389,7 @@
   },
   {
     "attestation_id": "att_d7f5476e33b03423",
-    "sense_id": "sac_02",
+    "sense_id": "st_LEV02_01.sac_02",
     "corpus_id": "corpus_ac2f93f0b828382d",
     "source_raw": "",
     "match_terms": [
@@ -10412,7 +10400,7 @@
   },
   {
     "attestation_id": "att_782d6da869467c43",
-    "sense_id": "theo_02",
+    "sense_id": "st_LEV02_03.theo_02",
     "corpus_id": "corpus_f5efce3130fd6eac",
     "source_raw": "",
     "match_terms": [
@@ -10423,7 +10411,7 @@
   },
   {
     "attestation_id": "att_84125f1ee24b1495",
-    "sense_id": "sac_03",
+    "sense_id": "st_LEV03_01.sac_03",
     "corpus_id": "corpus_71536ed85a498c67",
     "source_raw": "",
     "match_terms": [
@@ -10446,7 +10434,7 @@
   },
   {
     "attestation_id": "att_c876dfb0a7d368b1",
-    "sense_id": "anat_02",
+    "sense_id": "st_LEV03_03.anat_02",
     "corpus_id": "corpus_308a6624f657ddc4",
     "source_raw": "",
     "match_terms": [
@@ -10457,7 +10445,7 @@
   },
   {
     "attestation_id": "att_618543c8cf4b4d9a",
-    "sense_id": "theo_03",
+    "sense_id": "st_LEV04_01.theo_03",
     "corpus_id": "corpus_e6b32fa5184c1600",
     "source_raw": "",
     "match_terms": [
@@ -10468,7 +10456,7 @@
   },
   {
     "attestation_id": "att_171fed94892f78a4",
-    "sense_id": "sac_04",
+    "sense_id": "st_LEV05_01.sac_04",
     "corpus_id": "corpus_decedbe6533fcda1",
     "source_raw": "",
     "match_terms": [
@@ -10503,7 +10491,7 @@
   },
   {
     "attestation_id": "att_dc02501a9069b210",
-    "sense_id": "law_02",
+    "sense_id": "st_LEV06_01.law_02",
     "corpus_id": "corpus_c85b6f44d9470b62",
     "source_raw": "",
     "match_terms": [
@@ -10514,7 +10502,7 @@
   },
   {
     "attestation_id": "att_d3c062db1278cb8e",
-    "sense_id": "temp_01",
+    "sense_id": "st_LEV06_02.temp_01",
     "corpus_id": "corpus_ad789fa9f94cdd95",
     "source_raw": "",
     "match_terms": [
@@ -10525,7 +10513,7 @@
   },
   {
     "attestation_id": "att_8b919fb56215f2e5",
-    "sense_id": "theo_04",
+    "sense_id": "st_LEV06_03.theo_04",
     "corpus_id": "corpus_0a93a28d2cbca79c",
     "source_raw": "",
     "match_terms": [
@@ -10536,7 +10524,7 @@
   },
   {
     "attestation_id": "att_a85c258408be67d4",
-    "sense_id": "law_03",
+    "sense_id": "st_LEV07_02.law_03",
     "corpus_id": "corpus_63cda0a2d80f2fab",
     "source_raw": "",
     "match_terms": [
@@ -10547,7 +10535,7 @@
   },
   {
     "attestation_id": "att_9331ee23f7a06138",
-    "sense_id": "theo_05",
+    "sense_id": "st_LEV07_03.theo_05",
     "corpus_id": "corpus_87099aa7a20d3c86",
     "source_raw": "",
     "match_terms": [
@@ -10558,7 +10546,7 @@
   },
   {
     "attestation_id": "att_2608f9212ea25221",
-    "sense_id": "act_03",
+    "sense_id": "st_LEV08_01.act_03",
     "corpus_id": "corpus_cf8c1c2a6f32b7cd",
     "source_raw": "",
     "match_terms": [
@@ -10581,7 +10569,7 @@
   },
   {
     "attestation_id": "att_de2aa271402f2a96",
-    "sense_id": "clth_01",
+    "sense_id": "st_LEV08_03.clth_01",
     "corpus_id": "corpus_4fd1330194235757",
     "source_raw": "",
     "match_terms": [
@@ -10592,7 +10580,7 @@
   },
   {
     "attestation_id": "att_9ad22a09ad61cb6c",
-    "sense_id": "theo_06",
+    "sense_id": "st_LEV09_01.theo_06",
     "corpus_id": "corpus_e0cdefcb59c60bfb",
     "source_raw": "",
     "match_terms": [
@@ -10603,7 +10591,7 @@
   },
   {
     "attestation_id": "att_9e86c85a461392fc",
-    "sense_id": "sac_06",
+    "sense_id": "st_LEV10_01.sac_06",
     "corpus_id": "corpus_34b3501b74019d30",
     "source_raw": "",
     "match_terms": [
@@ -10614,7 +10602,7 @@
   },
   {
     "attestation_id": "att_c01928fac3e209eb",
-    "sense_id": "cog_01",
+    "sense_id": "st_LEV10_02.cog_01",
     "corpus_id": "corpus_1021a71d640c0e69",
     "source_raw": "",
     "match_terms": [
@@ -10637,7 +10625,7 @@
   },
   {
     "attestation_id": "att_b92ce4063f1f90c0",
-    "sense_id": "bio_02",
+    "sense_id": "st_LEV11_02.bio_02",
     "corpus_id": "corpus_3de1658df8af0d75",
     "source_raw": "",
     "match_terms": [
@@ -10648,7 +10636,7 @@
   },
   {
     "attestation_id": "att_07779e78b90ceb4f",
-    "sense_id": "theo_07",
+    "sense_id": "st_LEV11_03.theo_07",
     "corpus_id": "corpus_bc75c74d734d91cc",
     "source_raw": "",
     "match_terms": [
@@ -10659,7 +10647,7 @@
   },
   {
     "attestation_id": "att_4edb2a264053b061",
-    "sense_id": "rit_02",
+    "sense_id": "st_LEV12_02.rit_02",
     "corpus_id": "corpus_826485da417610bc",
     "source_raw": "",
     "match_terms": [
@@ -10682,7 +10670,7 @@
   },
   {
     "attestation_id": "att_df82e8deebd0f2ee",
-    "sense_id": "act_05",
+    "sense_id": "st_LEV13_02.act_05",
     "corpus_id": "corpus_4e9383c252f32b6f",
     "source_raw": "",
     "match_terms": [
@@ -10705,7 +10693,7 @@
   },
   {
     "attestation_id": "att_b864eead410e9c87",
-    "sense_id": "med_05",
+    "sense_id": "st_LEV14_02.med_05",
     "corpus_id": "corpus_634df2e063c09748",
     "source_raw": "",
     "match_terms": [
@@ -10716,7 +10704,7 @@
   },
   {
     "attestation_id": "att_5527f5b46f31b63c",
-    "sense_id": "bio_05",
+    "sense_id": "st_LEV15_01.bio_05",
     "corpus_id": "corpus_19d9e74d387055fe",
     "source_raw": "",
     "match_terms": [
@@ -10739,7 +10727,7 @@
   },
   {
     "attestation_id": "att_8632d1a628cb85d6",
-    "sense_id": "theol_01",
+    "sense_id": "st_LEV16_01.theol_01",
     "corpus_id": "corpus_1b4654c22b8837bc",
     "source_raw": "",
     "match_terms": [
@@ -10750,7 +10738,7 @@
   },
   {
     "attestation_id": "att_993c0caa866658a3",
-    "sense_id": "rit_10",
+    "sense_id": "st_LEV16_02.rit_10",
     "corpus_id": "corpus_4b0ee3ad7deba2ac",
     "source_raw": "",
     "match_terms": [
@@ -10761,7 +10749,7 @@
   },
   {
     "attestation_id": "att_174608c17622588f",
-    "sense_id": "jur_01",
+    "sense_id": "st_LEV17_01.jur_01",
     "corpus_id": "corpus_0d934dc1f6723e72",
     "source_raw": "",
     "match_terms": [
@@ -10772,7 +10760,7 @@
   },
   {
     "attestation_id": "att_597529cd6eff59a6",
-    "sense_id": "theol_05",
+    "sense_id": "st_LEV17_02.theol_05",
     "corpus_id": "corpus_f94bfe966ab3e685",
     "source_raw": "",
     "match_terms": [
@@ -10783,7 +10771,7 @@
   },
   {
     "attestation_id": "att_4ae71fe3f66920c1",
-    "sense_id": "idiom_01",
+    "sense_id": "st_LEV18_01.idiom_01",
     "corpus_id": "corpus_9b05a0810cd4a005",
     "source_raw": "",
     "match_terms": [
@@ -10794,7 +10782,7 @@
   },
   {
     "attestation_id": "att_2fc688e0194138ea",
-    "sense_id": "myth_01",
+    "sense_id": "st_LEV18_02.myth_01",
     "corpus_id": "corpus_af35b7f1454614b8",
     "source_raw": "",
     "match_terms": [
@@ -10805,7 +10793,7 @@
   },
   {
     "attestation_id": "att_14ba543d6ebc7151",
-    "sense_id": "eth_01",
+    "sense_id": "st_LEV19_01.eth_01",
     "corpus_id": "corpus_76eca0993c3d90d2",
     "source_raw": "",
     "match_terms": [
@@ -10816,7 +10804,7 @@
   },
   {
     "attestation_id": "att_b4b9e3cc46048f8c",
-    "sense_id": "com_01",
+    "sense_id": "st_LEV19_02.com_01",
     "corpus_id": "corpus_470b26db5dd5abae",
     "source_raw": "",
     "match_terms": [
@@ -10827,7 +10815,7 @@
   },
   {
     "attestation_id": "att_9f776afc16cf5726",
-    "sense_id": "jur_05",
+    "sense_id": "st_LEV20_01.jur_05",
     "corpus_id": "corpus_203d2fe51087c4c0",
     "source_raw": "",
     "match_terms": [
@@ -10838,7 +10826,7 @@
   },
   {
     "attestation_id": "att_e38ade5edf85bc01",
-    "sense_id": "prop_01",
+    "sense_id": "st_LEV20_02.prop_01",
     "corpus_id": "corpus_7c0b068c90760145",
     "source_raw": "",
     "match_terms": [
@@ -10873,7 +10861,7 @@
   },
   {
     "attestation_id": "att_ef04ffa7778ae353",
-    "sense_id": "theol_02",
+    "sense_id": "st_LEV22_01.theol_02",
     "corpus_id": "corpus_b54ce95294899bce",
     "source_raw": "",
     "match_terms": [
@@ -10884,7 +10872,7 @@
   },
   {
     "attestation_id": "att_0c071580c43051be",
-    "sense_id": "rit_05",
+    "sense_id": "st_LEV22_02.rit_05",
     "corpus_id": "corpus_716b9f9337d1319d",
     "source_raw": "",
     "match_terms": [
@@ -10895,7 +10883,7 @@
   },
   {
     "attestation_id": "att_bbf883a78966063a",
-    "sense_id": "rel_05",
+    "sense_id": "st_LEV23_01.rel_05",
     "corpus_id": "corpus_14cb425f8feb507d",
     "source_raw": "",
     "match_terms": [
@@ -10918,7 +10906,7 @@
   },
   {
     "attestation_id": "att_a80a5b2b8b1ca20c",
-    "sense_id": "jur_10",
+    "sense_id": "st_LEV24_01.jur_10",
     "corpus_id": "corpus_9ee83b489b5c78ed",
     "source_raw": "",
     "match_terms": [
@@ -10929,7 +10917,7 @@
   },
   {
     "attestation_id": "att_4a8b048cd62652de",
-    "sense_id": "jur_11",
+    "sense_id": "st_LEV24_02.jur_11",
     "corpus_id": "corpus_ef5f261e2dad0996",
     "source_raw": "",
     "match_terms": [
@@ -10952,7 +10940,7 @@
   },
   {
     "attestation_id": "att_11f61e104ee97e4a",
-    "sense_id": "jur_15",
+    "sense_id": "st_LEV25_02.jur_15",
     "corpus_id": "corpus_7212bf0988088eb6",
     "source_raw": "",
     "match_terms": [
@@ -10963,7 +10951,7 @@
   },
   {
     "attestation_id": "att_9a0787159047a1f1",
-    "sense_id": "theol_08",
+    "sense_id": "st_LEV26_01.theol_08",
     "corpus_id": "corpus_40f06c8e8030bf8a",
     "source_raw": "",
     "match_terms": [
@@ -10974,7 +10962,7 @@
   },
   {
     "attestation_id": "att_3ca5c7d2ce6b20f8",
-    "sense_id": "env_04",
+    "sense_id": "st_LEV26_02.env_04",
     "corpus_id": "corpus_0f35c49dd130d3eb",
     "source_raw": "",
     "match_terms": [
@@ -10986,7 +10974,7 @@
   },
   {
     "attestation_id": "att_a0f95562fcc0a2b1",
-    "sense_id": "rel_09",
+    "sense_id": "st_LEV27_01.rel_09",
     "corpus_id": "corpus_4f4eac76a4f87858",
     "source_raw": "",
     "match_terms": [
@@ -10997,7 +10985,7 @@
   },
   {
     "attestation_id": "att_2b95b5b3f5f77e8e",
-    "sense_id": "soc_12",
+    "sense_id": "st_NUM01_01.soc_12",
     "corpus_id": "corpus_b77ecb1d1a11dd3c",
     "source_raw": "",
     "match_terms": [
@@ -11008,7 +10996,7 @@
   },
   {
     "attestation_id": "att_f09984a6e34c084c",
-    "sense_id": "mil_05",
+    "sense_id": "st_NUM01_02.mil_05",
     "corpus_id": "corpus_4b18dee0fd5161fa",
     "source_raw": "",
     "match_terms": [
@@ -11031,7 +11019,7 @@
   },
   {
     "attestation_id": "att_a9023040584601e0",
-    "sense_id": "theol_15",
+    "sense_id": "st_NUM03_01.theol_15",
     "corpus_id": "corpus_307b9e1c64738eef",
     "source_raw": "",
     "match_terms": [
@@ -11054,7 +11042,7 @@
   },
   {
     "attestation_id": "att_1df99218dbf4677e",
-    "sense_id": "arch_03",
+    "sense_id": "st_NUM04_01.arch_03",
     "corpus_id": "corpus_33b81799717974fd",
     "source_raw": "",
     "match_terms": [
@@ -11065,7 +11053,7 @@
   },
   {
     "attestation_id": "att_46d16576017e4054",
-    "sense_id": "util_08",
+    "sense_id": "st_NUM04_02.util_08",
     "corpus_id": "corpus_910953ebba5fdf05",
     "source_raw": "",
     "match_terms": [
@@ -11076,7 +11064,7 @@
   },
   {
     "attestation_id": "att_34fc834168e19ef4",
-    "sense_id": "law_04",
+    "sense_id": "st_NUM05_01.law_04",
     "corpus_id": "corpus_94390fe74be44ea5",
     "source_raw": "",
     "match_terms": [
@@ -11087,7 +11075,7 @@
   },
   {
     "attestation_id": "att_e03e237299f2f493",
-    "sense_id": "eth_02",
+    "sense_id": "st_NUM05_02.eth_02",
     "corpus_id": "corpus_00c40a9dd69c2f5f",
     "source_raw": "",
     "match_terms": [
@@ -11098,7 +11086,7 @@
   },
   {
     "attestation_id": "att_e024fc6065caef53",
-    "sense_id": "rel_55",
+    "sense_id": "st_NUM06_01.rel_55",
     "corpus_id": "corpus_e38d170a502ae38b",
     "source_raw": "",
     "match_terms": [
@@ -11109,7 +11097,7 @@
   },
   {
     "attestation_id": "att_e95670a40f54dbf0",
-    "sense_id": "eth_09",
+    "sense_id": "st_NUM06_02.eth_09",
     "corpus_id": "corpus_783f290aa9ff3d21",
     "source_raw": "",
     "match_terms": [
@@ -11120,7 +11108,7 @@
   },
   {
     "attestation_id": "att_3f747dc1fc1bc45e",
-    "sense_id": "cult_12",
+    "sense_id": "st_NUM07_01.cult_12",
     "corpus_id": "corpus_da477858f390ffd3",
     "source_raw": "",
     "match_terms": [
@@ -11131,7 +11119,7 @@
   },
   {
     "attestation_id": "att_28f20751cab99466",
-    "sense_id": "anat_05",
+    "sense_id": "st_NUM07_02.anat_05",
     "corpus_id": "corpus_23d4813ba74e5cf4",
     "source_raw": "",
     "match_terms": [
@@ -11142,7 +11130,7 @@
   },
   {
     "attestation_id": "att_a5b32e9f80067600",
-    "sense_id": "art_07",
+    "sense_id": "st_NUM08_01.art_07",
     "corpus_id": "corpus_38f992804c791edc",
     "source_raw": "",
     "match_terms": [
@@ -11153,7 +11141,7 @@
   },
   {
     "attestation_id": "att_8286d6a7ebc924b4",
-    "sense_id": "time_09",
+    "sense_id": "st_NUM09_01.time_09",
     "corpus_id": "corpus_05709c8c1affdc61",
     "source_raw": "",
     "match_terms": [
@@ -11164,7 +11152,7 @@
   },
   {
     "attestation_id": "att_2bac28a780d8dedb",
-    "sense_id": "law_15",
+    "sense_id": "st_NUM09_02.law_15",
     "corpus_id": "corpus_5474f71afeacf13c",
     "source_raw": "",
     "match_terms": [
@@ -11175,7 +11163,7 @@
   },
   {
     "attestation_id": "att_be20b6e62fe30722",
-    "sense_id": "tech_22",
+    "sense_id": "st_NUM10_01.tech_22",
     "corpus_id": "corpus_9f64ed03a3518f2a",
     "source_raw": "",
     "match_terms": [
@@ -11186,7 +11174,7 @@
   },
   {
     "attestation_id": "att_24279ee7fb9b77eb",
-    "sense_id": "mil_04",
+    "sense_id": "st_NUM10_02.mil_04",
     "corpus_id": "corpus_0d38cacebf8736de",
     "source_raw": "",
     "match_terms": [
@@ -11197,7 +11185,7 @@
   },
   {
     "attestation_id": "att_77ee24b981b997f9",
-    "sense_id": "psych_10",
+    "sense_id": "st_NUM11_01.psych_10",
     "corpus_id": "corpus_7a5076f17c422be0",
     "source_raw": "",
     "match_terms": [
@@ -11220,7 +11208,7 @@
   },
   {
     "attestation_id": "att_bd899b31d78e61d5",
-    "sense_id": "virtue_05",
+    "sense_id": "st_NUM12_01.virtue_05",
     "corpus_id": "corpus_0d598b92d8f5037f",
     "source_raw": "",
     "match_terms": [
@@ -11231,7 +11219,7 @@
   },
   {
     "attestation_id": "att_d113b5ad79478f47",
-    "sense_id": "mil_09",
+    "sense_id": "st_NUM13_01.mil_09",
     "corpus_id": "corpus_809a6b61ce331bf5",
     "source_raw": "",
     "match_terms": [
@@ -11254,7 +11242,7 @@
   },
   {
     "attestation_id": "att_866874a9a0d7639c",
-    "sense_id": "phys_12",
+    "sense_id": "st_NUM14_01.phys_12",
     "corpus_id": "corpus_87a82f9dd2376c0f",
     "source_raw": "",
     "match_terms": [
@@ -11277,7 +11265,7 @@
   },
   {
     "attestation_id": "att_d0fe3bfd15cfc186",
-    "sense_id": "sacr_01",
+    "sense_id": "st_NUM15_01.sacr_01",
     "corpus_id": "corpus_83e5df6e5ce529b9",
     "source_raw": "",
     "match_terms": [
@@ -11288,7 +11276,7 @@
   },
   {
     "attestation_id": "att_4a6d381370a8a36c",
-    "sense_id": "leg_15",
+    "sense_id": "st_NUM15_02.leg_15",
     "corpus_id": "corpus_3b7530f3e681c211",
     "source_raw": "",
     "match_terms": [
@@ -11299,7 +11287,7 @@
   },
   {
     "attestation_id": "att_49a879e686ee824f",
-    "sense_id": "soc_05",
+    "sense_id": "st_NUM16_01.soc_05",
     "corpus_id": "corpus_fb3c301acb9bfc2b",
     "source_raw": "",
     "match_terms": [
@@ -11310,7 +11298,7 @@
   },
   {
     "attestation_id": "att_05c493aa437f049d",
-    "sense_id": "theo_12",
+    "sense_id": "st_NUM16_02.theo_12",
     "corpus_id": "corpus_ce0307988ae01915",
     "source_raw": "",
     "match_terms": [
@@ -11321,7 +11309,7 @@
   },
   {
     "attestation_id": "att_522079a0f57395b9",
-    "sense_id": "auth_01",
+    "sense_id": "st_NUM17_01.auth_01",
     "corpus_id": "corpus_b6df6654a6b4c046",
     "source_raw": "",
     "match_terms": [
@@ -11332,7 +11320,7 @@
   },
   {
     "attestation_id": "att_bcf4d27d58dc1de8",
-    "sense_id": "death_04",
+    "sense_id": "st_NUM17_02.death_04",
     "corpus_id": "corpus_7e345105c97c7ee1",
     "source_raw": "",
     "match_terms": [
@@ -11344,7 +11332,7 @@
   },
   {
     "attestation_id": "att_e8cbd809922a6c8f",
-    "sense_id": "covenant_05",
+    "sense_id": "st_NUM18_02.covenant_05",
     "corpus_id": "corpus_47930806ad637a01",
     "source_raw": "",
     "match_terms": [
@@ -11379,7 +11367,7 @@
   },
   {
     "attestation_id": "att_ab78a53a6c58cccf",
-    "sense_id": "geog_03",
+    "sense_id": "st_NUM20_02.geog_03",
     "corpus_id": "corpus_864590ae61079903",
     "source_raw": "",
     "match_terms": [
@@ -11390,7 +11378,7 @@
   },
   {
     "attestation_id": "att_aba37b8265b9f7a1",
-    "sense_id": "tox_01",
+    "sense_id": "st_NUM21_01.tox_01",
     "corpus_id": "corpus_ff67c4bcbe6b3824",
     "source_raw": "",
     "match_terms": [
@@ -11401,7 +11389,7 @@
   },
   {
     "attestation_id": "att_8080f51c088cbf6a",
-    "sense_id": "war_08",
+    "sense_id": "st_NUM21_02.war_08",
     "corpus_id": "corpus_1a2235edb4f86754",
     "source_raw": "",
     "match_terms": [
@@ -11424,7 +11412,7 @@
   },
   {
     "attestation_id": "att_ab2955055ede5b81",
-    "sense_id": "act_10",
+    "sense_id": "st_NUM23_01.act_10",
     "corpus_id": "corpus_9766ee7fe2ce1c59",
     "source_raw": "",
     "match_terms": [
@@ -11436,7 +11424,7 @@
   },
   {
     "attestation_id": "att_e6aadbc17a8f5e96",
-    "sense_id": "occult_01",
+    "sense_id": "st_NUM23_02.occult_01",
     "corpus_id": "corpus_4d322a104611f8c2",
     "source_raw": "",
     "match_terms": [
@@ -11491,7 +11479,7 @@
   },
   {
     "attestation_id": "att_37ad2a22fc20cb70",
-    "sense_id": "war_05",
+    "sense_id": "st_NUM24_04.war_05",
     "corpus_id": "corpus_779966775183e8c1",
     "source_raw": "",
     "match_terms": [
@@ -11843,7 +11831,7 @@
   },
   {
     "attestation_id": "att_1ed64d7025aac80e",
-    "sense_id": "conv_flat_710300cd_s1",
+    "sense_id": "conv_flat_710300cd.conv_flat_710300cd_s1",
     "corpus_id": "corpus_d0186f49fc732ac2",
     "source_raw": "Casalis p.26 (left)",
     "match_terms": [
@@ -11855,7 +11843,7 @@
   },
   {
     "attestation_id": "att_c90588341eab4b83",
-    "sense_id": "conv_flat_b96bcf7e_s1",
+    "sense_id": "conv_flat_b96bcf7e.conv_flat_b96bcf7e_s1",
     "corpus_id": "corpus_ab8268d5a3fc7a8b",
     "source_raw": "Casalis p.31 (left)",
     "match_terms": [
@@ -11867,7 +11855,7 @@
   },
   {
     "attestation_id": "att_78edb438022faba3",
-    "sense_id": "conv_flat_0b36240e_s1",
+    "sense_id": "conv_flat_0b36240e.conv_flat_0b36240e_s1",
     "corpus_id": "corpus_0792acb24d744452",
     "source_raw": "Casalis p.31 (right)",
     "match_terms": [
@@ -11879,7 +11867,7 @@
   },
   {
     "attestation_id": "att_aa5d4cf6aaf8595d",
-    "sense_id": "conv_flat_3af2fe3b_s1",
+    "sense_id": "conv_flat_3af2fe3b.conv_flat_3af2fe3b_s1",
     "corpus_id": "corpus_ea18b5e6508b4581",
     "source_raw": "Casalis p.31 (right)",
     "match_terms": [
@@ -11890,7 +11878,7 @@
   },
   {
     "attestation_id": "att_9eacf8798aaaa7d8",
-    "sense_id": "conv_flat_5be7658a_s1",
+    "sense_id": "conv_flat_5be7658a.conv_flat_5be7658a_s1",
     "corpus_id": "corpus_3fd8204cef688952",
     "source_raw": "Casalis p.32 (left)",
     "match_terms": [
@@ -11901,7 +11889,7 @@
   },
   {
     "attestation_id": "att_6b9790c801f95603",
-    "sense_id": "conv_flat_35cf3b12_s1",
+    "sense_id": "conv_flat_35cf3b12.conv_flat_35cf3b12_s1",
     "corpus_id": "corpus_b0e8c4835ad76d7b",
     "source_raw": "Casalis p.32 (left)",
     "match_terms": [
@@ -11912,7 +11900,7 @@
   },
   {
     "attestation_id": "att_457ff25e5cdd9a05",
-    "sense_id": "conv_flat_58ad3507_s1",
+    "sense_id": "conv_flat_58ad3507.conv_flat_58ad3507_s1",
     "corpus_id": "corpus_0aa3f3a3c4c51504",
     "source_raw": "Casalis p.32 (right)",
     "match_terms": [
@@ -11923,7 +11911,7 @@
   },
   {
     "attestation_id": "att_26133160ee05dd20",
-    "sense_id": "conv_flat_fe82e34b_s1",
+    "sense_id": "conv_flat_fe82e34b.conv_flat_fe82e34b_s1",
     "corpus_id": "corpus_fe2c2ff213c3bfc9",
     "source_raw": "Gemini conversation extract",
     "match_terms": [
@@ -11935,7 +11923,7 @@
   },
   {
     "attestation_id": "att_5105b1cda0ea495a",
-    "sense_id": "conv_flat_a4f4f821_s1",
+    "sense_id": "conv_flat_a4f4f821.conv_flat_a4f4f821_s1",
     "corpus_id": "corpus_db96c0072251bde5",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -11946,7 +11934,7 @@
   },
   {
     "attestation_id": "att_33352706cdfcae57",
-    "sense_id": "conv_flat_8bb635ea_s1",
+    "sense_id": "conv_flat_8bb635ea.conv_flat_8bb635ea_s1",
     "corpus_id": "corpus_bcb414abde90ce50",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -11957,7 +11945,7 @@
   },
   {
     "attestation_id": "att_87dad08fcfbb6237",
-    "sense_id": "conv_flat_098d9e37_s1",
+    "sense_id": "conv_flat_098d9e37.conv_flat_098d9e37_s1",
     "corpus_id": "corpus_17b3a50c72fb9467",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -11968,7 +11956,7 @@
   },
   {
     "attestation_id": "att_ad30b5b07de222ea",
-    "sense_id": "conv_flat_8331db26_s1",
+    "sense_id": "conv_flat_8331db26.conv_flat_8331db26_s1",
     "corpus_id": "corpus_764516f917367de3",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -11979,7 +11967,7 @@
   },
   {
     "attestation_id": "att_194d3036378a4d97",
-    "sense_id": "conv_flat_21b388be_s1",
+    "sense_id": "conv_flat_21b388be.conv_flat_21b388be_s1",
     "corpus_id": "corpus_8772129fec11134a",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -11990,7 +11978,7 @@
   },
   {
     "attestation_id": "att_8e9f452efa0474fd",
-    "sense_id": "conv_flat_0f87f2d3_s1",
+    "sense_id": "conv_flat_0f87f2d3.conv_flat_0f87f2d3_s1",
     "corpus_id": "corpus_e9ed5d734ed16e66",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12001,7 +11989,7 @@
   },
   {
     "attestation_id": "att_e68718dd825df7f2",
-    "sense_id": "conv_flat_267e23e5_s1",
+    "sense_id": "conv_flat_267e23e5.conv_flat_267e23e5_s1",
     "corpus_id": "corpus_275058f640e9606f",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12012,7 +12000,7 @@
   },
   {
     "attestation_id": "att_6d6e4d0a97a315ba",
-    "sense_id": "conv_flat_fde2fb14_s1",
+    "sense_id": "conv_flat_fde2fb14.conv_flat_fde2fb14_s1",
     "corpus_id": "corpus_3964262497edff10",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12023,7 +12011,7 @@
   },
   {
     "attestation_id": "att_c0bbb291ba961b85",
-    "sense_id": "conv_flat_1c10f4eb_s1",
+    "sense_id": "conv_flat_1c10f4eb.conv_flat_1c10f4eb_s1",
     "corpus_id": "corpus_4171b72f184087e5",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12034,7 +12022,7 @@
   },
   {
     "attestation_id": "att_4a6395bdb76a3f71",
-    "sense_id": "conv_flat_4df6d5f5_s1",
+    "sense_id": "conv_flat_4df6d5f5.conv_flat_4df6d5f5_s1",
     "corpus_id": "corpus_e964ec060e920c53",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12045,7 +12033,7 @@
   },
   {
     "attestation_id": "att_7bcf16ebfaa11050",
-    "sense_id": "conv_flat_394f5922_s1",
+    "sense_id": "conv_flat_394f5922.conv_flat_394f5922_s1",
     "corpus_id": "corpus_bd27b3f3c626cb69",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12056,7 +12044,7 @@
   },
   {
     "attestation_id": "att_913b299dca819bf7",
-    "sense_id": "conv_flat_839316f4_s1",
+    "sense_id": "conv_flat_839316f4.conv_flat_839316f4_s1",
     "corpus_id": "corpus_c648cfab964cf89b",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12067,7 +12055,7 @@
   },
   {
     "attestation_id": "att_4deecc0344232f77",
-    "sense_id": "conv_flat_b2bf897d_s1",
+    "sense_id": "conv_flat_b2bf897d.conv_flat_b2bf897d_s1",
     "corpus_id": "corpus_9e989c2c9a5b9c6b",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12078,7 +12066,7 @@
   },
   {
     "attestation_id": "att_2f37b803604c7784",
-    "sense_id": "conv_flat_7da40290_s1",
+    "sense_id": "conv_flat_7da40290.conv_flat_7da40290_s1",
     "corpus_id": "corpus_a041eabb4e590058",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12089,7 +12077,7 @@
   },
   {
     "attestation_id": "att_5f28903680fcd3be",
-    "sense_id": "conv_flat_f314b4ea_s1",
+    "sense_id": "conv_flat_f314b4ea.conv_flat_f314b4ea_s1",
     "corpus_id": "corpus_9fb319e07b549382",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12100,7 +12088,7 @@
   },
   {
     "attestation_id": "att_53daf3f788cc58cc",
-    "sense_id": "conv_flat_785f1c2e_s1",
+    "sense_id": "conv_flat_785f1c2e.conv_flat_785f1c2e_s1",
     "corpus_id": "corpus_e2e698606c384099",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12111,7 +12099,7 @@
   },
   {
     "attestation_id": "att_77d78a9d9e61d8a6",
-    "sense_id": "conv_flat_f9ed9eb9_s1",
+    "sense_id": "conv_flat_f9ed9eb9.conv_flat_f9ed9eb9_s1",
     "corpus_id": "corpus_4efd81527ce5fff1",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12122,7 +12110,7 @@
   },
   {
     "attestation_id": "att_5652d2f984b8467a",
-    "sense_id": "conv_flat_8ce4c0d6_s1",
+    "sense_id": "conv_flat_8ce4c0d6.conv_flat_8ce4c0d6_s1",
     "corpus_id": "corpus_ab6aad3320f103e4",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12133,7 +12121,7 @@
   },
   {
     "attestation_id": "att_f4f81e0103f61976",
-    "sense_id": "conv_flat_cdb7175a_s1",
+    "sense_id": "conv_flat_cdb7175a.conv_flat_cdb7175a_s1",
     "corpus_id": "corpus_b4f3c3a4e8107f72",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12144,7 +12132,7 @@
   },
   {
     "attestation_id": "att_cc18748809ad59a3",
-    "sense_id": "conv_flat_a9119e40_s1",
+    "sense_id": "conv_flat_a9119e40.conv_flat_a9119e40_s1",
     "corpus_id": "corpus_038121fddb047759",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12155,7 +12143,7 @@
   },
   {
     "attestation_id": "att_58f323aa7c6827b8",
-    "sense_id": "conv_flat_9ac689bf_s1",
+    "sense_id": "conv_flat_9ac689bf.conv_flat_9ac689bf_s1",
     "corpus_id": "corpus_a21c455b84aaa5a9",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12166,7 +12154,7 @@
   },
   {
     "attestation_id": "att_377e9d384716e253",
-    "sense_id": "conv_flat_aeac32dc_s1",
+    "sense_id": "conv_flat_aeac32dc.conv_flat_aeac32dc_s1",
     "corpus_id": "corpus_165503c56af21fa6",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12177,7 +12165,7 @@
   },
   {
     "attestation_id": "att_d9220689b78e40f4",
-    "sense_id": "conv_flat_01cb17e3_s1",
+    "sense_id": "conv_flat_01cb17e3.conv_flat_01cb17e3_s1",
     "corpus_id": "corpus_677daf1dfe7289ba",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12188,7 +12176,7 @@
   },
   {
     "attestation_id": "att_09cb6511b95a5e85",
-    "sense_id": "conv_flat_003b9c40_s1",
+    "sense_id": "conv_flat_003b9c40.conv_flat_003b9c40_s1",
     "corpus_id": "corpus_56dfef06387703ad",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12199,7 +12187,7 @@
   },
   {
     "attestation_id": "att_1d33685aa6349eae",
-    "sense_id": "conv_flat_1eafac8e_s1",
+    "sense_id": "conv_flat_1eafac8e.conv_flat_1eafac8e_s1",
     "corpus_id": "corpus_0e86938bd18e56ff",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12210,7 +12198,7 @@
   },
   {
     "attestation_id": "att_4de287229df4ca71",
-    "sense_id": "conv_flat_e4293b1e_s1",
+    "sense_id": "conv_flat_e4293b1e.conv_flat_e4293b1e_s1",
     "corpus_id": "corpus_298d30adec651766",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12221,7 +12209,7 @@
   },
   {
     "attestation_id": "att_f2446cce297f2e51",
-    "sense_id": "conv_flat_56cd0942_s1",
+    "sense_id": "conv_flat_56cd0942.conv_flat_56cd0942_s1",
     "corpus_id": "corpus_f0e14282b0ce1c5c",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12232,7 +12220,7 @@
   },
   {
     "attestation_id": "att_2af39eac31e279d7",
-    "sense_id": "conv_flat_7319c56d_s1",
+    "sense_id": "conv_flat_7319c56d.conv_flat_7319c56d_s1",
     "corpus_id": "corpus_ef383d499066d47a",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12243,7 +12231,7 @@
   },
   {
     "attestation_id": "att_648475fc63afc9cc",
-    "sense_id": "conv_flat_66950d63_s1",
+    "sense_id": "conv_flat_66950d63.conv_flat_66950d63_s1",
     "corpus_id": "corpus_9b10edaea3b958c7",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12254,7 +12242,7 @@
   },
   {
     "attestation_id": "att_2b58266bd8612aa0",
-    "sense_id": "conv_flat_87738333_s1",
+    "sense_id": "conv_flat_87738333.conv_flat_87738333_s1",
     "corpus_id": "corpus_34db542d2bec1a80",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12265,7 +12253,7 @@
   },
   {
     "attestation_id": "att_d7d9b4230c0066d7",
-    "sense_id": "conv_flat_87211aba_s1",
+    "sense_id": "conv_flat_87211aba.conv_flat_87211aba_s1",
     "corpus_id": "corpus_49300f20653f26b7",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12276,7 +12264,7 @@
   },
   {
     "attestation_id": "att_143330ee7bc1d6a8",
-    "sense_id": "conv_flat_a50dc010_s1",
+    "sense_id": "conv_flat_a50dc010.conv_flat_a50dc010_s1",
     "corpus_id": "corpus_c8bef3621c41bb45",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12287,7 +12275,7 @@
   },
   {
     "attestation_id": "att_fe9845b44d1264fb",
-    "sense_id": "conv_flat_6b762021_s1",
+    "sense_id": "conv_flat_6b762021.conv_flat_6b762021_s1",
     "corpus_id": "corpus_9c0e0654aa24def1",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12298,7 +12286,7 @@
   },
   {
     "attestation_id": "att_7b8fdc15da22470f",
-    "sense_id": "conv_flat_e8d39e5d_s1",
+    "sense_id": "conv_flat_e8d39e5d.conv_flat_e8d39e5d_s1",
     "corpus_id": "corpus_144743e3e99adb3d",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12309,7 +12297,7 @@
   },
   {
     "attestation_id": "att_48695015d6aed158",
-    "sense_id": "conv_flat_973a18d2_s1",
+    "sense_id": "conv_flat_973a18d2.conv_flat_973a18d2_s1",
     "corpus_id": "corpus_63b23eb24d1ad43b",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12320,7 +12308,7 @@
   },
   {
     "attestation_id": "att_e8b3207669b9f55a",
-    "sense_id": "conv_flat_c699a5ea_s1",
+    "sense_id": "conv_flat_c699a5ea.conv_flat_c699a5ea_s1",
     "corpus_id": "corpus_e4fbd80baa0d2b70",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12331,7 +12319,7 @@
   },
   {
     "attestation_id": "att_672b8f617c0b7f8f",
-    "sense_id": "conv_flat_84b81c71_s1",
+    "sense_id": "conv_flat_84b81c71.conv_flat_84b81c71_s1",
     "corpus_id": "corpus_83c55527be0d7bed",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12342,7 +12330,7 @@
   },
   {
     "attestation_id": "att_fc130eeee7de64cb",
-    "sense_id": "conv_flat_fc70a304_s1",
+    "sense_id": "conv_flat_fc70a304.conv_flat_fc70a304_s1",
     "corpus_id": "corpus_0373f19a2fbc095d",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12353,7 +12341,7 @@
   },
   {
     "attestation_id": "att_6cb35561fd8c1c74",
-    "sense_id": "conv_flat_847e78f8_s1",
+    "sense_id": "conv_flat_847e78f8.conv_flat_847e78f8_s1",
     "corpus_id": "corpus_9f4ac6d8d889420b",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12364,7 +12352,7 @@
   },
   {
     "attestation_id": "att_6a6fa57bdca33698",
-    "sense_id": "conv_flat_e99a53e0_s1",
+    "sense_id": "conv_flat_e99a53e0.conv_flat_e99a53e0_s1",
     "corpus_id": "corpus_e900641086452107",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12375,7 +12363,7 @@
   },
   {
     "attestation_id": "att_eb47eb6ad37fd1d8",
-    "sense_id": "conv_flat_7733525d_s1",
+    "sense_id": "conv_flat_7733525d.conv_flat_7733525d_s1",
     "corpus_id": "corpus_753292c1b12c029c",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12386,7 +12374,7 @@
   },
   {
     "attestation_id": "att_bb5dc5e0f2aa96ae",
-    "sense_id": "conv_flat_a0c18a3e_s1",
+    "sense_id": "conv_flat_a0c18a3e.conv_flat_a0c18a3e_s1",
     "corpus_id": "corpus_7e3a1f1ad2ba9670",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12397,7 +12385,7 @@
   },
   {
     "attestation_id": "att_aeeca078dfe23d51",
-    "sense_id": "conv_flat_2c9ca59c_s1",
+    "sense_id": "conv_flat_2c9ca59c.conv_flat_2c9ca59c_s1",
     "corpus_id": "corpus_b137f3e150d5292a",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12408,7 +12396,7 @@
   },
   {
     "attestation_id": "att_63d9ae4ddf433022",
-    "sense_id": "conv_flat_33d50a0c_s1",
+    "sense_id": "conv_flat_33d50a0c.conv_flat_33d50a0c_s1",
     "corpus_id": "corpus_77f9231fff01b81c",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12419,7 +12407,7 @@
   },
   {
     "attestation_id": "att_bd7f6ffdbb85f658",
-    "sense_id": "conv_flat_12773f2f_s1",
+    "sense_id": "conv_flat_12773f2f.conv_flat_12773f2f_s1",
     "corpus_id": "corpus_9a9ab4e3b310237e",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12430,7 +12418,7 @@
   },
   {
     "attestation_id": "att_34bdad242f969121",
-    "sense_id": "conv_flat_44a4fd62_s1",
+    "sense_id": "conv_flat_44a4fd62.conv_flat_44a4fd62_s1",
     "corpus_id": "corpus_79c966aa87dadac1",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12441,7 +12429,7 @@
   },
   {
     "attestation_id": "att_b4aac6a031c918e2",
-    "sense_id": "conv_flat_198cfd42_s1",
+    "sense_id": "conv_flat_198cfd42.conv_flat_198cfd42_s1",
     "corpus_id": "corpus_35735850b9298c9f",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12452,7 +12440,7 @@
   },
   {
     "attestation_id": "att_bdeb3c34d1d7df1a",
-    "sense_id": "conv_flat_7928d9be_s1",
+    "sense_id": "conv_flat_7928d9be.conv_flat_7928d9be_s1",
     "corpus_id": "corpus_91996a31cbf0e08d",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12463,7 +12451,7 @@
   },
   {
     "attestation_id": "att_b6dcd46bb4762e33",
-    "sense_id": "conv_flat_7b2266e6_s1",
+    "sense_id": "conv_flat_7b2266e6.conv_flat_7b2266e6_s1",
     "corpus_id": "corpus_b6488cc62302bb86",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12474,7 +12462,7 @@
   },
   {
     "attestation_id": "att_e5782cdb784df4db",
-    "sense_id": "conv_flat_47f9c4ca_s1",
+    "sense_id": "conv_flat_47f9c4ca.conv_flat_47f9c4ca_s1",
     "corpus_id": "corpus_c24c34a475b54ded",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12485,7 +12473,7 @@
   },
   {
     "attestation_id": "att_012edd91614010d6",
-    "sense_id": "conv_flat_e1d27ae7_s1",
+    "sense_id": "conv_flat_e1d27ae7.conv_flat_e1d27ae7_s1",
     "corpus_id": "corpus_f4de24b99a6a24f7",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12496,7 +12484,7 @@
   },
   {
     "attestation_id": "att_bd543b347d186eda",
-    "sense_id": "conv_flat_753a6023_s1",
+    "sense_id": "conv_flat_753a6023.conv_flat_753a6023_s1",
     "corpus_id": "corpus_a713c37f32cbca82",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12507,7 +12495,7 @@
   },
   {
     "attestation_id": "att_702752dabfa47452",
-    "sense_id": "conv_flat_7cc89f90_s1",
+    "sense_id": "conv_flat_7cc89f90.conv_flat_7cc89f90_s1",
     "corpus_id": "corpus_7126ee5924d5bf7f",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12518,7 +12506,7 @@
   },
   {
     "attestation_id": "att_9fac9f83bc0e3c24",
-    "sense_id": "conv_flat_d18670ff_s1",
+    "sense_id": "conv_flat_d18670ff.conv_flat_d18670ff_s1",
     "corpus_id": "corpus_8d61841c030546da",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12529,7 +12517,7 @@
   },
   {
     "attestation_id": "att_b264c72c783f95c1",
-    "sense_id": "conv_flat_e7d06731_s1",
+    "sense_id": "conv_flat_e7d06731.conv_flat_e7d06731_s1",
     "corpus_id": "corpus_ff3883163080808d",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12540,7 +12528,7 @@
   },
   {
     "attestation_id": "att_ddbcd1f11fa810b9",
-    "sense_id": "conv_flat_dadd61df_s1",
+    "sense_id": "conv_flat_dadd61df.conv_flat_dadd61df_s1",
     "corpus_id": "corpus_05955e86298dd18c",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12551,7 +12539,7 @@
   },
   {
     "attestation_id": "att_74196891e3b52aa7",
-    "sense_id": "conv_flat_d47d7b38_s1",
+    "sense_id": "conv_flat_d47d7b38.conv_flat_d47d7b38_s1",
     "corpus_id": "corpus_8db616716eae5179",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12562,7 +12550,7 @@
   },
   {
     "attestation_id": "att_b845288e92776a9a",
-    "sense_id": "conv_flat_70450aa3_s1",
+    "sense_id": "conv_flat_70450aa3.conv_flat_70450aa3_s1",
     "corpus_id": "corpus_adf488ef0def9fd6",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12573,7 +12561,7 @@
   },
   {
     "attestation_id": "att_3676437be26f753c",
-    "sense_id": "conv_flat_9b4811cb_s1",
+    "sense_id": "conv_flat_9b4811cb.conv_flat_9b4811cb_s1",
     "corpus_id": "corpus_ff26c9b3661e0a6b",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12584,7 +12572,7 @@
   },
   {
     "attestation_id": "att_583b1d7c884ccb6a",
-    "sense_id": "conv_flat_6b96488a_s1",
+    "sense_id": "conv_flat_6b96488a.conv_flat_6b96488a_s1",
     "corpus_id": "corpus_a7500a59cf9aadef",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12595,7 +12583,7 @@
   },
   {
     "attestation_id": "att_aa8abd8a490b68c0",
-    "sense_id": "conv_flat_bc10ade7_s1",
+    "sense_id": "conv_flat_bc10ade7.conv_flat_bc10ade7_s1",
     "corpus_id": "corpus_c79394b782ab5a07",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12606,7 +12594,7 @@
   },
   {
     "attestation_id": "att_2dd75516e06527dd",
-    "sense_id": "conv_flat_238f6643_s1",
+    "sense_id": "conv_flat_238f6643.conv_flat_238f6643_s1",
     "corpus_id": "corpus_2cdca723ca433cf0",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12617,7 +12605,7 @@
   },
   {
     "attestation_id": "att_2ad53cb4f504290f",
-    "sense_id": "conv_flat_78b1ea41_s1",
+    "sense_id": "conv_flat_78b1ea41.conv_flat_78b1ea41_s1",
     "corpus_id": "corpus_882a0085f8ef99d3",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12628,7 +12616,7 @@
   },
   {
     "attestation_id": "att_6ecb415b5e9b90e7",
-    "sense_id": "conv_flat_abd86505_s1",
+    "sense_id": "conv_flat_abd86505.conv_flat_abd86505_s1",
     "corpus_id": "corpus_da2ccd05419ecdd4",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12639,7 +12627,7 @@
   },
   {
     "attestation_id": "att_130f52c4e75481ff",
-    "sense_id": "conv_flat_74ca4ecc_s1",
+    "sense_id": "conv_flat_74ca4ecc.conv_flat_74ca4ecc_s1",
     "corpus_id": "corpus_a9bb12543dde4f5c",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12650,7 +12638,7 @@
   },
   {
     "attestation_id": "att_73dc25934f11e042",
-    "sense_id": "conv_flat_7438f393_s1",
+    "sense_id": "conv_flat_7438f393.conv_flat_7438f393_s1",
     "corpus_id": "corpus_e14ca684efc5bdde",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12661,7 +12649,7 @@
   },
   {
     "attestation_id": "att_ae7e9334a27bd586",
-    "sense_id": "conv_flat_6a6cf944_s1",
+    "sense_id": "conv_flat_6a6cf944.conv_flat_6a6cf944_s1",
     "corpus_id": "corpus_86681614968c9350",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12672,7 +12660,7 @@
   },
   {
     "attestation_id": "att_2bd0242581377078",
-    "sense_id": "conv_flat_aed60d28_s1",
+    "sense_id": "conv_flat_aed60d28.conv_flat_aed60d28_s1",
     "corpus_id": "corpus_62016b42d4975130",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12683,7 +12671,7 @@
   },
   {
     "attestation_id": "att_45b97fd23990b045",
-    "sense_id": "conv_flat_b4e0f64e_s1",
+    "sense_id": "conv_flat_b4e0f64e.conv_flat_b4e0f64e_s1",
     "corpus_id": "corpus_3d67fee22b978f13",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12694,7 +12682,7 @@
   },
   {
     "attestation_id": "att_5d1f33a981aaae7c",
-    "sense_id": "conv_flat_ed0ccbcc_s1",
+    "sense_id": "conv_flat_ed0ccbcc.conv_flat_ed0ccbcc_s1",
     "corpus_id": "corpus_750f1fd955730438",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12705,7 +12693,7 @@
   },
   {
     "attestation_id": "att_09662aa0924cf4ee",
-    "sense_id": "conv_flat_abff19fa_s1",
+    "sense_id": "conv_flat_abff19fa.conv_flat_abff19fa_s1",
     "corpus_id": "corpus_043e0fb5345e416f",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12716,7 +12704,7 @@
   },
   {
     "attestation_id": "att_d5af0a2003e2a9e8",
-    "sense_id": "conv_flat_47999fd4_s1",
+    "sense_id": "conv_flat_47999fd4.conv_flat_47999fd4_s1",
     "corpus_id": "corpus_49c228c078c3d7a0",
     "source_raw": "Casalis OCR",
     "match_terms": [
@@ -12727,7 +12715,7 @@
   },
   {
     "attestation_id": "att_a8d5e2b43069a83e",
-    "sense_id": "act_03",
+    "sense_id": "st_LEV08_01.act_03",
     "corpus_id": "corpus_708d8b57da48bd7e",
     "source_raw": "",
     "match_terms": [
@@ -12750,7 +12738,7 @@
   },
   {
     "attestation_id": "att_66063d8ca46e43a4",
-    "sense_id": "clth_01",
+    "sense_id": "st_LEV08_03.clth_01",
     "corpus_id": "corpus_ad3fea58a75f2ab2",
     "source_raw": "",
     "match_terms": [
@@ -12761,7 +12749,7 @@
   },
   {
     "attestation_id": "att_5d7774d87192a476",
-    "sense_id": "theo_06",
+    "sense_id": "st_LEV09_01.theo_06",
     "corpus_id": "corpus_e75abaed10fce4de",
     "source_raw": "",
     "match_terms": [
@@ -12772,7 +12760,7 @@
   },
   {
     "attestation_id": "att_0d5bd99307ae4e12",
-    "sense_id": "act_04",
+    "sense_id": "st_LEV09_02.act_04",
     "corpus_id": "corpus_196c93c271f910ac",
     "source_raw": "",
     "match_terms": [
@@ -12783,7 +12771,7 @@
   },
   {
     "attestation_id": "att_b4f04e8d04a94d73",
-    "sense_id": "sac_06",
+    "sense_id": "st_LEV10_01.sac_06",
     "corpus_id": "corpus_4913f73771c9393c",
     "source_raw": "",
     "match_terms": [
@@ -12794,7 +12782,7 @@
   },
   {
     "attestation_id": "att_92ece92596d29c9d",
-    "sense_id": "cog_01",
+    "sense_id": "st_LEV10_02.cog_01",
     "corpus_id": "corpus_a40c371fe676c9e2",
     "source_raw": "",
     "match_terms": [
@@ -12817,7 +12805,7 @@
   },
   {
     "attestation_id": "att_82cd7b6c8a06b5f6",
-    "sense_id": "bio_02",
+    "sense_id": "st_LEV11_02.bio_02",
     "corpus_id": "corpus_bc1c06b026bd7e1d",
     "source_raw": "",
     "match_terms": [
@@ -12828,7 +12816,7 @@
   },
   {
     "attestation_id": "att_c3e192691c8becf3",
-    "sense_id": "theo_07",
+    "sense_id": "st_LEV11_03.theo_07",
     "corpus_id": "corpus_2faaff943890da24",
     "source_raw": "",
     "match_terms": [
@@ -14335,7 +14323,7 @@
   },
   {
     "attestation_id": "att_70b88144b5be249f",
-    "sense_id": "entry_cefb836d86773a92.sense_1",
+    "sense_id": "entry_6d584d4ef3182f9c.sense_1_3",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -14346,7 +14334,7 @@
   },
   {
     "attestation_id": "att_ce2043ad4e4734f9",
-    "sense_id": "entry_154299e1d4a09572.sense_1",
+    "sense_id": "entry_b91e1915cd787757.sense_1_2",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14357,7 +14345,7 @@
   },
   {
     "attestation_id": "att_88fec74113255a91",
-    "sense_id": "entry_678b451cbacd89c0.sense_1",
+    "sense_id": "entry_1922d715bea7f4bb.sense_1_2",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14368,7 +14356,7 @@
   },
   {
     "attestation_id": "att_ea348a94cdf3d3e5",
-    "sense_id": "entry_c1f32d83f01756ef.sense_1",
+    "sense_id": "entry_29f4ca1bbadda630.sense_1_2",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -14379,7 +14367,7 @@
   },
   {
     "attestation_id": "att_ba9d3cbaec4cbafe",
-    "sense_id": "entry_d285fc304fa9a8ae.sense_1",
+    "sense_id": "entry_aa6078bbcde03b16.sense_1_2",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14390,7 +14378,7 @@
   },
   {
     "attestation_id": "att_68f4a3d32378acbc",
-    "sense_id": "entry_ca7ae2b3259ae9c9.sense_1",
+    "sense_id": "entry_b44d065f86a2acba.sense_1_2",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14401,7 +14389,7 @@
   },
   {
     "attestation_id": "att_744d8c1b9e9b5486",
-    "sense_id": "entry_ef24faeb02591cd7.sense_1",
+    "sense_id": "entry_356bb9cc1e632601.sense_1_2",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -14412,7 +14400,7 @@
   },
   {
     "attestation_id": "att_f82ba16a010f37d1",
-    "sense_id": "entry_367af6fc20597050.sense_1",
+    "sense_id": "entry_8be8d93a28255e48.sense_1_2",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14423,7 +14411,7 @@
   },
   {
     "attestation_id": "att_d6051ef9882b81ff",
-    "sense_id": "entry_744bb380a980bf15.sense_1",
+    "sense_id": "entry_da4395067a7a58a4.sense_1_2",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14434,7 +14422,7 @@
   },
   {
     "attestation_id": "att_56557d3e6aa6a04b",
-    "sense_id": "entry_12199f18acdf045e.sense_1",
+    "sense_id": "entry_a2f20ce8f5ba3a3f.sense_1_3",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -14445,7 +14433,7 @@
   },
   {
     "attestation_id": "att_b480a1de7d11a852",
-    "sense_id": "entry_7d9d39ddf073a8d7.sense_1",
+    "sense_id": "entry_12072f79148381e1.sense_1_2",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14456,7 +14444,7 @@
   },
   {
     "attestation_id": "att_fe5fd7e056c7da8a",
-    "sense_id": "entry_5101d33cd63a4730.sense_1",
+    "sense_id": "entry_d066ffeba35ce5c5.sense_1_2",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14588,7 +14576,7 @@
   },
   {
     "attestation_id": "att_e9296330ee7e11c2",
-    "sense_id": "st_JAC_959ab8ab_s1",
+    "sense_id": "st_JAC_959ab8ab.st_JAC_959ab8ab_s1",
     "corpus_id": "corpus_6457f9c0a24e6412",
     "source_raw": "Historical Batch Enrichment (Verse v1001008)",
     "match_terms": [
@@ -14599,7 +14587,7 @@
   },
   {
     "attestation_id": "att_5c62d21207873772",
-    "sense_id": "st_JAC_80b17a69_s1",
+    "sense_id": "st_JAC_80b17a69.st_JAC_80b17a69_s1",
     "corpus_id": "corpus_26de0258710b9252",
     "source_raw": "Historical Batch Enrichment (Verse v1001023)",
     "match_terms": [
@@ -14610,7 +14598,7 @@
   },
   {
     "attestation_id": "att_7ce4d28fdd6e5c8b",
-    "sense_id": "st_JAC_63404088_s1",
+    "sense_id": "st_JAC_63404088.st_JAC_63404088_s1",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14621,7 +14609,7 @@
   },
   {
     "attestation_id": "att_d75a633e6fd2f576",
-    "sense_id": "st_JAC_848ce45a_s1",
+    "sense_id": "st_JAC_848ce45a.st_JAC_848ce45a_s1",
     "corpus_id": "corpus_5269fbca25c8460a",
     "source_raw": "Historical Batch Enrichment (Verse v1001013)",
     "match_terms": [
@@ -14632,7 +14620,7 @@
   },
   {
     "attestation_id": "att_6855a57a106438ed",
-    "sense_id": "st_JAC_9c0e2cbe_s1",
+    "sense_id": "st_JAC_9c0e2cbe.st_JAC_9c0e2cbe_s1",
     "corpus_id": "corpus_3b67a01ea72369be",
     "source_raw": "Historical Batch Enrichment (Verse v1001018)",
     "match_terms": [
@@ -14643,7 +14631,7 @@
   },
   {
     "attestation_id": "att_ef6d7662beba4e16",
-    "sense_id": "st_JAC_ad7f8b79_s1",
+    "sense_id": "st_JAC_ad7f8b79.st_JAC_ad7f8b79_s1",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14654,7 +14642,7 @@
   },
   {
     "attestation_id": "att_e9430308ed3e7890",
-    "sense_id": "st_JAC_7236b41b_s1",
+    "sense_id": "st_JAC_7236b41b.st_JAC_7236b41b_s1",
     "corpus_id": "corpus_f9d3f88d73645070",
     "source_raw": "Historical Batch Enrichment (Verse v1001002)",
     "match_terms": [
@@ -14665,7 +14653,7 @@
   },
   {
     "attestation_id": "att_fe6d357243f14770",
-    "sense_id": "st_JAC_28df8c88_s1",
+    "sense_id": "st_JAC_28df8c88.st_JAC_28df8c88_s1",
     "corpus_id": "corpus_64c5a98a3cb3cbdd",
     "source_raw": "Historical Batch Enrichment (Verse v1001015)",
     "match_terms": [
@@ -14676,7 +14664,7 @@
   },
   {
     "attestation_id": "att_f3291e75a0ee398a",
-    "sense_id": "st_JAC_2a993412_s1",
+    "sense_id": "st_JAC_2a993412.st_JAC_2a993412_s1",
     "corpus_id": "corpus_3fac19d9a3502dbe",
     "source_raw": "Historical Batch Enrichment (Verse v1001027)",
     "match_terms": [
@@ -14687,7 +14675,7 @@
   },
   {
     "attestation_id": "att_686c403f4419864e",
-    "sense_id": "st_JAC_551d056f_s1",
+    "sense_id": "st_JAC_551d056f.st_JAC_551d056f_s1",
     "corpus_id": "corpus_69745ddfacf46bab",
     "source_raw": "Historical Batch Enrichment (Verse v1001031)",
     "match_terms": [
@@ -14698,7 +14686,7 @@
   },
   {
     "attestation_id": "att_5fc62596e6c0d33d",
-    "sense_id": "st_JAC_360f4c7a_s1",
+    "sense_id": "st_JAC_360f4c7a.st_JAC_360f4c7a_s1",
     "corpus_id": "corpus_017f9ea7986c0c3e",
     "source_raw": "Historical Batch Enrichment (Verse v1001003)",
     "match_terms": [
@@ -14709,7 +14697,7 @@
   },
   {
     "attestation_id": "att_148220bed9adf456",
-    "sense_id": "st_JAC_e06a97d2_s1",
+    "sense_id": "st_JAC_e06a97d2.st_JAC_e06a97d2_s1",
     "corpus_id": "corpus_11ef69ee79b08406",
     "source_raw": "Historical Batch Enrichment (Verse v1001017)",
     "match_terms": [
@@ -14720,7 +14708,7 @@
   },
   {
     "attestation_id": "att_e5d8b3644e7fcc19",
-    "sense_id": "st_JAC_2cfebe8d_s1",
+    "sense_id": "st_JAC_2cfebe8d.st_JAC_2cfebe8d_s1",
     "corpus_id": "corpus_017f9ea7986c0c3e",
     "source_raw": "Historical Batch Enrichment (Verse v1001003)",
     "match_terms": [
@@ -14731,7 +14719,7 @@
   },
   {
     "attestation_id": "att_75ee552362187504",
-    "sense_id": "st_JAC_921a9cf8_s1",
+    "sense_id": "st_JAC_921a9cf8.st_JAC_921a9cf8_s1",
     "corpus_id": "corpus_64c5a98a3cb3cbdd",
     "source_raw": "Historical Batch Enrichment (Verse v1001015)",
     "match_terms": [
@@ -14742,7 +14730,7 @@
   },
   {
     "attestation_id": "att_97197fa038ac92ce",
-    "sense_id": "st_JAC_b93b29f0_s1",
+    "sense_id": "st_JAC_b93b29f0.st_JAC_b93b29f0_s1",
     "corpus_id": "corpus_c155daede6685c46",
     "source_raw": "Historical Batch Enrichment (Verse v1001012)",
     "match_terms": [
@@ -14753,7 +14741,7 @@
   },
   {
     "attestation_id": "att_a97ace76956f72e9",
-    "sense_id": "st_JAC_b7dd93d5_s1",
+    "sense_id": "st_JAC_b7dd93d5.st_JAC_b7dd93d5_s1",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -14764,7 +14752,7 @@
   },
   {
     "attestation_id": "att_235ac5a851c7a317",
-    "sense_id": "st_JAC_1b5ede68_s1",
+    "sense_id": "st_JAC_1b5ede68.st_JAC_1b5ede68_s1",
     "corpus_id": "corpus_f9d3f88d73645070",
     "source_raw": "Historical Batch Enrichment (Verse v1001002)",
     "match_terms": [
@@ -14775,7 +14763,7 @@
   },
   {
     "attestation_id": "att_5f1ded9592ad8e63",
-    "sense_id": "st_JAC_0006ef48_s1",
+    "sense_id": "st_JAC_0006ef48.st_JAC_0006ef48_s1",
     "corpus_id": "corpus_7ea4588ce5adeeaa",
     "source_raw": "Historical Batch Enrichment (Verse v1001001)",
     "match_terms": [
@@ -14786,7 +14774,7 @@
   },
   {
     "attestation_id": "att_f45f114dbaf5db2d",
-    "sense_id": "st_JAC_a0e7dfd0_s1",
+    "sense_id": "st_JAC_a0e7dfd0.st_JAC_a0e7dfd0_s1",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -14797,7 +14785,7 @@
   },
   {
     "attestation_id": "att_9731ca3e2dfed0a0",
-    "sense_id": "st_JAC_b60fe209_s1",
+    "sense_id": "st_JAC_b60fe209.st_JAC_b60fe209_s1",
     "corpus_id": "corpus_f9d3f88d73645070",
     "source_raw": "Historical Batch Enrichment (Verse v1001002)",
     "match_terms": [
@@ -14808,7 +14796,7 @@
   },
   {
     "attestation_id": "att_53ed63102410296e",
-    "sense_id": "st_JAC_e1e99d6c_s1",
+    "sense_id": "st_JAC_e1e99d6c.st_JAC_e1e99d6c_s1",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14819,7 +14807,7 @@
   },
   {
     "attestation_id": "att_61e418bd1aa37e92",
-    "sense_id": "st_JAC_b6434010_s1",
+    "sense_id": "st_JAC_b6434010.st_JAC_b6434010_s1",
     "corpus_id": "corpus_db59bbc7caf37fe2",
     "source_raw": "Historical Batch Enrichment (Verse v1001019)",
     "match_terms": [
@@ -14830,7 +14818,7 @@
   },
   {
     "attestation_id": "att_d9dbd4e79e476fc1",
-    "sense_id": "st_JAC_ba8a80b2_s1",
+    "sense_id": "st_JAC_ba8a80b2.st_JAC_ba8a80b2_s1",
     "corpus_id": "corpus_f9d3f88d73645070",
     "source_raw": "Historical Batch Enrichment (Verse v1001002)",
     "match_terms": [
@@ -14841,7 +14829,7 @@
   },
   {
     "attestation_id": "att_ffba66a4aa586d54",
-    "sense_id": "st_JAC_0e09d837_s1",
+    "sense_id": "st_JAC_0e09d837.st_JAC_0e09d837_s1",
     "corpus_id": "corpus_b9f0ef5365000fac",
     "source_raw": "Historical Batch Enrichment (Verse v1001006)",
     "match_terms": [
@@ -14852,7 +14840,7 @@
   },
   {
     "attestation_id": "att_1902e6f921cbd5b5",
-    "sense_id": "st_JAC_f5d48669_s1",
+    "sense_id": "st_JAC_f5d48669.st_JAC_f5d48669_s1",
     "corpus_id": "corpus_e2fb4ef551414b59",
     "source_raw": "Historical Batch Enrichment (Verse v1001030)",
     "match_terms": [
@@ -14863,7 +14851,7 @@
   },
   {
     "attestation_id": "att_1c79a33bc1107539",
-    "sense_id": "st_JAC_d7a30596_s1",
+    "sense_id": "st_JAC_d7a30596.st_JAC_d7a30596_s1",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -14874,7 +14862,7 @@
   },
   {
     "attestation_id": "att_ca237daac1c7811b",
-    "sense_id": "st_JAC_847ef9d3_s1",
+    "sense_id": "st_JAC_847ef9d3.st_JAC_847ef9d3_s1",
     "corpus_id": "corpus_e7089525520263d0",
     "source_raw": "Historical Batch Enrichment (Verse v1001021)",
     "match_terms": [
@@ -14885,7 +14873,7 @@
   },
   {
     "attestation_id": "att_1c525682bd7547d0",
-    "sense_id": "st_JAC_e1b497f4_s1",
+    "sense_id": "st_JAC_e1b497f4.st_JAC_e1b497f4_s1",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -14896,7 +14884,7 @@
   },
   {
     "attestation_id": "att_d4ff4e1b1017d978",
-    "sense_id": "st_JAC_10232574_s1",
+    "sense_id": "st_JAC_10232574.st_JAC_10232574_s1",
     "corpus_id": "corpus_3fac19d9a3502dbe",
     "source_raw": "Historical Batch Enrichment (Verse v1001027)",
     "match_terms": [
@@ -14907,7 +14895,7 @@
   },
   {
     "attestation_id": "att_e3da070c014f5da2",
-    "sense_id": "st_JAC_7208374e_s1",
+    "sense_id": "st_JAC_7208374e.st_JAC_7208374e_s1",
     "corpus_id": "corpus_a07571e1478f5848",
     "source_raw": "Historical Batch Enrichment (Verse v1001010)",
     "match_terms": [
@@ -14918,7 +14906,7 @@
   },
   {
     "attestation_id": "att_fc8d89ec97ecf97c",
-    "sense_id": "st_JAC_7d2ad72a_s1",
+    "sense_id": "st_JAC_7d2ad72a.st_JAC_7d2ad72a_s1",
     "corpus_id": "corpus_f3b6bb2b139e577c",
     "source_raw": "Historical Batch Enrichment (Verse v1001005)",
     "match_terms": [
@@ -14929,7 +14917,7 @@
   },
   {
     "attestation_id": "att_7b6d20330008dbfa",
-    "sense_id": "st_JAC_e5086814_s1",
+    "sense_id": "st_JAC_e5086814.st_JAC_e5086814_s1",
     "corpus_id": "corpus_75247eaadbec8df2",
     "source_raw": "Historical Batch Enrichment (Verse v1001024)",
     "match_terms": [
@@ -14940,7 +14928,7 @@
   },
   {
     "attestation_id": "att_876e17e4697cc15e",
-    "sense_id": "st_JAC_0aa5c687_s1",
+    "sense_id": "st_JAC_0aa5c687.st_JAC_0aa5c687_s1",
     "corpus_id": "corpus_6f7e0eee0dc64e65",
     "source_raw": "Historical Batch Enrichment (Verse v1001029)",
     "match_terms": [
@@ -14951,7 +14939,7 @@
   },
   {
     "attestation_id": "att_d33db5e21571395d",
-    "sense_id": "st_JAC_0fb4e4aa_s1",
+    "sense_id": "st_JAC_0fb4e4aa.st_JAC_0fb4e4aa_s1",
     "corpus_id": "corpus_b3f9c36d8d7a7d98",
     "source_raw": "Historical Batch Enrichment (Verse v1001014)",
     "match_terms": [
@@ -14962,7 +14950,7 @@
   },
   {
     "attestation_id": "att_2ef0f830f38525a7",
-    "sense_id": "st_JAC_b224071a_s1",
+    "sense_id": "st_JAC_b224071a.st_JAC_b224071a_s1",
     "corpus_id": "corpus_8e3d5499d03cc1c0",
     "source_raw": "Historical Batch Enrichment (Verse v1001009)",
     "match_terms": [
@@ -14973,7 +14961,7 @@
   },
   {
     "attestation_id": "att_5787cb5f216c0675",
-    "sense_id": "st_JAC_414b5a1a_s1",
+    "sense_id": "st_JAC_414b5a1a.st_JAC_414b5a1a_s1",
     "corpus_id": "corpus_e2fb4ef551414b59",
     "source_raw": "Historical Batch Enrichment (Verse v1001030)",
     "match_terms": [
@@ -14984,7 +14972,7 @@
   },
   {
     "attestation_id": "att_b647cf812feeba09",
-    "sense_id": "st_JAC_6260e994_s1",
+    "sense_id": "st_JAC_6260e994.st_JAC_6260e994_s1",
     "corpus_id": "corpus_017f9ea7986c0c3e",
     "source_raw": "Historical Batch Enrichment (Verse v1001003)",
     "match_terms": [
@@ -14995,7 +14983,7 @@
   },
   {
     "attestation_id": "att_e0f0287c050ceb25",
-    "sense_id": "st_JAC_55af0ef7_s1",
+    "sense_id": "st_JAC_55af0ef7.st_JAC_55af0ef7_s1",
     "corpus_id": "corpus_8e3d5499d03cc1c0",
     "source_raw": "Historical Batch Enrichment (Verse v1001009)",
     "match_terms": [
@@ -15006,7 +14994,7 @@
   },
   {
     "attestation_id": "att_d191369e235a49db",
-    "sense_id": "st_JAC_b070ab4a_s1",
+    "sense_id": "st_JAC_b070ab4a.st_JAC_b070ab4a_s1",
     "corpus_id": "corpus_9eb72d8b7aa9d284",
     "source_raw": "Historical Batch Enrichment (Verse v1001007)",
     "match_terms": [
@@ -15017,7 +15005,7 @@
   },
   {
     "attestation_id": "att_f2dd8ae6b8f55d62",
-    "sense_id": "st_JAC_c40517b1_s1",
+    "sense_id": "st_JAC_c40517b1.st_JAC_c40517b1_s1",
     "corpus_id": "corpus_940243de89f44d89",
     "source_raw": "Historical Batch Enrichment (Verse v1001028)",
     "match_terms": [
@@ -15028,7 +15016,7 @@
   },
   {
     "attestation_id": "att_d8cd3e50a7e9e1a9",
-    "sense_id": "st_JAC_5986ce22_s1",
+    "sense_id": "st_JAC_5986ce22.st_JAC_5986ce22_s1",
     "corpus_id": "corpus_75247eaadbec8df2",
     "source_raw": "Historical Batch Enrichment (Verse v1001024)",
     "match_terms": [
@@ -15039,7 +15027,7 @@
   },
   {
     "attestation_id": "att_d9fb4cc34ca081bc",
-    "sense_id": "st_JAC_a4504a52_s1",
+    "sense_id": "st_JAC_a4504a52.st_JAC_a4504a52_s1",
     "corpus_id": "corpus_3b67a01ea72369be",
     "source_raw": "Historical Batch Enrichment (Verse v1001018)",
     "match_terms": [
@@ -15050,7 +15038,7 @@
   },
   {
     "attestation_id": "att_07abc9b18caf753c",
-    "sense_id": "st_PAR_3565338c_s1",
+    "sense_id": "st_PAR_3565338c.st_PAR_3565338c_s1",
     "corpus_id": "corpus_6457f9c0a24e6412",
     "source_raw": "Historical Batch Enrichment (Verse v1001008)",
     "match_terms": [
@@ -15061,7 +15049,7 @@
   },
   {
     "attestation_id": "att_7cc2701bc4c70898",
-    "sense_id": "st_PAR_20c463b7_s1",
+    "sense_id": "st_PAR_20c463b7.st_PAR_20c463b7_s1",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -15072,7 +15060,7 @@
   },
   {
     "attestation_id": "att_0d0dfa4f3705a365",
-    "sense_id": "st_PAR_b8eac2f0_s1",
+    "sense_id": "st_PAR_b8eac2f0.st_PAR_b8eac2f0_s1",
     "corpus_id": "corpus_3b67a01ea72369be",
     "source_raw": "Historical Batch Enrichment (Verse v1001018)",
     "match_terms": [
@@ -15083,7 +15071,7 @@
   },
   {
     "attestation_id": "att_84dc8f9954356cde",
-    "sense_id": "st_PAR_6f0ea476_s1",
+    "sense_id": "st_PAR_6f0ea476.st_PAR_6f0ea476_s1",
     "corpus_id": "corpus_3fac19d9a3502dbe",
     "source_raw": "Historical Batch Enrichment (Verse v1001027)",
     "match_terms": [
@@ -15094,7 +15082,7 @@
   },
   {
     "attestation_id": "att_8b33d0306a457a19",
-    "sense_id": "st_PAR_1f4ba43f_s1",
+    "sense_id": "st_PAR_1f4ba43f.st_PAR_1f4ba43f_s1",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -15105,7 +15093,7 @@
   },
   {
     "attestation_id": "att_948d495f4e977933",
-    "sense_id": "st_PAR_27c9062c_s1",
+    "sense_id": "st_PAR_27c9062c.st_PAR_27c9062c_s1",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -15116,7 +15104,7 @@
   },
   {
     "attestation_id": "att_39ae43c92498a2c6",
-    "sense_id": "st_PAR_efe806f0_s1",
+    "sense_id": "st_PAR_efe806f0.st_PAR_efe806f0_s1",
     "corpus_id": "corpus_75247eaadbec8df2",
     "source_raw": "Historical Batch Enrichment (Verse v1001024)",
     "match_terms": [
@@ -15127,7 +15115,7 @@
   },
   {
     "attestation_id": "att_110c787b84644b80",
-    "sense_id": "st_PAR_4b7af4b4_s1",
+    "sense_id": "st_PAR_4b7af4b4.st_PAR_4b7af4b4_s1",
     "corpus_id": "corpus_a07571e1478f5848",
     "source_raw": "Historical Batch Enrichment (Verse v1001010)",
     "match_terms": [
@@ -15138,7 +15126,7 @@
   },
   {
     "attestation_id": "att_d0715dd374863c64",
-    "sense_id": "st_PAR_7a027b30_s1",
+    "sense_id": "st_PAR_7a027b30.st_PAR_7a027b30_s1",
     "corpus_id": "corpus_4cd6a6a657b9a5d2",
     "source_raw": "Historical Batch Enrichment (Verse v1001004)",
     "match_terms": [
@@ -15149,7 +15137,7 @@
   },
   {
     "attestation_id": "att_03abd991c3fb1e0b",
-    "sense_id": "st_PAR_21bb9050_s1",
+    "sense_id": "st_PAR_21bb9050.st_PAR_21bb9050_s1",
     "corpus_id": "corpus_c155daede6685c46",
     "source_raw": "Historical Batch Enrichment (Verse v1001012)",
     "match_terms": [
@@ -15160,7 +15148,7 @@
   },
   {
     "attestation_id": "att_e87c5fad9567deb8",
-    "sense_id": "st_PAR_b13dae6c_s1",
+    "sense_id": "st_PAR_b13dae6c.st_PAR_b13dae6c_s1",
     "corpus_id": "corpus_64c5a98a3cb3cbdd",
     "source_raw": "Historical Batch Enrichment (Verse v1001015)",
     "match_terms": [
@@ -15394,12 +15382,90 @@
     "method": "historical_split_v1"
   },
   {
-    "attestation_id": "att_bccf2b6ec4b0dc8d",
-    "sense_id": "st_CAS_F_5df2d66b1b.sense_1",
-    "corpus_id": "corpus_ee7e75d1d0d43e9a",
-    "source_raw": "Gen2 (v1002010)",
+    "attestation_id": "att_f7454d276bf7a983",
+    "sense_id": "st_CAS_F_ff74ca9db2.sense_1",
+    "corpus_id": "corpus_202002e8cf4f1215",
+    "source_raw": "Gen2 (v1002021)",
     "match_terms": [
-      "'ne"
+      "phororo"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_15f93a6487196447",
+    "sense_id": "st_CAS_F_3da9842066.sense_1",
+    "corpus_id": "corpus_37009abed94e583b",
+    "source_raw": "Gen2 (v1002005)",
+    "match_terms": [
+      "tšimo",
+      "tema",
+      "nah to take the field",
+      "ho ntoeng"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_6a3f726d31d65849",
+    "sense_id": "st_CAS_F_3da9842066.sense_1",
+    "corpus_id": "corpus_4b4bcd5a9221ad1f",
+    "source_raw": "Gen2 (v1002019)",
+    "match_terms": [
+      "tšimo",
+      "tema",
+      "nah to take the field",
+      "ho ntoeng"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_7f4c58433851eb25",
+    "sense_id": "st_CAS_F_3da9842066.sense_1",
+    "corpus_id": "corpus_7842683b8bbcf6d3",
+    "source_raw": "Gen2 (v1002020)",
+    "match_terms": [
+      "tšimo",
+      "tema",
+      "nah to take the field",
+      "ho ntoeng"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_ba93f689a1fe8385",
+    "sense_id": "st_CAS_F_3da9842066.sense_1",
+    "corpus_id": "corpus_d4565c2fc889c5d9",
+    "source_raw": "Ps103 (v19103015)",
+    "match_terms": [
+      "tšimo",
+      "tema",
+      "nah to take the field",
+      "ho ntoeng"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_31e2edc38ecbc185",
+    "sense_id": "st_CAS_F_8d5f99ea5f.sense_1",
+    "corpus_id": "corpus_faae933add8af93d",
+    "source_raw": "Gen1 (v1001023)",
+    "match_terms": [
+      "ea bohlano"
+    ],
+    "score": null,
+    "method": "historical_split_v1"
+  },
+  {
+    "attestation_id": "att_4634cd47799f9d7d",
+    "sense_id": "st_CAS_F_9c209f08c7.sense_1",
+    "corpus_id": "corpus_916a1146aa56d0e4",
+    "source_raw": "Gen1 (v1001020)",
+    "match_terms": [
+      "ntsi"
     ],
     "score": null,
     "method": "historical_split_v1"
