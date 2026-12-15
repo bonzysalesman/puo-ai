@@ -50,8 +50,8 @@ def contains_phrase(sequence: List[str], phrase: Tuple[str, ...]) -> bool:
 
 def entry_phrases(entry: dict) -> Set[Tuple[str, ...]]:
     phrases: Set[Tuple[str, ...]] = set()
-    for headword in entry.get('headword_sesotho', []):
-        tokens = normalize_tokens(headword.get('orthographic', ''))
+    for value in clean_headwords(entry):
+        tokens = normalize_tokens(value)
         if tokens:
             phrases.add(tuple(tokens))
     for sense in entry.get('senses', []):
@@ -73,6 +73,22 @@ def is_meaningful(phrase: Tuple[str, ...]) -> bool:
 
 def has_example(entry: dict) -> bool:
     return any(sense.get('example') for sense in entry.get('senses', []))
+
+
+def looks_like_sentence(english: str) -> bool:
+    """True for a real sentence, not a glossary term such as ``Fiber-optics``."""
+    words = re.findall(r"[A-Za-z\u00c0-\u024f']+", english or '')
+    return len(words) >= 3
+
+
+def clean_headwords(entry: dict) -> List[str]:
+    """Headwords that are plain Sesotho words, free of OCR debris."""
+    values = []
+    for headword in entry.get('headword_sesotho', []):
+        value = re.sub(r'\s+', ' ', (headword.get('orthographic') or '')).strip()
+        if len(value) > 2 and re.fullmatch(r"[A-Za-z\u00c0-\u024f'\- ]+", value):
+            values.append(value)
+    return values
 
 
 def build_corpus_index(corpus: List[dict]) -> List[List[str]]:
@@ -104,6 +120,9 @@ def attach_examples(lexicon: List[dict], corpus: List[dict], min_score: int = 5)
     for entry in lexicon:
         if has_example(entry):
             continue
+        if entry.get('headword_sesotho') and not clean_headwords(entry):
+            # Every headword carries OCR debris, so no phrase is trustworthy.
+            continue
         phrases = {phrase for phrase in entry_phrases(entry) if is_meaningful(phrase)}
         if not phrases:
             continue
@@ -115,7 +134,7 @@ def attach_examples(lexicon: List[dict], corpus: List[dict], min_score: int = 5)
         row = corpus[index]
         english = (row.get('english_text') or '').strip()
         sesotho = (row.get('sesotho_text') or '').strip()
-        if not english:
+        if not english or not looks_like_sentence(english):
             continue
 
         target = next(
