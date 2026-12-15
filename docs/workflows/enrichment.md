@@ -47,3 +47,4 @@ make enrich-write
 - `pipeline/enrichment/review_enrichment_diff.py`
 - `tests/enrichment/test_enricher.py`
 - `tests/enrichment/test_enricher_e2e.py`
+- `docs/workflows/lexicon-enrichment-passes.md` (the ordered P1-P4 lexicon passes)

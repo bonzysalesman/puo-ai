@@ -103,6 +103,7 @@ Legacy files remain in `data/legacy/`.
 - `docs/architecture/linguistic-layer.md`
 - `docs/architecture/historical-ingest.md`
 - `docs/workflows/enrichment.md`
+- `docs/workflows/lexicon-enrichment-passes.md`
 - `docs/workflows/dataset-maintenance.md`
 - `docs/operators/runbook.md`
 
