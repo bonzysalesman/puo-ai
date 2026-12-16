@@ -118,6 +118,38 @@ LEX_DUPLICATES = {
     "st_CAS_L_c8721f0b": "st_CAS_L_0547163f",  # "Lad'it" = Laxity
     "st_CAS_L_71b8c3d6": "st_CAS_L_857e4ce1",  # "Label" = Libel
     "st_CAS_L_39fbd34e": "st_CAS_L_c40edecc",  # Luminary (held 'Luminarij', injected as re-read duplicate)
+    # Letter M was staged from the old OCR and then re-read on the page
+    # images; the OCR copies overlap the re-read entries and are dropped.
+    "st_CAS_M_5133041a": "st_CAS_M_8699d82a",  # Machine
+    "st_CAS_M_36f6f772": "st_CAS_M_7bde51a4",  # Madman
+    "st_CAS_M_8eff3229": "st_CAS_M_c8f7e3f4",  # Magic
+    "st_CAS_M_650cbe26": "st_CAS_M_14bac7d2",  # Magistracy
+    "st_CAS_M_4fdaa72a": "st_CAS_M_3a24d7c2",  # Maid
+    "st_CAS_M_400b47a6": "st_CAS_M_11f26e73",  # Maiden
+    "st_CAS_M_bb0decd5": "st_CAS_M_7f27e1c0",  # Mail
+    "st_CAS_M_146a67cf": "st_CAS_M_c06e872c",  # Maize
+    "st_CAS_M_598b5fbf": "st_CAS_M_be6804fa",  # Make
+    "st_CAS_M_c744d1be": "st_CAS_M_32def859",  # Maker
+    "st_CAS_M_3a8b711f": "st_CAS_M_e4b01868",  # Malediction
+    "st_CAS_M_e10606de": "st_CAS_M_a7ac1ffc",  # Malefactor
+    "st_CAS_M_0bc023ef": "st_CAS_M_fd0b9514",  # Mandate
+    "st_CAS_M_84cc9e0f": "st_CAS_M_6f6c3614",  # Mane
+    "st_CAS_M_51b07191": "st_CAS_M_1d1cfc04",  # Mania
+    "st_CAS_M_e9702455": "st_CAS_M_39c99ff2",  # Maniac
+    "st_CAS_M_2072123b": "st_CAS_M_85bec1ff",  # Manifest
+    "st_CAS_M_261a53aa": "st_CAS_M_11cfd3ea",  # Mallet
+    "st_CAS_M_53dfe799": "st_CAS_M_3ac03595",  # Manage
+    "st_CAS_M_fe922b51": "st_CAS_M_35cb56ff",  # Manfully
+    "st_CAS_M_06e43bdd": "st_CAS_M_0fafb991",  # Manger
+    "st_CAS_M_bc90fd5a": "st_CAS_M_e559d025",  # Manhood
+    "st_CAS_M_3b68e9ce": "st_CAS_M_640084b2",  # Manliness
+    "st_CAS_M_d4399b7f": "st_CAS_M_7c3d8b2a",  # Mantle
+    "st_CAS_M_4a2a871d": "st_CAS_M_e1b7c3d4",  # Many
+    "st_CAS_M_bcf699a8": "st_CAS_M_a3d9e5f6",  # Mar
+    "st_CAS_M_897c3a05": "st_CAS_M_c5fba718",  # Marble
+    "st_CAS_M_9b8d4c42": "st_CAS_M_6d932cd0",  # Manner
+    "st_CAS_M_af4ad6c4": "st_CAS_M_a9jfe15c",  # Margin
+    "st_CAS_M_36088e43": "st_CAS_M_dcmji48f",  # Maritime
 }
 REASON = "casalis_duplicate"
 
@@ -188,7 +220,10 @@ def apply(lexicon, rows, held):
         e = by_id.get(eid)
         if e is None:
             if not (eid in held or eid.startswith("st_CAS_P")):
-                raise ValueError(f"{eid}: not in the lexicon, not held, not a new ID")
+                # The later page reads (letter M and on) are new rows too; the
+                # staged hold only names the earliest ones.
+                if not eid.startswith("st_CAS_"):
+                    raise ValueError(f"{eid}: not in the lexicon, not held, not a new ID")
             e = _new(r)
             after.setdefault(prev, []).append(e)
             by_id[eid] = e
