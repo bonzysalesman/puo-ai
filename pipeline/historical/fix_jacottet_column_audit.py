@@ -259,17 +259,15 @@ def apply(lexicon, removed, attestations=()):
 
     # Attestations on a dropped fragment matched its bogus headword ("mo", "ne": common
     # function words in Bible verses), not the word; they are deleted, not moved.
-    newly_removed = []
-    for e in lexicon:
-        if e["entry_id"] in DROP:
-            host_id = DROP[e["entry_id"]]
-            newly_removed.append(dict(e, removed_reason=DROP_REASON if host_id else ORPHAN_REASON))
-    dead = {s["sense_id"] for e in newly_removed for s in e["senses"]}
+    dropped = [dict(e, removed_reason=DROP_REASON if DROP[e["entry_id"]] else ORPHAN_REASON)
+               for e in lexicon if e["entry_id"] in DROP]
+    newly_removed = [e for e in dropped if e["entry_id"] not in removed_by_id]
+    dead = {s["sense_id"] for e in dropped for s in e["senses"]}
     kept = [a for a in attestations if a.get("sense_id") not in dead]
     if len(kept) != len(attestations):
         notes.append(f"deleted {len(attestations) - len(kept)} attestations on dropped fragments")
     attestations[:] = kept
-    gone = {e["entry_id"] for e in newly_removed}
+    gone = {e["entry_id"] for e in dropped}
     lexicon = [e for e in lexicon if e["entry_id"] not in gone] + restored + added
 
     for e in lexicon:

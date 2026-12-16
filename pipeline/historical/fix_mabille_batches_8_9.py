@@ -151,12 +151,13 @@ def apply(lexicon, removed, rows, staged=()):
         for s in e["senses"]:
             if s["sense_id"] in DROP_SENSES:
                 sid = s["sense_id"][:-len("_s1")]
-                src = staged_by_id.get(sid, {"entry_id": sid, "senses": [s]})
-                newly_removed.append(dict(src, removed_reason=REASON + "_repeat"))
+                if sid not in gone:
+                    src = staged_by_id.get(sid, {"entry_id": sid, "senses": [s]})
+                    newly_removed.append(dict(src, removed_reason=REASON + "_repeat"))
                 changed.append(s["sense_id"])
         e["senses"] = kept
     leftover = lambda e: e["entry_id"].startswith(PREFIXES) and e["entry_id"] not in keep  # noqa: E731
-    newly_removed += [dict(e, removed_reason=REASON) for e in lexicon if leftover(e)]
+    newly_removed += [dict(e, removed_reason=REASON) for e in lexicon if leftover(e) and e["entry_id"] not in gone]
     return [e for e in lexicon if not leftover(e)] + added, newly_removed, changed
 
 

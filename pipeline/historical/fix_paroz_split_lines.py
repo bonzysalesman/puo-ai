@@ -94,7 +94,22 @@ def _new_entry(eid, headword, gloss, pos, raw):
 def apply(lexicon, removed, staged):
     """Return (lexicon, newly_removed, notes). Safe to re-run."""
     known = {e["entry_id"] for e in lexicon} | {e["entry_id"] for e in removed}
+    removed_ids = {e["entry_id"] for e in removed}
     by_id = {e["entry_id"]: e for e in lexicon}
+    # A NEW id that the old inject left malformed (". Jarete ..." had no
+    # headword; "' ké ..." had the apostrophe alone) is rebuilt from the
+    # printed line below.
+    def _malformed(e):
+        hs = e.get("headword_sesotho") or []
+        if not hs:
+            return True
+        hw = (hs[0].get("orthographic") or "").strip()
+        return hw in ("", "’", "'", ".")
+    malformed = {eid for eid in NEW if eid in by_id and _malformed(by_id[eid])}
+    if malformed:
+        lexicon = [e for e in lexicon if e["entry_id"] not in malformed]
+        known -= malformed
+        by_id = {e["entry_id"]: e for e in lexicon}
     notes, consumed = [], set()
     for eid, (text, pos, frag, raw) in APPEND.items():
         e = by_id.get(eid)
@@ -122,7 +137,7 @@ def apply(lexicon, removed, staged):
     taken = known | {e["entry_id"] for e in added}
     newly_removed = []
     for eid, e in staged.items():
-        if eid not in taken:
+        if eid not in taken and eid not in removed_ids:
             reason = "paroz_split_line_consumed" if eid in consumed else "paroz_index_or_fragment_never_injected"
             newly_removed.append(dict(e, removed_reason=reason))
     return lexicon + added, newly_removed, notes

@@ -1,3 +1,13 @@
+"""Report or remove senses whose Sesotho terms are dictionary noise.
+
+The check is broad: a sense whose ``sesotho_term`` values are all noise words
+(``to``, ``the``, ``adj``...) is dropped, and an entry whose headwords are all
+noise - or whose senses all disappear - is dropped with it. On the current
+lexicon that is a large deletion, so the script only reports unless ``--write``
+is given. It once ran from a ``--dry-run`` sweep and removed most of the
+lexicon; keep the dry-run default.
+"""
+import argparse
 import json
 import shutil
 from pathlib import Path
@@ -28,8 +38,8 @@ def is_noise(term):
         return True
     return False
 
-def prune_junk():
-    with open(LEXICON, "r") as f:
+def prune_junk(lexicon=LEXICON):
+    with open(lexicon, "r") as f:
         data = json.load(f)
 
     cleaned_lexicon = []
@@ -69,18 +79,30 @@ def prune_junk():
     print(f"Pruned {removed_senses} junk senses.")
     print(f"Removed {removed_entries} empty/noise entries.")
     print(f"Final lexicon size: {len(cleaned_lexicon)}")
+    return cleaned_lexicon
 
-    # Backup
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--lexicon", default=str(LEXICON), type=Path)
+    parser.add_argument("--write", action="store_true", help="Apply the prune")
+    args = parser.parse_args()
+
+    cleaned_lexicon = prune_junk(args.lexicon)
+    if not args.write:
+        print("dry_run (no write); pass --write to apply")
+        return
+
     BACKUPS.mkdir(exist_ok=True)
     ts = datetime.now().strftime("%Y%m%d_%H%M%S")
     backup = BACKUPS / f"lexicon_{ts}_pre_junk_prune.json"
-    shutil.copy2(LEXICON, backup)
+    shutil.copy2(args.lexicon, backup)
     print(f"Backup written to {backup}")
 
-    # Write
-    with open(LEXICON, "w", encoding="utf-8") as f:
+    with open(args.lexicon, "w", encoding="utf-8") as f:
         json.dump(cleaned_lexicon, f, ensure_ascii=False, indent=2)
-    print(f"Lexicon updated: {LEXICON}")
+    print(f"Lexicon updated: {args.lexicon}")
+
 
 if __name__ == "__main__":
-    prune_junk()
+    main()

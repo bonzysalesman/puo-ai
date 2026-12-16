@@ -157,6 +157,16 @@ def apply(lexicon, removed, labels):
     fixed = {"st_MAB_DEMO_e0bdcc83": [_item("prefix", [], None)], "st_MAB_DEMO_f0edd157": [_item("prefix", [], None)],
              "st_MAB_BATLISA": [_item("verb", ["transitive"], "v. t.")]}
     for e in lexicon:
+        # The OCR batch kept some headwords in full capitals.
+        hs = e.get("headword_sesotho") or []
+        if e["entry_id"].startswith("st_MAB_") and len(hs) == 1:
+            hw = hs[0].get("orthographic", "")
+            if len(hw) > 1 and hw.isupper():
+                new_hw = hw.capitalize()
+                _set_headword(e, new_hw)
+                e["syllables"] = [new_hw]
+                e["morphology"]["root"] = new_hw
+                changes.append((e["entry_id"], "headword " + new_hw))
         new = fixed.get(e["entry_id"]) or pos_for(e, labels)
         if new is None:
             continue

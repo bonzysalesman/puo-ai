@@ -122,6 +122,7 @@ def _new_entry(eid, headword, gloss, pos, noun_class, page, template):
 def apply(lexicon, removed, staged, attestations=()):
     """Return (lexicon, newly_removed, notes)."""
     known = {e["entry_id"] for e in lexicon} | {e["entry_id"] for e in removed}
+    removed_ids = {e["entry_id"] for e in removed}
     attested = {a.get("sense_id") for a in attestations}
     by_id = {e["entry_id"]: e for e in lexicon}
     notes, newly_removed = [], []
@@ -139,6 +140,7 @@ def apply(lexicon, removed, staged, attestations=()):
             e["pos"] = pos_list(fx["pos"])
         if fx.get("noun_class"):
             e.setdefault("morphology", {})["noun_class"] = fx["noun_class"]
+    folded = set()
     for eid, into in FOLD.items():
         e = by_id.get(eid)
         if e is None:
@@ -146,8 +148,10 @@ def apply(lexicon, removed, staged, attestations=()):
         if any(s["sense_id"] in attested for s in e["senses"]):
             notes.append(f"{eid}: attested, not folded")
             continue
-        newly_removed.append(dict(e, removed_reason="jacottet_folded_into_" + into))
-    gone = {e["entry_id"] for e in newly_removed}
+        folded.add(eid)
+        if eid not in removed_ids:
+            newly_removed.append(dict(e, removed_reason="jacottet_folded_into_" + into))
+    gone = folded | {e["entry_id"] for e in newly_removed}
     lexicon = [e for e in lexicon if e["entry_id"] not in gone]
     added = []
     for eid, (headword, gloss, pos, cls, page, _consumed) in NEW.items():
@@ -160,7 +164,7 @@ def apply(lexicon, removed, staged, attestations=()):
     taken = known | {e["entry_id"] for e in added}
     consumed = {c for v in NEW.values() for c in v[5]}
     for eid, e in staged.items():
-        if eid not in taken:
+        if eid not in taken and eid not in removed_ids:
             reason = "jacottet_split_line_consumed" if eid in consumed else "jacottet_fragment_never_injected"
             newly_removed.append(dict(e, removed_reason=reason))
     return lexicon, newly_removed, notes
