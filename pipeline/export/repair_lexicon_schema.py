@@ -71,6 +71,14 @@ def _text(value: Any) -> str:
     return str(value)
 
 
+PLACEHOLDER_VALUES = {"none", "null", "nan", "nil", "n/a"}
+
+
+def is_placeholder(value: Any) -> bool:
+    """True for a string that only represents a missing value."""
+    return isinstance(value, str) and value.strip().lower() in PLACEHOLDER_VALUES
+
+
 def normalise_pos_item(item: Any) -> Dict[str, Any]:
     """Normalise a single ``pos`` item to the schema's object shape."""
     if isinstance(item, dict):
@@ -132,7 +140,10 @@ def normalise_morphology(morphology: Any, headword: str) -> Dict[str, Any]:
     """Ensure a ``morphology`` object has the required string fields."""
     result = dict(morphology) if isinstance(morphology, dict) else {}
     for key, value in list(result.items()):
-        if not isinstance(value, (dict, list, bool)) and value is not None:
+        if is_placeholder(value):
+            # A stringified ``None`` from an earlier export is not a value.
+            result[key] = ""
+        elif not isinstance(value, (dict, list, bool)) and value is not None:
             result[key] = _text(value)
 
     if not result.get("root"):
@@ -147,6 +158,9 @@ def normalise_morphology(morphology: Any, headword: str) -> Dict[str, Any]:
 def normalise_entry(entry: Dict[str, Any]) -> bool:
     """Normalise one entry in place. Return True when anything changed."""
     before = json.dumps(entry, sort_keys=True, ensure_ascii=False)
+
+    if is_placeholder(entry.get("headword_english")):
+        entry["headword_english"] = ""
 
     pos = entry.get("pos")
     if not isinstance(pos, list):
