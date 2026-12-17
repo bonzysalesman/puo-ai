@@ -337,10 +337,11 @@ def reconcile(lexicon, removed, attestations):
     read_rows = casalis.load_rows(ROOT / casalis.DATA)
     read_ids = {r["entry_id"] for r in read_rows}
     held_all = load(ROOT / casalis.HELD)
-    held_ids = {x["entry_id"] for x in held_all}
+    held_pages = {x["entry_id"]: x["pdf_pages"] for x in held_all}
     dropped = [dict(e, removed_reason=casalis.REASON) for e in lexicon
                if e["entry_id"] in casalis.LEX_DUPLICATES]
-    lexicon, changed = casalis.apply(lexicon, read_rows, held_ids - read_ids)
+    unread_held = {eid: pages for eid, pages in held_pages.items() if eid not in read_ids}
+    lexicon, changed = casalis.apply(lexicon, read_rows, unread_held)
     merge_removed(removed, dropped)
     print(f"  {'fix_casalis_go_pages':28s} changed={len(changed):4d} dropped_dups={len(dropped):2d}")
 

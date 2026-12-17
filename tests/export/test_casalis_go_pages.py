@@ -27,7 +27,7 @@ class CasalisGoPagesTests(unittest.TestCase):
 
     def test_committed_lexicon_is_applied(self):
         lexicon = load("lexicon.json")
-        _, changed = cg.apply(lexicon, self.rows, set())
+        _, changed = cg.apply(lexicon, self.rows, {})
         self.assertEqual(changed, [])
         senses = {s["sense_id"]: s for e in self.lex.values() for s in e["senses"]}
         for r in self.rows:
@@ -51,6 +51,25 @@ class CasalisGoPagesTests(unittest.TestCase):
         harvest = [s for s in self.lex["st_G8_003"]["senses"] if s["sense_id"] == "st_CAS_H_d8e4c44c.sense_1"]
         self.assertEqual(harvest[0]["definition_en"], "kotulo, nako ea kotulo; v. ho kotula.")  # Hash split off
         self.assertEqual(self.lex["st_CAS_H_48d34b44"]["headword_english"], "Haughtiness")  # was held
+
+    def test_new_entry_id_must_belong_to_its_page(self):
+        def add(eid, page, held=None):
+            row = dict(entry_id=eid, page=page, english="Maker", pos="n.", sesotho="moetsi", gloss="moetsi.")
+            cg.check_new_id(row, held or {})
+
+        add("st_CAS_P146_eb8d0db9", 146)
+        add("st_CAS_H_32eebcb9", 145, {"st_CAS_H_32eebcb9": [145]})
+        add("st_CAS_M_8699d82a", 145)  # legacy letter M row
+        add("st_CAS_P140_34bc203e", 139)  # legacy Lion row with a P140 id
+        for eid, page, held in (
+            ("st_CAS_H_32def859", 146, {"st_CAS_H_32def859": [149]}),  # held for another page
+            ("st_CAS_X_8699d82a", 145, {}),  # unknown ID
+            ("st_CAS_M_8699d82a", 149, {}),  # legacy exception only covers pp. 145-148
+            ("st_CAS_P145_eb8d0db9", 146, {}),  # another page
+            ("st_CAS_P146_dcmji48f", 146, {}),  # not a hash
+        ):
+            with self.assertRaises(ValueError, msg=eid):
+                add(eid, page, held)
 
 
 if __name__ == "__main__":

@@ -27,6 +27,10 @@ Row IDs:
   - st_CAS_P<page>_<hash> -> an entry the OCR lost, added;
   - <staged ID>_s1 -> a Casalis entry merged as a sense of another entry
     (Harp, n. inside the general Harp): only that sense is corrected.
+A new entry is accepted only when its ID belongs to the row's page: a held
+entry staged from that page, or st_CAS_P<page>_<hash> with the matching page.
+The already-committed letter M rows (pp. 145-148) predate this rule and use
+opaque st_CAS_M_* IDs; they are allowed only on those pages.
 Held entries that repeat an entry are listed in DUPLICATES; injected entries
 that repeat one in LEX_DUPLICATES, and are recorded as removed.
 
@@ -37,6 +41,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import shutil
 import sys
 
@@ -48,6 +53,11 @@ DATA = "historical/casalis/casalis_go_read.tsv"
 HELD = "historical/casalis/casalis_go_held.json"
 SOURCE = "Casalis, read from the page image, PDF p.{}"
 DERIVATION = "Historical Entry (Casalis, re-read)"
+_PAGE_ID = re.compile(r"st_CAS_P(\d+)_[0-9a-f]{8}")
+LEGACY_M_PAGES = range(145, 149)
+# Pre-guard read rows whose ID does not encode their page: Lion is printed on
+# p. 139 with a P140 id (the surrounding entries and the page order confirm).
+LEGACY_ID_PAGE_MISMATCH = {"st_CAS_P140_34bc203e"}
 
 _POS = {
     "n.": ("noun", []),
@@ -173,9 +183,28 @@ def load_rows(path=DATA):
     return rows
 
 
-def held_ids(path=HELD):
+def held_pages(path=HELD):
+    """Held entry ID -> the PDF pages it was staged from."""
     with open(path, encoding="utf-8") as f:
-        return {x["entry_id"] for x in json.load(f)}
+        return {x["entry_id"]: x["pdf_pages"] for x in json.load(f)}
+
+
+def check_new_id(r, held):
+    """Raise unless row `r` may add an entry under its ID."""
+    eid, page = r["entry_id"], r["page"]
+    if eid in LEGACY_ID_PAGE_MISMATCH:
+        return
+    if eid.startswith("st_CAS_M_") and page in LEGACY_M_PAGES:
+        return
+    if eid in held:
+        if page not in held[eid]:
+            raise ValueError(f"{eid}: held for p. {held[eid]}, but {r['english']!r} is on p. {page}")
+        return
+    m = _PAGE_ID.fullmatch(eid)
+    if m is None:
+        raise ValueError(f"{eid}: not in the lexicon, not held, not a new ID")
+    if int(m.group(1)) != page:
+        raise ValueError(f"{eid}: new ID for p. {m.group(1)}, but {r['english']!r} is on p. {page}")
 
 
 def _terms(existing, base):
@@ -207,7 +236,7 @@ def _new(r):
 
 
 def apply(lexicon, rows, held):
-    """Return (lexicon, changed ids). Safe to re-run."""
+    """Return (lexicon, changed ids). Safe to re-run. `held` is held_pages()."""
     by_id = {e["entry_id"]: e for e in lexicon}
     changed, after = [], {}
     prev = None
@@ -226,11 +255,7 @@ def apply(lexicon, rows, held):
             continue
         e = by_id.get(eid)
         if e is None:
-            if not (eid in held or eid.startswith("st_CAS_P")):
-                # The later page reads (letter M and on) are new rows too; the
-                # staged hold only names the earliest ones.
-                if not eid.startswith("st_CAS_"):
-                    raise ValueError(f"{eid}: not in the lexicon, not held, not a new ID")
+            check_new_id(r, held)
             e = _new(r)
             after.setdefault(prev, []).append(e)
             by_id[eid] = e
@@ -280,7 +305,7 @@ def main():
         lexicon = json.load(f)
     n = len(lexicon)
     dropped = [dict(e, removed_reason=REASON) for e in lexicon if e["entry_id"] in LEX_DUPLICATES]
-    lexicon, changed = apply(lexicon, load_rows(), held_ids())
+    lexicon, changed = apply(lexicon, load_rows(), held_pages())
     print(f"Lexicon {n} -> {len(lexicon)}; wrote {len(changed)} entries.")
     if args.dry_run:
         print("Dry run: nothing written.")
