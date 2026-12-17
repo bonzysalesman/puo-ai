@@ -23237,5 +23237,5784 @@
       "antonyms_st": []
     },
     "removed_reason": "placeholder"
+  },
+  {
+    "entry_id": "st_PAR_012069",
+    "headword_english": "augmentative",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ve"
+    ],
+    "morphology": {
+      "root": "augmentative",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012069.sense_1",
+        "definition_en": "augmentative",
+        "sesotho_term": [],
+        "example": "augmentative: augmentative"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012070",
+    "headword_english": "causative",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ve"
+    ],
+    "morphology": {
+      "root": "causative",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012070.sense_1",
+        "definition_en": "causative",
+        "sesotho_term": [],
+        "example": "causative: causative"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012072",
+    "headword_english": "conditional",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "al"
+    ],
+    "morphology": {
+      "root": "conditional",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012072.sense_1",
+        "definition_en": "conditional",
+        "sesotho_term": [],
+        "example": "conditional: conditional"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012073",
+    "headword_english": "demonstrative",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ve"
+    ],
+    "morphology": {
+      "root": "demonstrative",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012073.sense_1",
+        "definition_en": "demonstrative",
+        "sesotho_term": [],
+        "example": "demonstrative: demonstrative"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012074",
+    "headword_english": "dependent",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "nt"
+    ],
+    "morphology": {
+      "root": "dependent",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012074.sense_1",
+        "definition_en": "dependent",
+        "sesotho_term": [],
+        "example": "dependent: dependent"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012075",
+    "headword_english": "diminutive",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ve"
+    ],
+    "morphology": {
+      "root": "diminutive",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012075.sense_1",
+        "definition_en": "diminutive",
+        "sesotho_term": [],
+        "example": "diminutive: diminutive"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012076",
+    "headword_english": "directive",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ve"
+    ],
+    "morphology": {
+      "root": "directive",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012076.sense_1",
+        "definition_en": "directive",
+        "sesotho_term": [],
+        "example": "directive: directive"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012077",
+    "headword_english": "exclamative",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ve"
+    ],
+    "morphology": {
+      "root": "exclamative",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012077.sense_1",
+        "definition_en": "exclamative",
+        "sesotho_term": [],
+        "example": "exclamative: exclamative"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012078",
+    "headword_english": "foreign",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "gn"
+    ],
+    "morphology": {
+      "root": "foreign",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012078.sense_1",
+        "definition_en": "foreign",
+        "sesotho_term": [],
+        "example": "foreign: foreign"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012079",
+    "headword_english": "in",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "in"
+    ],
+    "morphology": {
+      "root": "in",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012079.sense_1",
+        "definition_en": "in",
+        "sesotho_term": [],
+        "example": "in: in"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012081",
+    "headword_english": "on",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "on"
+    ],
+    "morphology": {
+      "root": "on",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012081.sense_1",
+        "definition_en": "on",
+        "sesotho_term": [],
+        "example": "on: on"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_PAR_012082",
+    "headword_english": "to",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "to"
+    ],
+    "morphology": {
+      "root": "to",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_PAR_012082.sense_1",
+        "definition_en": "to",
+        "sesotho_term": [],
+        "example": "to: to"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "paroz_grammar_index"
+  },
+  {
+    "entry_id": "st_CAS_M_5133041a",
+    "headword_english": "Machine",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "machini",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "machini"
+    ],
+    "morphology": {
+      "root": "machini",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_5133041a.sense_1",
+        "definition_en": "machini, setime-in.",
+        "sesotho_term": [
+          "machini"
+        ],
+        "example": "Machine: machini, setime-in."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "machinv"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_36f6f772",
+    "headword_english": "Madman",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lehlanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lehlanya"
+    ],
+    "morphology": {
+      "root": "lehlanya",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_36f6f772.sense_1",
+        "definition_en": "lehlanya.",
+        "sesotho_term": [
+          "lehlanya"
+        ],
+        "example": "Madman: lehlanya."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "lunatic",
+        "maniac"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_8eff3229",
+    "headword_english": "Magic",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "boloi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "boloi"
+    ],
+    "morphology": {
+      "root": "boloi",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_8eff3229.sense_1",
+        "definition_en": "boloi, bolao; adj en boloi, e makatsang.",
+        "sesotho_term": [
+          "boloi"
+        ],
+        "example": "Magic: boloi, bolao; adj en boloi, e makatsang."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "sorcery / magic"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_650cbe26",
+    "headword_english": "Magistracy",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "kantoro",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "kantoro"
+    ],
+    "morphology": {
+      "root": "kantoro",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_650cbe26.sense_1",
+        "definition_en": "kantoro, ntlo en magistrata.",
+        "sesotho_term": [
+          "kantoro"
+        ],
+        "example": "Magistracy: kantoro, ntlo en magistrata."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_4fdaa72a",
+    "headword_english": "Maid",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "moruetsana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "moruetsana"
+    ],
+    "morphology": {
+      "root": "moruetsana",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_4fdaa72a.sense_1",
+        "definition_en": "moruetsana ; an old maid, lefetoa. mosuhla,",
+        "sesotho_term": [
+          "moruetsana"
+        ],
+        "example": "Maid: moruetsana ; an old maid, lefetoa. mosuhla,"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "lass",
+        "maiden"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_400b47a6",
+    "headword_english": "Maiden",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "moruetsana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "moruetsana"
+    ],
+    "morphology": {
+      "root": "moruetsana",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_400b47a6.sense_1",
+        "definition_en": "moruetsana.",
+        "sesotho_term": [
+          "moruetsana"
+        ],
+        "example": "Maiden: moruetsana."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "maid",
+        "lass"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_bb0decd5",
+    "headword_english": "Mail",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mokotla le koloi ea ho tsamaisa marife",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mokotla le koloi ea ho tsamaisa marife"
+    ],
+    "morphology": {
+      "root": "mokotla le koloi ea ho tsamaisa marife",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_bb0decd5.sense_1",
+        "definition_en": "mokotla le koloi ea ho tsamaisa marife.",
+        "sesotho_term": [
+          "mokotla le koloi ea ho tsamaisa marife"
+        ],
+        "example": "Mail: mokotla le koloi ea ho tsamaisa marife."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_146a67cf",
+    "headword_english": "Maize",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "poone",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "poone"
+    ],
+    "morphology": {
+      "root": "poone",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_146a67cf.sense_1",
+        "definition_en": "poone, chaake; white maize, poone ea horotho.",
+        "sesotho_term": [
+          "poone"
+        ],
+        "example": "Maize: poone, chaake; white maize, poone ea horotho."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "mealies"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_598b5fbf",
+    "headword_english": "Make",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho etsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho etsa"
+    ],
+    "morphology": {
+      "root": "ho etsa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_598b5fbf.sense_1",
+        "definition_en": "ho etsa, hlahisa ; te make away with, ho ti-metsa ; to make for, ho éa ; to make much of, he vata, hlonepha; to make up for, ho buseletsa, tie-lisa; to make way, he tsuela pele; n ’môpo.",
+        "sesotho_term": [
+          "ho etsa",
+          "ētsā"
+        ],
+        "example": "Make: ho etsa, hlahisa ; te make away with, ho ti-metsa ; to make for, ho éa ; to make much of, he vata, hlonepha; to make up for, ho buseletsa, tie-lisa; to make way, he tsuela pele; n ’môpo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "do",
+        "dissemble",
+        "devastate",
+        "ezert",
+        "befriend"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_c744d1be",
+    "headword_english": "Maker",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "moetsi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "moetsi"
+    ],
+    "morphology": {
+      "root": "moetsi",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_c744d1be.sense_1",
+        "definition_en": "moetsi, môpi. Malcontent, adj e sa kho-loeng, belaelang. Male, adj etüna; n mothe ¢ motona.",
+        "sesotho_term": [
+          "moetsi"
+        ],
+        "example": "Maker: moetsi, môpi. Malcontent, adj e sa kho-loeng, belaelang. Male, adj etüna; n mothe ¢ motona."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_3a8b711f",
+    "headword_english": "Malediction",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "thohako",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "thohako"
+    ],
+    "morphology": {
+      "root": "thohako",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_3a8b711f.sense_1",
+        "definition_en": "thohako.",
+        "sesotho_term": [
+          "thohako"
+        ],
+        "example": "Malediction: thohako."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "curse / punishment",
+        "imprecation"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_e10606de",
+    "headword_english": "Malefactor",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "sesenyi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "sesenyi"
+    ],
+    "morphology": {
+      "root": "sesenyi",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_e10606de.sense_1",
+        "definition_en": "sesenyi.",
+        "sesotho_term": [
+          "sesenyi"
+        ],
+        "example": "Malefactor: sesenyi."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "highwayman"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_0bc023ef",
+    "headword_english": "Mandate",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "taelo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "taelo"
+    ],
+    "morphology": {
+      "root": "taelo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_0bc023ef.sense_1",
+        "definition_en": "taelo, tactso.",
+        "sesotho_term": [
+          "taelo",
+          "litaelo"
+        ],
+        "example": "Mandate: taelo, tactso."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "order / command",
+        "document",
+        "decree",
+        "injunction"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_84cc9e0f",
+    "headword_english": "Mane",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "moetse",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "moetse"
+    ],
+    "morphology": {
+      "root": "moetse",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_84cc9e0f.sense_1",
+        "definition_en": "moetse.",
+        "sesotho_term": [
+          "moetse"
+        ],
+        "example": "Mane: moetse."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_51b07191",
+    "headword_english": "Mania",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mokhoa o tiileng o kang oa bohlanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mokhoa o tiileng o kang oa bohlanya"
+    ],
+    "morphology": {
+      "root": "mokhoa o tiileng o kang oa bohlanya",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_51b07191.sense_1",
+        "definition_en": "mokhoa o tiileng o kang oa bohlanya.",
+        "sesotho_term": [
+          "mokhoa o tiileng o kang oa bohlanya"
+        ],
+        "example": "Mania: mokhoa o tiileng o kang oa bohlanya."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_e9702455",
+    "headword_english": "Maniac",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lehlanya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lehlanya"
+    ],
+    "morphology": {
+      "root": "lehlanya",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_e9702455.sense_1",
+        "definition_en": "lehlanya",
+        "sesotho_term": [
+          "lehlanya"
+        ],
+        "example": "Maniac: lehlanya"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "madman",
+        "lunatic"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_2072123b",
+    "headword_english": "Manifest",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e bonahalang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e bonahalang"
+    ],
+    "morphology": {
+      "root": "e bonahalang",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_2072123b.sense_1",
+        "definition_en": "e bonahalang,",
+        "sesotho_term": [
+          "e bonahalang"
+        ],
+        "example": "Manifest: e bonahalang,"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "apparent"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_261a53aa",
+    "headword_english": "Mallet",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "noto ea sefate",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "noto ea sefate"
+    ],
+    "morphology": {
+      "root": "noto ea sefate",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_261a53aa.sense_1",
+        "definition_en": "noto ea sefate.",
+        "sesotho_term": [
+          "noto ea sefate",
+          "sefateng"
+        ],
+        "example": "Mallet: noto ea sefate."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_53dfe799",
+    "headword_english": "Manage",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho tseba ho etsa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho tseba ho etsa"
+    ],
+    "morphology": {
+      "root": "ho tseba ho etsa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_53dfe799.sense_1",
+        "definition_en": "ho tseba ho etsa, baballa, tsamaisa ka bohlale ; ho etsa hantle ; he cannot manage his horse, pere ea hae e mo hlotse ; / will ma-nage it all right, ke tla ho etsa hantle.",
+        "sesotho_term": [
+          "ho tseba ho etsa",
+          "ētsā"
+        ],
+        "example": "Manage: ho tseba ho etsa, baballa, tsamaisa ka bohlale ; ho etsa hantle ; he cannot manage his horse, pere ea hae e mo hlotse ; / will ma-nage it all right, ke tla ho etsa hantle."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_fe922b51",
+    "headword_english": "Manfully",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ka senna",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ka senna"
+    ],
+    "morphology": {
+      "root": "ka senna",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_fe922b51.sense_1",
+        "definition_en": "ka senna",
+        "sesotho_term": [
+          "ka senna"
+        ],
+        "example": "Manfully: ka senna"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_06e43bdd",
+    "headword_english": "Manger",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "seyelo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "seyelo"
+    ],
+    "morphology": {
+      "root": "seyelo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_06e43bdd.sense_1",
+        "definition_en": "seyelo.",
+        "sesotho_term": [
+          "seyelo"
+        ],
+        "example": "Manger: seyelo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_bc90fd5a",
+    "headword_english": "Manhood",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bonna",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bonna"
+    ],
+    "morphology": {
+      "root": "bonna",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_bc90fd5a.sense_1",
+        "definition_en": "bonna, senna, botho.",
+        "sesotho_term": [
+          "bonna"
+        ],
+        "example": "Manhood: bonna, senna, botho."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_3b68e9ce",
+    "headword_english": "Manliness",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "senna",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "senna"
+    ],
+    "morphology": {
+      "root": "senna",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_3b68e9ce.sense_1",
+        "definition_en": "senna, bonna.",
+        "sesotho_term": [
+          "senna"
+        ],
+        "example": "Manliness: senna, bonna."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_d4399b7f",
+    "headword_english": "Mantle",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "yase",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "yase"
+    ],
+    "morphology": {
+      "root": "yase",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_d4399b7f.sense_1",
+        "definition_en": "yase, setipana, se-kuahelo; v. ho kuahela.",
+        "sesotho_term": [
+          "yase"
+        ],
+        "example": "Mantle: yase, setipana, se-kuahelo; v. ho kuahela."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_4a2a871d",
+    "headword_english": "Many",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e ngata",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e ngata"
+    ],
+    "morphology": {
+      "root": "e ngata",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_4a2a871d.sense_1",
+        "definition_en": "e ngata; many times, hangata ; in many ways, ka mekhoa e mengata ; n. ba bangata. tse ngata, etc.",
+        "sesotho_term": [
+          "e ngata"
+        ],
+        "example": "Many: e ngata; many times, hangata ; in many ways, ka mekhoa e mengata ; n. ba bangata. tse ngata, etc."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "numerous"
+      ],
+      "antonyms_en": [
+        "few"
+      ],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_bcf699a8",
+    "headword_english": "Mar",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho senya",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho senya"
+    ],
+    "morphology": {
+      "root": "ho senya",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_bcf699a8.sense_1",
+        "definition_en": "ho senya, senya ka matheba.",
+        "sesotho_term": [
+          "ho senya"
+        ],
+        "example": "Mar: ho senya, senya ka matheba."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "desecrate",
+        "disfigure",
+        "misspend",
+        "deteriorate",
+        "demoralise"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_897c3a05",
+    "headword_english": "Marble",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "marmora",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "marmora"
+    ],
+    "morphology": {
+      "root": "marmora",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_897c3a05.sense_1",
+        "definition_en": "marmora.",
+        "sesotho_term": [
+          "marmora"
+        ],
+        "example": "Marble: marmora."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_9b8d4c42",
+    "headword_english": "Manner",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mokhoa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mokhoa"
+    ],
+    "morphology": {
+      "root": "mokhoa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_9b8d4c42.sense_1",
+        "definition_en": "mokhoa, 'mopo, tsobotsi ; in a manner it is true, ka nga e ngue ke 'nete; in icJiat ma-nfier / ka mokhoa o yaang ?",
+        "sesotho_term": [
+          "mokhoa"
+        ],
+        "example": "Manner: mokhoa, 'mopo, tsobotsi ; in a manner it is true, ka nga e ngue ke 'nete; in icJiat ma-nfier / ka mokhoa o yaang ?"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "humour",
+        "climate",
+        "fashion"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_af4ad6c4",
+    "headword_english": "Margin",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "moeli",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "moeli"
+    ],
+    "morphology": {
+      "root": "moeli",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_af4ad6c4.sense_1",
+        "definition_en": "moeli, moeli « buka, on pampiri e ng loang.",
+        "sesotho_term": [
+          "moeli"
+        ],
+        "example": "Margin: moeli, moeli « buka, on pampiri e ng loang."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "border",
+        "groove",
+        "boundary / border",
+        "boundary",
+        "limit"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_36088e43",
+    "headword_english": "Maritime",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea leoatle",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea leoatle"
+    ],
+    "morphology": {
+      "root": "ea leoatle",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_36088e43.sense_1",
+        "definition_en": "ea leoatle, bapileng le leoatle.",
+        "sesotho_term": [
+          "ea leoatle"
+        ],
+        "example": "Maritime: ea leoatle, bapileng le leoatle."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "entry_64c5f8ade7c2bb3f",
+    "headword_english": "Fall",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "phororo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "phororo"
+    ],
+    "morphology": {
+      "root": "phororo.",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "entry_64c5f8ade7c2bb3f.sense_1",
+        "definition_en": "( cascade ) phororo.",
+        "sesotho_term": [
+          "phororo"
+        ],
+        "example": "Fall: ( cascade ) phororo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "cascade",
+        "cataract"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [
+        "ho da"
+      ],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "entry_8ab9cbb6e39f399e",
+    "headword_english": "Field",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tšimo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tšimo"
+    ],
+    "morphology": {
+      "root": "tSimo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "entry_8ab9cbb6e39f399e.sense_1",
+        "definition_en": "tSimo, tema, nah to take the field, ho ntoeng.",
+        "sesotho_term": [
+          "tšimo"
+        ],
+        "example": "Field: tSimo, tema, nah to take the field, ho ntoeng."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "garden"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "entry_432cc0c1796bee24",
+    "headword_english": "Fly",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntsi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntsi"
+    ],
+    "morphology": {
+      "root": "ntsi.",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "entry_432cc0c1796bee24.sense_1",
+        "definition_en": "ntsi.",
+        "sesotho_term": [
+          "ntsi"
+        ],
+        "example": "Fly: ntsi."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [
+        "ho fofa"
+      ],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_493afba1b0",
+    "headword_english": "Fabulous",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea litsémo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea litsémo"
+    ],
+    "morphology": {
+      "root": "ea litsémo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_493afba1b0.sense_1",
+        "definition_en": "ea litsémo.",
+        "sesotho_term": [
+          "ea litsémo"
+        ],
+        "example": "Fabulous: ea litsémo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_08fb26322f",
+    "headword_english": "Fairly",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "hantle",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "hantle"
+    ],
+    "morphology": {
+      "root": "hantle",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_08fb26322f.sense_1",
+        "definition_en": "hantle.",
+        "sesotho_term": [
+          "hantle"
+        ],
+        "example": "Fairly: hantle."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "neatly",
+        "exactly"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_9ed590e875",
+    "headword_english": "Faithful",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e tšepehang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e tšepehang"
+    ],
+    "morphology": {
+      "root": "e tšepehang",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_9ed590e875.sense_1",
+        "definition_en": "e tSepehang,",
+        "sesotho_term": [
+          "e tšepehang"
+        ],
+        "example": "Faithful: e tSepehang,"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_577fae9cdb",
+    "headword_english": "Falter",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho lika-lika ho bueng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho lika-lika ho bueng"
+    ],
+    "morphology": {
+      "root": "ho lika-lika ho bueng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_577fae9cdb.sense_1",
+        "definition_en": "ho lika-lika ho bueng.",
+        "sesotho_term": [
+          "ho lika-lika ho bueng"
+        ],
+        "example": "Falter: ho lika-lika ho bueng."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_e67f4c33d4",
+    "headword_english": "Farewell",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "u phele han sala hantle",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "u phele han sala hantle"
+    ],
+    "morphology": {
+      "root": "u phele han sala hantle",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_e67f4c33d4.sense_1",
+        "definition_en": "u phele han sala hantle.",
+        "sesotho_term": [
+          "u phele han sala hantle"
+        ],
+        "example": "Farewell: u phele han sala hantle."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_01ca7fee4d",
+    "headword_english": "Farmer",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mong a polasi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mong a polasi"
+    ],
+    "morphology": {
+      "root": "mong a polasi",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_01ca7fee4d.sense_1",
+        "definition_en": "mong a polasi.",
+        "sesotho_term": [
+          "mong a polasi"
+        ],
+        "example": "Farmer: mong a polasi."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_e299715838",
+    "headword_english": "Fascinate",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho hahela",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho hahela"
+    ],
+    "morphology": {
+      "root": "ho hahela",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_e299715838.sense_1",
+        "definition_en": "ho hahela.",
+        "sesotho_term": [
+          "ho hahela"
+        ],
+        "example": "Fascinate: ho hahela."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_de40fd2e89",
+    "headword_english": "February",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Hiakéla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Hiakéla"
+    ],
+    "morphology": {
+      "root": "Hiakéla",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_de40fd2e89.sense_1",
+        "definition_en": "Hiakéla.",
+        "sesotho_term": [
+          "Hiakéla"
+        ],
+        "example": "February: Hiakéla."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_1b59a543d1",
+    "headword_english": "Feeble",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e fokotseng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e fokotseng"
+    ],
+    "morphology": {
+      "root": "e fokotseng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_1b59a543d1.sense_1",
+        "definition_en": "e fokotseng.",
+        "sesotho_term": [
+          "e fokotseng"
+        ],
+        "example": "Feeble: e fokotseng."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_ea1222ded5",
+    "headword_english": "Feebleness",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "phokolo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "phokolo"
+    ],
+    "morphology": {
+      "root": "phokolo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_ea1222ded5.sense_1",
+        "definition_en": "phokolo.",
+        "sesotho_term": [
+          "phokolo"
+        ],
+        "example": "Feebleness: phokolo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "dotage",
+        "debility",
+        "caducity"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_9868feb538",
+    "headword_english": "Feed",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho fépa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho fépa"
+    ],
+    "morphology": {
+      "root": "ho fépa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_9868feb538.sense_1",
+        "definition_en": "ho fépa.",
+        "sesotho_term": [
+          "ho fépa"
+        ],
+        "example": "Feed: ho fépa."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_a4b47c2db5",
+    "headword_english": "Fervour",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "cheseho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "cheseho"
+    ],
+    "morphology": {
+      "root": "cheseho",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_a4b47c2db5.sense_1",
+        "definition_en": "cheseho.",
+        "sesotho_term": [
+          "cheseho"
+        ],
+        "example": "Fervour: cheseho."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_97c2ba2a76",
+    "headword_english": "Fetch",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho lata",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho lata"
+    ],
+    "morphology": {
+      "root": "ho lata",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_97c2ba2a76.sense_1",
+        "definition_en": "ho lata.",
+        "sesotho_term": [
+          "ho lata"
+        ],
+        "example": "Fetch: ho lata."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_22d06087b4",
+    "headword_english": "Fiend",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "sera se befileng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "sera se befileng"
+    ],
+    "morphology": {
+      "root": "sera se befileng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_22d06087b4.sense_1",
+        "definition_en": "sera se befileng.",
+        "sesotho_term": [
+          "sera se befileng"
+        ],
+        "example": "Fiend: sera se befileng."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_67ba9101ae",
+    "headword_english": "Fisteen",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "leshome le m tso e mehlano",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "leshome le m tso e mehlano"
+    ],
+    "morphology": {
+      "root": "leshome le m tso e mehlano",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_67ba9101ae.sense_1",
+        "definition_en": "leshome le m tso e mehlano.",
+        "sesotho_term": [
+          "leshome le m tso e mehlano"
+        ],
+        "example": "Fisteen: leshome le m tso e mehlano."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_8d5f99ea5f",
+    "headword_english": "Fifth",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea bohlano",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea bohlano"
+    ],
+    "morphology": {
+      "root": "ea bohlano",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_8d5f99ea5f.sense_1",
+        "definition_en": "ea bohlano.",
+        "sesotho_term": [
+          "ea bohlano"
+        ],
+        "example": "Fifth: ea bohlano."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_6423350568",
+    "headword_english": "Fifty",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mashome a m hlano",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mashome a m hlano"
+    ],
+    "morphology": {
+      "root": "mashome a m hlano",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_6423350568.sense_1",
+        "definition_en": "mashome a m hlano.",
+        "sesotho_term": [
+          "mashome a m hlano"
+        ],
+        "example": "Fifty: mashome a m hlano."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_33ab04de29",
+    "headword_english": "Fig",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "feiga",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "feiga"
+    ],
+    "morphology": {
+      "root": "feiga",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_33ab04de29.sense_1",
+        "definition_en": "feiga.",
+        "sesotho_term": [
+          "feiga"
+        ],
+        "example": "Fig: feiga."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_b4b8d1bea2",
+    "headword_english": "File",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lethatham mokoloko",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lethatham mokoloko"
+    ],
+    "morphology": {
+      "root": "lethatham mokoloko",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_b4b8d1bea2.sense_1",
+        "definition_en": "(vow) lethatham mokoloko.",
+        "sesotho_term": [
+          "lethatham mokoloko"
+        ],
+        "example": "File: (vow) lethatham mokoloko."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [
+        "feile"
+      ],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_c89f45808a",
+    "headword_english": "Filial",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e loketseng m ra kapa-morali motho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e loketseng m ra kapa-morali motho"
+    ],
+    "morphology": {
+      "root": "e loketseng m ra kapa-morali motho",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_c89f45808a.sense_1",
+        "definition_en": "e loketseng m ra kapa-morali motho.",
+        "sesotho_term": [
+          "e loketseng m ra kapa-morali motho"
+        ],
+        "example": "Filial: e loketseng m ra kapa-morali motho."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_d479b6e8cd",
+    "headword_english": "Film",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "leloapi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "leloapi"
+    ],
+    "morphology": {
+      "root": "leloapi",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_d479b6e8cd.sense_1",
+        "definition_en": "leloapi.",
+        "sesotho_term": [
+          "leloapi"
+        ],
+        "example": "Film: leloapi."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_1daba32ee1",
+    "headword_english": "First-born",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "letsibolo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "letsibolo"
+    ],
+    "morphology": {
+      "root": "letsibolo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_1daba32ee1.sense_1",
+        "definition_en": "letsibolo.",
+        "sesotho_term": [
+          "letsibolo"
+        ],
+        "example": "First-born: letsibolo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "the firstborn",
+        "firstborn"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_2c85b8e9c3",
+    "headword_english": "First-fruits",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lithakangua",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lithakangua"
+    ],
+    "morphology": {
+      "root": "lithakangua",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_2c85b8e9c3.sense_1",
+        "definition_en": "lithakangua.",
+        "sesotho_term": [
+          "lithakangua"
+        ],
+        "example": "First-fruits: lithakangua."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_7f8b770a35",
+    "headword_english": "Firstling",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "letsibolo la phoofolo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "letsibolo la phoofolo"
+    ],
+    "morphology": {
+      "root": "letsibolo la phoofolo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_7f8b770a35.sense_1",
+        "definition_en": "letsibolo la phoofolo.",
+        "sesotho_term": [
+          "letsibolo la phoofolo"
+        ],
+        "example": "Firstling: letsibolo la phoofolo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_a422041f9c",
+    "headword_english": "Fisherman",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "motšoasi oa lihlapi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "motšoasi oa lihlapi"
+    ],
+    "morphology": {
+      "root": "motšoasi oa lihlapi",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_a422041f9c.sense_1",
+        "definition_en": "motšoasi oa lihlapi.",
+        "sesotho_term": [
+          "motšoasi oa lihlapi"
+        ],
+        "example": "Fisherman: motšoasi oa lihlapi."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_069b2a22db",
+    "headword_english": "Fish-hook",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "selope",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "selope"
+    ],
+    "morphology": {
+      "root": "selope",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_069b2a22db.sense_1",
+        "definition_en": "selope.",
+        "sesotho_term": [
+          "selope"
+        ],
+        "example": "Fish-hook: selope."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_5abfd465d3",
+    "headword_english": "Fist",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "setebele",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "setebele"
+    ],
+    "morphology": {
+      "root": "setebele",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_5abfd465d3.sense_1",
+        "definition_en": "setebele.",
+        "sesotho_term": [
+          "setebele"
+        ],
+        "example": "Fist: setebele."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_ffaf6548e8",
+    "headword_english": "Five",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "hlano",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "hlano"
+    ],
+    "morphology": {
+      "root": "hlano",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_ffaf6548e8.sense_1",
+        "definition_en": "hlano.",
+        "sesotho_term": [
+          "hlano"
+        ],
+        "example": "Five: hlano."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "conflagration"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_b9d64dbd3e",
+    "headword_english": "Flake",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "pali ea lehloa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "pali ea lehloa"
+    ],
+    "morphology": {
+      "root": "pali ea lehloa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_b9d64dbd3e.sense_1",
+        "definition_en": "pali ea lehloa.",
+        "sesotho_term": [
+          "pali ea lehloa"
+        ],
+        "example": "Flake: pali ea lehloa."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_0463b12014",
+    "headword_english": "Flannel",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lesela la boea",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lesela la boea"
+    ],
+    "morphology": {
+      "root": "lesela la boea",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_0463b12014.sense_1",
+        "definition_en": "lesela la boea.",
+        "sesotho_term": [
+          "lesela la boea"
+        ],
+        "example": "Flannel: lesela la boea."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_6abc55b05c",
+    "headword_english": "Flare",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho benya ho se ho-kae",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho benya ho se ho-kae"
+    ],
+    "morphology": {
+      "root": "ho benya ho se ho-kae",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_6abc55b05c.sense_1",
+        "definition_en": "ho benya ho se ho-kae.",
+        "sesotho_term": [
+          "ho benya ho se ho-kae"
+        ],
+        "example": "Flare: ho benya ho se ho-kae."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_c68114146f",
+    "headword_english": "Flatly",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ka mokhoa o hlakileng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ka mokhoa o hlakileng"
+    ],
+    "morphology": {
+      "root": "ka mokhoa o hlakileng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_c68114146f.sense_1",
+        "definition_en": "ka mokhoa o hlakileng.",
+        "sesotho_term": [
+          "ka mokhoa o hlakileng"
+        ],
+        "example": "Flatly: ka mokhoa o hlakileng."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_b28b77473a",
+    "headword_english": "Flatter",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho khahlisa ka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho khahlisa ka"
+    ],
+    "morphology": {
+      "root": "ho khahlisa ka",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_b28b77473a.sense_1",
+        "definition_en": "ho khahlisa ka.",
+        "sesotho_term": [
+          "ho khahlisa ka"
+        ],
+        "example": "Flatter: ho khahlisa ka."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_2bdafdce76",
+    "headword_english": "Flatterer",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "leseaqheme",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "leseaqheme"
+    ],
+    "morphology": {
+      "root": "leseaqheme",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_2bdafdce76.sense_1",
+        "definition_en": "leseaqheme.",
+        "sesotho_term": [
+          "leseaqheme"
+        ],
+        "example": "Flatterer: leseaqheme."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_f4448ebbb0",
+    "headword_english": "Flavourless",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e bosula",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e bosula"
+    ],
+    "morphology": {
+      "root": "e bosula",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_f4448ebbb0.sense_1",
+        "definition_en": "e bosula.",
+        "sesotho_term": [
+          "e bosula"
+        ],
+        "example": "Flavourless: e bosula."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_4c39afe5b2",
+    "headword_english": "Flax",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "setlama sa ho etsa masela",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "setlama sa ho etsa masela"
+    ],
+    "morphology": {
+      "root": "setlama sa ho etsa masela",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_4c39afe5b2.sense_1",
+        "definition_en": "setlama sa ho etsa masela.",
+        "sesotho_term": [
+          "setlama sa ho etsa masela",
+          "ētsā"
+        ],
+        "example": "Flax: setlama sa ho etsa masela."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_22e9ec32a0",
+    "headword_english": "Flay",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho bua letlalo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho bua letlalo"
+    ],
+    "morphology": {
+      "root": "ho bua letlalo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_22e9ec32a0.sense_1",
+        "definition_en": "ho bua letlalo.",
+        "sesotho_term": [
+          "ho bua letlalo"
+        ],
+        "example": "Flay: ho bua letlalo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_8735eeb188",
+    "headword_english": "Flea",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "letsetse",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "letsetse"
+    ],
+    "morphology": {
+      "root": "letsetse",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_8735eeb188.sense_1",
+        "definition_en": "letsetse.",
+        "sesotho_term": [
+          "letsetse"
+        ],
+        "example": "Flea: letsetse."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_cfe449bbb4",
+    "headword_english": "Fleet",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "sehlopha sa lisepe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "sehlopha sa lisepe"
+    ],
+    "morphology": {
+      "root": "sehlopha sa lisepe",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_cfe449bbb4.sense_1",
+        "definition_en": "sehlopha sa lisepe.",
+        "sesotho_term": [
+          "sehlopha sa lisepe"
+        ],
+        "example": "Fleet: sehlopha sa lisepe."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [
+        "e lebelo"
+      ],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_e8b9b212f5",
+    "headword_english": "Fleet",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e lebelo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e lebelo"
+    ],
+    "morphology": {
+      "root": "e lebelo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_e8b9b212f5.sense_1",
+        "definition_en": "e lebelo.",
+        "sesotho_term": [
+          "e lebelo"
+        ],
+        "example": "Fleet: e lebelo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [
+        "sehlopha sa lisepe"
+      ],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_0726ad92f5",
+    "headword_english": "Flooring",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "liplanka tsa ho kata fatshe ho ntlo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "liplanka tsa ho kata fatshe ho ntlo"
+    ],
+    "morphology": {
+      "root": "liplanka tsa ho kata fatshe ho ntlo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_0726ad92f5.sense_1",
+        "definition_en": "liplanka tsa ho kata fatshe ho ntlo.",
+        "sesotho_term": [
+          "liplanka tsa ho kata fatshe ho ntlo",
+          "ntlong"
+        ],
+        "example": "Flooring: liplanka tsa ho kata fatshe ho ntlo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_2a73404fee",
+    "headword_english": "Floriculture",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tsebo ea ho melisa lipalesa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tsebo ea ho melisa lipalesa"
+    ],
+    "morphology": {
+      "root": "tsebo ea ho melisa lipalesa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_2a73404fee.sense_1",
+        "definition_en": "tsebo ea ho melisa lipalesa.",
+        "sesotho_term": [
+          "tsebo ea ho melisa lipalesa"
+        ],
+        "example": "Floriculture: tsebo ea ho melisa lipalesa."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_4aef2fa65f",
+    "headword_english": "Florid",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e mokhunoana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e mokhunoana"
+    ],
+    "morphology": {
+      "root": "e mokhunoana",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_4aef2fa65f.sense_1",
+        "definition_en": "e mokhunoana.",
+        "sesotho_term": [
+          "e mokhunoana"
+        ],
+        "example": "Florid: e mokhunoana."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_9b59db7384",
+    "headword_english": "Flounder",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho poqa seretseng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho poqa seretseng"
+    ],
+    "morphology": {
+      "root": "ho poqa seretseng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_9b59db7384.sense_1",
+        "definition_en": "ho poqa seretseng.",
+        "sesotho_term": [
+          "ho poqa seretseng"
+        ],
+        "example": "Flounder: ho poqa seretseng."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_e5ed87b50f",
+    "headword_english": "Flourish",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho atleha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho atleha"
+    ],
+    "morphology": {
+      "root": "ho atleha",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_e5ed87b50f.sense_1",
+        "definition_en": "ho atleha.",
+        "sesotho_term": [
+          "ho atleha"
+        ],
+        "example": "Flourish: ho atleha."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_206483f14b",
+    "headword_english": "Fluctuate",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho ea kuana le mona",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho ea kuana le mona"
+    ],
+    "morphology": {
+      "root": "ho ea kuana le mona",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_206483f14b.sense_1",
+        "definition_en": "ho ea kuana le mona.",
+        "sesotho_term": [
+          "ho ea kuana le mona"
+        ],
+        "example": "Fluctuate: ho ea kuana le mona."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_2f4c056f4f",
+    "headword_english": "Fluency",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho bua ka bonolo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho bua ka bonolo"
+    ],
+    "morphology": {
+      "root": "ho bua ka bonolo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_2f4c056f4f.sense_1",
+        "definition_en": "ho bua ka bonolo.",
+        "sesotho_term": [
+          "ho bua ka bonolo"
+        ],
+        "example": "Fluency: ho bua ka bonolo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_982dd85097",
+    "headword_english": "Fluid",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntho e kang metsi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntho e kang metsi"
+    ],
+    "morphology": {
+      "root": "ntho e kang metsi",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_982dd85097.sense_1",
+        "definition_en": "ntho e kang metsi.",
+        "sesotho_term": [
+          "ntho e kang metsi"
+        ],
+        "example": "Fluid: ntho e kang metsi."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_4811934d4f",
+    "headword_english": "Flute",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lekoliloe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lekoliloe"
+    ],
+    "morphology": {
+      "root": "lekoliloe",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_4811934d4f.sense_1",
+        "definition_en": "lekoliloe.",
+        "sesotho_term": [
+          "lekoliloe"
+        ],
+        "example": "Flute: lekoliloe."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_747257223e",
+    "headword_english": "Fodder",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "furu",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "furu"
+    ],
+    "morphology": {
+      "root": "furu",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_747257223e.sense_1",
+        "definition_en": "furu.",
+        "sesotho_term": [
+          "furu"
+        ],
+        "example": "Fodder: furu."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "forage"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_63e69eefbe",
+    "headword_english": "Foment",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho thoba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho thoba"
+    ],
+    "morphology": {
+      "root": "ho thoba",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_63e69eefbe.sense_1",
+        "definition_en": "ho thoba.",
+        "sesotho_term": [
+          "ho thoba"
+        ],
+        "example": "Foment: ho thoba."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_15fc650a62",
+    "headword_english": "Fondle",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho phaphatha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho phaphatha"
+    ],
+    "morphology": {
+      "root": "ho phaphatha",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_15fc650a62.sense_1",
+        "definition_en": "ho phaphatha.",
+        "sesotho_term": [
+          "ho phaphatha"
+        ],
+        "example": "Fondle: ho phaphatha."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "caress"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_669c35780d",
+    "headword_english": "Fondness",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lerato",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lerato"
+    ],
+    "morphology": {
+      "root": "lerato",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_669c35780d.sense_1",
+        "definition_en": "lerato.",
+        "sesotho_term": [
+          "lerato"
+        ],
+        "example": "Fondness: lerato."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "liking",
+        "charity",
+        "affection"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_386e446321",
+    "headword_english": "Foot",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "leoto",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "leoto"
+    ],
+    "morphology": {
+      "root": "leoto",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_386e446321.sense_1",
+        "definition_en": "leoto.",
+        "sesotho_term": [
+          "leoto"
+        ],
+        "example": "Foot: leoto."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_0f40a85968",
+    "headword_english": "Footpath",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tsela ea batho ba maoto",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tsela ea batho ba maoto"
+    ],
+    "morphology": {
+      "root": "tsela ea batho ba maoto",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_0f40a85968.sense_1",
+        "definition_en": "tsela ea batho ba maoto.",
+        "sesotho_term": [
+          "tsela ea batho ba maoto",
+          "litsela"
+        ],
+        "example": "Footpath: tsela ea batho ba maoto."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_0378ab2d2a",
+    "headword_english": "Fop",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lekako",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lekako"
+    ],
+    "morphology": {
+      "root": "lekako",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_0378ab2d2a.sense_1",
+        "definition_en": "lekako.",
+        "sesotho_term": [
+          "lekako"
+        ],
+        "example": "Fop: lekako."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_8f2bb4f8e8",
+    "headword_english": "Foppery",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bokako",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bokako"
+    ],
+    "morphology": {
+      "root": "bokako",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_8f2bb4f8e8.sense_1",
+        "definition_en": "bokako.",
+        "sesotho_term": [
+          "bokako"
+        ],
+        "example": "Foppery: bokako."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "conceit"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_fcc9862f56",
+    "headword_english": "Forebode",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho noha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho noha"
+    ],
+    "morphology": {
+      "root": "ho noha",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_fcc9862f56.sense_1",
+        "definition_en": "ho noha.",
+        "sesotho_term": [
+          "ho noha",
+          "linoha"
+        ],
+        "example": "Forebode: ho noha."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "guess",
+        "divine"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_30cbadbfc5",
+    "headword_english": "Forecast",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho bona pele",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho bona pele"
+    ],
+    "morphology": {
+      "root": "ho bona pele",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_30cbadbfc5.sense_1",
+        "definition_en": "ho bona pele.",
+        "sesotho_term": [
+          "ho bona pele"
+        ],
+        "example": "Forecast: ho bona pele."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_5f446df6a6",
+    "headword_english": "Forefather",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntate moholo-holo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntate moholo-holo"
+    ],
+    "morphology": {
+      "root": "ntate moholo-holo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_5f446df6a6.sense_1",
+        "definition_en": "ntate moholo-holo.",
+        "sesotho_term": [
+          "ntate moholo-holo"
+        ],
+        "example": "Forefather: ntate moholo-holo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_7a841ac2db",
+    "headword_english": "Foretell",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho bolela pele",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho bolela pele"
+    ],
+    "morphology": {
+      "root": "ho bolela pele",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_7a841ac2db.sense_1",
+        "definition_en": "ho bolela pele.",
+        "sesotho_term": [
+          "ho bolela pele"
+        ],
+        "example": "Foretell: ho bolela pele."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_f5a3cdd0a7",
+    "headword_english": "Forfeit",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho senyeheloa ke ntho ka molato",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho senyeheloa ke ntho ka molato"
+    ],
+    "morphology": {
+      "root": "ho senyeheloa ke ntho ka molato",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_f5a3cdd0a7.sense_1",
+        "definition_en": "ho senyeheloa ke ntho ka molato.",
+        "sesotho_term": [
+          "ho senyeheloa ke ntho ka molato"
+        ],
+        "example": "Forfeit: ho senyeheloa ke ntho ka molato."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_a36d2865d4",
+    "headword_english": "Fornication",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bohtola",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bohtola"
+    ],
+    "morphology": {
+      "root": "bohtola",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_a36d2865d4.sense_1",
+        "definition_en": "bohtola.",
+        "sesotho_term": [
+          "bohtola"
+        ],
+        "example": "Fornication: bohtola."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_ce6753538f",
+    "headword_english": "Forsooth",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ka ‘nete",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ka ‘nete"
+    ],
+    "morphology": {
+      "root": "ka ‘nete",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_ce6753538f.sense_1",
+        "definition_en": "ka ‘nete.",
+        "sesotho_term": [
+          "ka ‘nete"
+        ],
+        "example": "Forsooth: ka ‘nete."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "indeed"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_7709024374",
+    "headword_english": "Forthcoming",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "en tla hia-ha hona yuale",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "en tla hia-ha hona yuale"
+    ],
+    "morphology": {
+      "root": "en tla hia-ha hona yuale",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_7709024374.sense_1",
+        "definition_en": "en tla hia-ha hona yuale.",
+        "sesotho_term": [
+          "en tla hia-ha hona yuale"
+        ],
+        "example": "Forthcoming: en tla hia-ha hona yuale."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_9bc572b02c",
+    "headword_english": "Forthwith",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "honu yuale",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "honu yuale"
+    ],
+    "morphology": {
+      "root": "honu yuale",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_9bc572b02c.sense_1",
+        "definition_en": "honu yuale.",
+        "sesotho_term": [
+          "honu yuale"
+        ],
+        "example": "Forthwith: honu yuale."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_205629993c",
+    "headword_english": "Fortnight",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "veke tse peli",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "veke tse peli"
+    ],
+    "morphology": {
+      "root": "veke tse peli",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_205629993c.sense_1",
+        "definition_en": "veke tse peli.",
+        "sesotho_term": [
+          "veke tse peli"
+        ],
+        "example": "Fortnight: veke tse peli."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_e227124135",
+    "headword_english": "Forty",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mashome mane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mashome mane"
+    ],
+    "morphology": {
+      "root": "mashome mane",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_e227124135.sense_1",
+        "definition_en": "mashome mane.",
+        "sesotho_term": [
+          "mashome mane"
+        ],
+        "example": "Forty: mashome mane."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_98fd81a7e7",
+    "headword_english": "Founder",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "moghibilihis mothei",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "moghibilihis mothei"
+    ],
+    "morphology": {
+      "root": "moghibilihis mothei",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_98fd81a7e7.sense_1",
+        "definition_en": "moghibilihis mothei.",
+        "sesotho_term": [
+          "moghibilihis mothei"
+        ],
+        "example": "Founder: moghibilihis mothei."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [
+        "ho teba ha se képé ha se senyeha"
+      ],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_08faf3fa91",
+    "headword_english": "Founder",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho teba ha se képé ha se senyeha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho teba ha se képé ha se senyeha"
+    ],
+    "morphology": {
+      "root": "ho teba ha se képé ha se senyeha",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_08faf3fa91.sense_1",
+        "definition_en": "ho teba ha se képé ha se senyeha.",
+        "sesotho_term": [
+          "ho teba ha se képé ha se senyeha"
+        ],
+        "example": "Founder: ho teba ha se képé ha se senyeha."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [
+        "moghibilihis mothei"
+      ],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_1afd299856",
+    "headword_english": "Fountain",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "seliba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "seliba"
+    ],
+    "morphology": {
+      "root": "seliba",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_1afd299856.sense_1",
+        "definition_en": "seliba.",
+        "sesotho_term": [
+          "seliba",
+          "liliba"
+        ],
+        "example": "Fountain: seliba."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "spring / well"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_79b1d9d9af",
+    "headword_english": "Fourteen",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "leshome le me tso e mene",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "leshome le me tso e mene"
+    ],
+    "morphology": {
+      "root": "leshome le me tso e mene",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_79b1d9d9af.sense_1",
+        "definition_en": "leshome le me tso e mene.",
+        "sesotho_term": [
+          "leshome le me tso e mene"
+        ],
+        "example": "Fourteen: leshome le me tso e mene."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_9b9e968e9f",
+    "headword_english": "Fuivler",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "motsuasi oa lino nyana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "motsuasi oa lino nyana"
+    ],
+    "morphology": {
+      "root": "motsuasi oa lino nyana",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_9b9e968e9f.sense_1",
+        "definition_en": "motsuasi oa lino nyana.",
+        "sesotho_term": [
+          "motsuasi oa lino nyana"
+        ],
+        "example": "Fuivler: motsuasi oa lino nyana."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_9bfebed83a",
+    "headword_english": "Fox",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "phikoyoe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "phikoyoe"
+    ],
+    "morphology": {
+      "root": "phikoyoe",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_9bfebed83a.sense_1",
+        "definition_en": "phikoyoe.",
+        "sesotho_term": [
+          "phikoyoe"
+        ],
+        "example": "Fox: phikoyoe."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_ef9b662210",
+    "headword_english": "Fragile",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e vobehang ha bonolo feela",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e vobehang ha bonolo feela"
+    ],
+    "morphology": {
+      "root": "e vobehang ha bonolo feela",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_ef9b662210.sense_1",
+        "definition_en": "e vobehang ha bonolo feela.",
+        "sesotho_term": [
+          "e vobehang ha bonolo feela"
+        ],
+        "example": "Fragile: e vobehang ha bonolo feela."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_4336cd5a5c",
+    "headword_english": "Fraternity",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "boena",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "boena"
+    ],
+    "morphology": {
+      "root": "boena",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_4336cd5a5c.sense_1",
+        "definition_en": "boena.",
+        "sesotho_term": [
+          "boena"
+        ],
+        "example": "Fraternity: boena."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "brotherhood"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_e72d925676",
+    "headword_english": "Freedom",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tokélého",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tokélého"
+    ],
+    "morphology": {
+      "root": "tokélého",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_e72d925676.sense_1",
+        "definition_en": "tokélého.",
+        "sesotho_term": [
+          "tokélého"
+        ],
+        "example": "Freedom: tokélého."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_37d7c83779",
+    "headword_english": "Frequent",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e atileng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e atileng"
+    ],
+    "morphology": {
+      "root": "e atileng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_37d7c83779.sense_1",
+        "definition_en": "e atileng.",
+        "sesotho_term": [
+          "e atileng"
+        ],
+        "example": "Frequent: e atileng."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_b413e838e8",
+    "headword_english": "Friable",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e ka thuhoang habonolo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e ka thuhoang habonolo"
+    ],
+    "morphology": {
+      "root": "e ka thuhoang habonolo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_b413e838e8.sense_1",
+        "definition_en": "e ka thuhoang habonolo.",
+        "sesotho_term": [
+          "e ka thuhoang habonolo"
+        ],
+        "example": "Friable: e ka thuhoang habonolo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_e4b7639916",
+    "headword_english": "Frivolous",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e hlokomelang litaba tse nyenyane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e hlokomelang litaba tse nyenyane"
+    ],
+    "morphology": {
+      "root": "e hlokomelang litaba tse nyenyane",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_e4b7639916.sense_1",
+        "definition_en": "e hlokomelang litaba tse nyenyane.",
+        "sesotho_term": [
+          "e hlokomelang litaba tse nyenyane"
+        ],
+        "example": "Frivolous: e hlokomelang litaba tse nyenyane."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_9721d7d187",
+    "headword_english": "Frock",
+    "pos": [
+      {
+        "tag": "unknown",
+        "full": "Unknown"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "roko",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "roko"
+    ],
+    "morphology": {
+      "root": "roko",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_9721d7d187.sense_1",
+        "definition_en": "roko.",
+        "sesotho_term": [
+          "roko"
+        ],
+        "example": "Frock: roko."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_98c2df1b5e",
+    "headword_english": "Frontver",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "moeli oa naha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "moeli oa naha"
+    ],
+    "morphology": {
+      "root": "moeli oa naha",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_98c2df1b5e.sense_1",
+        "definition_en": "moeli oa naha.",
+        "sesotho_term": [
+          "moeli oa naha"
+        ],
+        "example": "Frontver: moeli oa naha."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_25998f1c65",
+    "headword_english": "Fruct-tree",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "sefate se beang lithdloana tae yeoang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "sefate se beang lithdloana tae yeoang"
+    ],
+    "morphology": {
+      "root": "sefate se beang lithdloana tae yeoang",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_25998f1c65.sense_1",
+        "definition_en": "sefate se beang lithdloana tae yeoang.",
+        "sesotho_term": [
+          "sefate se beang lithdloana tae yeoang",
+          "sefateng"
+        ],
+        "example": "Fruct-tree: sefate se beang lithdloana tae yeoang."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_aa56c55b34",
+    "headword_english": "Fry",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho pheha ka mafm halika",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho pheha ka mafm halika"
+    ],
+    "morphology": {
+      "root": "ho pheha ka mafm halika",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_aa56c55b34.sense_1",
+        "definition_en": "ho pheha ka mafm halika.",
+        "sesotho_term": [
+          "ho pheha ka mafm halika"
+        ],
+        "example": "Fry: ho pheha ka mafm halika."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_e2661f9a65",
+    "headword_english": "Function",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "kabelo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "kabelo"
+    ],
+    "morphology": {
+      "root": "kabelo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_e2661f9a65.sense_1",
+        "definition_en": "kabelo.",
+        "sesotho_term": [
+          "kabelo"
+        ],
+        "example": "Function: kabelo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "off'ertory",
+        "offering",
+        "calling",
+        "lot",
+        "communication"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_34dd43fbf4",
+    "headword_english": "Fur",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "letlalo le boéa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "letlalo le boéa"
+    ],
+    "morphology": {
+      "root": "letlalo le boéa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_34dd43fbf4.sense_1",
+        "definition_en": "letlalo le boéa.",
+        "sesotho_term": [
+          "letlalo le boéa"
+        ],
+        "example": "Fur: letlalo le boéa."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_F_deff2a1213",
+    "headword_english": "Fuss",
+    "pos": [
+      {
+        "tag": "unknown",
+        "full": "Unknown"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ke ua tlakalla LO hakalo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ke ua tlakalla LO hakalo"
+    ],
+    "morphology": {
+      "root": "ke ua tlakalla LO hakalo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_F_deff2a1213.sense_1",
+        "definition_en": "ke ua tlakalla LO hakalo.; e. Fustigate, v. ho shapa.",
+        "sesotho_term": [
+          "ke ua tlakalla LO hakalo"
+        ],
+        "example": "Fuss: ke ua tlakalla LO hakalo.; e. Fustigate, v. ho shapa."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [
+        "khathatso tabeng to tse nyenyane"
+      ],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
   }
 ]

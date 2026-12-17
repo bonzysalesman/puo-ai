@@ -3595,7 +3595,7 @@
   },
   {
     "attestation_id": "att_d03c0ac75942caf1",
-    "sense_id": "entry_8ab9cbb6e39f399e.sense_1",
+    "sense_id": "st_CAS_F_3da9842066.sense_1",
     "corpus_id": "corpus_37009abed94e583b",
     "source_raw": "Gen2 (v1002005)",
     "match_terms": [
@@ -3605,7 +3605,8 @@
       "ho ntoeng."
     ],
     "score": null,
-    "method": "historical_split_v1"
+    "method": "historical_split_v1",
+    "relinked_from": "entry_8ab9cbb6e39f399e.sense_1"
   },
   {
     "attestation_id": "att_6bd10fe13a5d13da",
@@ -4774,7 +4775,7 @@
   },
   {
     "attestation_id": "att_960452e6ce427ea6",
-    "sense_id": "st_G1_005.sense_1_2",
+    "sense_id": "st_CAS_P138_099531c8.sense_1",
     "corpus_id": "corpus_b06ee7743640cfcc",
     "score": 1.0,
     "timestamp": "2026-03-18T06:33:02.420478"
@@ -15393,20 +15394,6 @@
     "method": "historical_split_v1"
   },
   {
-    "attestation_id": "att_15f93a6487196447",
-    "sense_id": "st_CAS_F_3da9842066.sense_1",
-    "corpus_id": "corpus_37009abed94e583b",
-    "source_raw": "Gen2 (v1002005)",
-    "match_terms": [
-      "tšimo",
-      "tema",
-      "nah to take the field",
-      "ho ntoeng"
-    ],
-    "score": null,
-    "method": "historical_split_v1"
-  },
-  {
     "attestation_id": "att_6a3f726d31d65849",
     "sense_id": "st_CAS_F_3da9842066.sense_1",
     "corpus_id": "corpus_4b4bcd5a9221ad1f",
@@ -15444,17 +15431,6 @@
       "tema",
       "nah to take the field",
       "ho ntoeng"
-    ],
-    "score": null,
-    "method": "historical_split_v1"
-  },
-  {
-    "attestation_id": "att_31e2edc38ecbc185",
-    "sense_id": "st_CAS_F_8d5f99ea5f.sense_1",
-    "corpus_id": "corpus_faae933add8af93d",
-    "source_raw": "Gen1 (v1001023)",
-    "match_terms": [
-      "ea bohlano"
     ],
     "score": null,
     "method": "historical_split_v1"
