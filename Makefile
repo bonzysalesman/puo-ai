@@ -1,6 +1,6 @@
 PYTHON ?= $(shell [ -x .venv/bin/python3 ] && echo .venv/bin/python3 || echo python3)
 
-.PHONY: install install-ocr test validate-schema validate-all normalize-lexicon prune-backups ci enrich-dry enrich-write review-stage wordlist split-datasets join-view inject-historical enrich-historical init-db warden-check agreement-check architect-check red-dog-test
+.PHONY: install install-ocr test validate-schema validate-all check-lexicon record-lexicon-ids normalize-lexicon prune-backups ci enrich-dry enrich-write review-stage wordlist split-datasets join-view inject-historical enrich-historical init-db warden-check agreement-check architect-check red-dog-test
 
 install:
 	$(PYTHON) -m pip install -r requirements.txt
@@ -15,9 +15,16 @@ validate-schema:
 	$(PYTHON) -m unittest tests.schemas.test_dictionary_schema -v
 
 validate-all:
-	PYTHONPATH=. $(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.schemas.test_data_integrity tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
+	PYTHONPATH=. $(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.schemas.test_data_integrity tests.schemas.test_lexicon_quality tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
 	@echo "Checking for lexicon normalization..."
 	@grep -q "usage_example" data/lexicon.json && (echo "Error: lexicon.json contains usage_example fields. Run 'make normalize-lexicon'." && exit 1) || echo "Lexicon is normalized."
+
+check-lexicon:
+	$(PYTHON) pipeline/export/lexicon_quality.py
+
+# Run after adding entries; refuses while any check fails
+record-lexicon-ids:
+	$(PYTHON) pipeline/export/lexicon_quality.py --record
 
 normalize-lexicon:
 	$(PYTHON) pipeline/export/normalize_lexicon.py
