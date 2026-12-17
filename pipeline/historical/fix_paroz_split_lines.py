@@ -121,7 +121,10 @@ def apply(lexicon, removed, staged):
             s["definition_en"] = s["definition_en"].rstrip() + " " + text
             s["gloss_source"] = SOURCE + raw
         if pos:
-            e["pos"] = pos_list(pos)
+            new_pos = pos_list(pos)
+            key = lambda items: [(p["tag"], p.get("features") or []) for p in items]  # noqa: E731
+            if key(new_pos) != key(e.get("pos", [])):
+                e["pos"] = new_pos
         consumed.add(frag)
     for eid, (gloss, pos, frag, raw) in REPLACE.items():
         e = by_id.get(eid)
@@ -131,7 +134,10 @@ def apply(lexicon, removed, staged):
         if not _reread(e["senses"][0]):
             e["senses"][0]["definition_en"] = gloss
             e["senses"][0]["gloss_source"] = SOURCE + raw
-        e["pos"] = pos_list(pos)
+        new_pos = pos_list(pos)
+        key = lambda items: [(p["tag"], p.get("features") or []) for p in items]  # noqa: E731
+        if key(new_pos) != key(e.get("pos", [])):
+            e["pos"] = new_pos
         consumed.add(frag)
     added = [_new_entry(eid, *spec) for eid, spec in NEW.items() if eid not in known]
     taken = known | {e["entry_id"] for e in added}

@@ -16,7 +16,8 @@ the reconciled lexicon deterministically:
   4. revive missing Mabille rows and run every Mabille reader/apply pass;
   5. run the Paroz apply chain (dropping the grammar-label leftovers);
   6. run the Jacottet apply chain;
-  7. run the Casalis G-O page reader and trim the held file.
+  7. run the Casalis G-O page reader and trim the held file;
+  8. merge remaining duplicate English+Sesotho headword pairs.
 
 Dry-run by default.  Writes only with --write.
 """
@@ -102,8 +103,14 @@ def rename_sense(sense_id_map, lexicon, attestations):
 def reconcile(lexicon, removed, attestations):
     # 1. The restored snapshot predates clean_sesotho_fields, so the Jacottet
     #    reviewers (which match cleaned headwords) and headword checks need it.
+    #    Entries that already carry a reviewer gloss_source are not re-cleaned:
+    #    the later Jacottet/Paroz passes write accepted root spellings with a
+    #    leading hyphen ("-ne", "-bē"), which clean_sesotho would strip.
     stats = collections.Counter()
     for entry in lexicon:
+        senses = entry.get("senses") or []
+        if senses and senses[0].get("gloss_source"):
+            continue
         clean_mod.clean_entry(entry, stats)
     print(f"cleaned sesotho fields: {dict(stats)}")
 
@@ -336,6 +343,18 @@ def reconcile(lexicon, removed, attestations):
     lexicon, changed = casalis.apply(lexicon, read_rows, held_ids - read_ids)
     merge_removed(removed, dropped)
     print(f"  {'fix_casalis_go_pages':28s} changed={len(changed):4d} dropped_dups={len(dropped):2d}")
+
+    # 8. Merge remaining duplicate English+Sesotho headword pairs (the restored
+    #    snapshot has Casalis F old OCR copies beside the staged F entries),
+    #    relinking and de-duplicating attestations as the repo's merge tool does.
+    import merge_duplicate_entries as md
+    before_merge = {e["entry_id"]: e for e in lexicon}
+    lexicon, attestations, _review, merge_stats = md.merge_duplicates(lexicon, attestations)
+    kept_ids = {e["entry_id"] for e in lexicon}
+    merged_away = [dict(e, removed_reason="duplicate_headword_merge")
+                   for eid, e in before_merge.items() if eid not in kept_ids]
+    merge_removed(removed, merged_away)
+    print(f"  {'merge_duplicate_entries':28s} {dict(merge_stats)}")
 
     return lexicon, removed, attestations
 

@@ -178,6 +178,12 @@ def held_ids(path=HELD):
         return {x["entry_id"] for x in json.load(f)}
 
 
+def _terms(existing, base):
+    """Keep corpus variants added after the base term, replacing a stale base."""
+    existing = existing or []
+    return existing if existing and existing[0] == base else [base]
+
+
 def _fill(e, r):
     e["headword_english"] = r["english"]
     e["pos"] = pos_items(r["pos"])
@@ -187,7 +193,7 @@ def _fill(e, r):
         e["morphology"]["noun_class"] = "unknown"
     s = e["senses"][0]
     s["definition_en"] = r["gloss"]
-    s["sesotho_term"] = [r["sesotho"]]
+    s["sesotho_term"] = _terms(s.get("sesotho_term"), r["sesotho"])
     s["gloss_source"] = SOURCE.format(r["page"])
 
 
@@ -212,7 +218,8 @@ def apply(lexicon, rows, held):
             continue
         if eid.endswith("_s1"):  # a Casalis sense merged into another entry
             s = senses[eid[:-3] + ".sense_1"]
-            new = dict(s, definition_en=r["gloss"], sesotho_term=[r["sesotho"]], gloss_source=SOURCE.format(r["page"]))
+            new = dict(s, definition_en=r["gloss"], gloss_source=SOURCE.format(r["page"]),
+                       sesotho_term=_terms(s.get("sesotho_term"), r["sesotho"]))
             if new != s:
                 s.update(new)
                 changed.append(eid)

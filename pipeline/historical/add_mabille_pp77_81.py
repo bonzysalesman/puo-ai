@@ -78,6 +78,34 @@ def new_entry(row):
     }
 
 
+def _sync(e, want):
+    """Apply the row's fields over `e`, preserving enrichment-added sense data."""
+    changed = False
+    for k in ("pos", "headword_sesotho", "syllables"):
+        if e.get(k) != want[k]:
+            e[k] = want[k]
+            changed = True
+    if e.setdefault("morphology", {}).get("root") != want["morphology"]["root"] \
+            or e["morphology"].get("noun_class") != "unknown":
+        e["morphology"]["root"] = want["morphology"]["root"]
+        e["morphology"]["noun_class"] = "unknown"
+        changed = True
+    if len(e.get("senses", [])) != 1 or e["senses"][0].get("sense_id") != want["senses"][0]["sense_id"]:
+        e["senses"] = want["senses"]
+        changed = True
+    else:
+        es, ws = e["senses"][0], want["senses"][0]
+        for k in ("definition_en", "gloss_source"):
+            if es.get(k) != ws[k]:
+                es[k] = ws[k]
+                changed = True
+        terms = es.get("sesotho_term") or []
+        if not terms or terms[0] != ws["sesotho_term"][0]:
+            es["sesotho_term"] = [ws["sesotho_term"][0]]
+            changed = True
+    return changed
+
+
 def apply(lexicon, removed, rows):
     """Return (lexicon, newly_removed, changed ids). Safe to re-run."""
     keep = {r["entry_id"] for r in rows}
@@ -96,9 +124,7 @@ def apply(lexicon, removed, rows):
                 continue
             by_id[r["entry_id"]] = want
             changed.append(r["entry_id"])
-        elif any(e.get(k) != want[k] for k in ("pos", "headword_sesotho", "senses")):
-            e.update({k: want[k] for k in ("pos", "headword_sesotho", "syllables", "senses")})
-            e["morphology"] = dict(e["morphology"], root=want["morphology"]["root"], noun_class="unknown")
+        elif _sync(e, want):
             changed.append(r["entry_id"])
     stale = [e for e in lexicon if e["entry_id"].startswith(PREFIX) and e["entry_id"] not in keep]
     newly_removed = [dict(e, removed_reason=REASON) for e in lexicon if e["entry_id"] in FRAGMENTS]

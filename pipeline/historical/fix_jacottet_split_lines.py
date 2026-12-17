@@ -137,7 +137,11 @@ def apply(lexicon, removed, staged, attestations=()):
         s["definition_en"] = fx["gloss"]
         s["gloss_source"] = "Jacottet 1906, corrected from the scan: " + fx["evidence"]
         if fx.get("pos"):
-            e["pos"] = pos_list(fx["pos"])
+            new_pos = pos_list(fx["pos"])
+            key = lambda items: [(p["tag"], p.get("features") or []) for p in items]  # noqa: E731
+            # Keep the reviewer's source_tag that fix_jacottet_pos adds later.
+            if key(new_pos) != key(e.get("pos", [])):
+                e["pos"] = new_pos
         if fx.get("noun_class"):
             e.setdefault("morphology", {})["noun_class"] = fx["noun_class"]
     folded = set()

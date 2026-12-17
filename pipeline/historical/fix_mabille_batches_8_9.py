@@ -102,7 +102,8 @@ def _new_entry(row):
 
 def _set_sense(s, row):
     s["definition_en"] = row["gloss"]
-    s["sesotho_term"] = [row["headword"]]
+    terms = s.get("sesotho_term") or []
+    s["sesotho_term"] = terms if terms and terms[0] == row["headword"] else [row["headword"]]
     s["gloss_source"] = SOURCE.format(row["page"])
 
 

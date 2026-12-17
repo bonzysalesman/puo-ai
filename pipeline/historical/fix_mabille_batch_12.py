@@ -110,7 +110,8 @@ def apply(lexicon, removed, rows):
         e["pos"] = pos_items(r["pos"])
         s = e["senses"][0]
         s["definition_en"] = r["gloss"]
-        s["sesotho_term"] = [r["headword"]]
+        terms = s.get("sesotho_term") or []
+        s["sesotho_term"] = terms if terms and terms[0] == r["headword"] else [r["headword"]]
         s["gloss_source"] = SOURCE.format(r["page"])
         if json.dumps(e, sort_keys=True, ensure_ascii=False) != before:
             changed.append(r["entry_id"])
