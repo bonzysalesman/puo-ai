@@ -122,6 +122,7 @@ def finish_lexicon(lexicon, removed):
         restored.append(eid)
 
     linked = 0
+    headwords = 0
     for entry in lexicon:
         base = joined_by.get(entry["entry_id"])
         if base is None:
@@ -131,6 +132,10 @@ def finish_lexicon(lexicon, removed):
         if add:
             entry["merged_from"] = have + add
             linked += len(add)
+        if (not str(entry.get("headword_english") or "").strip()
+                and str(base.get("headword_english") or "").strip()):
+            entry["headword_english"] = base["headword_english"]
+            headwords += 1
 
     # A restored duplicate that was absorbed in the branch host loses its
     # standalone entry below; keep the sense the joined host expects under its
@@ -182,7 +187,7 @@ def finish_lexicon(lexicon, removed):
     dropped = before - len(lexicon)
 
     print(f"  {'finish_lexicon':28s} restored={len(restored):3d} "
-          f"linked={linked:3d} moved_senses={moved:2d} "
+          f"linked={linked:3d} headwords={headwords:2d} moved_senses={moved:2d} "
           f"placeholders={len(placeholders):5d} "
           f"added_removed={len(added):5d} stripped_examples={examples:3d} "
           f"dropped_overlap={dropped:3d}")
