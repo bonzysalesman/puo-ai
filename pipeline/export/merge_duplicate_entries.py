@@ -108,6 +108,9 @@ def merge_group(entries, attested):
 
         if other.get("related_words"):
             keeper["related_words"] = _union(keeper.get("related_words"), other["related_words"])
+        if other.get("modern_spellings"):
+            keeper["modern_spellings"] = _union(
+                keeper.get("modern_spellings"), other["modern_spellings"])
         if not keeper.get("source") and other.get("source"):
             keeper["source"] = other["source"]
         keeper["merged_from"] = _union(keeper.get("merged_from"),

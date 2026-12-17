@@ -27,6 +27,15 @@ class MergeDuplicatesTests(unittest.TestCase):
         self.assertEqual(out[0]["merged_from"], ["b"])
         self.assertEqual(review, [])
 
+    def test_modern_spellings_are_kept(self):
+        lex = [entry("a", "Inn", "ntlō", [("a.1", "one")]), entry("b", "Inn", "ntlō", [("b.1", "two")])]
+        pair = {"printed": "ntlō", "modern": "ntlo"}
+        other = {"printed": "two", "modern": "2"}
+        lex[0]["modern_spellings"] = [pair]
+        lex[1]["modern_spellings"] = [pair, other]
+        out, _, _, _ = merge_duplicates(lex, [])
+        self.assertEqual(out[0]["modern_spellings"], [pair, other])
+
     def test_identical_sense_is_folded_and_attestation_relinked(self):
         lex = [
             entry("a", "Night", "bosiu", [("a.1", "The dark period.")]),

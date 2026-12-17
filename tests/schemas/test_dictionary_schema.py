@@ -53,6 +53,20 @@ class DictionarySchemaTests(unittest.TestCase):
     def test_dictionary_json_conforms_to_schema(self):
         self._validate_with_fallback(self.dictionary)
 
+    def test_modern_spellings_schema(self):
+        if self.validator is None:
+            self.skipTest("jsonschema is not installed")
+        entry = copy.deepcopy(self.dictionary[0])
+        for value, ok in (
+            ([{"printed": "baRoa", "modern": "Baroa"}], True),
+            ([], False),
+            ([{"printed": "baRoa"}], False),
+            ([{"printed": "baRoa", "modern": ""}], False),
+            (["Baroa"], False),
+        ):
+            entry["modern_spellings"] = value
+            self.assertEqual(self.validator.is_valid([entry]), ok, value)
+
     def test_missing_required_field_fails_schema(self):
         bad = copy.deepcopy(self.dictionary)
         bad[0].pop("headword_english", None)

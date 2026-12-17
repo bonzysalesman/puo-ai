@@ -14,6 +14,7 @@ adds IDs, and refuses while any check fails.
 import argparse
 import json
 import os
+import re
 import sys
 from typing import Dict, Iterable, List, Set
 
@@ -56,12 +57,33 @@ def placeholder_examples(lexicon: Iterable[Dict]) -> List[str]:
     return bad
 
 
+def bad_modern_spellings(lexicon: Iterable[Dict]) -> List[str]:
+    """Entries whose `modern_spellings` respell a word the entry doesn't contain.
+
+    `printed` must be a whole word or phrase of a Sesotho headword or a definition,
+    so the source's own spelling is never lost, and `modern` must differ from it.
+    """
+    bad = []
+    for e in lexicon:
+        texts = [h.get("orthographic") for h in e.get("headword_sesotho") or []]
+        texts += [s.get("definition_en") for s in e.get("senses") or []]
+        for m in e.get("modern_spellings") or []:
+            printed, modern = m.get("printed"), m.get("modern")
+            if not printed or not modern or printed == modern or not any(
+                re.search(rf"(?<!\w){re.escape(printed)}(?!\w)", t or "") for t in texts
+            ):
+                bad.append(e["entry_id"])
+                break
+    return bad
+
+
 def check_content(lexicon: Iterable[Dict]) -> Dict[str, List[str]]:
     lexicon = list(lexicon)
     return {
         "empty_sesotho_headwords": empty_sesotho_headwords(lexicon),
         "self_defined_entries": self_defined_entries(lexicon),
         "placeholder_examples": placeholder_examples(lexicon),
+        "bad_modern_spellings": bad_modern_spellings(lexicon),
     }
 
 

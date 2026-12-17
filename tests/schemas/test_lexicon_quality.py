@@ -47,6 +47,9 @@ class CommittedLexiconQualityTests(unittest.TestCase):
     def test_no_placeholder_examples(self):
         self._assert_clean("placeholder_examples")
 
+    def test_modern_spellings_match_their_entry(self):
+        self._assert_clean("bad_modern_spellings")
+
     def test_no_entry_disappears_unexplained(self):
         self._assert_clean("unexplained_losses")
 
@@ -90,6 +93,20 @@ class QualityRuleTests(unittest.TestCase):
                              ("He said: go.", False), ("", False), (None, False)):
             e["senses"][0]["example"] = example
             self.assertEqual(lq.placeholder_examples([e]), ["e1.s1"] if bad else [], example)
+
+    def test_modern_spellings(self):
+        definition = "kokoanyana e bitsoang molimo oa baRoa."
+        for printed, modern, ok in (
+            ("baRoa", "Baroa", True),
+            ("sama", "samo", True),  # the headword counts too
+            ("ba-Roa", "Baroa", False),  # not in the entry
+            ("Roa", "Roha", False),  # only part of a word
+            ("baRoa", "baRoa", False),  # no difference
+            ("baRoa", "", False),
+        ):
+            e = _entry(definition=definition,
+                       modern_spellings=[{"printed": printed, "modern": modern}])
+            self.assertEqual(lq.bad_modern_spellings([e]), [] if ok else ["e1"], (printed, modern))
 
     def test_accounting(self):
         lexicon = [_entry("kept", merged_from=["merged"]), _entry("back")]
