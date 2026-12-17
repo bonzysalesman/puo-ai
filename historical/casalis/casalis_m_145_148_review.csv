@@ -2,14 +2,14 @@
 145,Machine,n.,machini,machini,"machini, setime-in. ## machini.","machini, setimela.",correct,,,st_CAS_M_5133041a
 145,Mackintosh,n.,kôbo ea pula,kōbo ea pula,kôbo ea pula.,kōbo ea pula.,correct,,,st_CAS_M_a845c5b6
 145,Maculate,v.,ho téèla ka li-tšila,ho tšèla ka litšila,"ho téèla ka li-tSila, silafatsa Mad, adj e hlanyang, sa ikutlaeng, itSenang; to become mad, ho hlanya","ho tšèla ka litšila, silafatsa.",correct,,,st_CAS_M_ab6d60a5
-145,Mad,adj.,,e hlanyang,,"e hlanyang, sa ikutlueng, itšenang; to become mad, ho hlanya.",add (missing),"CHECK: ""ikutlueng"": vowel after ""l"" is damaged (OCR reads ""o"" or ""a""); ""ikutlue"" under Madness supports ""u""",,st_CAS_P145_4c1ba617
+145,Mad,adj.,,e hlanyang,,"e hlanyang, sa ikutloeng, itšenang; to become mad, ho hlanya.",add (missing),"Printed 1915 spelling appears to be ""ikutlueng"" (vowel damaged); reviewer chose modern ""ikutloeng""","Correction: ikutloeng (modern spelling, chosen by reviewer)",st_CAS_P145_4c1ba617
 145,Madden,v.,ho hlantsa. Madhouse,ho hlantša,"ho hlantsa. Madhouse, u ntlô ea mahla-nya.",ho hlantša.,correct,,,st_CAS_M_1f4ee30e
 145,Madhouse,n.,,ntlō ea mahlanya,,ntlō ea mahlanya.,add (missing),,,st_CAS_P145_305ddee6
 145,Madman,n.,lehlanya,lehlanya,lehlanya.,lehlanya.,correct,,,st_CAS_M_36f6f772
 145,Madness,n.,bohlanys,bohlanya,"bohlanys, ho sé ikutlne.","bohlanya, ho sé ikutlue.",correct,,,st_CAS_M_c9d22ae0
 145,Magazine,n.,(a store ) ntlô ea ho bokella libetsa le mesili ea ntoa,ntlō ea ho bōkella libetsa le mesili ea ntoa,(a store ) ntlô ea ho bokella libetsa le mesili ea ntoa; ( a pam-phlet) koranta wa buka e hlahang ka nako tse itseng.,(a store) ntlō ea ho bōkella libetsa le mesili ea ntoa; (a pamphlet) koranta ea buka e hlahang ka nako tse itseng.,correct,,,st_CAS_M_9ab2afdb
 145,Magic,n.,boloi,boloi,"boloi, bolao; adj en boloi, e makatsang.","boloi, bolao; adj. ea boloi, e makatsang.",correct,,,st_CAS_M_8eff3229
-145,Magistracy,n.,kantoro,kantoro,"kantoro, ntlo en magistrata.","kantoro, ntlo ea magistrata.",correct,"CHECK: ""ntlo"" has no visible macron here; the book usually prints ""ntlō""",,st_CAS_M_650cbe26
+145,Magistracy,n.,kantoro,kantoro,"kantoro, ntlo en magistrata.","kantoro, ntlō ea magistrata.",correct,"No macron visible on the page; reviewer chose ""ntlō"", as in the neighbouring entries",Correction: ntlō,st_CAS_M_650cbe26
 145,Magistrate,n.,moahlôli,moahlōli,"moahlôli, 'mu-sisi, Mayistrata.","moahlōli, 'musisi, magistrata.",correct,,,st_CAS_M_e478aacc
 145,Magnanimous,adj.,e peld v khold,e pelō e khōlō,"e peld v khold, e khabane.","e pelō e khōlō, e khabane.",correct,,,st_CAS_M_745327b0
 145,Magnificent,adj.,e ntle haho-lô,e ntle hahōlō,"e ntle haho-16, e makatsang","e ntle hahōlō, e makatsang.",correct,"CHECK: first macron of ""hahōlō"" is worn to a dot",,st_CAS_M_ede36acc
@@ -25,7 +25,7 @@
 145,Mainly,adv.,hahôlô. ho fe-tisa,hahōlō,hahôlô. ho fe-tisa,"hahōlō, ho fetisa.",correct,,,st_CAS_M_d56f48ae
 145,Maintain,v.,ho emisa kn matsoho emisn,ho emisa ka matsoho,"ho emisa kn matsoho emisn, tiisa, téetlamisa, boloka, ti. setsa.","ho emisa ka matsoho emisa, tiisa, tšetlamisa, bōlōka, tiisetsa.",correct,"CHECK: no comma printed after ""matsoho""; ""š"" in ""tšetlamisa"" is worn",,st_CAS_M_d89d9055
 145,Maintenance,n.,«e Uisang bophelo,se tiisang bophelo,"«e Uisang bophelo, liga le lichele-te tseo ho pheloang ka tsona. .","se tiisang bophelo, liyo le lichelete tseo ho pheloang ka tsona.",correct,,,st_CAS_M_b8d4b811
-146,Maize,n.,poone,poone,"poone, chaake; white maize, poone ea horotho.","poone, chaake; white maize, poone ea borotho.",correct,"CHECK: ""borotho"" (was read as ""horotho""): the worn first letter matches the broken ""b"" of ""tebeletso"" under Mark, not a clear ""h""; both OCR models read ""h""",,st_CAS_M_146a67cf
+146,Maize,n.,poone,poone,"poone, chaake; white maize, poone ea horotho.","poone, chaake; white maize, poone ea borotho.",correct,"CHECK: ""borotho"" (was read as ""horotho""): the worn first letter matches the broken ""b"" of ""tebeletso"" under Mark, not a clear ""h""; both OCR models read ""h""",OK,st_CAS_M_146a67cf
 146,Majestic,adj.,e sebôpeho se tsotehang,e sebōpeho se tsotehang,e sebôpeho se tsotehang.,e sebōpeho se tsotehang.,correct,,,st_CAS_M_fe2bafd9
 146,Majesty,n.,buhôlô,bohōlō,"buhôlô, borèna ; morèna","bohōlō, borèna; morèna.",correct,,,st_CAS_M_b089e2ed
 146,Majority,n.,bohôlô ba mo-thd ha a qala ho ipusa,bohōlō ba mothō ha a qala ho ipusa,bohôlô ba mo-thd ha a qala ho ipusa,bohōlō ba mothō ha a qala ho ipusa.,correct,,,st_CAS_M_7bca584c
