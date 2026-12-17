@@ -17,6 +17,9 @@ the reconciled lexicon deterministically:
   5. run the Paroz apply chain (dropping the grammar-label leftovers);
   6. run the Jacottet apply chain;
   7. run the Casalis G-O page reader and trim the held file;
+  7b. restore branch-only entries and merged_from links from the joined
+      dictionary, drop placeholder entries/examples, and keep listed removed
+      or absorbed entries out of the lexicon;
   8. merge remaining duplicate English+Sesotho headword pairs.
 
 Dry-run by default.  Writes only with --write.
@@ -75,6 +78,115 @@ def merge_removed(removed, newly):
         seen.add(eid)
         added.append(e)
     return added
+
+
+def _norm(value):
+    return " ".join(str(value or "").split()).casefold().strip(" .,;:")
+
+
+def _without_usage_example(value):
+    """Drop the legacy `usage_example` field the lexicon no longer carries."""
+    if isinstance(value, dict):
+        return {k: _without_usage_example(v) for k, v in value.items()
+                if k != "usage_example"}
+    if isinstance(value, list):
+        return [_without_usage_example(v) for v in value]
+    return value
+
+
+def finish_lexicon(lexicon, removed):
+    """Apply branch-quality cleanup and recover entries lost by the restore.
+
+    1. Restore branch entries listed in dictionary.joined.json that the
+       restored snapshot dropped and no later reader recreated.
+    2. Copy merged_from links from joined.json (old Casalis duplicate merges
+       the restore lost), then drop entries that are listed as removed or
+       absorbed in another entry's merged_from.
+    3. Remove placeholder entries (defined only as their English headword)
+       into removed.json, and strip 'x: x' placeholder examples from the rest.
+    """
+    joined_list = load(ROOT / "data/dictionary.joined.json")
+    joined_by = {e["entry_id"]: e for e in joined_list}
+    present = {e["entry_id"] for e in lexicon}
+    gone = {e["entry_id"] for e in removed}
+    merged = {m for e in lexicon for m in e.get("merged_from") or []}
+
+    restored = []
+    for entry in joined_list:
+        eid = entry["entry_id"]
+        if eid in present or eid in gone or eid in merged:
+            continue
+        rec = _without_usage_example(json.loads(json.dumps(entry, ensure_ascii=False)))
+        lexicon.append(rec)
+        present.add(eid)
+        restored.append(eid)
+
+    linked = 0
+    for entry in lexicon:
+        base = joined_by.get(entry["entry_id"])
+        if base is None:
+            continue
+        have = entry.get("merged_from") or []
+        add = [m for m in base.get("merged_from") or [] if m not in have]
+        if add:
+            entry["merged_from"] = have + add
+            linked += len(add)
+
+    # A restored duplicate that was absorbed in the branch host loses its
+    # standalone entry below; keep the sense the joined host expects under its
+    # merged sense id (e.g. old Casalis K/L duplicates with a page read) by
+    # moving it into the host first.
+    host_for = {m: e for e in lexicon for m in e.get("merged_from") or []}
+    moved = 0
+    for entry in lexicon:
+        host = host_for.get(entry["entry_id"])
+        if host is None:
+            continue
+        base = joined_by.get(host["entry_id"]) or {}
+        expected = {s["sense_id"] for s in base.get("senses") or []}
+        have = {s["sense_id"] for s in host.get("senses") or []}
+        for sense in entry.get("senses") or []:
+            sid = sense["sense_id"]
+            if sid in expected and sid not in have:
+                host.setdefault("senses", []).append(
+                    json.loads(json.dumps(sense, ensure_ascii=False)))
+                have.add(sid)
+                moved += 1
+
+    placeholders = []
+    kept = []
+    for entry in lexicon:
+        headword = _norm(entry.get("headword_english"))
+        senses = entry.get("senses") or []
+        if headword and all(_norm(s.get("definition_en")) == headword for s in senses):
+            placeholders.append(entry)
+        else:
+            kept.append(entry)
+    lexicon = kept
+    added = merge_removed(removed, [dict(e, removed_reason="placeholder_entry")
+                                    for e in placeholders])
+
+    examples = 0
+    for entry in lexicon:
+        for sense in entry.get("senses") or []:
+            left, _, right = str(sense.get("example") or "").partition(":")
+            if _norm(left) and _norm(left) == _norm(right):
+                sense.pop("example", None)
+                examples += 1
+
+    gone = {e["entry_id"] for e in removed}
+    merged = {m for e in lexicon for m in e.get("merged_from") or []}
+    before = len(lexicon)
+    lexicon = [e for e in lexicon
+               if e["entry_id"] not in gone and e["entry_id"] not in merged]
+    dropped = before - len(lexicon)
+
+    print(f"  {'finish_lexicon':28s} restored={len(restored):3d} "
+          f"linked={linked:3d} moved_senses={moved:2d} "
+          f"placeholders={len(placeholders):5d} "
+          f"added_removed={len(added):5d} stripped_examples={examples:3d} "
+          f"dropped_overlap={dropped:3d}")
+    return lexicon, removed
 
 
 def rename_sense(sense_id_map, lexicon, attestations):
@@ -344,6 +456,10 @@ def reconcile(lexicon, removed, attestations):
     lexicon, changed = casalis.apply(lexicon, read_rows, unread_held)
     merge_removed(removed, dropped)
     print(f"  {'fix_casalis_go_pages':28s} changed={len(changed):4d} dropped_dups={len(dropped):2d}")
+
+    # 7b. Restore branch-only entries and merged links lost by the restore,
+    #     drop placeholder entries/examples, and enforce removed/merged exclusion.
+    lexicon, removed = finish_lexicon(lexicon, removed)
 
     # 8. Merge remaining duplicate English+Sesotho headword pairs (the restored
     #    snapshot has Casalis F old OCR copies beside the staged F entries),
