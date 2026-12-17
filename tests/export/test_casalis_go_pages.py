@@ -57,6 +57,18 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertNotIn("Meritorious", self.lex["st_CAS_M_98374fcb"]["senses"][0]["definition_en"])  # split off
         self.assertEqual(self.lex["st_CAS_M_3ac03595"]["headword_english"], "Meritorious")  # was held
 
+    def test_m_pages_153_156(self):
+        self.assertEqual(self.lex["st_CAS_M_62a27500"]["headword_english"], "Midnight")
+        self.assertEqual(self.lex["st_CAS_P153_53fbe5dc"]["headword_english"], "Middle")  # was missing
+        self.assertEqual(self.lex["st_CAS_M_1d1cfc04"]["headword_english"], "Monastery")  # was held
+        self.assertEqual(self.lex["st_CAS_M_1d1cfc04"]["merged_from"], ["st_CAS_M_39c99ff2"])
+        self.assertIn("st_CAS_M_6f6c3614", self.lex["st_CAS_M_c19141ff"]["merged_from"])  # Miller
+        self.assertNotIn("st_CAS_M_759df290", self.lex)  # Misquide merged into Misguide
+        self.assertIn("st_CAS_M_759df290", self.lex["st_CAS_M_91da9b50"]["merged_from"])
+        self.assertEqual(self.lex["st_CAS_M_cb87c250"]["modern_spellings"],
+                         [{"printed": "tsuaka", "modern": "tsoaka"},
+                          {"printed": "tsuakanya", "modern": "tsoakanya"}])
+
     def test_spot_checks(self):
         hall = self.lex["st_CAS_H_53aa261d"]
         self.assertEqual(hall["headword_sesotho"][0]["orthographic"], "kamore e khōlōhali")

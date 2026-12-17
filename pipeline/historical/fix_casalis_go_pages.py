@@ -127,6 +127,13 @@ DUPLICATES = {
     "st_CAS_M_647a91f0": "st_CAS_M_a74eafa2",  # Membrane
     "st_CAS_M_506b68cd": "st_CAS_M_43148dd0",  # Mental
     "st_CAS_M_81e6667b": "st_CAS_M_eeeb5895",  # Mercenary
+    "st_CAS_M_6f6c3614": "st_CAS_M_c19141ff",  # "MilUr" = Miller
+    "st_CAS_M_3db143b2": "st_CAS_M_111ed113",  # "Mifchievous" = Mischievous
+    "st_CAS_M_35cb56ff": "st_CAS_M_5a917bdd",  # "Missio" = Mission
+    "st_CAS_M_0fafb991": "st_CAS_M_0a516506",  # "Misspelt" = Misspel
+    "st_CAS_M_d5184beb": "st_CAS_M_6110bf7c",  # "Misapend" = Misspend
+    "st_CAS_M_e559d025": "st_CAS_M_915e4819",  # "Moa" = Moan
+    "st_CAS_M_39c99ff2": "st_CAS_M_1d1cfc04",  # "McnasterJj" = Monastery
 }
 # injected entry: the entry it repeats. Both copies reached the lexicon; the
 # second is folded into the first's merged_from and recorded as removed.
@@ -146,6 +153,7 @@ LEX_DUPLICATES = {
     "st_CAS_M_668e64bc": "st_CAS_M_4e834dec",  # Maid-servant
     "st_CAS_M_de130a3f": "st_CAS_M_0aad1057",  # "Maase" = Manse
     "st_CAS_M_de678064": "st_CAS_M_879b520b",  # Marrow
+    "st_CAS_M_759df290": "st_CAS_M_91da9b50",  # "Misquide" = Misguide
 }
 # entry: a sense that only repeats its first one ("machini." under Machine).
 DROP_SENSES = {
