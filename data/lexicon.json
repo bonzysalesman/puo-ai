@@ -8368,7 +8368,8 @@
         "definition_en": "reach a destination; (of a time or event) come or occur",
         "sesotho_term": [
           "ho fihla",
-          "fihlang"
+          "fihlang",
+          "fihle"
         ],
         "example": "Arrive: reach a destination; (of a time or event) come or occur"
       },
@@ -8393,7 +8394,9 @@
       ],
       "antonyms_st": [
         "tloha",
-        "tsamaea"
+        "tsamaea",
+        "siea",
+        "tumello"
       ]
     },
     "related_words": [
@@ -11121,7 +11124,8 @@
         "definition_en": "ho fihla",
         "sesotho_term": [
           "ho fihla",
-          "fihlang"
+          "fihlang",
+          "fihle"
         ],
         "example": "Attain: ho fihla"
       }
@@ -17964,7 +17968,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "mpe"
+      ]
     }
   },
   {
@@ -18013,7 +18019,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "mpe"
+      ]
     }
   },
   {
@@ -18652,7 +18660,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "mpe"
+      ]
     }
   },
   {
@@ -18997,7 +19007,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "mpe"
+      ]
     }
   },
   {
@@ -19755,7 +19767,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "bosiu"
+      ]
     }
   },
   {
@@ -25369,7 +25383,8 @@
         "sense_id": "st_G4_008.sense_1",
         "definition_en": "A brother or close kinsman.",
         "sesotho_term": [
-          "moena"
+          "moena",
+          "moenae"
         ],
         "example": "Brother refers to a brother or close kinsman."
       },
@@ -36419,7 +36434,8 @@
         "sense_id": "entry_2ba4525ca080f210.sense_1",
         "definition_en": "ho ntša motho mekhoeng e hlokang bohlale",
         "sesotho_term": [
-          "ho ntša"
+          "ho ntša",
+          "ntšang"
         ],
         "example": "Civilize: ho ntša motho mekhoeng e hlokang bohlale"
       }
@@ -40672,7 +40688,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "khotso"
+      ]
     }
   },
   {
@@ -41852,7 +41870,9 @@
       "synonyms_st": [
         "motho oa naha e le 'ngoe"
       ],
-      "antonyms_st": []
+      "antonyms_st": [
+        "phoofolo"
+      ]
     }
   },
   {
@@ -46510,7 +46530,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "khotso"
+      ]
     }
   },
   {
@@ -48050,7 +48072,9 @@
       "synonyms_st": [
         "motho ea tsuoeng ka molato"
       ],
-      "antonyms_st": []
+      "antonyms_st": [
+        "phoofolo"
+      ]
     }
   },
   {
@@ -50152,7 +50176,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "leoatle"
+      ]
     }
   },
   {
@@ -53199,7 +53225,9 @@
         "night"
       ],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "bosiu"
+      ]
     },
     "related_words": []
   },
@@ -53292,7 +53320,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "letsatsi"
+      ]
     }
   },
   {
@@ -60000,7 +60030,9 @@
         "sense_id": "entry_b4457b064d82134c.sense_1",
         "definition_en": "ho fumana, ho senola",
         "sesotho_term": [
-          "ho fumana"
+          "ho fumana",
+          "fumane",
+          "fumaneng"
         ],
         "example": "Detect: ho fumana, ho senola"
       }
@@ -66932,7 +66964,8 @@
         "sense_id": "entry_c3a933d470ad5ff6.sense_1",
         "definition_en": "ho ntša, ho hlobola",
         "sesotho_term": [
-          "ho ntša"
+          "ho ntša",
+          "ntšang"
         ],
         "example": "Doff: ho ntša, ho hlobola"
       }
@@ -67038,7 +67071,9 @@
       "synonyms_st": [
         "motho ea hloentseng"
       ],
-      "antonyms_st": []
+      "antonyms_st": [
+        "phoofolo"
+      ]
     }
   },
   {
@@ -72621,7 +72656,8 @@
         "sense_id": "entry_df9098425e46b4a2.sense_1",
         "definition_en": "the planet world; dry land",
         "sesotho_term": [
-          "lefatše"
+          "lefatše",
+          "lefatšeng"
         ],
         "example": "Earth: the planet world; dry land"
       },
@@ -72687,7 +72723,8 @@
         "sense_id": "st_G13_019.sense_1",
         "definition_en": "The world; the ground.",
         "sesotho_term": [
-          "lefatše"
+          "lefatše",
+          "lefatšeng"
         ],
         "example": "Earth / Ground: The world; the ground."
       }
@@ -72734,7 +72771,8 @@
         "sense_id": "st_G1_002.sense_1",
         "definition_en": "The planet on which we live; the ground or soil.",
         "sesotho_term": [
-          "lefatše"
+          "lefatše",
+          "lefatšeng"
         ],
         "example": "Earth / World: The planet on which we live; the ground or soil."
       }
@@ -72875,7 +72913,8 @@
         "sense_id": "entry_983175c52181d5b0.sense_1",
         "definition_en": "tšengoe, tšebetlelo ea lefatše",
         "sesotho_term": [
-          "tšengoe"
+          "tšengoe",
+          "lefatšeng"
         ],
         "example": "Earthquake: tšengoe, tšebetlelo ea lefatše"
       }
@@ -74817,7 +74856,8 @@
         "sense_id": "entry_333bc9d9759b2525.sense_1",
         "definition_en": "ho ntša, ho raka",
         "sesotho_term": [
-          "ho ntša"
+          "ho ntša",
+          "ntšang"
         ],
         "example": "Eject: ho ntša, ho raka"
       }
@@ -75480,7 +75520,8 @@
         "sense_id": "entry_126176c4f5ddd7d3.sense_1",
         "definition_en": "ho lahla, ho ntša",
         "sesotho_term": [
-          "ho lahla"
+          "ho lahla",
+          "ntšang"
         ],
         "example": "Eliminate: ho lahla, ho ntša"
       }
@@ -76710,7 +76751,8 @@
         "sense_id": "entry_e04d3b673f25c632.sense_1",
         "definition_en": "ho ntša (moea kapa khanya)",
         "sesotho_term": [
-          "ho ntša"
+          "ho ntša",
+          "ntšang"
         ],
         "example": "Emit: ho ntša (moea kapa khanya)"
       }
@@ -82732,7 +82774,8 @@
         "sense_id": "entry_fe3e6f7611d198de.sense_1",
         "definition_en": "ho ntša, ho tšolla, ho tsoa sebakeng",
         "sesotho_term": [
-          "ho ntša"
+          "ho ntša",
+          "ntšang"
         ],
         "example": "Evacuate: ho ntša, ho tšolla, ho tsoa sebakeng"
       }
@@ -82937,7 +82980,9 @@
       "synonyms_st": [
         "motho ea ho sele ho ba bang"
       ],
-      "antonyms_st": []
+      "antonyms_st": [
+        "phoofolo"
+      ]
     }
   },
   {
@@ -85396,7 +85441,8 @@
         "sense_id": "entry_2e12c502a687a1a3.sense_1",
         "definition_en": "ho ntša moea",
         "sesotho_term": [
-          "ho ntša moea"
+          "ho ntša moea",
+          "ntšang"
         ],
         "example": "Exhale: ho ntša moea"
       }
@@ -86002,7 +86048,8 @@
         "sense_id": "entry_ae476aabb39b9bf6.sense_1",
         "definition_en": "ho leleka, ho ntša",
         "sesotho_term": [
-          "ho leleka"
+          "ho leleka",
+          "ntšang"
         ],
         "example": "Expel: ho leleka, ho ntša"
       }
@@ -86700,7 +86747,8 @@
         "sense_id": "entry_2a241bc931747798.sense_1",
         "definition_en": "ho bolela, ho ntša maikutlo",
         "sesotho_term": [
-          "ho bolela"
+          "ho bolela",
+          "ntšang"
         ],
         "example": "Express: ho bolela, ho ntša maikutlo"
       }
@@ -87359,7 +87407,8 @@
         "sense_id": "entry_b92e2ee487c942b6.sense_02f139b6cb8a471e",
         "definition_en": "ho lokolla, ho ntša, ho rarolla",
         "sesotho_term": [
-          "ho lokolla"
+          "ho lokolla",
+          "ntšang"
         ],
         "example": "Extricate: ho lokolla, ho ntša, ho rarolla"
       }
@@ -92765,7 +92814,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "khotso"
+      ]
     }
   },
   {
@@ -93284,7 +93335,9 @@
         "sense_id": "entry_3b55d35e4bea5a44.sense_1",
         "definition_en": "ho fumana, fihlela. eFine, adj. (thin) e t8esane; (heautiful) e utle.",
         "sesotho_term": [
-          "ho fumana"
+          "ho fumana",
+          "fumane",
+          "fumaneng"
         ],
         "example": "Find: ho fumana, fihlela. eFine, adj. (thin) e t8esane; (heautiful) e utle."
       }
@@ -101026,7 +101079,8 @@
         "sense_id": "conv_flat_66950d63.conv_flat_66950d63_s1",
         "definition_en": "mafura a ntšitsoeng tlas'a lefatše a kang mashala le oli.",
         "sesotho_term": [
-          "mafura a ntšitsoeng tlas'a lefatše a kang mashala le oli"
+          "mafura a ntšitsoeng tlas'a lefatše a kang mashala le oli",
+          "lefatšeng"
         ],
         "example": "Fossil-fuel: mafura a ntšitsoeng tlas'a lefatše a kang mashala le oli."
       }
@@ -102111,7 +102165,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "khotso"
+      ]
     }
   },
   {
@@ -106252,7 +106308,8 @@
         "sense_id": "conv_flat_78b1ea41.conv_flat_78b1ea41_s1",
         "definition_en": "ho futhumala ho feteletseng ha lefatše.",
         "sesotho_term": [
-          "ho futhumala ho feteletseng ha lefatše"
+          "ho futhumala ho feteletseng ha lefatše",
+          "lefatšeng"
         ],
         "example": "Global-warming: ho futhumala ho feteletseng ha lefatše."
       }
@@ -106294,7 +106351,8 @@
         "sense_id": "conv_flat_abd86505.conv_flat_abd86505_s1",
         "definition_en": "kopano ea moruo le litso tsa lefatše ka bophara.",
         "sesotho_term": [
-          "kopano ea moruo le litso tsa lefatše ka bophara"
+          "kopano ea moruo le litso tsa lefatše ka bophara",
+          "lefatšeng"
         ],
         "example": "Globalization: kopano ea moruo le litso tsa lefatše ka bophara."
       }
@@ -109987,7 +110045,8 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [
-        "tsepe e ntso"
+        "tsepe e ntso",
+        "tšepe"
       ],
       "antonyms_st": []
     }
@@ -111095,7 +111154,8 @@
         "dula",
         "lula",
         "ho fihla",
-        "fihlang"
+        "fihlang",
+        "fihle"
       ]
     }
   },
@@ -112003,7 +112063,8 @@
         "motho oa nama"
       ],
       "antonyms_st": [
-        "phoofolo"
+        "phoofolo",
+        "moea"
       ]
     },
     "merged_from": [
@@ -113224,7 +113285,8 @@
         "day"
       ],
       "antonyms_st": [
-        "motšehare"
+        "motšehare",
+        "letsatsi"
       ]
     },
     "related_words": [],
@@ -120332,7 +120394,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "khotso"
+      ]
     },
     "related_words": []
   },
@@ -124403,7 +124467,9 @@
         "sense_id": "st_F_02.sense_1",
         "definition_en": "To discover or come upon something; to obtain favor.",
         "sesotho_term": [
-          "fumana"
+          "fumana",
+          "fumane",
+          "fumaneng"
         ],
         "example": "To find / Found is used to discover or come upon something; to obtain favor."
       },
@@ -129160,7 +129226,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "khotso"
+      ]
     },
     "related_words": []
   },
@@ -134381,7 +134449,9 @@
         "definition_en": "Adjunction",
         "sesotho_term": [
           "kekeletso"
-        ]
+        ],
+        "example": "The word 'kekeletso' means 'Adjunction'.",
+        "example_sesotho": "Lentsoe 'kekeletso' le bolela 'Adjunction'."
       },
       {
         "sense_id": "st_A_001.sense_1_2",
@@ -134437,7 +134507,9 @@
         "definition_en": "Adjure",
         "sesotho_term": [
           "ho hlaponya"
-        ]
+        ],
+        "example": "They adjure in a good way.",
+        "example_sesotho": "Ba hlaponya ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_002.sense_2",
@@ -134500,7 +134572,9 @@
         "definition_en": "Administer",
         "sesotho_term": [
           "ho lisa"
-        ]
+        ],
+        "example": "They administer in a good way.",
+        "example_sesotho": "Ba lisa ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_003.sense_2",
@@ -134563,7 +134637,9 @@
         "definition_en": "Administration",
         "sesotho_term": [
           "puso"
-        ]
+        ],
+        "example": "The word 'puso' means 'Administration'.",
+        "example_sesotho": "Lentsoe 'puso' le bolela 'Administration'."
       },
       {
         "sense_id": "st_A_004.sense_2",
@@ -134797,7 +134873,9 @@
         "definition_en": "Admonish",
         "sesotho_term": [
           "ho laea"
-        ]
+        ],
+        "example": "They admonish in a good way.",
+        "example_sesotho": "Ba laea ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_007.sense_1_2",
@@ -134851,7 +134929,9 @@
         "definition_en": "Adolescent",
         "sesotho_term": [
           "mohlankana"
-        ]
+        ],
+        "example": "This adolescent looks good.",
+        "example_sesotho": "Mohlankana ena e bonahala hantle."
       },
       {
         "sense_id": "st_A_008.sense_1_2",
@@ -134962,7 +135042,9 @@
         "definition_en": "Adoration",
         "sesotho_term": [
           "ho khumamela"
-        ]
+        ],
+        "example": "They adoration in a good way.",
+        "example_sesotho": "Ba khumamela ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_010.sense_2",
@@ -135026,7 +135108,9 @@
         "definition_en": "Adorn",
         "sesotho_term": [
           "ho khabisa"
-        ]
+        ],
+        "example": "They adorn in a good way.",
+        "example_sesotho": "Ba khabisa ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_011.sense_2",
@@ -135174,7 +135258,9 @@
         "definition_en": "Adultery",
         "sesotho_term": [
           "bofebe"
-        ]
+        ],
+        "example": "The word 'bofebe' means 'Adultery'.",
+        "example_sesotho": "Lentsoe 'bofebe' le bolela 'Adultery'."
       },
       {
         "sense_id": "st_A_013.sense_1_2",
@@ -135229,7 +135315,9 @@
         "sesotho_term": [
           "ho tsoela pele",
           "tšoele"
-        ]
+        ],
+        "example": "...from a thread to a sandal lace...",
+        "example_sesotho": "...ho tloha ho tšoele ho ea ho leqhoele la moqathatso..."
       },
       {
         "sense_id": "st_A_014.sense_1_2",
@@ -135283,7 +135371,9 @@
         "sesotho_term": [
           "molemo",
           "molemong"
-        ]
+        ],
+        "example": "for it is God's minister to you for your good. But if you are doing what is bad, be in fear, for it is not without purpose that it bears the sword. It is God's minister, an avenger to express wrath against the one practicing what is bad.",
+        "example_sesotho": "Ba sebeletsa Molimo molemong oa hao. Empa u lokela ho tšoha haeba u etsa lintho tse fosahetseng hobane ba fuoe matla le tokelo ea ho otla ba etsang lintho tse fosahetseng. Ke basebeletsi ba Molimo ba otlang batho ba etsang lintho tse fosahetseng."
       },
       {
         "sense_id": "st_A_015.sense_1_2",
@@ -135303,7 +135393,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "mpe"
+      ]
     },
     "merged_from": [
       "ade8abc1-63a9-471b-a3da-0fa6a66bee6e"
@@ -135346,7 +135438,9 @@
         "definition_en": "Adventure",
         "sesotho_term": [
           "ntho e tsohang e hlahela motho"
-        ]
+        ],
+        "example": "The word 'ntho e tsohang e hlahela motho' means 'Adventure'.",
+        "example_sesotho": "Lentsoe 'ntho e tsohang e hlahela motho' le bolela 'Adventure'."
       },
       {
         "sense_id": "st_A_016.sense_2",
@@ -135422,7 +135516,9 @@
         "definition_en": "Adversary",
         "sesotho_term": [
           "sera"
-        ]
+        ],
+        "example": "This adversary looks good.",
+        "example_sesotho": "Sera ena e bonahala hantle."
       },
       {
         "sense_id": "st_A_017.sense_2",
@@ -135488,7 +135584,9 @@
         "definition_en": "Adversity",
         "sesotho_term": [
           "bomalibe"
-        ]
+        ],
+        "example": "The word 'bomalibe' means 'Adversity'.",
+        "example_sesotho": "Lentsoe 'bomalibe' le bolela 'Adversity'."
       },
       {
         "sense_id": "st_A_018.sense_2",
@@ -135551,7 +135649,9 @@
         "definition_en": "Advice",
         "sesotho_term": [
           "keletso"
-        ]
+        ],
+        "example": "The word 'keletso' means 'Advice'.",
+        "example_sesotho": "Lentsoe 'keletso' le bolela 'Advice'."
       },
       {
         "sense_id": "st_A_019.sense_2",
@@ -135616,7 +135716,9 @@
         "definition_en": "Advise",
         "sesotho_term": [
           "ho lemosa"
-        ]
+        ],
+        "example": "They advise in a good way.",
+        "example_sesotho": "Ba lemosa ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_020.sense_2",
@@ -135679,7 +135781,9 @@
         "definition_en": "Advocate",
         "sesotho_term": [
           "ho bulella"
-        ]
+        ],
+        "example": "They advocate in a good way.",
+        "example_sesotho": "Ba bulella ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_021.sense_2",
@@ -135741,7 +135845,9 @@
         "definition_en": "Afar",
         "sesotho_term": [
           "hole"
-        ]
+        ],
+        "example": "The word 'hole' means 'Afar'.",
+        "example_sesotho": "Lentsoe 'hole' le bolela 'Afar'."
       },
       {
         "sense_id": "st_A_022.sense_2",
@@ -135806,7 +135912,9 @@
         "definition_en": "Affability",
         "sesotho_term": [
           "mosa"
-        ]
+        ],
+        "example": "This affability looks good.",
+        "example_sesotho": "Mosa ena e bonahala hantle."
       },
       {
         "sense_id": "st_A_023.sense_2",
@@ -135872,7 +135980,9 @@
         "definition_en": "Affair",
         "sesotho_term": [
           "taba"
-        ]
+        ],
+        "example": "The word 'taba' means 'Affair'.",
+        "example_sesotho": "Lentsoe 'taba' le bolela 'Affair'."
       },
       {
         "sense_id": "st_A_024.sense_2",
@@ -136026,7 +136136,9 @@
         "definition_en": "Affection",
         "sesotho_term": [
           "lerato"
-        ]
+        ],
+        "example": "Jehovah is merciful and compassionate,Slow to anger and abundant in loyal love.",
+        "example_sesotho": "Jehova o mohau 'me o na le kutloelo-bohloko,O lieha ho halefa ebile o lerato."
       },
       {
         "sense_id": "st_A_026.emotion_01",
@@ -136103,7 +136215,9 @@
         "definition_en": "Affirm",
         "sesotho_term": [
           "ho tiisa"
-        ]
+        ],
+        "example": "They affirm in a good way.",
+        "example_sesotho": "Ba tiisa ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_027.sense_2",
@@ -136172,7 +136286,9 @@
         "definition_en": "Affirmation",
         "sesotho_term": [
           "tiiso"
-        ]
+        ],
+        "example": "...engrave on it, like the engraving of a signet...",
+        "example_sesotho": "...u ngole holim ’a lona ka mongolo o fatiloeng o kang oa tiiso..."
       },
       {
         "sense_id": "st_A_028.sense_2",
@@ -136239,7 +136355,9 @@
         "definition_en": "Afflict",
         "sesotho_term": [
           "ho hlokofatsa"
-        ]
+        ],
+        "example": "They afflict in a good way.",
+        "example_sesotho": "Ba hlokofatsa ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_029.sense_2",
@@ -136316,7 +136434,9 @@
         "definition_en": "Affliction",
         "sesotho_term": [
           "masuabi"
-        ]
+        ],
+        "example": "This affliction looks good.",
+        "example_sesotho": "Masuabi ena e bonahala hantle."
       },
       {
         "sense_id": "st_A_030.sense_2",
@@ -136381,7 +136501,9 @@
         "definition_en": "Affright",
         "sesotho_term": [
           "ho tsosa"
-        ]
+        ],
+        "example": "They affright in a good way.",
+        "example_sesotho": "Ba tsosa ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_031.sense_2",
@@ -136453,7 +136575,9 @@
         "definition_en": "Affront",
         "sesotho_term": [
           "ho fahla"
-        ]
+        ],
+        "example": "They affront in a good way.",
+        "example_sesotho": "Ba fahla ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_032.sense_1_2",
@@ -136507,7 +136631,9 @@
         "definition_en": "Afoot",
         "sesotho_term": [
           "ka maoto"
-        ]
+        ],
+        "example": "He was walking with bare feet.",
+        "example_sesotho": "O ne a tsamaya ka maoto a feeleng."
       },
       {
         "sense_id": "st_A_033.sense_1_2",
@@ -136569,7 +136695,9 @@
         "definition_en": "Aforetime",
         "sesotho_term": [
           "pele"
-        ]
+        ],
+        "example": "The word 'pele' means 'Aforetime'.",
+        "example_sesotho": "Lentsoe 'pele' le bolela 'Aforetime'."
       },
       {
         "sense_id": "st_A_034.sense_2",
@@ -136642,7 +136770,9 @@
         "definition_en": "Afraid",
         "sesotho_term": [
           "e tsohileng"
-        ]
+        ],
+        "example": "The word 'e tsohileng' means 'Afraid'.",
+        "example_sesotho": "Lentsoe 'e tsohileng' le bolela 'Afraid'."
       },
       {
         "sense_id": "st_A_035.sense_2",
@@ -136736,7 +136866,9 @@
         "definition_en": "Afresh",
         "sesotho_term": [
           "hape"
-        ]
+        ],
+        "example": "The word 'hape' means 'Afresh'.",
+        "example_sesotho": "Lentsoe 'hape' le bolela 'Afresh'."
       },
       {
         "sense_id": "st_A_036.sense_2",
@@ -136807,7 +136939,9 @@
         "definition_en": "After",
         "sesotho_term": [
           "morao"
-        ]
+        ],
+        "example": "...as the rear guard of all the camps.",
+        "example_sesotho": "...joalokaha se ne se e-na le balebeli ba ka morao bakeng sa batho bohle."
       },
       {
         "sense_id": "st_A_037.sense_2",
@@ -136884,7 +137018,9 @@
         "definition_en": "Afternoon",
         "sesotho_term": [
           "motšehare oa mantsibōeng"
-        ]
+        ],
+        "example": "This afternoon looks good.",
+        "example_sesotho": "Motšehare oa mantsibōeng ena e bonahala hantle."
       },
       {
         "sense_id": "st_A_038.sense_1_2",
@@ -136942,7 +137078,9 @@
         "definition_en": "Afterwards",
         "sesotho_term": [
           "kamorao"
-        ]
+        ],
+        "example": "I am now establishing my covenant with you and with your offspring after you...",
+        "example_sesotho": "Ke theha selekane sa ka le lona le litloholo tsa lona kamorao ho lona..."
       },
       {
         "sense_id": "st_A_039.sense_1_2",
@@ -137137,7 +137275,9 @@
         "definition_en": "Agent",
         "sesotho_term": [
           "moemeli"
-        ]
+        ],
+        "example": "This agent looks good.",
+        "example_sesotho": "Moemeli ena e bonahala hantle."
       },
       {
         "sense_id": "st_A_042.sense_2",
@@ -137205,7 +137345,9 @@
         "definition_en": "Agility",
         "sesotho_term": [
           "bobebe"
-        ]
+        ],
+        "example": "The word 'bobebe' means 'Agility'.",
+        "example_sesotho": "Lentsoe 'bobebe' le bolela 'Agility'."
       },
       {
         "sense_id": "st_A_043.sense_2",
@@ -137381,7 +137523,9 @@
         "definition_en": "Ago",
         "sesotho_term": [
           "khale"
-        ]
+        ],
+        "example": "The word 'khale' means 'Ago'.",
+        "example_sesotho": "Lentsoe 'khale' le bolela 'Ago'."
       },
       {
         "sense_id": "st_A_045.sense_2",
@@ -137444,7 +137588,9 @@
         "definition_en": "Agony",
         "sesotho_term": [
           "mahlomola a letsoalo"
-        ]
+        ],
+        "example": "This agony looks good.",
+        "example_sesotho": "Mahlomola a letsoalo ena e bonahala hantle."
       },
       {
         "sense_id": "st_A_046.sense_2",
@@ -137509,7 +137655,9 @@
         "definition_en": "Agree",
         "sesotho_term": [
           "ho lumellana"
-        ]
+        ],
+        "example": "They agree in a good way.",
+        "example_sesotho": "Ba lumellana ka mokhoa o motle."
       },
       {
         "sense_id": "st_A_047.sense_2",
@@ -137642,7 +137790,9 @@
         "definition_en": "Agreement",
         "sesotho_term": [
           "tumellano"
-        ]
+        ],
+        "example": "We made a good bargain (agreement).",
+        "example_sesotho": "Re entse tumellano e ntle."
       },
       {
         "sense_id": "st_A_049.sense_1_2",
@@ -137707,7 +137857,9 @@
         "definition_en": "Agriculture",
         "sesotho_term": [
           "bolemi"
-        ]
+        ],
+        "example": "The word 'bolemi' means 'Agriculture'.",
+        "example_sesotho": "Lentsoe 'bolemi' le bolela 'Agriculture'."
       },
       {
         "sense_id": "st_A_050.sense_2",
@@ -137770,7 +137922,9 @@
         "definition_en": "Ahead",
         "sesotho_term": [
           "ka pele"
-        ]
+        ],
+        "example": "The word 'ka pele' means 'Ahead'.",
+        "example_sesotho": "Lentsoe 'ka pele' le bolela 'Ahead'."
       },
       {
         "sense_id": "st_A_051.sense_2",
@@ -138572,7 +138726,9 @@
         "sesotho_term": [
           "bone"
         ],
-        "gloss_source": "Jacottet 1906, corrected from the scan: p.198: \"bone (6), sixth; la bone, Thursday\"; \"sixth\" struck out and \"fourth\" written in by hand"
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.198: \"bone (6), sixth; la bone, Thursday\"; \"sixth\" struck out and \"fourth\" written in by hand",
+        "example": "And there was evening and there was morning, a fourth day.",
+        "example_sesotho": "Ea e-ba mantsiboea 'me ea e-ba hoseng, letsatsi la bone."
       }
     ],
     "thesaurus": {
@@ -139069,7 +139225,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "letsatsi"
+      ]
     }
   },
   {
@@ -139886,7 +140044,9 @@
         "sesotho_term": [
           "etsoe"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.199"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.199",
+        "example": "For the law code, “You must not commit adultery, you must not murder, you must not steal, you must not covet,” and whatever other commandment there is, is summed up in this saying: “You must love your neighbor as yourself.”",
+        "example_sesotho": "Etsoe molao o reng, “U se ke oa feba, u se ke oa bolaea, u se ke oa utsoa, u se ke oa lakatsa lintho tsa motho e mong” le taelo efe kapa efe e teng, e akarelitsoe polelong ena e reng: “U rate moahisani oa hao joalokaha u ithata.”"
       }
     ],
     "thesaurus": {
@@ -139970,7 +140130,9 @@
         "sesotho_term": [
           "fatše"
         ],
-        "gloss_source": "Jacottet 1906, corrected from the scan: p.199: \"fatše, adv., on the ground, down\"; OCR read \"Jat 8e\" and wrapped the gloss after fariki"
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.199: \"fatše, adv., on the ground, down\"; OCR read \"Jat 8e\" and wrapped the gloss after fariki",
+        "example": "But a mist would go up from the earth, and it watered the entire surface of the ground.",
+        "example_sesotho": "Empa moholi o ne o nyoloha fatše 'me o nosetsa lefatše lohle."
       }
     ],
     "thesaurus": {
@@ -140937,7 +141099,9 @@
         "sesotho_term": [
           "hampe"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.200"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.200",
+        "example": "Love does no harm to a neighbor; therefore love is the fulfillment of the law.",
+        "example_sesotho": "Ea ratang oa habo ha a mo etse hampe. Kahoo, ho ba le lerato ke ho etsa seo molao o se laelang."
       }
     ],
     "thesaurus": {
@@ -141394,7 +141558,9 @@
         "sesotho_term": [
           "har'a"
         ],
-        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.200"
+        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.200",
+        "example": "About midnight I will go out into the midst of Egypt.",
+        "example_sesotho": "Hoo e ka bang har’a mp’a bosiu ke tla tsoela bohareng ba Egepeta."
       }
     ],
     "thesaurus": {
@@ -143847,7 +144013,9 @@
         "sesotho_term": [
           "khaitseli"
         ],
-        "gloss_source": "Jacottet 1906, corrected from the scan: p.202: \"khaitseli (1 and 5) likhaitseli and bo-khaitseli, brother of a woman, sister of a man\""
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.202: \"khaitseli (1 and 5) likhaitseli and bo-khaitseli, brother of a woman, sister of a man\"",
+        "example": "Please say you are my sister.",
+        "example_sesotho": "Ka kōpo e-re u khaitseli ea ka."
       }
     ],
     "thesaurus": {
@@ -144780,7 +144948,9 @@
         "sesotho_term": [
           "koloi"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.202"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.202",
+        "example": "Joseph prepared/made ready his chariot...",
+        "example_sesotho": "Josefa a lokisa koloi ea hae..."
       }
     ],
     "thesaurus": {
@@ -144904,7 +145074,9 @@
         "sesotho_term": [
           "kotsi"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.202"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.202",
+        "example": "This area is dangerous at night.",
+        "example_sesotho": "Area (sebaka) ena e kotsi bosiu."
       }
     ],
     "thesaurus": {
@@ -145415,7 +145587,9 @@
         "sesotho_term": [
           "lefika"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.203"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.203",
+        "example": "The baboon was sitting on top of the rock.",
+        "example_sesotho": "Tšuene e ne e lutsitse holim'a lefika."
       }
     ],
     "thesaurus": {
@@ -145788,7 +145962,9 @@
         "sesotho_term": [
           "leihlo"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.203"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.203",
+        "example": "eye for eye, tooth for tooth; as he has caused disfigurement... so shall it be done to him.",
+        "example_sesotho": "leihlo bakeng sa leihlo, leino bakeng sa leino; sekoli sa mofuta o tšoanang... ke sona se lokelang ho etsoa ho eena."
       }
     ],
     "thesaurus": {
@@ -145830,7 +146006,9 @@
         "sesotho_term": [
           "leino"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.203"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.203",
+        "example": "eye for eye, tooth for tooth; as he has caused disfigurement... so shall it be done to him.",
+        "example_sesotho": "leihlo bakeng sa leihlo, leino bakeng sa leino; sekoli sa mofuta o tšoanang... ke sona se lokelang ho etsoa ho eena."
       }
     ],
     "thesaurus": {
@@ -147676,14 +147854,18 @@
         "sesotho_term": [
           "leseli"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.204"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.204",
+        "example": "And God said: “Let there be light.” Then there was light.",
+        "example_sesotho": "Molimo a re: “Leseli le ke le be teng.” Joale leseli la e-ba teng."
       }
     ],
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "lefifi"
+      ]
     }
   },
   {
@@ -148352,14 +148534,18 @@
         "sesotho_term": [
           "letsatsi"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.204"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.204",
+        "example": "God called the expanse Heaven. And there was evening and there was morning, a second day.",
+        "example_sesotho": "Molimo a bitsa sepakapaka Leholimo. Ea e-ba mantsiboea ’me ea e-ba hoseng, letsatsi la bobeli."
       }
     ],
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "bosiu"
+      ]
     }
   },
   {
@@ -148394,7 +148580,9 @@
         "sesotho_term": [
           "letsoai"
         ],
-        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.204"
+        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.204",
+        "example": "...and she became a pillar of salt.",
+        "example_sesotho": "...’me a fetoha sefika sa letsoai."
       }
     ],
     "thesaurus": {
@@ -148695,14 +148883,18 @@
         "sesotho_term": [
           "lihlong"
         ],
-        "gloss_source": "Jacottet 1906, corrected from the scan: p.204: \"lihlong (5), no sing., shame, bashfulness; adj., sha-mefull, bashful\""
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.204: \"lihlong (5), no sing., shame, bashfulness; adj., sha-mefull, bashful\"",
+        "example": "And both of them continued to be naked, the man and his wife; yet they were not ashamed.",
+        "example_sesotho": "Monna le mosali oa hae ba ile ba lula ba sa apara. Leha ho le joalo, ba ne ba sa hlajoe ke lihlong."
       }
     ],
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "sebete"
+      ]
     }
   },
   {
@@ -151325,7 +151517,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "mpe"
+      ]
     }
   },
   {
@@ -153063,7 +153257,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "phoofolo"
+      ]
     }
   },
   {
@@ -153609,7 +153805,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "leoatle"
+      ]
     }
   },
   {
@@ -154234,7 +154432,9 @@
         "sesotho_term": [
           "ngoan'abo"
         ],
-        "gloss_source": "Jacottet 1906, corrected from the scan: p.207: \"ngoan'abo (1) banab'abo, his brother, his sister\""
+        "gloss_source": "Jacottet 1906, corrected from the scan: p.207: \"ngoan'abo (1) banab'abo, his brother, his sister\"",
+        "example": "When Abram heard that his relative had been taken captive...",
+        "example_sesotho": "Eitse ha Abrame a utloa hore ngoan’abo o nkiloe kholehong..."
       }
     ],
     "thesaurus": {
@@ -155089,7 +155289,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "khotso"
+      ]
     }
   },
   {
@@ -155207,7 +155409,9 @@
         "sesotho_term": [
           "patsi"
         ],
-        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.208"
+        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.208",
+        "example": "...and he split the wood for the offering.",
+        "example_sesotho": "...eaba o ratha patsi bakeng sa nyehelo."
       }
     ],
     "thesaurus": {
@@ -155801,7 +156005,9 @@
         "sesotho_term": [
           "phoofolo"
         ],
-        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.208"
+        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.208",
+        "example": "Then God said: “Let the earth bring forth living creatures according to their kinds, domestic animals and creeping animals and wild animals of the earth according to their kinds.” And it was so.",
+        "example_sesotho": "Molimo a tsoela pele ho re: “Lefatše le ke le hlahise meea e phelang ho ea ka mefuta ea eona, phoofolo e ruuoang le phoofolo e hahabang le sebata sa lefatše ho ea ka mofuta oa sona.” ’Me ha e-ba joalo."
       }
     ],
     "thesaurus": {
@@ -156218,7 +156424,9 @@
         "sesotho_term": [
           "pontšo"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.208"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.208",
+        "example": "This is the sign of the covenant.",
+        "example_sesotho": "Ena ke pontšo ea selekane."
       }
     ],
     "thesaurus": {
@@ -156809,7 +157017,9 @@
         "sesotho_term": [
           "seeta"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.209"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.209",
+        "example": "...from a thread to a sandal strap, and that I will not take anything that is yours...",
+        "example_sesotho": "...leha e le leqhwele la seeta, nke ke ka nka letho la hao..."
       }
     ],
     "thesaurus": {
@@ -157189,7 +157399,9 @@
         "sesotho_term": [
           "sehlopha"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.209"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.209",
+        "example": "On the east side, toward the rising of the sun, those of the standard of Judah shall camp.",
+        "example_sesotho": "Ba hlomang liahelo ka nģ’a bochabela... e tla ba sehlopha sa Juda."
       }
     ],
     "thesaurus": {
@@ -157944,7 +158156,9 @@
         "sesotho_term": [
           "seroto"
         ],
-        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.209"
+        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.209",
+        "example": "She was carrying a basket on her head.",
+        "example_sesotho": "O ne a jere seroto hloohong."
       }
     ],
     "thesaurus": {
@@ -158581,7 +158795,9 @@
         "sesotho_term": [
           "taba"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.210"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.210",
+        "example": "After these things the word of the LORD came to Abram...",
+        "example_sesotho": "Kamora taba tsena, lentswe la Jehova la fihla ho Abrame..."
       }
     ],
     "thesaurus": {
@@ -158667,7 +158883,9 @@
         "sesotho_term": [
           "-tala"
         ],
-        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.210"
+        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.210",
+        "example": "And to every wild animal of the earth and to every flying creature of the heavens and to everything moving on the earth in which there is life, I have given all green vegetation for food.” And it was so.",
+        "example_sesotho": "'Me sebata se seng le se seng sa lefatše le sebōpuoa se seng le se seng se fofang sa maholimo le ntho e 'ngoe le e 'ngoe e tsamaeang lefatšeng eo ho eona ho nang le bophelo e le moea [ke li file] limela tsohle tse tala hore e be lijo.” 'Me ha e-ba joalo."
       }
     ],
     "thesaurus": {
@@ -159471,14 +159689,18 @@
         "sesotho_term": [
           "tlas'a"
         ],
-        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.210"
+        "gloss_source": "Jacottet 1906, headword re-read from the page scan, p.210",
+        "example": "Then God said: “Let the waters under the heavens be collected together into one place, and let the dry land appear.” And it was so.",
+        "example_sesotho": "Molimo a tsoela pele ho re: “Metsi a ka tlas’a maholimo a ke a bokelloe sebakeng se le seng ’me ho ke ho hlahe naha e omileng.” ’Me ha e-ba joalo."
       }
     ],
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "holimo"
+      ]
     }
   },
   {
@@ -159889,7 +160111,9 @@
         "sesotho_term": [
           "-tšehali"
         ],
-        "gloss_source": "Jacottet 1906, corrected from the scan: \"—tšehali, adj., female\" (OCR \"—t &ehali, ndj.\")"
+        "gloss_source": "Jacottet 1906, corrected from the scan: \"—tšehali, adj., female\" (OCR \"—t &ehali, ndj.\")",
+        "example": "...and a three-year-old she-goat...",
+        "example_sesotho": "...poli e tšehali e lilemo li tharo..."
       }
     ],
     "thesaurus": {
@@ -159930,7 +160154,9 @@
         "definition_en": "iron",
         "sesotho_term": [
           "tšepe"
-        ]
+        ],
+        "example": "He was holding a long metal bar.",
+        "example_sesotho": "O ne a tšoere tšepe e telele."
       }
     ],
     "thesaurus": {
@@ -163709,7 +163935,9 @@
         "sesotho_term": [
           "ho hopola"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.215"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.215",
+        "example": "For he well knows how we are formed,Remembering that we are dust.",
+        "example_sesotho": "O tseba hantle tsela eo re bopiloeng ka eona,Oa hopola hore re lerole."
       }
     ],
     "thesaurus": {
@@ -164037,7 +164265,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "fela"
+      ]
     }
   },
   {
@@ -165982,7 +166212,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "ho amohela"
+      ]
     }
   },
   {
@@ -166573,9 +166805,12 @@
         "sense_id": "st_JAC_a6fd4aff.st_JAC_a6fd4aff_s1",
         "definition_en": "to take out, to draw out",
         "sesotho_term": [
-          "ho ntša"
+          "ho ntša",
+          "ntšang"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.220"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.220",
+        "example": "That is why you are also paying taxes; for they are God's public servants constantly serving this very purpose.",
+        "example_sesotho": "Ke ka lebaka leo hape le ntšang makhetho hobane Molimo oa ba sebelisa hore ba sebeletse sechaba kamehla."
       }
     ],
     "thesaurus": {
@@ -167777,7 +168012,9 @@
         "sesotho_term": [
           "ho phetha"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221",
+        "example": "By the second day God finished His work.",
+        "example_sesotho": "Ka letsatsi la bobeli Molimo a phetha mosebetsi oa hae."
       }
     ],
     "thesaurus": {
@@ -171307,7 +171544,9 @@
         "sesotho_term": [
           "ho tsamaea"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224",
+        "example": "Let us walk properly, as in the day, not in revelry and drunkenness, not in lewdness and lust, not in strife and envy.",
+        "example_sesotho": "A re itšoareng hantle joalokaha batho ba itšoara hantle motšehare. Re se ke ra tsamaea liphathi tse sa laoleheng, ra tahoa, ra etsa boitšoaro bo bobe bo amanang le thobalano, ra etsa boitšoaro bo bobe re sa soabe, ra loana kapa ra monela batho ba bang."
       }
     ],
     "thesaurus": {
@@ -171353,7 +171592,9 @@
         "sesotho_term": [
           "ho tsamaisa"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224",
+        "example": "...a pillar of cloud to lead them on the way...",
+        "example_sesotho": "...topallo ea leru ho ba tsamaisa tseleng..."
       }
     ],
     "thesaurus": {
@@ -171953,9 +172194,12 @@
         "sense_id": "st_JAC_61651ef6.st_JAC_61651ef6_s1",
         "definition_en": "to fear",
         "sesotho_term": [
-          "ho tšaba"
+          "ho tšaba",
+          "tšabe"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224",
+        "example": "For those rulers are an object of fear, not to the good deed, but to the bad. Do you want to be free of fear of the authority? Keep doing good, and you will have praise from it;",
+        "example_sesotho": "Balaoli ha ba tšajoe ke batho ba etsang lintho tse ntle empa ba tšajoa ke ba etsang lintho tse mpe. Ha u sa batle ho tšaba balaoli, u 'ne u etse lintho tse ntle 'me ba tla u rorisa."
       }
     ],
     "thesaurus": {
@@ -175468,7 +175712,9 @@
         "sesotho_term": [
           "bontša"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.241"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.241",
+        "example": "He put faith in Jehovah...",
+        "example_sesotho": "Abrame a bontša tumelo ho Jehova..."
       }
     ],
     "thesaurus": {
@@ -175902,7 +176148,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "letsatsi"
+      ]
     }
   },
   {
@@ -176916,7 +177164,9 @@
         "sesotho_term": [
           "eketsa"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.242"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.242",
+        "example": "I will greatly multiply your sorrow and your conception.",
+        "example_sesotho": "Ke tla eketsa bohloko ba hao ba ho ima haholo."
       }
     ],
     "thesaurus": {
@@ -178343,7 +178593,8 @@
         "definition_en": "to arrive",
         "sesotho_term": [
           "fihla",
-          "fihlang"
+          "fihlang",
+          "fihle"
         ],
         "example": "We arrived in Maseru in the evening.",
         "example_sesotho": "Re ile ra fihla Maseru mantsiboea."
@@ -178850,7 +179101,9 @@
         "sense_id": "st_PAR_e0ed2ac4.st_PAR_e0ed2ac4_s1",
         "definition_en": "to find",
         "sesotho_term": [
-          "fumana"
+          "fumana",
+          "fumane",
+          "fumaneng"
         ],
         "example": "Now the Angel of the LORD found her by a spring...",
         "example_sesotho": "Lengeloi la Jehova la le fumana pela sediba..."
@@ -181725,9 +181978,12 @@
         "sense_id": "st_PAR_8ab3de35.st_PAR_8ab3de35_s1",
         "definition_en": "cl.5, head",
         "sesotho_term": [
-          "hlòòhò"
+          "hlòòhò",
+          "hlooho"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245",
+        "example": "He who is the high priest... shall not uncover his head.",
+        "example_sesotho": "Ha e le moprista ea phahameng... ha aa lokela ho lumella hore hlooho ea hae e be mahlantholla."
       }
     ],
     "thesaurus": {
@@ -182040,7 +182296,9 @@
         "sesotho_term": [
           "hohle"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245",
+        "example": "Bless the LORD, all His works, In all places of His dominion. Bless the LORD, O my soul!",
+        "example_sesotho": "Rorisang Jehova hohle moo a busang teng,Lona mesebetsi eohle ea hae. E se eka nka rorisa Jehova ka pelo eohle ea ka."
       }
     ],
     "thesaurus": {
@@ -182690,9 +182948,12 @@
         "sense_id": "st_PAR_c04cf839.st_PAR_c04cf839_s1",
         "definition_en": "to get away [pass. dir. of hō ea, to go]",
         "sesotho_term": [
-          "ikèla"
+          "ikèla",
+          "ikela"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.245"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.245",
+        "example": "...since I go childless...",
+        "example_sesotho": "...ha e le mona ke ikela ke se na bana..."
       }
     ],
     "thesaurus": {
@@ -184195,7 +184456,9 @@
         "sesotho_term": [
           "kha"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.246"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.246",
+        "example": "She took of its fruit and ate.",
+        "example_sesotho": "Eaba o kha tseo a li jang."
       }
     ],
     "thesaurus": {
@@ -185493,9 +185756,12 @@
         "sense_id": "st_PAR_03bc8fc5.st_PAR_03bc8fc5_s1",
         "definition_en": "in ē ka khòna, it must be (F. il faut que)",
         "sesotho_term": [
-          "khona"
+          "khona",
+          "khone"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.247"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.247",
+        "example": "...count the stars, if you are able to count them.",
+        "example_sesotho": "...u bale linaleli haeba u ka khona."
       }
     ],
     "thesaurus": {
@@ -186781,7 +187047,9 @@
         "sesotho_term": [
           "kotula"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248",
+        "example": "While the earth remains, Seedtime and harvest...",
+        "example_sesotho": "Le ha lefatše le sa le teng, ho jala le ho kotula..."
       }
     ],
     "thesaurus": {
@@ -187585,7 +187853,9 @@
         "sesotho_term": [
           "lēbēsē"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.248"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.248",
+        "example": "So he took butter and milk and the calf...",
+        "example_sesotho": "Ā nkā sērēlēlī lē lēbēsē lē nāmānē..."
       }
     ],
     "thesaurus": {
@@ -188603,7 +188873,9 @@
           "lēhlŏa",
           "hleng"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.249"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.249",
+        "example": "...“Come, let us make bricks and bake them with fire.”",
+        "example_sesotho": "...“Tloong hleng, re bope makote, re a bese ka mollo.”"
       }
     ],
     "thesaurus": {
@@ -190624,7 +190896,10 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "naha",
+        "lefatse"
+      ]
     }
   },
   {
@@ -192360,7 +192635,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "bosiu"
+      ]
     }
   },
   {
@@ -194123,7 +194400,9 @@
         "sesotho_term": [
           "mariha"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.251"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.251",
+        "example": "summer and winter... shall not cease.",
+        "example_sesotho": "lehlabula le mariha... li ke ke tsa khaotsa."
       }
     ],
     "thesaurus": {
@@ -196021,7 +196300,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "mpe"
+      ]
     }
   },
   {
@@ -197282,7 +197563,10 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "monna",
+        "mothô"
+      ]
     }
   },
   {
@@ -197534,7 +197818,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "phoofolo"
+      ]
     }
   },
   {
@@ -199176,9 +199462,12 @@
         "sense_id": "st_PAR_16e32691.st_PAR_16e32691_s1",
         "definition_en": "to take out",
         "sesotho_term": [
-          "ntša"
+          "ntša",
+          "ntšang"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.255"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.255",
+        "example": "That is why you are also paying taxes; for they are God's public servants constantly serving this very purpose.",
+        "example_sesotho": "Ke ka lebaka leo hape le ntšang makhetho hobane Molimo oa ba sebelisa hore ba sebeletse sechaba kamehla."
       }
     ],
     "thesaurus": {
@@ -200813,7 +201102,9 @@
         "sesotho_term": [
           "peō"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256",
+        "example": "Then God said: “Let the earth cause grass to sprout, seed-bearing plants and fruit trees according to their kinds, yielding fruit along with seed on the earth.” And it was so.",
+        "example_sesotho": "Molimo a tsoela pele ho re: “Lefatše le ke le hlahise joang, limela tse behang peō, lifate tsa litholoana tse behang litholoana ho ea ka mefuta ea tsona, tseo peō ea tsona e leng ho tsona, holim ’a lefatše.” ’Me ha e-ba joalo."
       }
     ],
     "thesaurus": {
@@ -201398,7 +201689,9 @@
         "sesotho_term": [
           "phōfō"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256",
+        "example": "...Quickly, make ready three measures of fine meal...",
+        "example_sesotho": "...Phakīsā ō nkē dītēkanyō tsē thārō tsā phōfō ē thūmīsītshōēng..."
       }
     ],
     "thesaurus": {
@@ -201574,9 +201867,12 @@
         "sense_id": "st_PAR_818cd060.st_PAR_818cd060_s1",
         "definition_en": "to save [caus. of hō phōlōha]",
         "sesotho_term": [
-          "phōlōsa"
+          "phōlōsa",
+          "pholosa"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256",
+        "example": "He reclaims your life from the pitAnd crowns you with his loyal love and mercy.",
+        "example_sesotho": "O pholosa bophelo ba hae lebitleng. O pota-potiloe ke lerako le mohau oa hae."
       }
     ],
     "thesaurus": {
@@ -201629,7 +201925,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "sebetsa"
+      ]
     }
   },
   {
@@ -201924,9 +202222,12 @@
         "sense_id": "st_PAR_1d673ee3.st_PAR_1d673ee3_s1",
         "definition_en": "cl.5, saying [from hō bōlèla, to say]",
         "sesotho_term": [
-          "pōlèlò"
+          "pōlèlò",
+          "polelong"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256",
+        "example": "For the law code, “You must not commit adultery, you must not murder, you must not steal, you must not covet,” and whatever other commandment there is, is summed up in this saying: “You must love your neighbor as yourself.”",
+        "example_sesotho": "Etsoe molao o reng, “U se ke oa feba, u se ke oa bolaea, u se ke oa utsoa, u se ke oa lakatsa lintho tsa motho e mong” le taelo efe kapa efe e teng, e akarelitsoe polelong ena e reng: “U rate moahisani oa hao joalokaha u ithata.”"
       }
     ],
     "thesaurus": {
@@ -202052,7 +202353,9 @@
         "sesotho_term": [
           "pontšo"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.256"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.256",
+        "example": "This is the sign of the covenant.",
+        "example_sesotho": "Ena ke pontšo ea selekane."
       }
     ],
     "thesaurus": {
@@ -204919,7 +205222,9 @@
           "sēbēlē",
           "sebele"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.258"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.258",
+        "example": "...they will surely afflict them for four hundred years.",
+        "example_sesotho": "...ka sebele ba tla e hlorisa ka lilemo tse makholo a mane."
       }
     ],
     "thesaurus": {
@@ -206973,9 +207278,12 @@
         "sense_id": "st_PAR_d6dad4ca.st_PAR_d6dad4ca_s1",
         "definition_en": "to look at",
         "sesotho_term": [
-          "shèba"
+          "shèba",
+          "shebe"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.259"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.259",
+        "example": "...look from the place where you are to the north and to the south...",
+        "example_sesotho": "...u shebe ho tloha moo u leng teng, leboea le boroa..."
       }
     ],
     "thesaurus": {
@@ -207120,7 +207428,11 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "dula",
+        "lula",
+        "ho fihla"
+      ]
     }
   },
   {
@@ -207382,7 +207694,8 @@
         "definition_en": "to be sad",
         "sesotho_term": [
           "sŏaba",
-          "soabe"
+          "soabe",
+          "soaba"
         ],
         "example": "And the LORD was sorry that He had made man on the earth.",
         "example_sesotho": "Eaba Jehova oa soaba ha a entse motho lefatšeng.",
@@ -210422,9 +210735,12 @@
         "sense_id": "st_PAR_eda0731a.st_PAR_eda0731a_s1",
         "definition_en": "to fear",
         "sesotho_term": [
-          "tšaba"
+          "tšaba",
+          "tšabe"
         ],
-        "gloss_source": "Paroz 1946, re-read from the page image, p.261"
+        "gloss_source": "Paroz 1946, re-read from the page image, p.261",
+        "example": "For those rulers are an object of fear, not to the good deed, but to the bad. Do you want to be free of fear of the authority? Keep doing good, and you will have praise from it;",
+        "example_sesotho": "Balaoli ha ba tšajoe ke batho ba etsang lintho tse ntle empa ba tšajoa ke ba etsang lintho tse mpe. Ha u sa batle ho tšaba balaoli, u 'ne u etse lintho tse ntle 'me ba tla u rorisa."
       }
     ],
     "thesaurus": {
@@ -239913,7 +240229,8 @@
         "sense_id": "st_MAB_B8_cee70b6a.st_MAB_B8_cee70b6a_s1",
         "definition_en": "1st class sing., he, him, she, her, himself, herself.",
         "sesotho_term": [
-          "Eèna"
+          "Eèna",
+          "eena"
         ],
         "gloss_source": "Mabille, re-read from the page image, PDF p.71"
       }
@@ -240263,7 +240580,8 @@
         "sense_id": "st_MAB_B8_f44b3168.st_MAB_B8_f44b3168_s1",
         "definition_en": "(e itse hobane, it happened when) when; eitse hobane ke bue, when I had spoken.",
         "sesotho_term": [
-          "Eitse hobane"
+          "Eitse hobane",
+          "hobaneng"
         ],
         "example": "Now when Abram heard that his brother was taken captive...",
         "example_sesotho": "Eitse ha Abrame a utlwa hoba ngwanabo o tshwerwe...",
@@ -256167,9 +256485,12 @@
         "sense_id": "st_MAB_B10_38b8f4ca.st_MAB_B10_38b8f4ca_s1",
         "definition_en": "to smell, to scent, to suspect.",
         "sesotho_term": [
-          "Fōfōnèla"
+          "Fōfōnèla",
+          "fofonela"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.82"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.82",
+        "example": "The LORD smelled a soothing aroma.",
+        "example_sesotho": "Jehova a qala ho fofonela monko o khathollang."
       }
     ],
     "thesaurus": {
@@ -271410,7 +271731,8 @@
         "sense_id": "st_CAS_C_103594b900.sense_1",
         "definition_en": "ho ntša motho mekhoeng e hlokang bohlale",
         "sesotho_term": [
-          "ho ntša motho mekhoeng e hlokang bohlale"
+          "ho ntša motho mekhoeng e hlokang bohlale",
+          "ntšang"
         ],
         "example": "Civilize: ho ntša motho mekhoeng e hlokang bohlale"
       }
@@ -275231,7 +275553,8 @@
         "sense_id": "st_CAS_C_da67931464.sense_1",
         "definition_en": "sekurufu sa ho ntša sepako botlolong",
         "sesotho_term": [
-          "sekurufu sa ho ntša sepako botlolong"
+          "sekurufu sa ho ntša sepako botlolong",
+          "ntšang"
         ],
         "example": "Corkscrew: sekurufu sa ho ntša sepako botlolong"
       }
@@ -285283,7 +285606,9 @@
         "ho tsoa",
         "ho itlhahisa"
       ],
-      "antonyms_st": []
+      "antonyms_st": [
+        "fela"
+      ]
     }
   },
   {
@@ -289363,7 +289688,8 @@
         "definition_en": "ho fihla, rua; tsuela pele; to get at, ho fi-GUuasTLy hlela; J shall get there to-morrow, ke tla fihla teng hosasane; I am getting rich, ke se ke tla rua; IT have got a_ nice horse, ke ruile pere e ntle; I am getting on, ke ntse ke tsnela pele; gef up quickly, tsoha un eme kapele; get out of my way, tloha moo, sutha.",
         "sesotho_term": [
           "ho fihla",
-          "fihlang"
+          "fihlang",
+          "fihle"
         ],
         "example": "Get: ho fihla, rua; tsuela pele; to get at, ho fi-GUuasTLy hlela; J shall get there to-morrow, ke tla fihla teng hosasane; I am getting rich, ke se ke tla rua; IT have got a_ nice horse, ke ruile pere e ntle; I am getting on, ke ntse ke tsnela pele; gef up quickly, tsoha un eme kapele; get out of my way, tloha moo, sutha."
       }
@@ -291220,7 +291546,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "mpe"
+      ]
     }
   },
   {
@@ -295102,13 +295430,17 @@
         "sesotho_term": [
           "ho bitsa"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.101"
+        "gloss_source": "Casalis, read from the page image, PDF p.101",
+        "example": "God called the expanse Heaven. And there was evening and there was morning, a second day.",
+        "example_sesotho": "Molimo a bitsa sepakapaka Leholimo. Ea e-ba mantsiboea ’me ea e-ba hoseng, letsatsi la bobeli."
       }
     ],
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
-      "synonyms_st": [],
+      "synonyms_st": [
+        "sefako"
+      ],
       "antonyms_st": []
     }
   },
@@ -295189,7 +295521,9 @@
         "sesotho_term": [
           "moriri"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.101"
+        "gloss_source": "Casalis, read from the page image, PDF p.101",
+        "example": "The barber cuts hair well.",
+        "example_sesotho": "Mokuoli o kuta moriri hantle."
       }
     ],
     "thesaurus": {
@@ -296297,7 +296631,9 @@
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
-      "synonyms_st": [],
+      "synonyms_st": [
+        "letsoho"
+      ],
       "antonyms_st": []
     }
   },
@@ -297310,7 +297646,9 @@
         "sesotho_term": [
           "matla"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.103"
+        "gloss_source": "Casalis, read from the page image, PDF p.103",
+        "example": "Now the earth was formless and desolate, and there was darkness upon the surface of the watery deep, and God’s active force was moving about over the surface of the waters.",
+        "example_sesotho": "Joale lefatše le ne le se na sebōpeho ebile le se na letho ’me lefifi le ne le le holim ’a boliba; matla a sebetsang a Molimo a ne a e-ea koana le koana holim ’a metsi."
       }
     ],
     "thesaurus": {
@@ -297353,7 +297691,9 @@
         "sesotho_term": [
           "ka thata"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.103"
+        "gloss_source": "Casalis, read from the page image, PDF p.103",
+        "example": "...the LORD had fast closed up every womb.",
+        "example_sesotho": "...Jehova o ne a thibile ka thata popelo e ’ngoe le e ’ngoe."
       }
     ],
     "thesaurus": {
@@ -297851,7 +298191,9 @@
         "sesotho_term": [
           "tumellano"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.103"
+        "gloss_source": "Casalis, read from the page image, PDF p.103",
+        "example": "We made a good bargain (agreement).",
+        "example_sesotho": "Re entse tumellano e ntle."
       }
     ],
     "thesaurus": {
@@ -300106,7 +300448,9 @@
         "sesotho_term": [
           "ho folisa"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.105"
+        "gloss_source": "Casalis, read from the page image, PDF p.105",
+        "example": "He forgives all your errorsAnd heals all your ailments;",
+        "example_sesotho": "O tšoarela motho liphoso tsohleEbile o folisa bohloko bohle boo motho a bo utloang."
       }
     ],
     "thesaurus": {
@@ -301135,9 +301479,7 @@
         "heavens / sky"
       ],
       "antonyms_en": [],
-      "synonyms_st": [
-        "leholimo"
-      ],
+      "synonyms_st": [],
       "antonyms_st": []
     }
   },
@@ -302320,9 +302662,12 @@
         "sense_id": "st_CAS_P107_e40e3e15.sense_1",
         "definition_en": "halofo ea lefatše ho tloha ho Equator.",
         "sesotho_term": [
-          "halofo ea lefatše ho tloha ho Equator"
+          "halofo ea lefatše ho tloha ho Equator",
+          "lefatšeng"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.107"
+        "gloss_source": "Casalis, read from the page image, PDF p.107",
+        "example": "Then God said: “Let us make man in our image, according to our likeness, and let them have in subjection the fish of the sea and the flying creatures of the heavens and the domestic animals and all the earth and every creeping animal that is moving on the earth.”",
+        "example_sesotho": "Molimo a tsoela pele ho re: “A re etse motho ka setšoantšo sa rōna, ho ea ka sebōpeho sa rōna, ’me ba laole litlhapi tsa leoatle le libōpuoa tse fofang tsa maholimo le liphoofolo tse ruuoang le lefatše lohle le phoofolo e ’ngoe le e ’ngoe e hahabang lefatšeng.”"
       }
     ],
     "thesaurus": {
@@ -303243,7 +303588,8 @@
         "definition_en": "ho fihla mona.",
         "sesotho_term": [
           "ho fihla mona",
-          "fihlang"
+          "fihlang",
+          "fihle"
         ],
         "example": "Hereto: ho fihla mona.",
         "gloss_source": "Casalis, read from the page image, PDF p.108"
@@ -303778,7 +304124,9 @@
         "sesotho_term": [
           "letlalo"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.108"
+        "gloss_source": "Casalis, read from the page image, PDF p.108",
+        "example": "For Adam and his wife the LORD God made tunics of skin.",
+        "example_sesotho": "Jehova Molimo a etsetsa motho... liaparo tse telele tsa letlalo."
       }
     ],
     "thesaurus": {
@@ -305691,7 +306039,9 @@
         "sesotho_term": [
           "secheso"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.109"
+        "gloss_source": "Casalis, read from the page image, PDF p.109",
+        "example": "...offer him there as a burnt offering.",
+        "example_sesotho": "...u mo nyehele e le nyehelo ea secheso."
       }
     ],
     "thesaurus": {
@@ -309149,7 +309499,9 @@
         "sesotho_term": [
           "thetso"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.112"
+        "gloss_source": "Casalis, read from the page image, PDF p.112",
+        "example": "Your brother came with deceit.",
+        "example_sesotho": "Mor'eno o tlile ka thetso."
       }
     ],
     "thesaurus": {
@@ -309899,7 +310251,9 @@
         "sesotho_term": [
           "monna"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.112"
+        "gloss_source": "Casalis, read from the page image, PDF p.112",
+        "example": "And both of them continued to be naked, the man and his wife; yet they were not ashamed.",
+        "example_sesotho": "Monna le mosali oa hae ba ile ba lula ba sa apara. Leha ho le joalo, ba ne ba sa hlajoe ke lihlong."
       }
     ],
     "thesaurus": {
@@ -311006,7 +311360,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "lefifi"
+      ]
     }
   },
   {
@@ -320697,7 +321053,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "motho e moholo"
+      ]
     }
   },
   {
@@ -321132,7 +321490,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "lefifi"
+      ]
     }
   },
   {
@@ -322670,7 +323030,8 @@
         "sense_id": "st_CAS_I_592576bb.sense_1",
         "definition_en": "e har'a lefatše, e bohareng",
         "sesotho_term": [
-          "e har'a lefatše"
+          "e har'a lefatše",
+          "lefatšeng"
         ],
         "example": "Inland: e bar'a lefatée, e bohareng",
         "gloss_source": "Casalis, read from the page image, PDF p.122"
@@ -323114,9 +323475,12 @@
         "sense_id": "st_CAS_P122_b75e0934.sense_1",
         "definition_en": "e se nang ho ntša kōtsi, sa senyeng.",
         "sesotho_term": [
-          "e se nang ho ntša kōtsi"
+          "e se nang ho ntša kōtsi",
+          "ntšang"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.122"
+        "gloss_source": "Casalis, read from the page image, PDF p.122",
+        "example": "That is why you are also paying taxes; for they are God's public servants constantly serving this very purpose.",
+        "example_sesotho": "Ke ka lebaka leo hape le ntšang makhetho hobane Molimo oa ba sebelisa hore ba sebeletse sechaba kamehla."
       }
     ],
     "thesaurus": {
@@ -324618,7 +324982,9 @@
         "sesotho_term": [
           "bakeng sa"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.123"
+        "gloss_source": "Casalis, read from the page image, PDF p.123",
+        "example": "And God went on to make the two great luminaries, the greater luminary for dominating the day and the lesser luminary for dominating the night, and also the stars.",
+        "example_sesotho": "Molimo a etsa mehloli e ’meli e meholo ea leseli, mohloli o moholo oa leseli bakeng sa ho laola motšehare le mohloli o monyenyane oa leseli bakeng sa ho laola bosiu, le linaleli."
       }
     ],
     "thesaurus": {
@@ -328740,7 +329106,9 @@
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
-      "synonyms_st": [],
+      "synonyms_st": [
+        "tshepe"
+      ],
       "antonyms_st": []
     }
   },
@@ -329353,7 +329721,8 @@
         "sense_id": "st_CAS_I_72924f0a.sense_1",
         "definition_en": "mokhamo oa lefatše, mosènèkè.",
         "sesotho_term": [
-          "mokhamo oa lefatše"
+          "mokhamo oa lefatše",
+          "lefatšeng"
         ],
         "example": "Isthmus: mokhamo oa le fatse, mosenéke. lt, pron. pers. sing. 6, 0. a, bo, le, se.",
         "gloss_source": "Casalis, read from the page image, PDF p.127"
@@ -329879,7 +330248,9 @@
         "sense_id": "st_CAS_I_36aaad18.sense_1",
         "definition_en": "ho nōsetsa.",
         "sesotho_term": [
-          "ho nōsetsa"
+          "ho nōsetsa",
+          "nosetsa",
+          "nosetsang"
         ],
         "example": "Irrigate: ho nosetsa.",
         "gloss_source": "Casalis, read from the page image, PDF p.127"
@@ -332592,7 +332963,8 @@
         "sense_id": "st_CAS_J_965f35dc.sense_1",
         "definition_en": "eo e leng moen'a e mong, monyenyane.",
         "sesotho_term": [
-          "eo e leng moen'a e mong"
+          "eo e leng moen'a e mong",
+          "moenae"
         ],
         "example": "Junior: eo e leng moe-n'ae mong, monyenya-ne. Jupiter, ( the planet ) n. Tosa.",
         "gloss_source": "Casalis, read from the page image, PDF p.129"
@@ -333387,7 +333759,9 @@
         "sesotho_term": [
           "ho phela"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.131"
+        "gloss_source": "Casalis, read from the page image, PDF p.131",
+        "example": "...when either a man or woman takes the vow of a Nazirite, to separate himself to the LORD...",
+        "example_sesotho": "...haeba monna kapa mosali a etsa boitlamo bo khethehileng ba ho phela joaloka Monazari oa Jehova..."
       }
     ],
     "thesaurus": {
@@ -334105,7 +334479,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "lefifi"
+      ]
     }
   },
   {
@@ -336254,7 +336630,9 @@
         "sesotho_term": [
           "sello"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.133"
+        "gloss_source": "Casalis, read from the page image, PDF p.133",
+        "example": "Jehovah heard their cry.",
+        "example_sesotho": "Jehova a utloa sello sa bona."
       }
     ],
     "thesaurus": {
@@ -336297,7 +336675,9 @@
         "sesotho_term": [
           "sello"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.133"
+        "gloss_source": "Casalis, read from the page image, PDF p.133",
+        "example": "Jehovah heard their cry.",
+        "example_sesotho": "Jehova a utloa sello sa bona."
       }
     ],
     "thesaurus": {
@@ -336470,7 +336850,8 @@
         "sense_id": "st_CAS_L_5abfb2cc.sense_1",
         "definition_en": "lefatše, naha; v. (to take out of a ship) ho ntša bathō le lintho sekèpeng, ho ba bèa lebōpong; (to come out of a ship) ho theōha sekèpeng.",
         "sesotho_term": [
-          "lefatše"
+          "lefatše",
+          "lefatšeng"
         ],
         "example": "Land: lefatse, uaha; v. (to take out of a ship) ho ntéa bathd le liutho se-kèpeng, ho ba bia lebô-pong; (to come out of a ship) ho thedha seké-peng.",
         "gloss_source": "Casalis, read from the page image, PDF p.133"
@@ -336482,7 +336863,9 @@
       ],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "leoatle"
+      ]
     }
   },
   {
@@ -339270,9 +339653,13 @@
         "sense_id": "st_CAS_P136_8707deec.sense_1",
         "definition_en": "(a measure) sebaka sa limile tse tharō.",
         "sesotho_term": [
-          "sebaka sa limile tse tharō"
+          "sebaka sa limile tse tharō",
+          "tharo",
+          "thārō"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.136"
+        "gloss_source": "Casalis, read from the page image, PDF p.136",
+        "example": "Bring Me a three-year-old heifer...",
+        "example_sesotho": "Nkukele sethole se lemo tse tharo..."
       }
     ],
     "thesaurus": {
@@ -339772,7 +340159,11 @@
       "synonyms_st": [
         "siea"
       ],
-      "antonyms_st": []
+      "antonyms_st": [
+        "fihle",
+        "fihlang",
+        "ho fihla"
+      ]
     }
   },
   {
@@ -339814,8 +340205,14 @@
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
+      "synonyms_st": [
+        "siea"
+      ],
+      "antonyms_st": [
+        "fihle",
+        "fihlang",
+        "ho fihla"
+      ]
     }
   },
   {
@@ -339849,7 +340246,8 @@
         "sense_id": "st_CAS_L_6df5dd2e.sense_1",
         "definition_en": "tōmōso.",
         "sesotho_term": [
-          "tōmōso"
+          "tōmōso",
+          "tomoso"
         ],
         "example": "Leaven: tômôso. Lecture, nu thuto.",
         "gloss_source": "Casalis, read from the page image, PDF p.136"
@@ -341978,7 +342376,9 @@
         "sesotho_term": [
           "ho otla"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.138"
+        "gloss_source": "Casalis, read from the page image, PDF p.138",
+        "example": "for it is God's minister to you for your good. But if you are doing what is bad, be in fear, for it is not without purpose that it bears the sword. It is God's minister, an avenger to express wrath against the one practicing what is bad.",
+        "example_sesotho": "Ba sebeletsa Molimo molemong oa hao. Empa u lokela ho tšoha haeba u etsa lintho tse fosahetseng hobane ba fuoe matla le tokelo ea ho otla ba etsang lintho tse fosahetseng. Ke basebeletsi ba Molimo ba otlang batho ba etsang lintho tse fosahetseng."
       }
     ],
     "thesaurus": {
@@ -342109,7 +342509,9 @@
         "sesotho_term": [
           "ho lula"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.138"
+        "gloss_source": "Casalis, read from the page image, PDF p.138",
+        "example": "Abram went down to Egypt to dwell there as a sojourner.",
+        "example_sesotho": "Abrame a theohela nģ’a Egepeta ho ea lula teng e le mojaki."
       }
     ],
     "thesaurus": {
@@ -342302,7 +342704,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "lefifi"
+      ]
     }
   },
   {
@@ -345122,7 +345526,9 @@
         "sesotho_term": [
           "bonang"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.140"
+        "gloss_source": "Casalis, read from the page image, PDF p.140",
+        "example": "After that God saw everything he had made, and look! it was very good. And there was evening and there was morning, a sixth day.",
+        "example_sesotho": "Ka mor'a moo Molimo a bona ntho e 'ngoe le e 'ngoe eo a e entseng 'me, bonang! e ne e le molemo haholo. Ea e-ba mantsiboea 'me ea e-ba hoseng, letsatsi la botšelela."
       }
     ],
     "thesaurus": {
@@ -345165,7 +345571,9 @@
         "sesotho_term": [
           "moroalo"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.140"
+        "gloss_source": "Casalis, read from the page image, PDF p.140",
+        "example": "...that he might look at the burdens they were bearing...",
+        "example_sesotho": "...hore a talime moroalo oo ba o jereng..."
       }
     ],
     "thesaurus": {
@@ -349987,7 +350395,9 @@
         "sesotho_term": [
           "boloi"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.145"
+        "gloss_source": "Casalis, read from the page image, PDF p.145",
+        "example": "For there is no sorcery against Jacob.",
+        "example_sesotho": "Etsoe ha ho mantsoe a boloi a bakelang Jakobo bomalimabe."
       }
     ],
     "thesaurus": {
@@ -351497,7 +351907,9 @@
       ],
       "synonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "mosali"
+      ]
     }
   },
   {
@@ -351792,9 +352204,12 @@
         "sense_id": "st_CAS_M_5c7e9b2c.sense_1",
         "definition_en": "lefatše (ho le khètha ho lihlekè-hlekè).",
         "sesotho_term": [
-          "lefatše"
+          "lefatše",
+          "lefatšeng"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.145"
+        "gloss_source": "Casalis, read from the page image, PDF p.145",
+        "example": "In the beginning God created the heavens and the earth.",
+        "example_sesotho": "Tšimolohong Molimo o ile a bōpa maholimo le lefatše."
       }
     ],
     "thesaurus": {
@@ -354411,7 +354826,9 @@
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
-      "synonyms_st": [],
+      "synonyms_st": [
+        "motona"
+      ],
       "antonyms_st": []
     }
   },
@@ -357525,7 +357942,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "phoofolo"
+      ]
     }
   },
   {
@@ -365566,9 +365985,12 @@
         "sense_id": "st_CAS_P147_632a6e1d.sense_1",
         "definition_en": "e mèkhoa e mèngata, e mefuta e mèngata.",
         "sesotho_term": [
-          "e mèkhoa e mèngata"
+          "e mèkhoa e mèngata",
+          "mengata"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.147"
+        "gloss_source": "Casalis, read from the page image, PDF p.147",
+        "example": "An arrogant person does not have many friends.",
+        "example_sesotho": "Motho ea ikhohomosang ha a na metsoalle e mengata."
       }
     ],
     "thesaurus": {
@@ -367827,7 +368249,8 @@
         "sense_id": "st_CAS_M_b461746e.sense_1",
         "definition_en": "ho tsōara, ho sebètsa ka matsoho.",
         "sesotho_term": [
-          "ho tsōara"
+          "ho tsōara",
+          "tšoarang"
         ],
         "example": "Mulhcrnj: nioiiokot^nai oa baiiiia.",
         "gloss_source": "Casalis, read from the page image, PDF p.147"
@@ -369221,7 +369644,9 @@
         "sesotho_term": [
           "e ngata"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.147"
+        "gloss_source": "Casalis, read from the page image, PDF p.147",
+        "example": "We have plenty of straw and feed.",
+        "example_sesotho": "Re na le joang le furu e ngata."
       }
     ],
     "thesaurus": {
@@ -369574,7 +369999,9 @@
         "sesotho_term": [
           "moeli"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.148"
+        "gloss_source": "Casalis, read from the page image, PDF p.148",
+        "example": "the border of the Canaanites was from Sidon.",
+        "example_sesotho": "moeli oa Mokanana oa e-ba ho tloha Sidone."
       }
     ],
     "thesaurus": {
@@ -392045,7 +392472,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "leoatle"
+      ]
     }
   },
   {
@@ -392704,7 +393133,9 @@
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "khotso"
+      ]
     }
   },
   {
@@ -396407,7 +396838,9 @@
         "sesotho_term": [
           "Boroa"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.54"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.54",
+        "example": "...look from the place where you are to the north and to the south...",
+        "example_sesotho": "...u shebe ho tloha moo u leng teng, leboea le boroa..."
       }
     ],
     "thesaurus": {
@@ -396450,7 +396883,9 @@
         "sesotho_term": [
           "Boroa"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.54"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.54",
+        "example": "...look from the place where you are to the north and to the south...",
+        "example_sesotho": "...u shebe ho tloha moo u leng teng, leboea le boroa..."
       }
     ],
     "thesaurus": {
@@ -396493,7 +396928,9 @@
         "sesotho_term": [
           "Boroko"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.55"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.55",
+        "example": "The LORD God caused a deep sleep to fall on the man.",
+        "example_sesotho": "Jehova Molimo a etsa monna a robale boroko bo boholo."
       }
     ],
     "thesaurus": {
@@ -396751,14 +397188,18 @@
         "sesotho_term": [
           "Bosiu"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.57"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.57",
+        "example": "God called the light Day, but the darkness he called Night. And there was evening and there was morning, a first day.",
+        "example_sesotho": "Molimo a bitsa leseli Motšehare, empa lefifi a le bitsa Bosiu. Ea e-ba mantsiboea ’me ea e-ba hoseng, letsatsi la pele."
       }
     ],
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "letsatsi"
+      ]
     }
   },
   {
@@ -396837,7 +397278,9 @@
         "sesotho_term": [
           "Bosupa"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.58"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.58",
+        "example": "And God went on to bless the seventh day and to declare it sacred, for on it God has been resting from all the work that he has created, all that he purposed to make.",
+        "example_sesotho": "Molimo a hlohonolofatsa letsatsi la bosupa 'me a re lea halalela hobane letsatsing leo o ile a phomola ka mor'a mosebetsi oohle oo a o entseng."
       }
     ],
     "thesaurus": {
@@ -397319,7 +397762,9 @@
         "sesotho_term": [
           "Bula"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.64"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.64",
+        "example": "...Joseph began to open all the storehouses of grain.",
+        "example_sesotho": "...Josefa a qala ho bula meliko eohle ea lijo-thollo."
       }
     ],
     "thesaurus": {
@@ -397589,7 +398034,9 @@
         "sesotho_term": [
           "Butle"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.65"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.65",
+        "example": "The waters decreased continually until the tenth month.",
+        "example_sesotho": "Metsi a nts'ane a qepha butle butle."
       }
     ],
     "thesaurus": {
@@ -398734,7 +399181,9 @@
         "sesotho_term": [
           "Eitse ha"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.71"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.71",
+        "example": "Now when Abram heard that his brother was taken captive...",
+        "example_sesotho": "Eitse ha Abrame a utlwa hoba ngwanabo o tshwerwe..."
       }
     ],
     "thesaurus": {
@@ -399045,7 +399494,9 @@
         "sesotho_term": [
           "Eletsa"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.72"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.72",
+        "example": "Now listen to my voice. I will advise you...",
+        "example_sesotho": "Joale mamela lentsoe la ka. Ke tla u eletsa..."
       }
     ],
     "thesaurus": {
@@ -399438,9 +399889,12 @@
         "sense_id": "st_MAB_B9_ba530879_s1",
         "definition_en": "(e tla re hobane, it will happen when) when (in the future past); etlare hobane ke fihle, when I have come.",
         "sesotho_term": [
-          "Etlare hobane"
+          "Etlare hobane",
+          "hobaneng"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.74"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.74",
+        "example": "Why then have you deceived me?",
+        "example_sesotho": "Kahoo ke hobane'ng ha u nqhekeletse?"
       }
     ],
     "thesaurus": {
@@ -399620,7 +400074,9 @@
         "sesotho_term": [
           "Fahla"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.76"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.76",
+        "example": "They affront in a good way.",
+        "example_sesotho": "Ba fahla ka mokhoa o motle."
       }
     ],
     "thesaurus": {
@@ -399666,7 +400122,9 @@
         "sesotho_term": [
           "Fahla"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.76"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.76",
+        "example": "They affront in a good way.",
+        "example_sesotho": "Ba fahla ka mokhoa o motle."
       }
     ],
     "thesaurus": {
@@ -399708,7 +400166,9 @@
         "sesotho_term": [
           "Fahla"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.76"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.76",
+        "example": "They affront in a good way.",
+        "example_sesotho": "Ba fahla ka mokhoa o motle."
       }
     ],
     "thesaurus": {
@@ -399886,7 +400346,9 @@
         "sesotho_term": [
           "Faki"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.76"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.76",
+        "example": "The barrel was full of water.",
+        "example_sesotho": "Faki e ne e tletse ka metsi."
       }
     ],
     "thesaurus": {
@@ -401867,7 +402329,9 @@
         "sesotho_term": [
           "Hasupa"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.92"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.92",
+        "example": "vengeance shall be taken on him sevenfold.",
+        "example_sesotho": "...ho tla phetetswa ho yena hasupa."
       }
     ],
     "thesaurus": {
@@ -402312,7 +402776,9 @@
         "sesotho_term": [
           "Haufi"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.92"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.92",
+        "example": "And do this because you know the season, that it is already the hour for you to awake from sleep, for now our salvation is nearer than at the time when we became believers.",
+        "example_sesotho": "Le etse lintho tsena hobane lea tseba hore nako e se e fihlile ea hore le tsohe borokong. Nako ea hore re pholosoe e haufi haholo ho feta ha re ne re e-ba balumeli."
       }
     ],
     "thesaurus": {
@@ -406193,9 +406659,12 @@
         "sense_id": "st_MAB_B12_f12c1876_s1",
         "definition_en": "that, because, for; after; ke tseba hobane, I know that; hobane a tlè, after he arrived.",
         "sesotho_term": [
-          "Hoba, hobane"
+          "Hoba, hobane",
+          "hobaneng"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.95"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.95",
+        "example": "And do this because you know the season, that it is already the hour for you to awake from sleep, for now our salvation is nearer than at the time when we became believers.",
+        "example_sesotho": "Le etse lintho tsena hobane lea tseba hore nako e se e fihlile ea hore le tsohe borokong. Nako ea hore re pholosoe e haufi haholo ho feta ha re ne re e-ba balumeli."
       }
     ],
     "thesaurus": {
@@ -406604,9 +407073,12 @@
         "sense_id": "st_MAB_B12_bfd4bbb5_s1",
         "definition_en": "because; hobane'ng? why? ka baka la hobane, ka hobane, because.",
         "sesotho_term": [
-          "Hobane"
+          "Hobane",
+          "hobaneng"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.95"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.95",
+        "example": "And God went on to bless the seventh day and to declare it sacred, for on it God has been resting from all the work that he has created, all that he purposed to make.",
+        "example_sesotho": "Molimo a hlohonolofatsa letsatsi la bosupa 'me a re lea halalela hobane letsatsing leo o ile a phomola ka mor'a mosebetsi oohle oo a o entseng."
       }
     ],
     "thesaurus": {
@@ -408103,7 +408575,9 @@
         "sesotho_term": [
           "Hohle"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.96"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.96",
+        "example": "Bless the LORD, all His works, In all places of His dominion. Bless the LORD, O my soul!",
+        "example_sesotho": "Rorisang Jehova hohle moo a busang teng,Lona mesebetsi eohle ea hae. E se eka nka rorisa Jehova ka pelo eohle ea ka."
       }
     ],
     "thesaurus": {
@@ -408552,9 +409026,12 @@
         "sense_id": "st_MAB_B12_44d710b5_s1",
         "definition_en": "great, much; ho hohōlō, it is much, great; very much (from khōlō).",
         "sesotho_term": [
-          "Hohōlō"
+          "Hohōlō",
+          "hoholo"
         ],
-        "gloss_source": "Mabille, re-read from the page image, PDF p.96"
+        "gloss_source": "Mabille, re-read from the page image, PDF p.96",
+        "example": "...to keep you alive by a great deliverance.",
+        "example_sesotho": "...ho bolokoe le phela ka ho pholosoa ho hoholo."
       }
     ],
     "thesaurus": {
@@ -410965,7 +411442,9 @@
         "sesotho_term": [
           "Fatše"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.78"
+        "gloss_source": "Mabille, read from the page image, PDF p.78",
+        "example": "But a mist would go up from the earth, and it watered the entire surface of the ground.",
+        "example_sesotho": "Empa moholi o ne o nyoloha fatše 'me o nosetsa lefatše lohle."
       }
     ],
     "thesaurus": {
@@ -411141,7 +411620,8 @@
         "sense_id": "st_MAB_P77_79f6d668_s1",
         "definition_en": "to commit adultery; o febile le eena, o mo febile, he has commited adultery with her; febisa, v. t., to cause to commit adultery; fèbana, to commit adultery with (ba fèbane le eèna).",
         "sesotho_term": [
-          "Fèba"
+          "Fèba",
+          "feba"
         ],
         "gloss_source": "Mabille, read from the page image, PDF p.78"
       }
@@ -411318,7 +411798,9 @@
         "sesotho_term": [
           "Feelleng"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.78"
+        "gloss_source": "Mabille, read from the page image, PDF p.78",
+        "example": "...found her by a spring of water in the wilderness...",
+        "example_sesotho": "...la le fumana pela sediba sa metsi feelleng..."
       }
     ],
     "thesaurus": {
@@ -413985,7 +414467,9 @@
         "sesotho_term": [
           "Feta"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.80"
+        "gloss_source": "Mabille, read from the page image, PDF p.80",
+        "example": "And do this because you know the season, that it is already the hour for you to awake from sleep, for now our salvation is nearer than at the time when we became believers.",
+        "example_sesotho": "Le etse lintho tsena hobane lea tseba hore nako e se e fihlile ea hore le tsohe borokong. Nako ea hore re pholosoe e haufi haholo ho feta ha re ne re e-ba balumeli."
       }
     ],
     "thesaurus": {
@@ -414612,9 +415096,12 @@
         "sense_id": "st_MAB_P77_6e37a3e2_s1",
         "definition_en": "to arrive, to reach, to get; fihlisa, v. t., to cause to arrive; fihlisetsa, v. t., to cause to arrive for or to; fihlisetsana, v. t., to cause to arrive for or to one another; fihlisana, to help one another to arrive; fihlèla, v. t., to arrive at, to reach; to find, to understand, to manage; ke fihletse ha Mohapi, I have arrived at Mohapi's house; fihlèlana, v. t., to arrive at the same time or place; iphihlèla, v. r., to arrive; to notice oneself, to find oneself to be; fihlèlla, v. t., to arrive in succession; fihlèllana, to arrive one after another at the same place.",
         "sesotho_term": [
-          "Fihla"
+          "Fihla",
+          "fihle"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.81"
+        "gloss_source": "Mabille, read from the page image, PDF p.81",
+        "example": "We arrived in Maseru in the evening.",
+        "example_sesotho": "Re ile ra fihla Maseru mantsiboea."
       }
     ],
     "thesaurus": {
@@ -415873,9 +416360,12 @@
         "sense_id": "st_MAB_P89_7d9d6959_s1",
         "definition_en": "to be holy; halaletsa, v. t., to make holy, to sanctify; ikhalaletsa, v. n., to sanctify oneself; ikhalalletsa, v. r., to sanctify oneself for; halaletsana, to sanctify one another; halalèha, v. n., to be sanctified, holy.",
         "sesotho_term": [
-          "Halalèla"
+          "Halalèla",
+          "halalela"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.90"
+        "gloss_source": "Mabille, read from the page image, PDF p.90",
+        "example": "And God went on to bless the seventh day and to declare it sacred, for on it God has been resting from all the work that he has created, all that he purposed to make.",
+        "example_sesotho": "Molimo a hlohonolofatsa letsatsi la bosupa 'me a re lea halalela hobane letsatsing leo o ile a phomola ka mor'a mosebetsi oohle oo a o entseng."
       }
     ],
     "thesaurus": {
@@ -416007,7 +416497,9 @@
         "sesotho_term": [
           "Halefa"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.90"
+        "gloss_source": "Mabille, read from the page image, PDF p.90",
+        "example": "Jehovah is merciful and compassionate,Slow to anger and abundant in loyal love.",
+        "example_sesotho": "Jehova o mohau 'me o na le kutloelo-bohloko,O lieha ho halefa ebile o lerato."
       }
     ],
     "thesaurus": {
@@ -416269,9 +416761,12 @@
         "sense_id": "st_MAB_P89_dbc53498_s1",
         "definition_en": "to glitter, to be bright; halimōlōha, v. n., to reflect the light, to be bright.",
         "sesotho_term": [
-          "Halima"
+          "Halima",
+          "halimang"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.90"
+        "gloss_source": "Mabille, read from the page image, PDF p.90",
+        "example": "a flaming sword.",
+        "example_sesotho": "lehare le halimang la sabole."
       }
     ],
     "thesaurus": {
@@ -416314,7 +416809,9 @@
         "sesotho_term": [
           "Halofo"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.90"
+        "gloss_source": "Mabille, read from the page image, PDF p.90",
+        "example": "The rich shall not give more than half a shekel.",
+        "example_sesotho": "Ea ruileng ha aa lokela ho ntša ho fetang halofo ea shekele."
       }
     ],
     "thesaurus": {
@@ -416492,7 +416989,9 @@
         "sesotho_term": [
           "Hammoho"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.90"
+        "gloss_source": "Mabille, read from the page image, PDF p.90",
+        "example": "Thus Jehovah God made to grow out of the ground every tree that was pleasing to look at and good for food and also the tree of life in the middle of the garden and the tree of the knowledge of good and bad.",
+        "example_sesotho": "Jehova Molimo a melisa lifate tsohle tse ntle le tseo litholoana tsa tsona li ka jeoang a ba a melisa sefate sa bophelo hammoho le sefate sa tsebo ea botle le bobe har'a serapa."
       }
     ],
     "thesaurus": {
@@ -416578,7 +417077,9 @@
         "sesotho_term": [
           "Hamonate"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.90"
+        "gloss_source": "Mabille, read from the page image, PDF p.90",
+        "example": "The gold of that land is good. Bdellium gum and onyx stone are also there.",
+        "example_sesotho": "Khauta ea naha eo e ntle. Ho na le mamina a sefate a nkhang hamonate le lejoe la onikse moo."
       }
     ],
     "thesaurus": {
@@ -416621,7 +417122,9 @@
         "sesotho_term": [
           "Hamorao"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.90"
+        "gloss_source": "Mabille, read from the page image, PDF p.90",
+        "example": "He also sent out a dove to see if the waters had receded.",
+        "example_sesotho": "Hamorao a romela leeba ho bona hore na metsi a kokobetse."
       }
     ],
     "thesaurus": {
@@ -416750,7 +417253,9 @@
         "sesotho_term": [
           "Hampe"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.90"
+        "gloss_source": "Mabille, read from the page image, PDF p.90",
+        "example": "Love does no harm to a neighbor; therefore love is the fulfillment of the law.",
+        "example_sesotho": "Ea ratang oa habo ha a mo etse hampe. Kahoo, ho ba le lerato ke ho etsa seo molao o se laelang."
       }
     ],
     "thesaurus": {
@@ -416839,7 +417344,9 @@
         "sesotho_term": [
           "Hana"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.90"
+        "gloss_source": "Mabille, read from the page image, PDF p.90",
+        "example": "But he refused and said to his master's wife...",
+        "example_sesotho": "Empa a hana eaba o re ho mosali oa mong’a hae..."
       }
     ],
     "thesaurus": {
@@ -417225,7 +417732,9 @@
         "sesotho_term": [
           "Hantle"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.91"
+        "gloss_source": "Mabille, read from the page image, PDF p.91",
+        "example": "For he well knows how we are formed,Remembering that we are dust.",
+        "example_sesotho": "O tseba hantle tsela eo re bopiloeng ka eona,Oa hopola hore re lerole."
       }
     ],
     "thesaurus": {
@@ -417446,7 +417955,9 @@
         "sesotho_term": [
           "Hanyenyane"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.91"
+        "gloss_source": "Mabille, read from the page image, PDF p.91",
+        "example": "Far be it from You to do such a thing as this... far be it from You!",
+        "example_sesotho": "Oho! o se ke wa etsa taba e jwalo le hanyenyane... Taba eo e be hole le wena!"
       }
     ],
     "thesaurus": {
@@ -417716,7 +418227,9 @@
         "sesotho_term": [
           "Hape"
         ],
-        "gloss_source": "Mabille, read from the page image, PDF p.91"
+        "gloss_source": "Mabille, read from the page image, PDF p.91",
+        "example": "The word 'hape' means 'Afresh'.",
+        "example_sesotho": "Lentsoe 'hape' le bolela 'Afresh'."
       }
     ],
     "thesaurus": {
@@ -418198,7 +418711,9 @@
         "sesotho_term": [
           "ka ntle ho"
         ],
-        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.201"
+        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.201",
+        "example": "Seal it inside and outside with pitch.",
+        "example_sesotho": "U tla e tlotsa ka hare le ka ntle ka sekontiri."
       }
     ],
     "thesaurus": {
@@ -418638,7 +419153,9 @@
         "sesotho_term": [
           "isao"
         ],
-        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.201"
+        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.201",
+        "example": "...whom Sarah will bear to you at this appointed time next year.",
+        "example_sesotho": "...eo Sara a tlang ho u tswalla eena isao, wona motsotsong ona."
       }
     ],
     "thesaurus": {
@@ -419146,7 +419663,9 @@
         "sesotho_term": [
           "-tona"
         ],
-        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.210"
+        "gloss_source": "Jacottet 1906, checked against the column OCR and the page scan, p.210",
+        "example": "he should present a male, a healthy one (without blemish).",
+        "example_sesotho": "o lokela ho hlahisa e tona, e phetseng hantle."
       }
     ],
     "thesaurus": {
@@ -419446,7 +419965,9 @@
         "sesotho_term": [
           "haufi le"
         ],
-        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.200"
+        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.200",
+        "example": "He shall remove the whole fat tail close to the backbone.",
+        "example_sesotho": "O tla tlosa mohatla oohle o mafura haufi le lesapo la mokokotlo."
       }
     ],
     "thesaurus": {
@@ -419618,7 +420139,9 @@
         "sesotho_term": [
           "hole le"
         ],
-        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.200"
+        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.200",
+        "example": "As far off as the sunrise is from the sunset,So far off from us he has put our transgressions.",
+        "example_sesotho": "Feela joalokaha bochabela bo le hole le bophirimela,Ka ho tšoanang o suthiselitse liphoso tsa rona hole le rona."
       }
     ],
     "thesaurus": {
@@ -419661,7 +420184,9 @@
         "sesotho_term": [
           "holimo ho"
         ],
-        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.200"
+        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.200",
+        "example": "...and the ark moved about on the surface of the waters.",
+        "example_sesotho": "...’me areka ea ema holimo ho metsi."
       }
     ],
     "thesaurus": {
@@ -419704,7 +420229,9 @@
         "sesotho_term": [
           "hona joale"
         ],
-        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.200"
+        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.200",
+        "example": "Now the men of Sodom were wicked...",
+        "example_sesotho": "Hona joale banna ba Sodoma e ne e le batho ba khopo..."
       }
     ],
     "thesaurus": {
@@ -419876,7 +420403,9 @@
         "sesotho_term": [
           "joang"
         ],
-        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.201"
+        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.201",
+        "example": "Then God said: “Let the earth cause grass to sprout, seed-bearing plants and fruit trees according to their kinds, yielding fruit along with seed on the earth.” And it was so.",
+        "example_sesotho": "Molimo a tsoela pele ho re: “Lefatše le ke le hlahise joang, limela tse behang peō, lifate tsa litholoana tse behang litholoana ho ea ka mefuta ea tsona, tseo peō ea tsona e leng ho tsona, holim ’a lefatše.” ’Me ha e-ba joalo."
       }
     ],
     "thesaurus": {
@@ -419962,7 +420491,9 @@
         "sesotho_term": [
           "ke'ng"
         ],
-        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.202"
+        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.202",
+        "example": "...let me tell you what will happen to you in the final part of the days.",
+        "example_sesotho": "...ke le bolelle se tla le etsahalla karolong e qetellang ea matsatsi."
       }
     ],
     "thesaurus": {
@@ -420091,7 +420622,9 @@
         "sesotho_term": [
           "Le-Sotho"
         ],
-        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.204"
+        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.204",
+        "example": "The Lesotho army was well trained.",
+        "example_sesotho": "Sesole sa Lesotho se ile sa koetlisoa hantle."
       }
     ],
     "thesaurus": {
@@ -420177,7 +420710,9 @@
         "sesotho_term": [
           "mohla"
         ],
-        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.205"
+        "gloss_source": "Jacottet 1906, rebuilt from split lines; scan p.205",
+        "example": "Let me praise Jehovah;May I never forget all that he has done.",
+        "example_sesotho": "Ke tla rorisa Jehova. E se eka le ka mohla nke ke ka lebala lintho tsohle tseo a li entseng."
       }
     ],
     "thesaurus": {
@@ -420614,7 +421149,9 @@
         "sesotho_term": [
           "ho araba"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.211"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.211",
+        "example": "...his brothers could not answer him... because he had dismayed them.",
+        "example_sesotho": "...barab’abo ba ne ba sa khone ho mo araba... hobane o ne a ba ferekantse."
       }
     ],
     "thesaurus": {
@@ -420844,7 +421381,9 @@
         "sesotho_term": [
           "ho bala"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212",
+        "example": "...and count the stars if you are able to number them.",
+        "example_sesotho": "...o bale dinaledi, ha ekaba o ka di bala."
       }
     ],
     "thesaurus": {
@@ -421668,7 +422207,9 @@
         "sesotho_term": [
           "ho bitsa"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212",
+        "example": "God called the expanse Heaven. And there was evening and there was morning, a second day.",
+        "example_sesotho": "Molimo a bitsa sepakapaka Leholimo. Ea e-ba mantsiboea ’me ea e-ba hoseng, letsatsi la bobeli."
       }
     ],
     "thesaurus": {
@@ -421852,7 +422393,9 @@
         "sesotho_term": [
           "ho boela"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212",
+        "example": "Then she bore again, this time his brother Abel.",
+        "example_sesotho": "A boela a tswala Abele, moenae."
       }
     ],
     "thesaurus": {
@@ -421990,7 +422533,9 @@
         "sesotho_term": [
           "ho bolaea"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212",
+        "example": "Cain rose up against Abel his brother and killed him.",
+        "example_sesotho": "Kaine a hlasela Abela moena oa hae, a mo bolaea."
       }
     ],
     "thesaurus": {
@@ -422126,9 +422671,12 @@
         "sense_id": "st_JAC_67b2c271_s1",
         "definition_en": "to tell (something) to (somebody)",
         "sesotho_term": [
-          "ho bolella"
+          "ho bolella",
+          "bolelle"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.212",
+        "example": "...let me tell you what will happen to you in the final part of the days.",
+        "example_sesotho": "...ke le bolelle se tla le etsahalla karolong e qetellang ea matsatsi."
       }
     ],
     "thesaurus": {
@@ -422266,7 +422814,9 @@
         "sesotho_term": [
           "ho etsetsa"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214",
+        "example": "...we want to make a sacrifice to the LORD our God.",
+        "example_sesotho": "...re batla ho etsetsa Jehova Molimo oa rōna sehlabelo."
       }
     ],
     "thesaurus": {
@@ -422358,7 +422908,9 @@
         "sesotho_term": [
           "ho etsolla"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214",
+        "example": "...He has blessed, and I cannot reverse it.",
+        "example_sesotho": "...O hlohonolofatse, ’me nke ke ka ho etsolla."
       }
     ],
     "thesaurus": {
@@ -422956,16 +423508,22 @@
         "sense_id": "st_JAC_12f6d08e_s1",
         "definition_en": "to arrive",
         "sesotho_term": [
-          "ho fihla"
+          "ho fihla",
+          "fihle"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214",
+        "example": "...with its top in the heavens...",
+        "example_sesotho": "...hloro ea eona e fihle leholimong..."
       }
     ],
     "thesaurus": {
       "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
-      "antonyms_st": []
+      "antonyms_st": [
+        "tloha",
+        "tsamaea"
+      ]
     }
   },
   {
@@ -423004,7 +423562,9 @@
         "sesotho_term": [
           "ho fihlela"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214",
+        "example": "...until the breaking of day.",
+        "example_sesotho": "...ho fihlela ha mafube a hlaha."
       }
     ],
     "thesaurus": {
@@ -423234,7 +423794,9 @@
         "sesotho_term": [
           "ho fula"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214",
+        "example": "Our flocks shall not graze in your fields.",
+        "example_sesotho": "Mehlape ea rōna e ke ke ea fula masimong a lōna."
       }
     ],
     "thesaurus": {
@@ -423324,9 +423886,13 @@
         "sense_id": "st_JAC_e181aaa8_s1",
         "definition_en": "to find",
         "sesotho_term": [
-          "ho fumana"
+          "ho fumana",
+          "fumane",
+          "fumaneng"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214",
+        "example": "...if I have found favor in your sight.",
+        "example_sesotho": "...haeba ke fumane kamohelo mahlong a hao."
       }
     ],
     "thesaurus": {
@@ -423418,7 +423984,9 @@
         "sesotho_term": [
           "ho futhumala"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214",
+        "example": "Global-warming",
+        "example_sesotho": "ho futhumala ho feteletseng ha lefatše."
       }
     ],
     "thesaurus": {
@@ -423464,7 +424032,9 @@
         "sesotho_term": [
           "ho haha"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214",
+        "example": "...they began to build cities as places of storage...",
+        "example_sesotho": "...ba qala ho haha metse e le libaka tsa polokelo..."
       }
     ],
     "thesaurus": {
@@ -423648,7 +424218,9 @@
         "sesotho_term": [
           "ho halefa"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.214",
+        "example": "Jehovah is merciful and compassionate,Slow to anger and abundant in loyal love.",
+        "example_sesotho": "Jehova o mohau 'me o na le kutloelo-bohloko,O lieha ho halefa ebile o lerato."
       }
     ],
     "thesaurus": {
@@ -424108,7 +424680,9 @@
         "sesotho_term": [
           "ho inama"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.216"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.216",
+        "example": "...then they bowed and threw themselves down on their faces.",
+        "example_sesotho": "...joale sa inama ’me sa itihela fatše ka lifahleho."
       }
     ],
     "thesaurus": {
@@ -424381,7 +424955,9 @@
         "sesotho_term": [
           "ho ithata"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.216"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.216",
+        "example": "For the law code, “You must not commit adultery, you must not murder, you must not steal, you must not covet,” and whatever other commandment there is, is summed up in this saying: “You must love your neighbor as yourself.”",
+        "example_sesotho": "Etsoe molao o reng, “U se ke oa feba, u se ke oa bolaea, u se ke oa utsoa, u se ke oa lakatsa lintho tsa motho e mong” le taelo efe kapa efe e teng, e akarelitsoe polelong ena e reng: “U rate moahisani oa hao joalokaha u ithata.”"
       }
     ],
     "thesaurus": {
@@ -424750,7 +425326,9 @@
         "sesotho_term": [
           "ho jara"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.216"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.216",
+        "example": "...nor bear any grudge against the children of your people, but you shall love your neighbor as yourself.",
+        "example_sesotho": "...u se ke ua jara bara ba batho ba heno ka pelo; ’me u rate oa heno joalokaha u ithata."
       }
     ],
     "thesaurus": {
@@ -424842,7 +425420,9 @@
         "sesotho_term": [
           "ho kena"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217",
+        "example": "Baptism is a way of entering the church.",
+        "example_sesotho": "Kolobetso ke tsela ea ho kena kerekeng."
       }
     ],
     "thesaurus": {
@@ -424888,7 +425468,9 @@
         "sesotho_term": [
           "ho kenya"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217",
+        "example": "...he put the Urim and the Thummim in the breastplate.",
+        "example_sesotho": "...a kenya Urime le Thummime ka har'a kotla ea sefuba."
       }
     ],
     "thesaurus": {
@@ -424934,7 +425516,9 @@
         "sesotho_term": [
           "ho kha"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217",
+        "example": "She took of its fruit and ate.",
+        "example_sesotho": "Eaba o kha tseo a li jang."
       }
     ],
     "thesaurus": {
@@ -425346,9 +425930,12 @@
         "sense_id": "st_JAC_35450f46_s1",
         "definition_en": "to refresh, to rest",
         "sesotho_term": [
-          "ho khatholla"
+          "ho khatholla",
+          "khathollang"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217",
+        "example": "The LORD smelled a soothing aroma.",
+        "example_sesotho": "Jehova a qala ho fofonela monko o khathollang."
       }
     ],
     "thesaurus": {
@@ -425845,9 +426432,12 @@
         "sense_id": "st_JAC_8d3e4746_s1",
         "definition_en": "e ka khona, it must be, it ought",
         "sesotho_term": [
-          "ho khona"
+          "ho khona",
+          "khone"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217",
+        "example": "But Sarah was barren; she had no child.",
+        "example_sesotho": "Empa Sarai o ne a sa khone ho ba le bana."
       }
     ],
     "thesaurus": {
@@ -426215,7 +426805,9 @@
         "sesotho_term": [
           "ho koalla"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.217",
+        "example": "And the LORD shut him in.",
+        "example_sesotho": "Eaba Jehova oa mo koalla."
       }
     ],
     "thesaurus": {
@@ -426767,7 +427359,9 @@
         "sesotho_term": [
           "ho lula"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "9 He will not always find fault, Nor will he stay resentful forever.",
+        "example_sesotho": "9 A ke ke a lula a re tšoaea liphoso Ebile a ke ke a lula a re halefetse."
       }
     ],
     "thesaurus": {
@@ -426947,7 +427541,9 @@
         "sesotho_term": [
           "ho makala"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "...these men kept looking at each other in astonishment.",
+        "example_sesotho": "...banna bana ba ’na ba shebana ka ho makala."
       }
     ],
     "thesaurus": {
@@ -426993,7 +427589,9 @@
         "sesotho_term": [
           "ho mamela"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "...they did not listen to Moses because of discouragement...",
+        "example_sesotho": "...ha baa ka ba mamela Moshe ka lebaka la ho nyahama..."
       }
     ],
     "thesaurus": {
@@ -427085,7 +427683,9 @@
         "sesotho_term": [
           "ho mela"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "The LORD God made to grow every tree that is pleasant to the sight.",
+        "example_sesotho": "Joale Jehova Molimo a mela le sefate sohle se khabisehang lefatšeng."
       }
     ],
     "thesaurus": {
@@ -427219,7 +427819,9 @@
         "sesotho_term": [
           "ho nesa"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "I will cause it to rain on the earth forty days.",
+        "example_sesotho": "Ke tla nesa pula holim'a lefatše ka matsatsi a mashome a mane."
       }
     ],
     "thesaurus": {
@@ -427399,7 +428001,9 @@
         "sesotho_term": [
           "ho ngatafala"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "...they began to multiply; they continued to spread...",
+        "example_sesotho": "...ba qala ho ngatafala; ba ’na ba ata..."
       }
     ],
     "thesaurus": {
@@ -427445,7 +428049,9 @@
         "sesotho_term": [
           "ho ngola"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "Write this for a memorial in the book...",
+        "example_sesotho": "Ngola sena e le sehopotso bukeng..."
       }
     ],
     "thesaurus": {
@@ -427583,7 +428189,9 @@
         "sesotho_term": [
           "ho nka"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "...from a thread to a sandal strap, and that I will not take anything that is yours...",
+        "example_sesotho": "...leha e le leqhwele la seeta, nke ke ka nka letho la hao..."
       }
     ],
     "thesaurus": {
@@ -427673,9 +428281,12 @@
         "sense_id": "st_JAC_6ee9f59d_s1",
         "definition_en": "to give to drink to",
         "sesotho_term": [
-          "ho noesa"
+          "ho noesa",
+          "noese"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "...they filled the troughs to water the flock...",
+        "example_sesotho": "...ba tlatsa linoelo hore ba noese mohlape..."
       }
     ],
     "thesaurus": {
@@ -427805,7 +428416,9 @@
         "sesotho_term": [
           "ntse"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.219",
+        "example": "...what will you give me, seeing that I am going childless...",
+        "example_sesotho": "...u tla mpha eng ha e le moo ke ntse ke se na ngoana..."
       }
     ],
     "thesaurus": {
@@ -428127,7 +428740,9 @@
         "sesotho_term": [
           "ho phomola"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221",
+        "example": "And God went on to bless the seventh day and to declare it sacred, for on it God has been resting from all the work that he has created, all that he purposed to make.",
+        "example_sesotho": "Molimo a hlohonolofatsa letsatsi la bosupa 'me a re lea halalela hobane letsatsing leo o ile a phomola ka mor'a mosebetsi oohle oo a o entseng."
       }
     ],
     "thesaurus": {
@@ -428952,7 +429567,9 @@
         "sesotho_term": [
           "ho rapela"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221",
+        "example": "So Abraham prayed to God...",
+        "example_sesotho": "Jwale Abrahama a rapela Modimo wa nnete..."
       }
     ],
     "thesaurus": {
@@ -429044,7 +429661,9 @@
         "sesotho_term": [
           "ho rata"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221",
+        "example": "For as the heavens are higher than the earth,So great is his loyal love toward those who fear him.",
+        "example_sesotho": "Feela joalokaha maholimo a phahametse lefatše haholo,Ba mo tšabang o ba rata haholo."
       }
     ],
     "thesaurus": {
@@ -429225,7 +429844,9 @@
         "sesotho_term": [
           "ho reka"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221",
+        "example": "Please remind me to buy food.",
+        "example_sesotho": "Ke kopa o nkhopotse ho reka lijo."
       }
     ],
     "thesaurus": {
@@ -429272,7 +429893,9 @@
         "sesotho_term": [
           "ho rekisa"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.221",
+        "example": "He who kidnaps a man and sells him... shall surely be put to death.",
+        "example_sesotho": "Ea koetelang motho ’me a mo rekisa... ruri o tla bolaoa."
       }
     ],
     "thesaurus": {
@@ -429586,7 +430209,9 @@
         "sesotho_term": [
           "ho tlisa"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.223"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.223",
+        "example": "And brought them to Adam to see what he would call them.",
+        "example_sesotho": "O qala ho li tlisa ho motho ho bona hore na se seng le se seng sa tsona o tla se reha eng."
       }
     ],
     "thesaurus": {
@@ -430047,7 +430672,9 @@
         "sesotho_term": [
           "ho tšoana"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224",
+        "example": "...the sight of the glory of Jehovah was like a consuming fire...",
+        "example_sesotho": "...pono ea khanya ea Jehova e ne e tšoana le mollo o timetsang..."
       }
     ],
     "thesaurus": {
@@ -430091,9 +430718,12 @@
         "sense_id": "st_JAC_e4061110_s1",
         "definition_en": "to become, to be fit; ke tšoanetse, I ought",
         "sesotho_term": [
-          "ho tšoanela"
+          "ho tšoanela",
+          "tšoanelang"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.224",
+        "example": "He has not dealt with us according to our sins,Nor has he repaid us what our errors deserve.",
+        "example_sesotho": "Ha a re fe kotlo e re tšoanelang ho latela libe tsa ronaEbile ha a re fe moputso o re tšoanelang ho latela liphoso tsa rona."
       }
     ],
     "thesaurus": {
@@ -430323,7 +430953,9 @@
         "sesotho_term": [
           "ho tšoha"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.225"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.225",
+        "example": "for it is God's minister to you for your good. But if you are doing what is bad, be in fear, for it is not without purpose that it bears the sword. It is God's minister, an avenger to express wrath against the one practicing what is bad.",
+        "example_sesotho": "Ba sebeletsa Molimo molemong oa hao. Empa u lokela ho tšoha haeba u etsa lintho tse fosahetseng hobane ba fuoe matla le tokelo ea ho otla ba etsang lintho tse fosahetseng. Ke basebeletsi ba Molimo ba otlang batho ba etsang lintho tse fosahetseng."
       }
     ],
     "thesaurus": {
@@ -430507,7 +431139,9 @@
         "sesotho_term": [
           "ho utsoa"
         ],
-        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.225"
+        "gloss_source": "Jacottet 1906, verb list re-read from the page scan, p.225",
+        "example": "For the law code, “You must not commit adultery, you must not murder, you must not steal, you must not covet,” and whatever other commandment there is, is summed up in this saying: “You must love your neighbor as yourself.”",
+        "example_sesotho": "Etsoe molao o reng, “U se ke oa feba, u se ke oa bolaea, u se ke oa utsoa, u se ke oa lakatsa lintho tsa motho e mong” le taelo efe kapa efe e teng, e akarelitsoe polelong ena e reng: “U rate moahisani oa hao joalokaha u ithata.”"
       }
     ],
     "thesaurus": {
@@ -430934,7 +431568,9 @@
         "definition_en": "how much? 4e | hokae ! how much? hov long ? Hokalo, adv, so much; h hokalo, it is so much",
         "sesotho_term": [
           "Hokae"
-        ]
+        ],
+        "example": "They are almost ready to stone me!",
+        "example_sesotho": "Ho se ho se hokae ’me se tla ntlepetsa ka majoe!"
       }
     ],
     "thesaurus": {
@@ -431540,7 +432176,9 @@
         "definition_en": "er, sing. this, that; ko bua hona, that talking; hona hoo, that very thing ; hona leng, even there ; hona joale, just now, at once; efsoe le hona, be- cause further ; /e hona, even to0, moreover ; ke bone tau, € khoôlë le hona, 1 have seen a lion, and 4 big one too. dona, v. n., to snore, to purr, to growl; honèla, v. t, to roar at, to threaten, 1ônama, v. n., to startle, to become strong; hünamisa, v. t., to strengthen, loneletsa, v. t., to fold up. fong (from ‘ugoe), adj, ho hong, one thing, something, something else; ha ja ho hong, other food; ho hong le ha hong, everything. fong, adv. at the same time, together ; »ahong, together, atthe same time; re fihlile hong, 01 mahong, we have arrived at the same time. longata (from \"gala, adj. much; 4oja ho hongata much food, or food is plentiful; ho hongata, it is much. lonû, dem, pron. that yonder, that. 1ônôha, v. n., to be jealous, envious; hénôhèla, v, t. to be jealous of; Aôndhélana, to be jealous of one another. lonotha, v. n, to grumble",
         "sesotho_term": [
           "Hona"
-        ]
+        ],
+        "example": "Now the men of Sodom were wicked...",
+        "example_sesotho": "Hona joale banna ba Sodoma e ne e le batho ba khopo..."
       }
     ],
     "thesaurus": {
@@ -432342,7 +432980,9 @@
         "definition_en": "this morning; tO-morrow; ke ‘mone hosasane, 1 have seen him this morning ; ke tla 1la hosasane, 1 shall come to- morrow. Ho se, followed by a verb, reverses its meaning and forms a kind of noun. Every verb may be construed in this way; a few examples will be sufficient ; ko se bole, v. n, not to rot; incor- ruptibility; ko se bôlle, v. n. not to get circumcised, uncircomcision: ho se lüke, v. n, not to be straight",
         "sesotho_term": [
           "Hosasane"
-        ]
+        ],
+        "example": "Tomorrow is a Sabbath rest, a holy Sabbath...",
+        "example_sesotho": "Hosasane ho tla bolokoa sabatha ea sabatha e halalelang..."
       }
     ],
     "thesaurus": {
@@ -432519,7 +433159,9 @@
         "definition_en": "beauti- ful, pretty, good; ha hotle, ; itis pretty, good; ho phela ho hotle, a beautitul life; ho hotle, n, beauty, goodness, righteousness. _ Hotobèlla, v.t.,to make straight for a certain man in a fight, to press a man in court ; hard ; hotobéllana, to quarrel, to attack one another : to go | for one another. | Hôtôüla, v. t., to pull out. to pull up; hätéléha. +. n, to get scraped. _ Hôtsa, v.t. to light a fire, to make a fire. _ Hotsitsikôkoana, n, a certain game of children, stakes. __ Hotëo (from mi3o), adj, black; S n. ho hot$o hona, that black thing. __ Hotäsoana (from /founa/. adj. | black (of females.. _. Hula, v.t.,, to draw, to pull. to drag; tkhula, v. r., to drag",
         "sesotho_term": [
           "Hotle"
-        ]
+        ],
+        "example": "Then Jehovah God said: “It is not good for the man to continue to be alone. I am going to make a helper for him, as a complement of him.”",
+        "example_sesotho": "Eaba Jehova Molimo o re: “Ha ho hotle hore monna a be mong. Ke tla mo etsetsa mothusi ea mo tšoanelang.”"
       }
     ],
     "thesaurus": {
@@ -432864,7 +433506,9 @@
         "definition_en": "aloe, Aloe horrida, Hilaba, n,, big heap of grain",
         "sesotho_term": [
           "Hlaba"
-        ]
+        ],
+        "example": "On that day Jehovah concluded with Abram a covenant...",
+        "example_sesotho": "Ka letsatsi leo, Jehova a hlaba selekane le Abrame..."
       }
     ],
     "thesaurus": {
@@ -433322,7 +433966,9 @@
         "definition_en": "Letsatsi la bohlano.",
         "sesotho_term": [
           "Letsatsi la bohlano"
-        ]
+        ],
+        "example": "And there was evening and there was morning, a fifth day.",
+        "example_sesotho": "Ea e-ba mantsiboea 'me ea e-ba hoseng, letsatsi la bohlano."
       }
     ],
     "thesaurus": {
