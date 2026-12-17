@@ -27,7 +27,7 @@ class CasalisGoPagesTests(unittest.TestCase):
 
     def test_committed_lexicon_is_applied(self):
         lexicon = load("lexicon.json")
-        _, changed = cg.apply(lexicon, self.rows, {})
+        _, changed = cg.apply(lexicon, self.rows, {}, cg.load_modern(ROOT / cg.MODERN))
         self.assertEqual(changed, [])
         senses = {s["sense_id"]: s for e in self.lex.values() for s in e["senses"]}
         for r in self.rows:
@@ -39,7 +39,23 @@ class CasalisGoPagesTests(unittest.TestCase):
 
     def test_read_entries_are_no_longer_held(self):
         held = json.loads((ROOT / cg.HELD).read_text(encoding="utf-8"))
-        self.assertEqual({x["entry_id"] for x in held} & {r["entry_id"] for r in self.rows}, set())
+        self.assertEqual({x["entry_id"] for x in held} & ({r["entry_id"] for r in self.rows} | set(cg.DUPLICATES)), set())
+
+    def test_modern_spellings_sit_beside_the_printed_form(self):
+        mash = self.lex["st_CAS_M_e02b0f71"]
+        self.assertEqual(mash["senses"][0]["definition_en"], "tsuakano ea lintho tse yeoang kapa tse nooang.")
+        self.assertEqual(mash["modern_spellings"], [{"printed": "tsuakano", "modern": "tsoakano"},
+                                                    {"printed": "yeoang", "modern": "jeoang"}])
+
+    def test_m_pages(self):
+        self.assertEqual([s["definition_en"] for s in self.lex["st_CAS_M_5133041a"]["senses"]],
+                         ["machini, setimela."])  # its second sense only repeated the first
+        self.assertEqual(self.lex["st_CAS_M_906985a7"]["headword_english"], "Marry")  # was held
+        self.assertIn("poone ea borotho", self.lex["st_CAS_M_146a67cf"]["senses"][0]["definition_en"])
+        mercy = [s for s in self.lex["def_enrich_04"]["senses"] if s["sense_id"] == "st_CAS_M_c1965278.sense_1"]
+        self.assertTrue(mercy[0]["definition_en"].startswith("mohau, lerekō; to have mercy, ho hauhela;"))
+        self.assertNotIn("Meritorious", self.lex["st_CAS_M_98374fcb"]["senses"][0]["definition_en"])  # split off
+        self.assertEqual(self.lex["st_CAS_M_3ac03595"]["headword_english"], "Meritorious")  # was held
 
     def test_spot_checks(self):
         hall = self.lex["st_CAS_H_53aa261d"]
@@ -58,13 +74,11 @@ class CasalisGoPagesTests(unittest.TestCase):
             cg.check_new_id(row, held or {})
 
         add("st_CAS_P146_eb8d0db9", 146)
-        add("st_CAS_H_32eebcb9", 145, {"st_CAS_H_32eebcb9": [145]})
-        add("st_CAS_M_8699d82a", 145)  # legacy letter M row
-        add("st_CAS_P140_34bc203e", 139)  # legacy Lion row with a P140 id
+        add("st_CAS_M_32eebcb9", 145, {"st_CAS_M_32eebcb9": [145]})
         for eid, page, held in (
-            ("st_CAS_H_32def859", 146, {"st_CAS_H_32def859": [149]}),  # held for another page
-            ("st_CAS_X_8699d82a", 145, {}),  # unknown ID
-            ("st_CAS_M_8699d82a", 149, {}),  # legacy exception only covers pp. 145-148
+            ("st_CAS_M_32def859", 146, {"st_CAS_M_32def859": [149]}),  # held for Masterpiece
+            ("st_CAS_M_8699d82a", 145, {}),  # unknown ID
+            ("st_CAS_M_dcmji48f", 148, {}),
             ("st_CAS_P145_eb8d0db9", 146, {}),  # another page
             ("st_CAS_P146_dcmji48f", 146, {}),  # not a hash
         ):

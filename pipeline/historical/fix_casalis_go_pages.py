@@ -27,12 +27,16 @@ Row IDs:
   - st_CAS_P<page>_<hash> -> an entry the OCR lost, added;
   - <staged ID>_s1 -> a Casalis entry merged as a sense of another entry
     (Harp, n. inside the general Harp): only that sense is corrected.
-A new entry is accepted only when its ID belongs to the row's page: a held
-entry staged from that page, or st_CAS_P<page>_<hash> with the matching page.
-The already-committed letter M rows (pp. 145-148) predate this rule and use
-opaque st_CAS_M_* IDs; they are allowed only on those pages.
+A new entry is refused unless its ID belongs to the row's page: a held ID must
+have been staged from that page, and the page in st_CAS_P<page>_ must match.
+Reusing another word's held ID would mark that word as read.
 Held entries that repeat an entry are listed in DUPLICATES; injected entries
-that repeat one in LEX_DUPLICATES, and are recorded as removed.
+that repeat one in LEX_DUPLICATES, and are recorded as removed. DROP_SENSES
+lists second senses that only repeat the entry's first one.
+
+casalis_modern_spellings.tsv (entry_id, printed, modern) gives the modern
+spellings a Sesotho reader confirmed; they go into the entry's modern_spellings
+and the text stays as printed.
 
 Usage:
   python pipeline/historical/fix_casalis_go_pages.py [--dry-run]
@@ -51,13 +55,10 @@ from fix_paroz_pos import _item  # noqa: E402
 
 DATA = "historical/casalis/casalis_go_read.tsv"
 HELD = "historical/casalis/casalis_go_held.json"
+MODERN = "historical/casalis/casalis_modern_spellings.tsv"
 SOURCE = "Casalis, read from the page image, PDF p.{}"
 DERIVATION = "Historical Entry (Casalis, re-read)"
 _PAGE_ID = re.compile(r"st_CAS_P(\d+)_[0-9a-f]{8}")
-LEGACY_M_PAGES = range(145, 149)
-# Pre-guard read rows whose ID does not encode their page: Lion is printed on
-# p. 139 with a P140 id (the surrounding entries and the page order confirm).
-LEGACY_ID_PAGE_MISMATCH = {"st_CAS_P140_34bc203e"}
 
 _POS = {
     "n.": ("noun", []),
@@ -112,6 +113,20 @@ DUPLICATES = {
     "st_CAS_L_a6cab107": "st_CAS_L_6386cfab",  # Lenient
     "st_CAS_L_957ce04f": "st_CAS_L_576df922",  # Lens
     "st_CAS_L_47cd09fc": "st_CAS_L_4b493354",  # Lessen
+    "st_CAS_M_32eebcb9": "st_CAS_M_e478aacc",  # Magistrate
+    "st_CAS_M_c45cee37": "st_CAS_M_146a67cf",  # Maize
+    "st_CAS_M_efdddd96": "st_CAS_M_5d98f62f",  # Malign
+    "st_CAS_M_c06e872c": "st_CAS_M_9ec3e127",  # Manners
+    "st_CAS_M_e4b01868": "st_CAS_M_cc19675f",  # Mast
+    "st_CAS_M_a7ac1ffc": "st_CAS_M_29ad0206",  # Master
+    "st_CAS_M_f46b1226": "st_CAS_M_aa810d49",  # Mastery
+    "st_CAS_M_1e5f328c": "st_CAS_M_29e2019b",  # Mastiff
+    "st_CAS_M_485cdd21": "st_CAS_M_1e80f8f9",  # Matchless
+    "st_CAS_M_11cfd3ea": "st_CAS_M_4f3513f7",  # Matter
+    "st_CAS_M_81ba00ae": "st_CAS_M_66e7a628",  # Meadow
+    "st_CAS_M_647a91f0": "st_CAS_M_a74eafa2",  # Membrane
+    "st_CAS_M_506b68cd": "st_CAS_M_43148dd0",  # Mental
+    "st_CAS_M_81e6667b": "st_CAS_M_eeeb5895",  # Mercenary
 }
 # injected entry: the entry it repeats. Both copies reached the lexicon; the
 # second is folded into the first's merged_from and recorded as removed.
@@ -128,38 +143,13 @@ LEX_DUPLICATES = {
     "st_CAS_L_c8721f0b": "st_CAS_L_0547163f",  # "Lad'it" = Laxity
     "st_CAS_L_71b8c3d6": "st_CAS_L_857e4ce1",  # "Label" = Libel
     "st_CAS_L_39fbd34e": "st_CAS_L_c40edecc",  # Luminary (held 'Luminarij', injected as re-read duplicate)
-    # Letter M was staged from the old OCR and then re-read on the page
-    # images; the OCR copies overlap the re-read entries and are dropped.
-    "st_CAS_M_5133041a": "st_CAS_M_8699d82a",  # Machine
-    "st_CAS_M_36f6f772": "st_CAS_M_7bde51a4",  # Madman
-    "st_CAS_M_8eff3229": "st_CAS_M_c8f7e3f4",  # Magic
-    "st_CAS_M_650cbe26": "st_CAS_M_14bac7d2",  # Magistracy
-    "st_CAS_M_4fdaa72a": "st_CAS_M_3a24d7c2",  # Maid
-    "st_CAS_M_400b47a6": "st_CAS_M_11f26e73",  # Maiden
-    "st_CAS_M_bb0decd5": "st_CAS_M_7f27e1c0",  # Mail
-    "st_CAS_M_146a67cf": "st_CAS_M_c06e872c",  # Maize
-    "st_CAS_M_598b5fbf": "st_CAS_M_be6804fa",  # Make
-    "st_CAS_M_c744d1be": "st_CAS_M_32def859",  # Maker
-    "st_CAS_M_3a8b711f": "st_CAS_M_e4b01868",  # Malediction
-    "st_CAS_M_e10606de": "st_CAS_M_a7ac1ffc",  # Malefactor
-    "st_CAS_M_0bc023ef": "st_CAS_M_fd0b9514",  # Mandate
-    "st_CAS_M_84cc9e0f": "st_CAS_M_6f6c3614",  # Mane
-    "st_CAS_M_51b07191": "st_CAS_M_1d1cfc04",  # Mania
-    "st_CAS_M_e9702455": "st_CAS_M_39c99ff2",  # Maniac
-    "st_CAS_M_2072123b": "st_CAS_M_85bec1ff",  # Manifest
-    "st_CAS_M_261a53aa": "st_CAS_M_11cfd3ea",  # Mallet
-    "st_CAS_M_53dfe799": "st_CAS_M_3ac03595",  # Manage
-    "st_CAS_M_fe922b51": "st_CAS_M_35cb56ff",  # Manfully
-    "st_CAS_M_06e43bdd": "st_CAS_M_0fafb991",  # Manger
-    "st_CAS_M_bc90fd5a": "st_CAS_M_e559d025",  # Manhood
-    "st_CAS_M_3b68e9ce": "st_CAS_M_640084b2",  # Manliness
-    "st_CAS_M_d4399b7f": "st_CAS_M_7c3d8b2a",  # Mantle
-    "st_CAS_M_4a2a871d": "st_CAS_M_e1b7c3d4",  # Many
-    "st_CAS_M_bcf699a8": "st_CAS_M_a3d9e5f6",  # Mar
-    "st_CAS_M_897c3a05": "st_CAS_M_c5fba718",  # Marble
-    "st_CAS_M_9b8d4c42": "st_CAS_M_6d932cd0",  # Manner
-    "st_CAS_M_af4ad6c4": "st_CAS_M_a9jfe15c",  # Margin
-    "st_CAS_M_36088e43": "st_CAS_M_dcmji48f",  # Maritime
+    "st_CAS_M_668e64bc": "st_CAS_M_4e834dec",  # Maid-servant
+    "st_CAS_M_de130a3f": "st_CAS_M_0aad1057",  # "Maase" = Manse
+    "st_CAS_M_de678064": "st_CAS_M_879b520b",  # Marrow
+}
+# entry: a sense that only repeats its first one ("machini." under Machine).
+DROP_SENSES = {
+    "st_CAS_M_5133041a": "st_CAS_M_e326da5a.sense_1",
 }
 REASON = "casalis_duplicate"
 
@@ -183,6 +173,18 @@ def load_rows(path=DATA):
     return rows
 
 
+def load_modern(path=MODERN):
+    """Entry ID -> its modern_spellings list."""
+    out = {}
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            if line.startswith("#") or not line.strip():
+                continue
+            eid, printed, modern = line.rstrip("\n").split("\t")
+            out.setdefault(eid, []).append({"printed": printed, "modern": modern})
+    return out
+
+
 def held_pages(path=HELD):
     """Held entry ID -> the PDF pages it was staged from."""
     with open(path, encoding="utf-8") as f:
@@ -192,10 +194,6 @@ def held_pages(path=HELD):
 def check_new_id(r, held):
     """Raise unless row `r` may add an entry under its ID."""
     eid, page = r["entry_id"], r["page"]
-    if eid in LEGACY_ID_PAGE_MISMATCH:
-        return
-    if eid.startswith("st_CAS_M_") and page in LEGACY_M_PAGES:
-        return
     if eid in held:
         if page not in held[eid]:
             raise ValueError(f"{eid}: held for p. {held[eid]}, but {r['english']!r} is on p. {page}")
@@ -235,10 +233,18 @@ def _new(r):
     return e
 
 
-def apply(lexicon, rows, held):
-    """Return (lexicon, changed ids). Safe to re-run. `held` is held_pages()."""
+def apply(lexicon, rows, held, modern=None):
+    """Return (lexicon, changed ids). Safe to re-run.
+
+    `held` is held_pages(), `modern` is load_modern().
+    """
     by_id = {e["entry_id"]: e for e in lexicon}
     changed, after = [], {}
+    for eid, sid in DROP_SENSES.items():
+        e = by_id.get(eid)
+        if e and any(s["sense_id"] == sid for s in e["senses"]):
+            e["senses"] = [s for s in e["senses"] if s["sense_id"] != sid]
+            changed.append(eid)
     prev = None
     senses = {s["sense_id"]: s for e in lexicon for s in e["senses"]}
     for r in rows:
@@ -247,8 +253,9 @@ def apply(lexicon, rows, held):
             continue
         if eid.endswith("_s1"):  # a Casalis sense merged into another entry
             s = senses[eid[:-3] + ".sense_1"]
-            new = dict(s, definition_en=r["gloss"], gloss_source=SOURCE.format(r["page"]),
-                       sesotho_term=_terms(s.get("sesotho_term"), r["sesotho"]))
+            new = dict(s, definition_en=r["gloss"],
+                       sesotho_term=_terms(s.get("sesotho_term"), r["sesotho"]),
+                       gloss_source=SOURCE.format(r["page"]))
             if new != s:
                 s.update(new)
                 changed.append(eid)
@@ -268,6 +275,10 @@ def apply(lexicon, rows, held):
             if json.dumps(e, sort_keys=True) != before:
                 changed.append(eid)
         prev = eid
+    for eid, pairs in (modern or {}).items():
+        if by_id[eid].get("modern_spellings") != pairs:
+            by_id[eid]["modern_spellings"] = pairs
+            changed.append(eid)
     for dup, host in LEX_DUPLICATES.items():
         if dup in by_id:
             by_id[host].setdefault("merged_from", []).append(dup)
@@ -305,8 +316,8 @@ def main():
         lexicon = json.load(f)
     n = len(lexicon)
     dropped = [dict(e, removed_reason=REASON) for e in lexicon if e["entry_id"] in LEX_DUPLICATES]
-    lexicon, changed = apply(lexicon, load_rows(), held_pages())
-    print(f"Lexicon {n} -> {len(lexicon)}; wrote {len(changed)} entries.")
+    lexicon, changed = apply(lexicon, load_rows(), held_pages(), load_modern())
+    print(f"Lexicon {n} -> {len(lexicon)}; wrote {len(set(changed))} entries.")
     if args.dry_run:
         print("Dry run: nothing written.")
         return

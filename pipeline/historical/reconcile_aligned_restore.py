@@ -458,7 +458,8 @@ def reconcile(lexicon, removed, attestations):
     dropped = [dict(e, removed_reason=casalis.REASON) for e in lexicon
                if e["entry_id"] in casalis.LEX_DUPLICATES]
     unread_held = {eid: pages for eid, pages in held_pages.items() if eid not in read_ids}
-    lexicon, changed = casalis.apply(lexicon, read_rows, unread_held)
+    lexicon, changed = casalis.apply(lexicon, read_rows, unread_held,
+                                     casalis.load_modern(ROOT / casalis.MODERN))
     merge_removed(removed, dropped)
     print(f"  {'fix_casalis_go_pages':28s} changed={len(changed):4d} dropped_dups={len(dropped):2d}")
 
