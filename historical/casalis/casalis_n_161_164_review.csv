@@ -1,6 +1,6 @@
 ﻿PDF page,English,POS,Sesotho headword now,Sesotho headword proposed,Full text now,Full text proposed (as printed),Action,Modern spelling suggested (printed = modern),Unclear on the page,Reviewer: OK or correction,entry_id
 161,Nag,n.,pèrè e nyenyane,pèrè e nyenyane,pèrè e nyenyane.,pèrè e nyenyane.,correct,,,,st_CAS_N_3e6b256e
-161,Nail,n.,(of the finger ) lenala ( plur. linala ),lenala,"(of the finger ) lenala ( plur. linala ) ; (ef iron ) sepekere, thakhisa; v. ho khokhothela, tha-khisa ; to hit the nail on the head, ho nèpa taba, ho e utluisisa hantle.","(of the finger) lenala (plur. linala); (of iron) sepekere, thakhisa; v. ho khokhothela, thakhisa; to hit the nail on the head, ho nèpa taba, ho e utluisisa hantle.",correct,utluisisa = utloisisa,,,st_CAS_N_da03cae1
+161,Nail,n.,(of the finger ) lenala ( plur. linala ),lenala,"(of the finger ) lenala ( plur. linala ) ; (ef iron ) sepekere, thakhisa; v. ho khokhothela, tha-khisa ; to hit the nail on the head, ho nèpa taba, ho e utluisisa hantle.","(of the finger) lenala (plur. linala); (of iron) sepekere, thakhisa; v. ho khokhothela, thakhisa; to hit the nail on the head, ho nèpa taba, ho e utluisisa hantle.",correct,utluisisa = utloisisa,,OK; modern spelling confirmed,st_CAS_N_da03cae1
 161,Naked,adj.,e hlôbôtseng,e hlōbōtseng,"e hlôbôtseng, e fèèla, e pônô-pôno ; to be naked, ho hlôhôla, itlho-phara.","e hlōbōtseng, e fèèla, e pōnō-pōnō; to be naked, ho hlōbōla, itlhophara.",correct,,,,st_CAS_N_50382be5
 161,Nakedness,n.,phollatsi,phollatsi,"phollatsi, bo-fèèla. pondpond.","phollatsi, bofèèla, pōnō-pōnō.",correct,,,,st_CAS_N_7356baa4
 161,Name,n.,lebitso,lebitso,"lebitso, botumo : v. ho rea lebitso, bitsa, khètha, thonya ka le-bitso.","lebitso, botumo; v. ho rèa lebitso, bitsa, khètha, thonya ka lebitso.",correct,,,,st_CAS_N_5f508629
@@ -8,25 +8,25 @@
 161,Namesake,n.,mothô ea bitso le le leng le uëna,mothō ea bitso le le leng le uèna,mothô ea bitso le le leng le uëna.,mothō ea bitso le le leng le uèna.,correct,,,,st_CAS_N_07cc0a11
 161,Nap,n.,boroko bo bokhu-täonnyane,boroko bo bokhutšoanyane,"boroko bo bokhu-täonnyane ; v. ho re shna, robala hanyenyane.","boroko bo bokhutšoanyane; v. ho re shua, robala hanyenyane.",correct,shua = shoa,"The worn ""u"" of ""shua"" looks like ""n""; reading confirmed by the reviewer","OK; modern spelling confirmed. ""ho re shoa"": to take a nap, to sleep",st_CAS_N_79a92137
 161,Nape,n.,letito-la-molala,lefito-la-molala,letito-la-molala,lefito-la-molala.,correct,,"The ""fi"" is worn and could pass for ""ti""; read as in ""lefito"" under Knot",,st_CAS_N_07afb030
-161,Napkin,n.,lesela la ho va tafoleng. Narcotic,lesela la ho ya tafōleng,"lesela la ho va tafoleng. Narcotic, adj e robatsaug : n sehlare se robatsang.",lesela la ho ya tafōleng.,correct,ya = ja,,,st_CAS_N_0f5a3750
+161,Napkin,n.,lesela la ho va tafoleng. Narcotic,lesela la ho ya tafōleng,"lesela la ho va tafoleng. Narcotic, adj e robatsaug : n sehlare se robatsang.",lesela la ho ya tafōleng.,correct,ya = ja,,OK; modern spelling confirmed,st_CAS_N_0f5a3750
 161,Narcotic,adj.,,e robatsang,,e robatsang; n. sehlare se robatsang.,add (missing),,,,st_CAS_P161_293d170f
 161,Narrate,v.,ho qaqisa,ho qaqisa,ho qaqisa.,ho qaqisa.,correct,,,,st_CAS_N_559d3705
 161,Narrative,n.,qaqiso,qaqiso,qaqiso.,qaqiso.,correct,,,,st_CAS_N_83b689ac
 161,Narrow,adj.,e tšesane,e tšesane,"e tSesane, pati-saneng; v. ho patisa, nyenyefatsa ; to become narrow, ho nyenyefala. kétahana.","e tšesane, patisaneng; v. ho patisa, nyenyefatsa; to become narrow, ho nyenyefala, kōtahana.",correct,,,,st_CAS_N_d314ece4
 161,Nasal,adj.,eo e leng ea nko,eo e leng ea nko,eo e leng ea nko.,eo e leng ea nko.,correct,,,,st_CAS_N_a7025699
 161,Nasty,adj.,e litšila,e litšila,"e litSila, mpe-mpe.","e litšila, mpe-mpe.",correct,,,,st_CAS_N_2b6d4465
-161,Natal,adj.,eo e leng ea tsualo,eo e leng ea tsualo,eo e leng ea tsualo.,eo e leng ea tsualo.,correct,tsualo = tsoalo,,,st_CAS_N_0f6887a6
+161,Natal,adj.,eo e leng ea tsualo,eo e leng ea tsualo,eo e leng ea tsualo.,eo e leng ea tsualo.,correct,tsualo = tsoalo,,OK; modern spelling confirmed,st_CAS_N_0f6887a6
 161,Nation,n.,sechaba,sechaba,sechaba.,sechaba.,correct,,,,st_CAS_N_4251a18f
 161,National,adj.,eo e leng ea sechabn sole,eo e leng ea sechaba sohle,eo e leng ea sechabn sole.,eo e leng ea sechaba sohle.,correct,,,,st_CAS_N_cdbf251e
 161,Nationality,n.,seboko,seboko,"seboko, mo-futa.","seboko, mofuta.",correct,,,,st_CAS_N_00b56757
-161,Native,n.,en tsualetsoeng moo a hahileng teng,ea tsualetsoeng moo a hahileng teng,"en tsualetsoeng moo a hahileng teng, oa teng. oa hae, motala.","ea tsualetsoeng moo a hahileng teng, oa teng, oa hae, motala.",correct,tsualetsoeng = tsoaletsoeng,,,st_CAS_N_5656de9a
+161,Native,n.,en tsualetsoeng moo a hahileng teng,ea tsualetsoeng moo a hahileng teng,"en tsualetsoeng moo a hahileng teng, oa teng. oa hae, motala.","ea tsualetsoeng moo a hahileng teng, oa teng, oa hae, motala.",correct,tsualetsoeng = tsoaletsoeng,,OK; modern spelling confirmed,st_CAS_N_5656de9a
 161,Native,n.,the Natives,batho ba Batšō ba South Africa,"the Natives, bat ho ba Bat5o bn South AfrioH.","the Natives, batho ba Batšō ba South Africa.",correct,,"The line over the ""o"" of ""Batšō"" is worn to a dot; read as in ""Motšō"" under Negro",,st_CAS_N_dde6409c
-161,Nativity,n.,tsualo ea Morèna,tsualo ea Morèna Yesu,tsualo ea Morèna,tsualo ea Morèna Yesu.,correct,tsualo = tsoalo; Yesu = Jesu,,,st_CAS_N_71ce601d
+161,Nativity,n.,tsualo ea Morèna,tsualo ea Morèna Yesu,tsualo ea Morèna,tsualo ea Morèna Yesu.,correct,tsualo = tsoalo; Yesu = Jesu,,OK; modern spelling confirmed,st_CAS_N_71ce601d
 161,Natural,n.,eo e leng en hlaho,eo e leng ea hlaho,eo e leng en hlaho.,eo e leng ea hlaho.,correct,,"The book prints ""n."" although the meaning is an adjective; kept as printed",,st_CAS_N_411aaa17
-161,Naturally,adv.,ka mokhoa oa hlaho,ka mokhoa oa hlaho,"ka mokhoa oa hlaho; ka mokhoa o utluahalang; he ts natu-rally good, o molemo, ke","ka mokhoa oa hlaho; ka mokhoa o utluahalang; he is naturally good, o molemo, ke tlhaho ea hae; this is naturally what you expected, ho utluahala hore le ne le lebeletse hona hoo.",correct,utluahalang = utloahalang; utluahala = utloahala,,,st_CAS_N_23bdb454
+161,Naturally,adv.,ka mokhoa oa hlaho,ka mokhoa oa hlaho,"ka mokhoa oa hlaho; ka mokhoa o utluahalang; he ts natu-rally good, o molemo, ke","ka mokhoa oa hlaho; ka mokhoa o utluahalang; he is naturally good, o molemo, ke tlhaho ea hae; this is naturally what you expected, ho utluahala hore le ne le lebeletse hona hoo.",correct,utluahalang = utloahalang; utluahala = utloahala,,OK; modern spelling confirmed,st_CAS_N_23bdb454
 162,Nature,n.,hlaho,hlaho,"hlaho, mofnta, sebopeho; ntho tsohle tse bôpiloeng.","hlaho, mofuta, sebōpeho; ntho tsohle tse bōpiloeng.",correct,,,,st_CAS_N_e9c38d85
 162,Naughtily,adv.,ka mokhoa o mobe,ka mokhoa o mobe,"ka mokhoa o mobe, ka lonya.","ka mokhoa o mobe, ka lōnya.",correct,,,,st_CAS_N_73208b27
-162,Naughty,adj.,e mobe,e mobe,"e mobe, e sa utlneng.","e mobe, e sa utlueng.",correct,utlueng = utloeng,,,st_CAS_N_7b71ef26
+162,Naughty,adj.,e mobe,e mobe,"e mobe, e sa utlneng.","e mobe, e sa utlueng.",correct,utlueng = utloeng,,OK; modern spelling confirmed,st_CAS_N_7b71ef26
 162,Nausea,n.,to have nausea,ho nyèka,"to have nausea, ho nyéka, ferdha.","to have nausea, ho nyèka, ferōha.",correct,,,,st_CAS_N_9ff3f2a9
 162,Nautical,adj.,eo e leng ea likèpè,eo e leng ea likèpè,eo e leng ea likèpè.,eo e leng ea likèpè.,correct,,,,st_CAS_N_f4c4c881
 162,Naval,adj.,eo e leng ea li-kèpè,eo e leng ea likèpè,eo e leng ea li-kèpè.,eo e leng ea likèpè.,correct,,,,st_CAS_N_ce700b26
@@ -37,7 +37,7 @@
 162,Navigate,v.,ho tsamaen ka sekèpè,ho tsamaéa ka sekèpè,ho tsamaen ka sekèpè.,ho tsamaéa ka sekèpè.,correct,,,,st_CAS_N_516239bb
 162,Navy,n.,liképé tsa ntoa,likèpè tsa ntoa,"liképé tsa ntoa, li-kèpè tsa sechaba, batsa-maisi ba likèpè.","likèpè tsa ntoa, likèpè tsa sechaba, batsamaisi ba likèpè.",correct,,,,st_CAS_N_ffde9c24
 162,Nay,adv.,chè,chè,"chè; 7. khano, tatélo.","chè; n. khano, tatōlo.",correct,,,,st_CAS_N_58108398
-162,Near,adj.,e haufi,e haufi,"e haufi, tôôtse, ata-metseng ; adv. haufi,","e haufi, tōōtse, atametseng; adv. haufi, pele; prep. haufi le, pel'a; v. ho atamela.",correct,,"CHECK: ""tōōtse"" is clear on the page but is found nowhere else in our data; is it the right word?",,st_CAS_N_8c187407
+162,Near,adj.,e haufi,e haufi,"e haufi, tôôtse, ata-metseng ; adv. haufi,","e haufi, tōōtse, atametseng; adv. haufi, pele; prep. haufi le, pel'a; v. ho atamela.",correct,,"""tōōtse"" is clear on the page but is found nowhere else in our data; the reviewer does not know the word. Kept as printed",Not known to the reviewer; keep as printed,st_CAS_N_8c187407
 162,Nearly,adv.,hauti,haufi,"hauti, e batlile ho ba.","haufi, e batlile ho ba.",correct,,,,st_CAS_N_d91fc185
 162,Nearness,n.,bohanfi,bohaufi,bohanfi. .,bohaufi.,correct,,,,st_CAS_N_0960b48f
 162,Near-sighted,adj.,e sitoang ho bonela héle,e sitoang ho bonela hōle,e sitoang ho bonela héle.,e sitoang ho bonela hōle.,correct,,,,st_CAS_N_f47c12bd
@@ -45,66 +45,66 @@
 162,Neatly,adv.,hantle,hantle,"hantle, ka hloe-ko, ka makhethé.","hantle, ka hloeko, ka makhèthè.",correct,,,,st_CAS_N_bf5de862
 162,Neatness,n.,hloeko,hloeko,"hloeko, ma-khéthe. Necessary, and necessaries, n. ntho tse hlokoang, tse batlehang kamehla.","hloeko, makhèthè.",correct,,,,st_CAS_N_06669aaa
 162,Necessary and necessaries,n.,,ntho tse hlokoang,,"ntho tse hlokoang, tse batlehang kamehla.",add (missing),,,,st_CAS_P162_79fca4fc
-162,Necessary,adj.,e loketseng,e lōketseng,"e loketseng, e ke keng ea e-ba ka mokhoa o mong, e tSua-netseng ; / 4» necessary that you should work, e ka khona u sebetse.","e lōketseng, e ke keng ea e-ba ka mokhoa o mong, e tšuanetseng; it is necessary that you should work, e ka khona u sebetse.",correct,tšuanetseng = tšoanetseng,,,st_CAS_N_a24606d8
+162,Necessary,adj.,e loketseng,e lōketseng,"e loketseng, e ke keng ea e-ba ka mokhoa o mong, e tSua-netseng ; / 4» necessary that you should work, e ka khona u sebetse.","e lōketseng, e ke keng ea e-ba ka mokhoa o mong, e tšuanetseng; it is necessary that you should work, e ka khona u sebetse.",correct,tšuanetseng = tšoanetseng,,OK; modern spelling confirmed,st_CAS_N_a24606d8
 162,Necessitate,v.,ho khaunella,ho khaunella,"ho khaunella, ngophella.","ho khaunella, nǵōphella.",correct,,,,st_CAS_N_65497056
-162,Necessity,n.,ntho e tèuane-tseny ho ba teng,ntho e tšuanetseng ho ba teng,ntho e tèuane-tseny ho ba teng; (porer-ty ) bohloki.,ntho e tšuanetseng ho ba teng; (poverty) bohloki.,correct,tšuanetseng = tšoanetseng,,,st_CAS_N_afbe6902
+162,Necessity,n.,ntho e tèuane-tseny ho ba teng,ntho e tšuanetseng ho ba teng,ntho e tèuane-tseny ho ba teng; (porer-ty ) bohloki.,ntho e tšuanetseng ho ba teng; (poverty) bohloki.,correct,tšuanetseng = tšoanetseng,,OK; modern spelling confirmed,st_CAS_N_afbe6902
 162,Neck,n.,molala,molala,"molala; (of land) lekhalo, moseneke,","molala; (of land) lekhalo, mosènèkè.",correct,,,,st_CAS_N_636aa52d
 162,Necklace,n.,sefaha,sefaha,"sefaha, sekhama.","sefaha, sekhama.",correct,,,,st_CAS_N_71eb8cb6
 162,Neckring,n.,lepetu,lepetu,lepetu.,lepetu.,correct,,,,st_CAS_N_e19bb7ef
 162,Necktie,n.,lesela la molala,lesela la molala,lesela la molala.,lesela la molala.,correct,,,,st_CAS_N_1ac85e72
 162,Necropolis,n.,phupu ea bafa,phupu ea bafu,phupu ea bafa.,phupu ea bafu.,correct,,,,st_CAS_N_04e72d64
-162,Need,n. and v.,and v. (to be obliged ) | |,ho tšuanela,and v. (to be obliged ) | |,"(to be obliged) ho tšuanela; (to want) ho hloka; I need not go, ha ke tšuanele ho éa; I need nothing, ha ke hloke letho.",correct,tšuanela = tšoanela; tšuanele = tšoanele,,,st_CAS_N_f16a52d4
+162,Need,n. and v.,and v. (to be obliged ) | |,ho tšuanela,and v. (to be obliged ) | |,"(to be obliged) ho tšuanela; (to want) ho hloka; I need not go, ha ke tšuanele ho éa; I need nothing, ha ke hloke letho.",correct,tšuanela = tšoanela; tšuanele = tšoanele,,OK; modern spelling confirmed,st_CAS_N_f16a52d4
 163,Needle,n.,lemao,lemao,lemao.,lemao.,correct,,,,st_CAS_N_0dfcba3d
-163,Needs,adv.,ka téuanelo,ka tšuanelo,"ka téuanelo, e ka khona; he needs must die, e ka khona a shue.","ka tšuanelo, e ka khona; he needs must die, e ka khona a shue.",correct,tšuanelo = tšoanelo; shue = shoe,,,st_CAS_N_ca794e23
+163,Needs,adv.,ka téuanelo,ka tšuanelo,"ka téuanelo, e ka khona; he needs must die, e ka khona a shue.","ka tšuanelo, e ka khona; he needs must die, e ka khona a shue.",correct,tšuanelo = tšoanelo; shue = shoe,,OK; modern spelling confirmed,st_CAS_N_ca794e23
 163,Negation,n.,tatôlo,tatōlo,"tatôlo, khano.","tatōlo, khano.",correct,,,,st_CAS_N_bc1ee385
 163,Negative,adj. and n.,and n. e lato. lang,e latōlang,"and n. e lato. lang, hanang ; v. ho ha-na, latôla. Neglect, x. hô tlôhela, lesa, lahla, khuahlapatsa ; n. bohlason. bosufa.","e latōlang, hanang; v. ho hana, latōla.",correct,,,,st_CAS_N_d44d0bcd
 163,Neglect,v.,,hō tlōhela,,"hō tlōhela, lesa, lahla, khuahlapatsa; n. bohlasoa, bosafa.",add (missing),khuahlapatsa = khoahlapetsa,"The book prints a line over the ""o"" of ""hō"" here, unlike everywhere else on these pages; kept as printed",Corrected by the reviewer: khoahlapetsa,st_CAS_P163_9388caf4
 163,Negligence,n.,bohlasoa,bohlasoa,"bohlasoa, bo-safa.","bohlasoa, bosafa.",correct,,,,st_CAS_N_5c95e3b9
-163,Negligent,adj.,e lehlasoa,e lehlasoa,"e lehlasoa, e sekhuahlapa, e sebolu.","e lehlasoa, e sekhuahlapa, e sebolu.",correct,sekhuahlapa = sekhoahlapa,,,st_CAS_N_80b6e509
+163,Negligent,adj.,e lehlasoa,e lehlasoa,"e lehlasoa, e sekhuahlapa, e sebolu.","e lehlasoa, e sekhuahlapa, e sebolu.",correct,,"""sekhuahlapa"" is clear on the page; the reviewer does not know its modern spelling, so none is given",Not known to the reviewer; keep as printed,st_CAS_N_80b6e509
 163,Negotiate,v.,( to bargain ) ho bapatsa,ho bapatsa,"( to bargain ) ho bapatsa ; ( fo treat with } ho buisana holim’a, bui-sana ka.","(to bargain) ho bapatsa; (to treat with) ho buisana holim'a, buisana ka.",correct,,,,st_CAS_N_b95acb53
 163,Negress,n.,mosali e Moti,mosali e Motšō,mosali e Moti.,mosali e Motšō.,correct,,,,st_CAS_N_61a4c68c
 163,Negro,n.,motho ( monna) e Motéô,motho (monna) e Motšō,motho ( monna) e Moté6.,motho (monna) e Motšō.,correct,,,,st_CAS_N_8e8020a7
 163,Neigh,v.,ho la ha pèrè,ho lla ha pèrè,ho la ha pèrè; n. sello sa pèrè.,ho lla ha pèrè; n. sello sa pèrè.,correct,,,,st_CAS_N_35b450ca
 163,Neighbour,n.,en ahisaneng le uëns,ea ahisaneng le uèna,en ahisaneng le uëns ; v. ho aha bauti le.,ea ahisaneng le uèna; v. ho aha haufi le.,correct,,,,st_CAS_N_b7d84c03
-163,Neither,adj.,leha a le mong,leha a le mong,"leha a le mong ; they shall not go, neither of them, ba ke ke bn en.","leha a le mong; they shall not go, neither of them, ba ke ke ba ea, leha a le mong oa bona; conj. leha e le; they shall not eat, neither shall they drink, ba ke ke ba é-ya, leha e le ho noa.",correct,é-ya = e-ja,"The comma after ""ba ea"", at the end of the column, is worn to a dot",,st_CAS_N_6a7047b5
+163,Neither,adj.,leha a le mong,leha a le mong,"leha a le mong ; they shall not go, neither of them, ba ke ke bn en.","leha a le mong; they shall not go, neither of them, ba ke ke ba ea, leha a le mong oa bona; conj. leha e le; they shall not eat, neither shall they drink, ba ke ke ba é-ya, leha e le ho noa.",correct,é-ya = e-ja,"The comma after ""ba ea"", at the end of the column, is worn to a dot",OK; modern spelling confirmed,st_CAS_N_6a7047b5
 163,Neophyte,n.,mosokélohi,mosokōlōhi,mosokélohi.,mosokōlōhi.,correct,,,,st_CAS_N_7e49f2c8
 163,Nephew,n.,mochana (e mo tôüna ),mochana (e motōna),mochana (e mo tôüna ).,mochana (e motōna).,correct,,"The line breaks after ""mo"" with no hyphen printed; joined as in ""motšehali"" under Niece",,st_CAS_N_d7126466
 163,Nerve,n.,"mothapo on boko ""meleng : (strength) ma-tla",mothapo oa boko 'meleng,"mothapo on boko ""meleng : (strength) ma-tla, ho tiea ; v. ho ma-tlafatsa, natlafatsa.","mothapo oa boko 'meleng; (strength) matla, ho tiea; v. ho matlafatsa, natlafatsa.",correct,natlafatsa = matlafatsa,"The book clearly prints ""natlafatsa"", a misprint for ""matlafatsa""; kept as printed, with the right form beside it",Reviewer: matlafatsa,st_CAS_N_33df4aae
 163,Nervous,adj.,eo e leng ea methapo ea boko,eo e leng ea methapo ea boko,eo e leng ea methapo ea boko ; ( agi-tated) ea ferekaneng.,eo e leng ea methapo ea boko; (agitated) ea ferekaneng.,correct,,,,st_CAS_N_18ba540d
 163,Nest,n.,sehlaha,sehlaha,sehlaha.,sehlaha.,correct,,,,st_CAS_N_e66c10a3
 163,Nestle,v.,ho baballa ka le-rato,ho baballa ka lerato,ho baballa ka le-rato.,ho baballa ka lerato.,correct,,,,st_CAS_N_d1e0060f
-163,Net,n.,letléda,letlōōa,"letléda, seti; v. ho tSuara ka letléda.","letlōōa, seti; v. ho tšuara ka letlōōa.",correct,tšuara = tšoara,,,st_CAS_N_c9fed6a2
+163,Net,n.,letléda,letlōōa,"letléda, seti; v. ho tSuara ka letléda.","letlōōa, seti; v. ho tšuara ka letlōōa.",correct,tšuara = tšoara,,OK; modern spelling confirmed,st_CAS_N_c9fed6a2
 163,Net,adj.,,e hloekileng,,(pure) e hloekileng.,add (missing),,"A stray mark before ""hloekileng"" is left out",,st_CAS_P163_b3b7ad82
 163,Nether,adj.,e tlase,e tlase,e tlase.,e tlase.,correct,,,,st_CAS_N_adfa2dbb
 163,Nettle,n.,stinging nettle,bobatsi,"stinging nettle, :bo-batai.","stinging nettle, bobatsi.",correct,,"A stray mark before ""bobatsi"" is left out",,st_CAS_N_6ba3799d
-163,Nettle,v.,,ho tšuenya,,"ho tšuenya, halefisa.",add (missing),tšuenya = tšoenya,,,st_CAS_P163_e23a0501
+163,Nettle,v.,,ho tšuenya,,"ho tšuenya, halefisa.",add (missing),tšuenya = tšoenya,,OK; modern spelling confirmed,st_CAS_P163_e23a0501
 163,Neuralgia,n.,bohlôko ba me-thapo en boko,bohlōkō ba methapo ea boko,bohlôko ba me-thapo en boko.,bohlōkō ba methapo ea boko.,correct,,,,st_CAS_N_bfe6ba37
 163,Neuter,adj.,e seug tona leha e le téehali,e seng tōna leha e le tšehali,e seug tona leha e le téehali,e seng tōna leha e le tšehali.,correct,,,,st_CAS_N_7d5ce160
 163,Neutral,adj.,e sa emeleng mang kapa mang,e sa emeleng mang kapa mang,e sa emeleng mang kapa mang.,e sa emeleng mang kapa mang.,correct,,,,st_CAS_N_eaf3d473
 164,Never,adv.,le ka mohla o le mong,le ka mohla o le mong,"le ka mohla o le mong, le hanyenyanc.","le ka mohla o le mong, le hanyenyane.",correct,,,,st_CAS_N_499ba0b7
-164,Nevertheless,adv.,leha ho le yualo,leha ho le yualo,leha ho le yualo.,leha ho le yualo.,correct,yualo = joalo,,,st_CAS_N_bdc72b88
+164,Nevertheless,adv.,leha ho le yualo,leha ho le yualo,leha ho le yualo.,leha ho le yualo.,correct,yualo = joalo,,OK; modern spelling confirmed,st_CAS_N_bdc72b88
 164,New,adj.,e ncha. Newish,e ncha,"e ncha. Newish, «dj e nchanyana",e ncha.,correct,,,,st_CAS_N_d458a5ce
 164,Newish,adj.,,e nchanyana,,e nchanyana.,add (missing),,,,st_CAS_P164_18b92218
-164,Newly,adv.,hona yuale,hona yuale,"hona yuale, ha ufi.","hona yuale, haufi.",correct,yuale = joale,,,st_CAS_N_cb692fa0
+164,Newly,adv.,hona yuale,hona yuale,"hona yuale, ha ufi.","hona yuale, haufi.",correct,yuale = joale,,OK; modern spelling confirmed,st_CAS_N_cb692fa0
 164,Newness,n.,bocha,bocha,bocha.,bocha.,correct,,,,st_CAS_N_fa9eb706
 164,News,n.,plur. htaba,litaba,"plur. htaba, semetle metle.","plur. litaba, semetlemetle.",correct,,"The ""li"" of ""litaba"" is worn and looks like ""h""; reading confirmed by the reviewer",OK,st_CAS_N_a03b9c42
 164,Newspaper,n.,koranta,koranta,koranta.,koranta.,correct,,,,st_CAS_N_f207930f
 164,Next,adj.,e haufi le,e haufi le,"e haufi le, hlahla mang; adv. kapele","e haufi le, hlahlamang; adv. kapele.",correct,,,,st_CAS_N_27fa8d79
 164,Nib,n.,pene,pene,pene.,pene.,correct,,,,st_CAS_N_c4ef8b23
 164,Nibble,v.,ho loma-loma,ho lōma-lōma,"ho loma-loma, khe repa, kokona.","ho lōma-lōma, kherepa, kōkōna.",correct,,,,st_CAS_N_d47628b0
-164,Nice,adj.,e monate,e monate,"e monate, ntle molemo, makhéthe, tsuai","e monate, ntle, molemo, makhèthè, tsuai.",correct,,"CHECK: ""tsuai"" is clear on the page; the only similar word in our data is ""letsuai"" (salt). Is it the right word for ""nice"", and is it ""tsoai"" today?",,st_CAS_N_b3a541a9
+164,Nice,adj.,e monate,e monate,"e monate, ntle molemo, makhéthe, tsuai","e monate, ntle, molemo, makhèthè, tsuai.",correct,,"""tsuai"" is clear on the page but is found nowhere else in our data; the reviewer does not know the word. Kept as printed, with no modern spelling",Not known to the reviewer; keep as printed,st_CAS_N_b3a541a9
 164,Niceness,n.,makhéthé,makhèthè,"makhéthé, ma chosi.","makhèthè, machosi.",correct,,,,st_CAS_N_7c8ded3c
 164,Nicety,n.,makhèthè,makhèthè,"makhèthè, macho si.","makhèthè, machosi.",correct,,,,st_CAS_N_d33ce6e8
 164,Nick,n.,{ a notch) sekotjana,sekotjana,{ a notch) sekotjana,(a notch) sekotjana.,correct,,,,st_CAS_N_a748b32d
-164,Nick,n.,,ka nako e tšuanelehang,,"in the nick of time, ka nako e tšuanelehang.",add (missing),tšuanelehang = tšoanelehang,,,st_CAS_P164_3c24a548
+164,Nick,n.,,ka nako e tšuanelehang,,"in the nick of time, ka nako e tšuanelehang.",add (missing),tšuanelehang = tšoanelehang,,OK; modern spelling confirmed,st_CAS_P164_3c24a548
 164,Nickname,n.,lebitso la seso-mo,lebitso la sesomo,lebitso la seso-mo; v. ho rèa e mong lebitso la sesomo.,lebitso la sesomo; v. ho rèa e mong lebitso la sesomo.,correct,,,,st_CAS_N_6a980314
 164,Niece,n.,mochana (e mo tsehali ),mochana (e motšehali),mochana (e mo tsehali ).,mochana (e motšehali).,correct,,,,st_CAS_N_cf952ebe
-164,Nicotine,n.,bokuali,bokuali,bokuali,bokuali.,correct,bokuali = bokoali,,,st_CAS_N_8c968d50
+164,Nicotine,n.,bokuali,bokuali,bokuali,bokuali.,correct,bokuali = bokoali,,OK; modern spelling confirmed,st_CAS_N_8c968d50
 164,Niggard,n.,lekhénatha,lekhōnatha,lekhénatha ; adj e lekhônatha.,lekhōnatha; adj. e lekhōnatha.,correct,,"The first ""ō"" is worn and looks like ""ē""; reading confirmed by the reviewer",OK,st_CAS_N_b7587a04
 164,Niggardness,n.,,bokhōnōtha,,bokhōnōtha.,add (missing),,"Clearly ""bokhōnōtha"" here, but ""lekhōnatha"" under Niggard and ""bokhonatha"" under Greediness; kept as printed",,st_CAS_P164_b12a7c8c
 164,Nigh,adj.,,e haufi,,"e haufi, e atamelaneng; adv. haufi.",add (missing),,"The line breaks after ""atame"" with no hyphen printed; joined as one word",,st_CAS_P164_ff01125f
 164,Night,n.,bosin,bosiu,bosin,bosiu.,correct,,,,st_CAS_N_3e45cbb8
-164,Night-fall,n.,shualane,shualane,"shualane, ha bosiu bo 6éla fatse.","shualane, ha bosiu bo ōèla fatše.",correct,shualane = shoalane,,,st_CAS_N_2901ba81
+164,Night-fall,n.,shualane,shualane,"shualane, ha bosiu bo 6éla fatse.","shualane, ha bosiu bo ōèla fatše.",correct,shualane = shoalane,,OK; modern spelling confirmed,st_CAS_N_2901ba81
 164,Nightly,adj.,e etsoang bosiu,e etsoang bosiu,"e etsoang bosiu ; adv. ka bosin bo bong le bo bong, bosiung. . Nightmare, n. ho phofa.","e etsoang bosiu; adv. ka bosiu bo bong le bo bong, bosiung.",correct,,,,st_CAS_N_49b8914c
 164,Nightmare,n.,bo pbofa. Night -walker,ho phōfa,"bo pbofa. Night -walker, u. ea pbofang a be a tsamaee bosiu.",ho phōfa.,correct,,,,st_CAS_N_4cf41079
 164,Night-walker,n.,ea phôfang a he a tsamace bosiu. Nimble,ea phōfang a be a tsamaée bosiu,"ea phôfang a he a tsamace bosiu. Nimble, adj. e tsamaeang kapele, habobèbè.",ea phōfang a be a tsamaée bosiu.,correct,,,,st_CAS_N_023cea26
