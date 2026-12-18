@@ -628258,5 +628258,753 @@
       "antonyms_st": []
     },
     "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_N_5fb4148e",
+    "headword_english": "Natio",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "(of the finger) lenala ( plur. linala )",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "(of the finger) lenala ( plur. linala )"
+    ],
+    "morphology": {
+      "root": "(of the finger) lenala ( plur. linala )",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_5fb4148e.sense_1",
+        "definition_en": "(of the finger) lenala ( plur. linala ) ; (oj iron ) sepekere, thakhisa; v. ho khokhothela, tha-khisa; fa hit the nail oh the head, ho nepa taba, ho e utluiaisa hautle. S'aLed, atlj. e hlobotseng, e feela, e pono-pono ; to be naked., ho hlohola, itlho pliai-a.",
+        "sesotho_term": [
+          "(of the finger) lenala ( plur. linala )"
+        ],
+        "example": "Natio: (of the finger) lenala ( plur. linala ) ; (oj iron ) sepekere, thakhisa; v. ho khokhothela, tha-khisa; fa hit the nail oh the head, ho nepa taba, ho e utluiaisa hautle. S'aLed, atlj. e hlobotseng, e feela, e pono-pono ; to be naked., ho hlohola, itlho pliai-a."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_5656961e",
+    "headword_english": "Najjc",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "letitolamolala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "letitolamolala"
+    ],
+    "morphology": {
+      "root": "letitolamolala",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_5656961e.sense_1",
+        "definition_en": "letitolamolala",
+        "sesotho_term": [
+          "letitolamolala"
+        ],
+        "example": "Najjc: letitolamolala"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_809f63cf",
+    "headword_english": "Napki",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lesela la ho ya tHfolenp. Narcotic^ atlj e I'obatsaug: n schiarc »e robatsan^\"",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lesela la ho ya tHfolenp. Narcotic^ atlj e I'obatsaug: n schiarc »e robatsan^\""
+    ],
+    "morphology": {
+      "root": "lesela la ho ya tHfolenp. Narcotic^ atlj e I'obatsaug: n schiarc »e robatsan^\"",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_809f63cf.sense_1",
+        "definition_en": "11. lesela la ho ya tHfolenp. Narcotic^ atlj e I'obatsaug: n schiarc »e robatsan^\".",
+        "sesotho_term": [
+          "lesela la ho ya tHfolenp. Narcotic^ atlj e I'obatsaug: n schiarc »e robatsan^\""
+        ],
+        "example": "Napki: 11. lesela la ho ya tHfolenp. Narcotic^ atlj e I'obatsaug: n schiarc »e robatsan^\"."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_06239755",
+    "headword_english": "NatuTP",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "hlalio",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "hlalio"
+    ],
+    "morphology": {
+      "root": "hlalio",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_06239755.sense_1",
+        "definition_en": "hlalio, mofnta, sebopeho; ntho tsolile tse bopiloeng.",
+        "sesotho_term": [
+          "hlalio"
+        ],
+        "example": "NatuTP: hlalio, mofnta, sebopeho; ntho tsolile tse bopiloeng."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_e1b50da8",
+    "headword_english": "Neaniess",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bohanfi",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bohanfi"
+    ],
+    "morphology": {
+      "root": "bohanfi",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_e1b50da8.sense_1",
+        "definition_en": "bohanfi. .",
+        "sesotho_term": [
+          "bohanfi"
+        ],
+        "example": "Neaniess: bohanfi. ."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "nearness"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_b14f50b5",
+    "headword_english": "Near-siglited",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e sitoang ho bonela hole",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e sitoang ho bonela hole"
+    ],
+    "morphology": {
+      "root": "e sitoang ho bonela hole",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_b14f50b5.sense_1",
+        "definition_en": "e sitoang ho bonela hole.",
+        "sesotho_term": [
+          "e sitoang ho bonela hole"
+        ],
+        "example": "Near-siglited: e sitoang ho bonela hole."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_5755b522",
+    "headword_english": "Nci-cssity",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntho e tsuane-tseng ho bateng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntho e tsuane-tseng ho bateng"
+    ],
+    "morphology": {
+      "root": "ntho e tsuane-tseng ho bateng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_5755b522.sense_1",
+        "definition_en": "ntho e tsuane-tseng ho bateng; (pover-ty ) bohloki.",
+        "sesotho_term": [
+          "ntho e tsuane-tseng ho bateng"
+        ],
+        "example": "Nci-cssity: ntho e tsuane-tseng ho bateng; (pover-ty ) bohloki."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_7ccad9e7",
+    "headword_english": "Nech",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "molala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "molala"
+    ],
+    "morphology": {
+      "root": "molala",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_7ccad9e7.sense_1",
+        "definition_en": "molala ; ( of land ) lekhalo, moseiieke.",
+        "sesotho_term": [
+          "molala"
+        ],
+        "example": "Nech: molala ; ( of land ) lekhalo, moseiieke."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "neck"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_b06bb641",
+    "headword_english": "Nfighbonr",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea ahiKanenf",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea ahiKanenf"
+    ],
+    "morphology": {
+      "root": "ea ahiKanenf",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_b06bb641.sense_1",
+        "definition_en": "ea ahiKanenf,' Ir u«'uiB ; V. ho aha hauti h-",
+        "sesotho_term": [
+          "ea ahiKanenf"
+        ],
+        "example": "Nfighbonr: ea ahiKanenf,' Ir u«'uiB ; V. ho aha hauti h-"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_289d7663",
+    "headword_english": "Nrithcr",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "leha a le mong",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "leha a le mong"
+    ],
+    "morphology": {
+      "root": "leha a le mong",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_289d7663.sense_1",
+        "definition_en": "leha a le mong ; they ifhali not go, neither of them, ba ke ke ba oa.",
+        "sesotho_term": [
+          "leha a le mong"
+        ],
+        "example": "Nrithcr: leha a le mong ; they ifhali not go, neither of them, ba ke ke ba oa."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "neither"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_e1cf3e6c",
+    "headword_english": "Nerce",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mothapo oa boko 'meleng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mothapo oa boko 'meleng"
+    ],
+    "morphology": {
+      "root": "mothapo oa boko 'meleng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_e1cf3e6c.sense_1",
+        "definition_en": "mothapo oa boko 'meleng ; (strength) raa-tla, ho tiea ; v. ho ma-tlafatsa, iiatlafatsa.",
+        "sesotho_term": [
+          "mothapo oa boko 'meleng"
+        ],
+        "example": "Nerce: mothapo oa boko 'meleng ; (strength) raa-tla, ho tiea ; v. ho ma-tlafatsa, iiatlafatsa."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_1547ca41",
+    "headword_english": "Netlur",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e tlase",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e tlase"
+    ],
+    "morphology": {
+      "root": "e tlase",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_1547ca41.sense_1",
+        "definition_en": "e tlase.",
+        "sesotho_term": [
+          "e tlase"
+        ],
+        "example": "Netlur: e tlase."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "nether"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_0694df11",
+    "headword_english": "NevertheJess",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lelia ho le yualo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lelia ho le yualo"
+    ],
+    "morphology": {
+      "root": "lelia ho le yualo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_0694df11.sense_1",
+        "definition_en": "lelia ho le yualo.",
+        "sesotho_term": [
+          "lelia ho le yualo"
+        ],
+        "example": "NevertheJess: lelia ho le yualo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_a8109b6a",
+    "headword_english": "Neivness",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bocha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bocha"
+    ],
+    "morphology": {
+      "root": "bocha",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_a8109b6a.sense_1",
+        "definition_en": "bocha.",
+        "sesotho_term": [
+          "bocha"
+        ],
+        "example": "Neivness: bocha."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "newness"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_6d9050b9",
+    "headword_english": "Next",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e baufi le",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e baufi le"
+    ],
+    "morphology": {
+      "root": "e baufi le",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_6d9050b9.sense_1",
+        "definition_en": "e baufi le, blabla-manor; adv. kapele",
+        "sesotho_term": [
+          "e baufi le"
+        ],
+        "example": "Next: e baufi le, blabla-manor; adv. kapele"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_cc262390",
+    "headword_english": "Nicenetis",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "rnakbef-he",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "rnakbef-he"
+    ],
+    "morphology": {
+      "root": "rnakbef-he",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_cc262390.sense_1",
+        "definition_en": "rnakbef-he, ma-cbo8i.",
+        "sesotho_term": [
+          "rnakbef-he"
+        ],
+        "example": "Nicenetis: rnakbef-he, ma-cbo8i."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_3e45cbb8",
+    "headword_english": "Night",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bosiu",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bosiu"
+    ],
+    "morphology": {
+      "root": "bosin",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_3e45cbb8.sense_1",
+        "definition_en": "bosiu.",
+        "sesotho_term": [
+          "bosiu"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.164",
+        "example": "God called the light Day, but the darkness he called Night. And there was evening and there was morning, a first day.",
+        "example_sesotho": "Molimo a bitsa leseli Motšehare, empa lefifi a le bitsa Bosiu. Ea e-ba mantsiboea ’me ea e-ba hoseng, letsatsi la pele."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "daybreak"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": [
+        "letsatsi"
+      ]
+    },
+    "removed_reason": "duplicate_headword_merge"
   }
 ]

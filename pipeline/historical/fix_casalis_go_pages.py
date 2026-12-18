@@ -171,6 +171,22 @@ LEX_DUPLICATES = {
     "st_CAS_M_a2cded52": "st_CAS_M_d90630bb",  # "Mufty" = Musty
     "st_CAS_M_8a69ee6c": "st_CAS_M_9b8d4c42",  # "Munner" = Manner
     "st_CAS_M_fa0c9b2e": "st_CAS_M_906985a7",  # "Murry" = Marry
+    "st_CAS_N_5fb4148e": "st_CAS_N_da03cae1",  # "Natio" = Nail
+    "st_CAS_N_5656961e": "st_CAS_N_07afb030",  # "Najjc" = Nape
+    "st_CAS_N_809f63cf": "st_CAS_N_0f5a3750",  # "Napki" = Napkin
+    "st_CAS_N_06239755": "st_CAS_N_e9c38d85",  # "NatuTP" = Nature
+    "st_CAS_N_e1b50da8": "st_CAS_N_0960b48f",  # "Neaniess" = Nearness
+    "st_CAS_N_b14f50b5": "st_CAS_N_f47c12bd",  # "Near-siglited" = Near-sighted
+    "st_CAS_N_5755b522": "st_CAS_N_afbe6902",  # "Nci-cssity" = Necessity
+    "st_CAS_N_7ccad9e7": "st_CAS_N_636aa52d",  # "Nech" = Neck
+    "st_CAS_N_b06bb641": "st_CAS_N_b7d84c03",  # "Nfighbonr" = Neighbour
+    "st_CAS_N_289d7663": "st_CAS_N_6a7047b5",  # "Nrithcr" = Neither
+    "st_CAS_N_e1cf3e6c": "st_CAS_N_33df4aae",  # "Nerce" = Nerve
+    "st_CAS_N_1547ca41": "st_CAS_N_adfa2dbb",  # "Netlur" = Nether
+    "st_CAS_N_0694df11": "st_CAS_N_bdc72b88",  # "NevertheJess" = Nevertheless
+    "st_CAS_N_a8109b6a": "st_CAS_N_fa9eb706",  # "Neivness" = Newness
+    "st_CAS_N_6d9050b9": "st_CAS_N_27fa8d79",  # Next
+    "st_CAS_N_cc262390": "st_CAS_N_7c8ded3c",  # "Nicenetis" = Niceness
 }
 # entry: a sense that only repeats its first one ("machini." under Machine).
 DROP_SENSES = {

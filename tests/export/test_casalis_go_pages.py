@@ -83,6 +83,20 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertEqual(self.lex["st_CAS_M_9faf6faf"]["modern_spellings"],
                          [{"printed": "shuang", "modern": "shoang"}, {"printed": "shueng", "modern": "shoeng"}])
 
+    def test_n_pages_161_164(self):
+        naked = self.lex["st_CAS_N_7356baa4"]
+        self.assertEqual(naked["headword_english"], "Nakedness")  # was "Nakednesx"
+        self.assertEqual(naked["senses"][0]["definition_en"], "phollatsi, bofèèla, pōnō-pōnō.")
+        nineteen = self.lex["st_CAS_N_13a35928"]["senses"][0]["definition_en"]
+        self.assertEqual(nineteen, "leshōme le metso e robileng mono o le mong.")  # Ninety to Nobility split off
+        by_en = {e["headword_english"]: e for i, e in self.lex.items() if i.startswith("st_CAS_P16")}
+        for en in ("Narcotic", "Neglect", "Newish", "Nobility", "Noble"):  # were missing
+            self.assertIn(en, by_en)
+        self.assertEqual(by_en["Neglect"]["modern_spellings"], [{"printed": "khuahlapatsa", "modern": "khoahlapetsa"}])
+        self.assertNotIn("sa hore", by_en["Nobility"]["senses"][0]["definition_en"])  # misprint left out
+        self.assertNotIn("st_CAS_N_7ccad9e7", self.lex)  # "Nech"
+        self.assertIn("st_CAS_N_7ccad9e7", self.lex["st_CAS_N_636aa52d"]["merged_from"])
+
     def test_no_scan_text_examples(self):
         # an example without a Sesotho sentence only repeats the replaced OCR text
         left = [s["sense_id"] for e in self.lex.values() for s in e["senses"]
