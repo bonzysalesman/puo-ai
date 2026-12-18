@@ -83,6 +83,14 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertEqual(self.lex["st_CAS_M_9faf6faf"]["modern_spellings"],
                          [{"printed": "shuang", "modern": "shoang"}, {"printed": "shueng", "modern": "shoeng"}])
 
+    def test_no_scan_text_examples(self):
+        # an example without a Sesotho sentence only repeats the replaced OCR text
+        left = [s["sense_id"] for e in self.lex.values() for s in e["senses"]
+                if (s.get("gloss_source") or "").startswith("Casalis, read from the page image")
+                and s.get("example") and not s.get("example_sesotho")]
+        self.assertEqual(left, [])
+        self.assertIn("example", self.lex["st_CAS_P158_13fc1bcc"]["senses"][0])  # corpus example kept
+
     def test_spot_checks(self):
         hall = self.lex["st_CAS_H_53aa261d"]
         self.assertEqual(hall["headword_sesotho"][0]["orthographic"], "kamore e khōlōhali")

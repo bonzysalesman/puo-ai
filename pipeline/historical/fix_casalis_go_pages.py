@@ -236,6 +236,16 @@ def _terms(existing, base):
     return existing if existing and existing[0] == base else [base]
 
 
+def _drop_scan_example(sense):
+    """Drop an example that only repeats the OCR text this read replaces.
+
+    The staging step filled `example` with "Headword: <OCR definition>" and no
+    Sesotho sentence; examples attached from the corpus always have one.
+    """
+    if not sense.get("example_sesotho"):
+        sense.pop("example", None)
+
+
 def _fill(e, r):
     e["headword_english"] = r["english"]
     e["pos"] = pos_items(r["pos"])
@@ -247,6 +257,7 @@ def _fill(e, r):
     s["definition_en"] = r["gloss"]
     s["sesotho_term"] = _terms(s.get("sesotho_term"), r["sesotho"])
     s["gloss_source"] = SOURCE.format(r["page"])
+    _drop_scan_example(s)
 
 
 def _new(r):
@@ -281,7 +292,9 @@ def apply(lexicon, rows, held, modern=None):
             new = dict(s, definition_en=r["gloss"],
                        sesotho_term=_terms(s.get("sesotho_term"), r["sesotho"]),
                        gloss_source=SOURCE.format(r["page"]))
+            _drop_scan_example(new)
             if new != s:
+                s.clear()
                 s.update(new)
                 changed.append(eid)
             continue

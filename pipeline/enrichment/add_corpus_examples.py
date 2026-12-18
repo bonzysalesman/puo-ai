@@ -28,6 +28,11 @@ STOPWORDS = {
     'hoba', 'hore', 'ena', 'eo', 'sena', 'seo', 'tseo', 'batho', 'motho',
 }
 
+# Entries whose only corpus matches illustrate another meaning, checked by hand.
+NO_CORPUS_EXAMPLE = {
+    'st_CAS_P158_46960a47',  # Much: "e kholo" in the corpus means "great"
+}
+
 
 def normalize_tokens(text: str) -> List[str]:
     text = (text or '').lower().replace('\u2019', "'").replace('\u2018', "'")
@@ -118,7 +123,7 @@ def attach_examples(lexicon: List[dict], corpus: List[dict], min_score: int = 5)
     samples = []
 
     for entry in lexicon:
-        if has_example(entry):
+        if has_example(entry) or entry.get('entry_id') in NO_CORPUS_EXAMPLE:
             continue
         if entry.get('headword_sesotho') and not clean_headwords(entry):
             # Every headword carries OCR debris, so no phrase is trustworthy.
