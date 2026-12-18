@@ -6,7 +6,7 @@
 161,Name,n.,lebitso,lebitso,"lebitso, botumo : v. ho rea lebitso, bitsa, khètha, thonya ka le-bitso.","lebitso, botumo; v. ho rèa lebitso, bitsa, khètha, thonya ka lebitso.",correct,,,,st_CAS_N_5f508629
 161,Namely,adv.,ke ho re,ke ho re,ke ho re.,ke ho re.,correct,,,,st_CAS_N_766072bc
 161,Namesake,n.,mothô ea bitso le le leng le uëna,mothō ea bitso le le leng le uèna,mothô ea bitso le le leng le uëna.,mothō ea bitso le le leng le uèna.,correct,,,,st_CAS_N_07cc0a11
-161,Nap,n.,boroko bo bokhu-täonnyane,boroko bo bokhutšoanyane,"boroko bo bokhu-täonnyane ; v. ho re shna, robala hanyenyane.","boroko bo bokhutšoanyane; v. ho re shua, robala hanyenyane.",correct,shua = shoa,"CHECK: ""shua"" or ""shna"": the ""u"" is worn; read as ""shua"", as in ""ho re shua"" under Doze",,st_CAS_N_79a92137
+161,Nap,n.,boroko bo bokhu-täonnyane,boroko bo bokhutšoanyane,"boroko bo bokhu-täonnyane ; v. ho re shna, robala hanyenyane.","boroko bo bokhutšoanyane; v. ho re shua, robala hanyenyane.",correct,shua = shoa,"The worn ""u"" of ""shua"" looks like ""n""; reading confirmed by the reviewer","OK; modern spelling confirmed. ""ho re shoa"": to take a nap, to sleep",st_CAS_N_79a92137
 161,Nape,n.,letito-la-molala,lefito-la-molala,letito-la-molala,lefito-la-molala.,correct,,"The ""fi"" is worn and could pass for ""ti""; read as in ""lefito"" under Knot",,st_CAS_N_07afb030
 161,Napkin,n.,lesela la ho va tafoleng. Narcotic,lesela la ho ya tafōleng,"lesela la ho va tafoleng. Narcotic, adj e robatsaug : n sehlare se robatsang.",lesela la ho ya tafōleng.,correct,ya = ja,,,st_CAS_N_0f5a3750
 161,Narcotic,adj.,,e robatsang,,e robatsang; n. sehlare se robatsang.,add (missing),,,,st_CAS_P161_293d170f
@@ -58,7 +58,7 @@
 163,Needs,adv.,ka téuanelo,ka tšuanelo,"ka téuanelo, e ka khona; he needs must die, e ka khona a shue.","ka tšuanelo, e ka khona; he needs must die, e ka khona a shue.",correct,tšuanelo = tšoanelo; shue = shoe,,,st_CAS_N_ca794e23
 163,Negation,n.,tatôlo,tatōlo,"tatôlo, khano.","tatōlo, khano.",correct,,,,st_CAS_N_bc1ee385
 163,Negative,adj. and n.,and n. e lato. lang,e latōlang,"and n. e lato. lang, hanang ; v. ho ha-na, latôla. Neglect, x. hô tlôhela, lesa, lahla, khuahlapatsa ; n. bohlason. bosufa.","e latōlang, hanang; v. ho hana, latōla.",correct,,,,st_CAS_N_d44d0bcd
-163,Neglect,v.,,hō tlōhela,,"hō tlōhela, lesa, lahla, khuahlapatsa; n. bohlasoa, bosafa.",add (missing),khuahlapatsa = khoahlapatsa,"The book prints a line over the ""o"" of ""hō"" here, unlike everywhere else on these pages; kept as printed",,st_CAS_P163_9388caf4
+163,Neglect,v.,,hō tlōhela,,"hō tlōhela, lesa, lahla, khuahlapatsa; n. bohlasoa, bosafa.",add (missing),khuahlapatsa = khoahlapetsa,"The book prints a line over the ""o"" of ""hō"" here, unlike everywhere else on these pages; kept as printed",Corrected by the reviewer: khoahlapetsa,st_CAS_P163_9388caf4
 163,Negligence,n.,bohlasoa,bohlasoa,"bohlasoa, bo-safa.","bohlasoa, bosafa.",correct,,,,st_CAS_N_5c95e3b9
 163,Negligent,adj.,e lehlasoa,e lehlasoa,"e lehlasoa, e sekhuahlapa, e sebolu.","e lehlasoa, e sekhuahlapa, e sebolu.",correct,sekhuahlapa = sekhoahlapa,,,st_CAS_N_80b6e509
 163,Negotiate,v.,( to bargain ) ho bapatsa,ho bapatsa,"( to bargain ) ho bapatsa ; ( fo treat with } ho buisana holim’a, bui-sana ka.","(to bargain) ho bapatsa; (to treat with) ho buisana holim'a, buisana ka.",correct,,,,st_CAS_N_b95acb53
@@ -69,7 +69,7 @@
 163,Neither,adj.,leha a le mong,leha a le mong,"leha a le mong ; they shall not go, neither of them, ba ke ke bn en.","leha a le mong; they shall not go, neither of them, ba ke ke ba ea, leha a le mong oa bona; conj. leha e le; they shall not eat, neither shall they drink, ba ke ke ba é-ya, leha e le ho noa.",correct,é-ya = e-ja,"The comma after ""ba ea"", at the end of the column, is worn to a dot",,st_CAS_N_6a7047b5
 163,Neophyte,n.,mosokélohi,mosokōlōhi,mosokélohi.,mosokōlōhi.,correct,,,,st_CAS_N_7e49f2c8
 163,Nephew,n.,mochana (e mo tôüna ),mochana (e motōna),mochana (e mo tôüna ).,mochana (e motōna).,correct,,"The line breaks after ""mo"" with no hyphen printed; joined as in ""motšehali"" under Niece",,st_CAS_N_d7126466
-163,Nerve,n.,"mothapo on boko ""meleng : (strength) ma-tla",mothapo oa boko 'meleng,"mothapo on boko ""meleng : (strength) ma-tla, ho tiea ; v. ho ma-tlafatsa, natlafatsa.","mothapo oa boko 'meleng; (strength) matla, ho tiea; v. ho matlafatsa, natlafatsa.",correct,,"CHECK: ""natlafatsa"" is clear on the page but is found nowhere else in our data; is it the right word?",,st_CAS_N_33df4aae
+163,Nerve,n.,"mothapo on boko ""meleng : (strength) ma-tla",mothapo oa boko 'meleng,"mothapo on boko ""meleng : (strength) ma-tla, ho tiea ; v. ho ma-tlafatsa, natlafatsa.","mothapo oa boko 'meleng; (strength) matla, ho tiea; v. ho matlafatsa, natlafatsa.",correct,natlafatsa = matlafatsa,"The book clearly prints ""natlafatsa"", a misprint for ""matlafatsa""; kept as printed, with the right form beside it",Reviewer: matlafatsa,st_CAS_N_33df4aae
 163,Nervous,adj.,eo e leng ea methapo ea boko,eo e leng ea methapo ea boko,eo e leng ea methapo ea boko ; ( agi-tated) ea ferekaneng.,eo e leng ea methapo ea boko; (agitated) ea ferekaneng.,correct,,,,st_CAS_N_18ba540d
 163,Nest,n.,sehlaha,sehlaha,sehlaha.,sehlaha.,correct,,,,st_CAS_N_e66c10a3
 163,Nestle,v.,ho baballa ka le-rato,ho baballa ka lerato,ho baballa ka le-rato.,ho baballa ka lerato.,correct,,,,st_CAS_N_d1e0060f
@@ -87,7 +87,7 @@
 164,Newish,adj.,,e nchanyana,,e nchanyana.,add (missing),,,,st_CAS_P164_18b92218
 164,Newly,adv.,hona yuale,hona yuale,"hona yuale, ha ufi.","hona yuale, haufi.",correct,yuale = joale,,,st_CAS_N_cb692fa0
 164,Newness,n.,bocha,bocha,bocha.,bocha.,correct,,,,st_CAS_N_fa9eb706
-164,News,n.,plur. htaba,litaba,"plur. htaba, semetle metle.","plur. litaba, semetlemetle.",correct,,"The ""li"" of ""litaba"" is worn and looks like ""h""",,st_CAS_N_a03b9c42
+164,News,n.,plur. htaba,litaba,"plur. htaba, semetle metle.","plur. litaba, semetlemetle.",correct,,"The ""li"" of ""litaba"" is worn and looks like ""h""; reading confirmed by the reviewer",OK,st_CAS_N_a03b9c42
 164,Newspaper,n.,koranta,koranta,koranta.,koranta.,correct,,,,st_CAS_N_f207930f
 164,Next,adj.,e haufi le,e haufi le,"e haufi le, hlahla mang; adv. kapele","e haufi le, hlahlamang; adv. kapele.",correct,,,,st_CAS_N_27fa8d79
 164,Nib,n.,pene,pene,pene.,pene.,correct,,,,st_CAS_N_c4ef8b23
@@ -100,7 +100,7 @@
 164,Nickname,n.,lebitso la seso-mo,lebitso la sesomo,lebitso la seso-mo; v. ho rèa e mong lebitso la sesomo.,lebitso la sesomo; v. ho rèa e mong lebitso la sesomo.,correct,,,,st_CAS_N_6a980314
 164,Niece,n.,mochana (e mo tsehali ),mochana (e motšehali),mochana (e mo tsehali ).,mochana (e motšehali).,correct,,,,st_CAS_N_cf952ebe
 164,Nicotine,n.,bokuali,bokuali,bokuali,bokuali.,correct,bokuali = bokoali,,,st_CAS_N_8c968d50
-164,Niggard,n.,lekhénatha,lekhōnatha,lekhénatha ; adj e lekhônatha.,lekhōnatha; adj. e lekhōnatha.,correct,,"The first ""ō"" is worn and looks like ""ē""; the second ""lekhōnatha"" is clear",,st_CAS_N_b7587a04
+164,Niggard,n.,lekhénatha,lekhōnatha,lekhénatha ; adj e lekhônatha.,lekhōnatha; adj. e lekhōnatha.,correct,,"The first ""ō"" is worn and looks like ""ē""; reading confirmed by the reviewer",OK,st_CAS_N_b7587a04
 164,Niggardness,n.,,bokhōnōtha,,bokhōnōtha.,add (missing),,"Clearly ""bokhōnōtha"" here, but ""lekhōnatha"" under Niggard and ""bokhonatha"" under Greediness; kept as printed",,st_CAS_P164_b12a7c8c
 164,Nigh,adj.,,e haufi,,"e haufi, e atamelaneng; adv. haufi.",add (missing),,"The line breaks after ""atame"" with no hyphen printed; joined as one word",,st_CAS_P164_ff01125f
 164,Night,n.,bosin,bosiu,bosin,bosiu.,correct,,,,st_CAS_N_3e45cbb8
@@ -117,7 +117,7 @@
 164,Nippers,n.,plur. letlaonyana,letlaonyana,plur. letlaonyana.,plur. letlaonyana.,correct,,"Printed ""plur."" although ""letlaonyana"" looks singular; kept as printed",,st_CAS_N_59b1f86f
 164,Nipple,n.,tlhoko,tlhōkō,tlhoko.,tlhōkō.,correct,,,,st_CAS_N_ae3e5b2f
 164,No,adv.,cbe,chè,"cbe; adj. ha bo. N<MUty, n. bokbabane ba pelo ; butbo ba babolo ba sechaba sa bore Noble, adj ea kbabane.",chè; adj. ha ho.,correct,,,,st_CAS_N_050df279
-164,Nobility,n.,,bokhabane ba pelō,,bokhabane ba pelō; batho ba bahōlō ba sechaba sa hore.,add (missing),,"CHECK: the last word reads ""hore"", with no full stop after it; the text may be cut short or misprinted. Is ""sa hore"" right?",,st_CAS_P164_70fc0f00
+164,Nobility,n.,,bokhabane ba pelō,,bokhabane ba pelō; batho ba bahōlō ba sechaba.,add (missing),,"The book prints ""sa hore"" after ""ba sechaba"", with no full stop; left out as a misprint, as the reviewer decided",Corrected by the reviewer: batho ba bahōlō ba sechaba (the leaders of a society),st_CAS_P164_4e8cca9a
 164,Noble,adj.,,ea khabane,,ea khabane.,add (missing),,,,st_CAS_P164_3157b976
 164,Nobleman,n.,mothd e moho-lô ka lelôko. Nobody,mothō e mohōlō ka lelōko,"mothd e moho-16 ka lelôko. Nobody, vu. ha ho motho,",mothō e mohōlō ka lelōko.,correct,,,,st_CAS_N_2aff7647
 164,Nobody,n.,ha bo motbo,ha ho motho,"ha bo motbo,",ha ho motho.,correct,,"A comma is printed at the foot of the page, but page 165 starts with a new word, so nothing follows",,st_CAS_N_c3d17e62
