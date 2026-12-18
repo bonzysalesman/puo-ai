@@ -629006,5 +629006,400 @@
       ]
     },
     "removed_reason": "duplicate_headword_merge"
+  },
+  {
+    "entry_id": "st_CAS_N_0d40c8a1",
+    "headword_english": "Nth",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "pene",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "pene"
+    ],
+    "morphology": {
+      "root": "pene",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_0d40c8a1.sense_1",
+        "definition_en": "pene.",
+        "sesotho_term": [
+          "pene"
+        ],
+        "example": "Nth: pene."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "nib"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_79123f8a",
+    "headword_english": "Noify",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e etsflng Iei*ata",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e etsflng Iei*ata"
+    ],
+    "morphology": {
+      "root": "e etsflng Iei*ata",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_79123f8a.sense_1",
+        "definition_en": "e etsflng Iei*ata ; to be nttisy, ho peroha. Noi*omenpss,w. moiiko o mobe.",
+        "sesotho_term": [
+          "e etsflng Iei*ata"
+        ],
+        "example": "Noify: e etsflng Iei*ata ; to be nttisy, ho peroha. Noi*omenpss,w. moiiko o mobe."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_9a3840f7",
+    "headword_english": "Nnn-attendanre",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho se be ieng ( phuthehong",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho se be ieng ( phuthehong"
+    ],
+    "morphology": {
+      "root": "ho se be ieng ( phuthehong",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_9a3840f7.sense_1",
+        "definition_en": "ho se be ieng ( phuthehong, kho-tia, eUr. ).",
+        "sesotho_term": [
+          "ho se be ieng ( phuthehong"
+        ],
+        "example": "Nnn-attendanre: ho se be ieng ( phuthehong, kho-tia, eUr. )."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_920c8642",
+    "headword_english": "Nxmtense",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mantduo a sa utiuahaleng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mantduo a sa utiuahaleng"
+    ],
+    "morphology": {
+      "root": "mantduo a sa utiuahaleng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_920c8642.sense_1",
+        "definition_en": "mantduo a sa utiuahaleng, a aa teebi-",
+        "sesotho_term": [
+          "mantduo a sa utiuahaleng"
+        ],
+        "example": "Nxmtense: mantduo a sa utiuahaleng, a aa teebi-"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_N_4924a6fc",
+    "headword_english": "Noon",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "raotseare o moholo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "raotseare o moholo"
+    ],
+    "morphology": {
+      "root": "raotseare o moholo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_N_4924a6fc.sense_1",
+        "definition_en": "raotseare o moholo.",
+        "sesotho_term": [
+          "raotseare o moholo",
+          "meholo"
+        ],
+        "example": "Noon: raotseare o moholo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_90889a39",
+    "headword_english": "Oakf",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "eike",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "eike"
+    ],
+    "morphology": {
+      "root": "eike",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_90889a39.sense_1",
+        "definition_en": "eike.",
+        "sesotho_term": [
+          "eike"
+        ],
+        "example": "Oakf: eike."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_45c3f6ad",
+    "headword_english": "Ohetity",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "monyenva",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "monyenva"
+    ],
+    "morphology": {
+      "root": "monyenva",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_45c3f6ad.sense_1",
+        "definition_en": "monyenva, boha kolo.",
+        "sesotho_term": [
+          "monyenva"
+        ],
+        "example": "Ohetity: monyenva, boha kolo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_5fd7200b",
+    "headword_english": "Obsei-vation",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "fenioho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "fenioho"
+    ],
+    "morphology": {
+      "root": "fenioho",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_5fd7200b.sense_1",
+        "definition_en": "fenioho, te-moso.",
+        "sesotho_term": [
+          "fenioho"
+        ],
+        "example": "Obsei-vation: fenioho, te-moso."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_e26c214a",
+    "headword_english": "Obstrnction",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "thibelo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "thibelo"
+    ],
+    "morphology": {
+      "root": "thibelo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_e26c214a.sense_1",
+        "definition_en": "thibelo.",
+        "sesotho_term": [
+          "thibelo"
+        ],
+        "example": "Obstrnction: thibelo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "hindrance",
+        "obstacle",
+        "impediment"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
   }
 ]

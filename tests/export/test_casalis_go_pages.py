@@ -22,7 +22,8 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertEqual(len({r["entry_id"] for r in self.rows}), len(self.rows))
         for r in self.rows:
             cg.pos_items(r["pos"])  # every label maps
-            self.assertTrue(r["entry_id"].startswith("st_CAS_"), r)
+            # Oath's Casalis text was merged into a general entry under that entry's own ID
+            self.assertTrue(r["entry_id"].startswith("st_CAS_") or r["entry_id"] == "st_G21_EX_05_s1", r)
             self.assertIn(r["sesotho"].split(" (")[0].split(",")[0], r["gloss"], r)
 
     def test_committed_lexicon_is_applied(self):
@@ -96,6 +97,21 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertNotIn("sa hore", by_en["Nobility"]["senses"][0]["definition_en"])  # misprint left out
         self.assertNotIn("st_CAS_N_7ccad9e7", self.lex)  # "Nech"
         self.assertIn("st_CAS_N_7ccad9e7", self.lex["st_CAS_N_636aa52d"]["merged_from"])
+
+    def test_n_o_pages_165_168(self):
+        obedience = self.lex["st_CAS_O_0e15af08"]
+        self.assertEqual(obedience["senses"][0]["definition_en"], "kutluo, mamelo.")  # Obedient split off
+        self.assertEqual(obedience["modern_spellings"], [{"printed": "kutluo", "modern": "kutlo"}])
+        oh = self.lex["st_CAS_P167_f08b3888"]
+        self.assertEqual((oh["headword_english"], oh["pos"][0]["tag"]), ("O!", "interjection"))
+        by_en = {e["headword_english"] for i, e in self.lex.items() if i.startswith("st_CAS_P16")}
+        for en in ("Number", "Nullify", "Obedient", "Oblique", "Obsolete"):  # were missing
+            self.assertIn(en, by_en)
+        oath = [s["definition_en"] for s in self.lex["st_G21_EX_05"]["senses"]]
+        self.assertEqual(oath, ["A solemn promise or statement of truth, often invoking God.",  # general sense kept
+                                "kano, hlapanyo, hlapa; to take an oath, ho hlapanya, ana."])
+        self.assertNotIn("st_CAS_O_45c3f6ad", self.lex)  # "Ohetity"
+        self.assertIn("st_CAS_O_45c3f6ad", self.lex["st_CAS_O_07471822"]["merged_from"])
 
     def test_no_scan_text_examples(self):
         # an example without a Sesotho sentence only repeats the replaced OCR text

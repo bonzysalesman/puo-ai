@@ -70,6 +70,7 @@ _POS = {
     "conj.": ("conjunction", []),
     "interj.": ("interjection", []),
     "int": ("interjection", []),
+    "excl.": ("interjection", []),
     "pron.": ("pronoun", []),
     "pron. poss.": ("pronoun", ["possessive"]),
     "poss. pron.": ("pronoun", ["possessive"]),
@@ -187,6 +188,15 @@ LEX_DUPLICATES = {
     "st_CAS_N_a8109b6a": "st_CAS_N_fa9eb706",  # "Neivness" = Newness
     "st_CAS_N_6d9050b9": "st_CAS_N_27fa8d79",  # Next
     "st_CAS_N_cc262390": "st_CAS_N_7c8ded3c",  # "Nicenetis" = Niceness
+    "st_CAS_N_0d40c8a1": "st_CAS_N_c4ef8b23",  # "Nth" = Nib
+    "st_CAS_N_79123f8a": "st_CAS_N_c8401134",  # "Noify" = Noisy
+    "st_CAS_N_9a3840f7": "st_CAS_N_8afcb1b5",  # "Nnn-attendanre" = Non-attendance
+    "st_CAS_N_920c8642": "st_CAS_N_b418c439",  # "Nxmtense" = Nonsense
+    "st_CAS_N_4924a6fc": "st_CAS_N_7bf686a4",  # Noon
+    "st_CAS_O_90889a39": "st_CAS_O_8dccc79c",  # "Oakf" = Oak
+    "st_CAS_O_45c3f6ad": "st_CAS_O_07471822",  # "Ohetity" = Obesity
+    "st_CAS_O_5fd7200b": "st_CAS_O_111ff164",  # "Obsei-vation" = Observation
+    "st_CAS_O_e26c214a": "st_CAS_O_518588c1",  # "Obstrnction" = Obstruction
 }
 # entry: a sense that only repeats its first one ("machini." under Machine).
 DROP_SENSES = {

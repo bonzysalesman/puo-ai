@@ -1816,3 +1816,138 @@ st_CAS_P164_4e8cca9a	164	Nobility	n.	bokhabane ba pelō	bokhabane ba pelō; bath
 st_CAS_P164_3157b976	164	Noble	adj.	ea khabane	ea khabane.
 st_CAS_N_2aff7647	164	Nobleman	n.	mothō e mohōlō ka lelōko	mothō e mohōlō ka lelōko.
 st_CAS_N_c3d17e62	164	Nobody	n.	ha ho motho	ha ho motho.
+st_CAS_N_08f99951	165	Nocturnal	adj.	ea bosiu	ea bosiu.
+st_CAS_N_0a59ffcd	165	Nod	v.	ho kèba hloho	ho kèba hloho.
+st_CAS_N_1db36287	165	Noise	n.	lerata	lerata, molumo; v. (to spread abroad) ho tumisa, hasa; (to sound loud) ho etsa lerata, ho luma, tlerōla.
+st_CAS_N_2d877945	165	Noiseless	adj.	e hlokang lerata	e hlokang lerata, khutsitseng.
+st_CAS_N_2944ef7b	165	Noisiness	n.	lerata	lerata.
+st_CAS_N_c8401134	165	Noisy	adj.	e etsang lerata	e etsang lerata; to be noisy, ho perōha.
+st_CAS_P165_fd633049	165	Noisomeness	n.	monko o mobe	monko o mobe.
+st_CAS_N_315510fe	165	Nomad	n.	moleleri	moleleri, molele, mosōlli.
+st_CAS_N_ed47d79d	165	Nominal	adj.	e leng teng ka lebitso	e leng teng ka lebitso, e séng ka boeona.
+st_CAS_N_c2adc642	165	Nominate	v.	ho rèa lebitso	ho rèa lebitso, khètha, bèa.
+st_CAS_N_c02816ba	165	Nomination	n.	khètho	khètho, pèo.
+st_CAS_N_8afcb1b5	165	Non-attendance	n.	ho sé be teng	ho sé be teng (phuthehong, khōtla, etc.).
+st_CAS_P165_2b5a06b5	165	Non compliance	n.	ho sé lumele	ho sé lumele.
+st_CAS_N_49f499aa	165	None	adj.	ho se le a mong	ho se le a mong, ha ho e mong, ha a éo.
+st_CAS_N_40967e95	165	Nonentity	n.	ho sé be teng	ho sé be teng, ntho e leng sieo; it is a nonentity, ke ntho e leng siéo.
+st_CAS_N_b418c439	165	Nonsense	n.	mantsue a sa utluahaleng	mantsue a sa utluahaleng, a sa tsebisahaleng; to speak nonsense, ho itlantla.
+st_CAS_N_adefa282	165	Nook	n.	kou	kou, sekhutloana.
+st_CAS_N_7bf686a4	165	Noon	n.	motšeare o mohōlō	motšeare o mohōlō.
+st_CAS_N_05196755	165	Noose	v.	ho tšuasa	ho tšuasa.
+st_CAS_N_9fa8f962	165	Nor	conj.	leha e le	leha e le.
+st_CAS_N_ae4d3549	165	Normal	adj.	e éang ka molao	e éang ka molao, ka mokhoa oa teng.
+st_CAS_N_adfa2503	165	North	n.	lebōéa	lebōéa; adj. e nǵa lebōéa.
+st_CAS_N_e8e3885b	165	Northern	adj.	e nǵa lebōéa	e nǵa lebōéa, e tsuang lebōéeng.
+st_CAS_N_7389eddf	165	Nose	n.	nko	nko.
+st_CAS_N_94e02f9c	165	Nosebleed	n.	mokola	mokola.
+st_CAS_N_bad24aa6	165	Nostalgia	n.	ho yeoa ke bolutu ba hae	ho yeoa ke bolutu ba hae, hlōlōhelo.
+st_CAS_N_22678c35	165	Nostril	n.	linko	linko.
+st_CAS_N_5564cdb8	165	Not	adv.	sé	sé, ha, hasé.
+st_CAS_N_70ee393e	165	Notable	adj.	e tumileng	e tumileng.
+st_CAS_N_fbe1f774	165	Notch	n.	kueno	kueno, sekotjana; v. ho fura; to make a notch, ho kuena.
+st_CAS_N_8c20bd75	165	Note	n.	letšuao	(a sign) letšuao; (a letter) lengolonyana, hlalōso; (of music) hlaku e ngue ea pina; v. (to write) ho ngola; (to observe) ho lemōha.
+st_CAS_P165_ad049b69	165	Note book	n.	buka e ngoloang taba tse tšuanelang ho hopōloa	buka e ngoloang taba tse tšuanelang ho hopōloa.
+st_CAS_N_5cc72dac	165	Noted	adj.	e tumileng	e tumileng, tseyoang.
+st_CAS_N_5d879a91	165	Noteworthy	adj.	e lōketseng ho tuma	e lōketseng ho tuma, ho tseyoa.
+st_CAS_N_de2f6c57	166	Nothing	n.	ha ho letho	ha ho letho, khuèla, lifōtle, lelea; adv. le hanyenyane; to make nothing of, ho se utluisise.
+st_CAS_N_b6da946f	166	Nothingness	n.	lefèèla	lefèèla, bosaoana, lefèèla-felane, lelea, selala.
+st_CAS_N_e87a3b73	166	Notice	n.	temōho	temōho, temōso, tsebiso; v. ho lemōha, èla hloko.
+st_CAS_N_0c4c025f	166	Notify	v.	ho tsebisa	ho tsebisa, tumisa.
+st_CAS_N_ec51731d	166	Notion	n.	tekanyo	tekanyo, khōpōlo.
+st_CAS_N_11fd81f9	166	Notoriety	n.	tsebo ea bohle	tsebo ea bohle, botumo.
+st_CAS_N_db0c9ba9	166	Notwithstanding	conj.	leha ho le yualo	leha ho le yualo.
+st_CAS_N_cbdb721d	166	Nought	n.	lelea	lelea, letho.
+st_CAS_N_ca2f4e56	166	Noun	n.	lebitso	lebitso.
+st_CAS_N_541102f1	166	Nourish	v.	ho fèpa	ho fèpa, ōtla.
+st_CAS_N_0888eb6c	166	Nourishment	n.	liyo	liyo, kōtlo.
+st_CAS_N_6d5dd0d5	166	Novel	adj.	e ncha	e ncha.
+st_CAS_N_5abc607a	166	Novelty	n.	ntho e ncha	ntho e ncha.
+st_CAS_N_8ef3ed05	166	November	n.	Pulunguana	Pulunguana.
+st_CAS_N_6a559097	166	Novice	n.	moqali	moqali, ea sa tsebeng.
+st_CAS_N_dd4b28fb	166	Now	adj.	yuale	yuale, hona yuale.
+st_CAS_N_5b3fa818	166	Now-a days	adv.	mehleng ea yuale	mehleng ea yuale.
+st_CAS_N_04dffc0b	166	Nowhere	adv.	ha ho kae le kae	ha ho kae le kae.
+st_CAS_N_c8d1dd17	166	Nowise	adv.	ha ho ka mokhoa ofe le ofe	ha ho ka mokhoa ofe le ofe.
+st_CAS_P166_959cc450	166	Noxious	adj.	e senyang	e senyang.
+st_CAS_N_2ebce148	166	Nude	adj.	e feèla	e feèla, hlōbōtseng.
+st_CAS_N_5569906f	166	Nudity	n.	bofèèla	bofèèla, pōnō-pōnō.
+st_CAS_N_be4a46e4	166	Nuisance	n.	khathatso	khathatso, ntho e senyang.
+st_CAS_N_43810989	166	Null	adj.	ea lefèèla	ea lefèèla.
+st_CAS_P166_0fd504b9	166	Nullify	v.	ho etsa lefèèla	ho etsa lefèèla, felisa.
+st_CAS_N_606edc8f	166	Numb	adj.	e sa utlueng letho	e sa utlueng letho.
+st_CAS_P166_5350382e	166	Number	n.	palo	palo, bongata; v. ho bala bongata ba ntho.
+st_CAS_N_26b626d7	166	Numbness	n.	bohatsu	bohatsu.
+st_CAS_P166_528db2ef	166	Numerable	adj.	e ka baloang	e ka baloang.
+st_CAS_N_52f8e131	166	Numeral	adj.	e bōlelang lipalo	e bōlelang lipalo: e ngue, peli, tharō, etc.
+st_CAS_N_7ab98ae3	166	Numerate	v.	ho bala ka lipalo	ho bala ka lipalo.
+st_CAS_N_75989fb3	166	Numerically	adv.	ka palo	ka palo.
+st_CAS_N_9f65988e	166	Numerous	adj.	e ngata	e ngata, khōlō.
+st_CAS_N_eb251249	166	Nun	n.	mosali ea itlamileng ka likano tsa bosōha	mosali ea itlamileng ka likano tsa bosōha (kerekeng ea Roma).
+st_CAS_N_a369dee0	166	Nuptials	n.	bohali	plur. bohali, lenyalo.
+st_CAS_N_5c591e7f	166	Nurse	n.	mofepi	mofepi, moanyesi.
+st_CAS_P166_c5f29240	166	Nurse	v.	ho anyesa	ho anyesa, ōtla, oka.
+st_CAS_N_e318fb28	166	Nursling	n.	lesea	lesea, nguana ea anyesoang.
+st_CAS_N_36eed53d	166	Nurture	v. and n.	ho lisa	ho lisa, hōlisa.
+st_CAS_N_b7b8d8c3	166	Nutriment	n.	seyo	seyo, kōtlo.
+st_CAS_N_497ae67a	166	Nutritious	adj.	e fepang	e fepang, ōtlang.
+st_CAS_N_ebeeb108	166	Nutritive	adj.	e fepang	e fepang, ōtlang.
+st_CAS_P167_f08b3888	167	O!	excl.	oho	oho!
+st_CAS_O_8dccc79c	167	Oak	n.	eike	eike.
+st_CAS_O_46633c93	167	Oar	n.	lesokoana la sekèpè	lesokoana la sekèpè.
+st_CAS_O_77db8afa	167	Oasis	n.	sekhutlo se setle	sekhutlo se setle, se nang le liliba le yoang se teetsoeng hare ke lefeèla.
+st_CAS_O_fc779aae	167	Oats	n.	habore	habore.
+st_G21_EX_05_s1	167	Oath	n.	kano	kano, hlapanyo, hlapa; to take an oath, ho hlapanya, ana.
+st_CAS_O_79c62c41	167	Oatmeal	n.	phōfō ea garese	phōfō ea garese.
+st_CAS_O_a96f3283	167	Obdurate	adj.	e pelō e thata	e pelō e thata.
+st_CAS_O_0e15af08	167	Obedience	n.	kutluo	kutluo, mamelo.
+st_CAS_P167_1c4397c0	167	Obedient	adj.	e utluang	e utluang.
+st_CAS_O_801a4a46	167	Obeisance	n.	kinamo	kinamo, kobotelo.
+st_CAS_O_07471822	167	Obesity	n.	monyenya	monyenya, bohakōlo.
+st_CAS_O_4b680891	167	Obey	v.	ho utlua	ho utlua, mamela, ipèa ho.
+st_CAS_O_c9756118	167	Object	n.	ntho e hōpōloang	(a thing) ntho e hōpōloang, e beoang pel'a mahlo a mothō; (a purpose) pheelo, phihlelo, sephéo, maime.
+st_CAS_P167_e74cd4b5	167	Object	v.	ho hana	ho hana, halala, belaela, nyatsa.
+st_CAS_O_a35dc516	167	Objection	n.	khano	khano, taba eo ho hanoang ka baka la eona.
+st_CAS_O_5134ae82	167	Objectionable	adj.	e hanehileng	e hanehileng, hanoang.
+st_CAS_O_4c5727ac	167	Objurgate	v.	ho khalemela	ho khalemela, nyatsa.
+st_CAS_O_639c85a4	167	Oblation	n.	sehlabelo	sehlabelo, seabelo.
+st_CAS_P167_40ae430c	167	Obligatory	adj.	e tlamang motho	e tlamang motho.
+st_CAS_O_cd3aff8a	167	Oblige	v.	ho tlama	(to constrain) ho tlama, khōka, nǵophella; (to do a favour) ho thusa.
+st_CAS_O_a1028314	167	Obliging	adj.	e thusang	e thusang, molemo, mōsa.
+st_CAS_P167_13123883	167	Oblique	adj.	e khopo	e khopo, rapameng, khelōhileng.
+st_CAS_O_7a8fdf3a	167	Obliterate	v.	ho hlakōla	ho hlakōla, felisa.
+st_CAS_O_34869852	167	Oblivion	n.	tebalo	(forgetfulness) tebalo; (remission) tšuarelo, teselo.
+st_CAS_O_427c1cc8	167	Oblong	adj.	e bolelele bo fetang bophara	e bolelele bo fetang bophara.
+st_CAS_O_f89ec6c1	167	Obloquy	n.	puo e nyatsang	puo e nyatsang, tšèbo, ketselletso.
+st_CAS_O_df780a97	167	Obnoxious	adj.	e hloéehang	e hloéehang, iloang.
+st_CAS_P167_5d557d9b	167	Obscene	adj.	e hlabisang lihlong	e hlabisang lihlong, siteloang melao ea hloèko.
+st_CAS_O_424e166b	168	Obscenity	n.	ntho e siteloang melao ea hloèko	ntho e siteloang melao ea hloèko.
+st_CAS_O_19c8c6e1	168	Obscure	adj.	e hlokang leseli	e hlokang leseli, e lefifi, e sa èlang; v. ho fifatsa, pata.
+st_CAS_O_712ab113	168	Obsequies	n.	mekhoa ea kèpèlo	plur. mekhoa ea kèpèlo.
+st_CAS_O_ebe489f9	168	Obsequious	adj.	e lumelang fèèla	e lumelang fèèla, e ikokobetsang hahōlō.
+st_CAS_O_111ff164	168	Observation	n.	temōho	temōho, temōso.
+st_CAS_O_922c27a0	168	Observatory	n.	mohaho oa ho talima linaleli	mohaho oa ho talima linaleli.
+st_CAS_O_d2118df7	168	Observe	v.	ho lemōha	(to take notice of) ho lemōha, èla hloko, èla seli; (to behold with attention) ho quaèla, qamaka; to observe the stars, ho lepa linaleli.
+st_CAS_O_c5d787f1	168	Observer	n.	molemōhi	molemōhi, mohlokomeli, molepi.
+st_CAS_P168_cdcb8941	168	Obsolete	adj.	ea khale	ea khale, eo ho sa sebetsoeng ka eona mehleng ea kayenō.
+st_CAS_O_7e5c0157	168	Obstacle	n.	thibelo	thibelo, khōreletso.
+st_CAS_O_9c6495cf	168	Obstinacy	n.	bohlohothata	bohlohothata, manganga.
+st_CAS_O_e5a7e275	168	Obstinate	adj.	e hanang	e hanang, ikhanelang; to be obstinate, ho ngangella, ngangisana le.
+st_CAS_O_fd7e1554	168	Obstreperous	adj.	e lerata	e lerata, e khathatsang ka ho hloliéa.
+st_CAS_O_dbc6529f	168	Obstruct	v.	ho thiba	ho thiba, thibèla.
+st_CAS_O_518588c1	168	Obstruction	n.	thibèlo	thibèlo.
+st_CAS_O_62954c7b	168	Obtain	v.	ho fihlèla	ho fihlèla, bona, rua.
+st_CAS_O_896ee3a9	168	Obtrude	v.	ho ikenya moo u sé nang taba	ho ikenya moo u sé nang taba.
+st_CAS_O_8a398454	168	Obtuse	adj.	e thibaneng litsèbè	e thibaneng litsèbè.
+st_CAS_O_12bd6d5d	168	Obviate	v.	ho suthisa	(to remove difficulties) ho suthisa, hlèka lithibèlo; (to hinder) ho sitisa, thibèla.
+st_CAS_O_eee1582a	168	Obvious	adj.	e bonahalang	e bonahalang, utluahalang.
+st_CAS_O_0fbef3f5	168	Occasion	n.	lebaka	lebaka, sebaka.
+st_CAS_P168_98e5f6a7	168	Occasion	v.	ho hlahisa	ho hlahisa.
+st_CAS_O_dc763493	168	Occasional	adj.	ea mohlomong	ea mohlomong.
+st_CAS_O_25dd98b1	168	Occasionally	adv.	ka mohlomong	ka mohlomong.
+st_CAS_O_612625c3	168	Occident	n.	bophirima-tsatsi	bophirima-tsatsi, bophirimela.
+st_CAS_O_b326cc7c	168	Occiput	n.	sekotlo	sekotlo.
+st_CAS_O_2a17bcc9	168	Occult	adj.	e patiloeng	e patiloeng, e sephiring.
+st_CAS_O_ed2cda0f	168	Occupant	n.	moahi	moahi, morui.
+st_CAS_O_2ac6d114	168	Occupation	n.	mosebetsi	mosebetsi, kabelo.
+st_CAS_O_57d47de2	168	Occupy	v.	ho aha ho	ho aha ho, lula ho, rua; to be occupied, ho tšuareha.
