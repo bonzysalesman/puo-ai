@@ -107832,19 +107832,30 @@
           "harepa"
         ],
         "example": "Harp refers to a musical instrument with strings."
+      },
+      {
+        "sense_id": "st_CAS_H_bd21760a.sense_1",
+        "definition_en": "harepa.",
+        "sesotho_term": [
+          "harepa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.103",
+        "example": "He was the father of all those who play the harp and flute.",
+        "example_sesotho": "E bile ntat'a bohle ba tšoarang harepa le phala."
       }
     ],
     "thesaurus": {
-      "synonyms_en": [
-        "harpf"
-      ],
+      "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [
         "ho bna taba e le ngno kamehln"
       ],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "merged_from": [
+      "st_CAS_H_bd21760a"
+    ]
   },
   {
     "entry_id": "st_G8_003",
@@ -295398,7 +295409,9 @@
         "sesotho_term": [
           "sefako"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.101"
+        "gloss_source": "Casalis, read from the page image, PDF p.101",
+        "example": "...Jehovah produced thunder and hail...",
+        "example_sesotho": "...Jehova a hlahisa lialuma le sefako..."
       }
     ],
     "thesaurus": {
@@ -296311,7 +296324,9 @@
         "sesotho_term": [
           "motsana"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.102"
+        "gloss_source": "Casalis, read from the page image, PDF p.102",
+        "example": "That village is in a very remote area.",
+        "example_sesotho": "Motsana oo o sebakeng se hōle haholo."
       }
     ],
     "thesaurus": {
@@ -297486,7 +297501,9 @@
         "sesotho_term": [
           "e thata"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.103"
+        "gloss_source": "Casalis, read from the page image, PDF p.103",
+        "example": "The bark of this tree is hard.",
+        "example_sesotho": "Lehapetla la sefate sena le thata."
       }
     ],
     "thesaurus": {
@@ -297845,7 +297862,9 @@
         "sesotho_term": [
           "e matla"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.103"
+        "gloss_source": "Casalis, read from the page image, PDF p.103",
+        "example": "...whenever the stronger livestock conceived.",
+        "example_sesotho": "...neng kapa neng ha mehlape e matla e palesa."
       }
     ],
     "thesaurus": {
@@ -298211,50 +298230,6 @@
     }
   },
   {
-    "entry_id": "st_CAS_H_bd21760a",
-    "headword_english": "Harpf",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "harepa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "harepa"
-    ],
-    "morphology": {
-      "root": "harepa",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_CAS_H_bd21760a.sense_1",
-        "definition_en": "harepa.",
-        "sesotho_term": [
-          "harepa"
-        ],
-        "gloss_source": "Casalis, read from the page image, PDF p.103"
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [
-        "harp"
-      ],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "st_CAS_H_5639f172",
     "headword_english": "Harp",
     "pos": [
@@ -298291,9 +298266,7 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [
-        "harpf"
-      ],
+      "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [
         "harepa"
@@ -301764,7 +301737,9 @@
         "sesotho_term": [
           "hloko"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.106"
+        "gloss_source": "Casalis, read from the page image, PDF p.106",
+        "example": "...let them not pay attention to false words.",
+        "example_sesotho": "...se se ke sa ela hloko mantsoe a bohata."
       }
     ],
     "thesaurus": {
@@ -301852,7 +301827,9 @@
         "sesotho_term": [
           "sethole"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.106"
+        "gloss_source": "Casalis, read from the page image, PDF p.106",
+        "example": "Bring Me a three-year-old heifer...",
+        "example_sesotho": "Nkukele sethole se lemo tse tharo..."
       }
     ],
     "thesaurus": {
@@ -302980,7 +302957,9 @@
         "sesotho_term": [
           "mohlape"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.107"
+        "gloss_source": "Casalis, read from the page image, PDF p.107",
+        "example": "Abel also brought of the firstborn of his flock...",
+        "example_sesotho": "Abele le yena a mo tlisetsa matsibolo a mang a mohlape wa hae..."
       }
     ],
     "thesaurus": {
@@ -303026,7 +303005,9 @@
         "sesotho_term": [
           "molisa"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.107"
+        "gloss_source": "Casalis, read from the page image, PDF p.107",
+        "example": "Abel was a keeper of sheep.",
+        "example_sesotho": "Abela e ne e le molisa oa linku."
       }
     ],
     "thesaurus": {
@@ -305084,7 +305065,9 @@
         "sesotho_term": [
           "ho otla"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.109"
+        "gloss_source": "Casalis, read from the page image, PDF p.109",
+        "example": "...He might strike us with pestilence or with the sword.",
+        "example_sesotho": "...a ka re otla ka lefu la seoa kapa ka sabole."
       }
     ],
     "thesaurus": {
@@ -305908,7 +305891,9 @@
         "sesotho_term": [
           "e halalelang"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.109"
+        "gloss_source": "Casalis, read from the page image, PDF p.109",
+        "example": "Tomorrow is a Sabbath rest, a holy Sabbath...",
+        "example_sesotho": "Hosasane ho tla bolokoa sabatha ea sabatha e halalelang..."
       }
     ],
     "thesaurus": {
@@ -310048,7 +310033,9 @@
         "sesotho_term": [
           "molemi"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.112"
+        "gloss_source": "Casalis, read from the page image, PDF p.112",
+        "example": "Now Noah started as a farmer and planted a vineyard.",
+        "example_sesotho": "Noe ea e-ba molemi ’me a lema serapa sa morara."
       }
     ],
     "thesaurus": {
@@ -320599,7 +320586,9 @@
         "sesotho_term": [
           "lesea"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.121"
+        "gloss_source": "Casalis, read from the page image, PDF p.121",
+        "example": "The target for preventing mother-to-child transmission was reached.",
+        "example_sesotho": "Sepheo sa thibelo ea tšwaetso ho tloha ho motsoadi ho ea ho lesea se ile sa fihlellwa."
       }
     ],
     "thesaurus": {
@@ -321989,7 +321978,9 @@
         "sesotho_term": [
           "moahi"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.122"
+        "gloss_source": "Casalis, read from the page image, PDF p.122",
+        "example": "...Abram went down toward Egypt to reside there as an alien...",
+        "example_sesotho": "...Abrame a theohela Egepeta ho ea ba moahi oa nakoana moo..."
       }
     ],
     "thesaurus": {
@@ -322250,7 +322241,9 @@
         "sesotho_term": [
           "bokhopo"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.122"
+        "gloss_source": "Casalis, read from the page image, PDF p.122",
+        "example": "...and the tree of the knowledge of good and evil.",
+        "example_sesotho": "...le sefate sa tsebo ea molemo le bokhopo."
       }
     ],
     "thesaurus": {
@@ -322339,7 +322332,9 @@
           "taelo",
           "litaelo"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.122"
+        "gloss_source": "Casalis, read from the page image, PDF p.122",
+        "example": "Bless the LORD, you His angels, Who excel in strength, who do His word, Heeding the voice of His word.",
+        "example_sesotho": "Rorisang Jehova, lona mangeloi 'ohle a hae a matla,A phethang litaelo tsa hae le ho mo mamela."
       }
     ],
     "thesaurus": {
@@ -323559,7 +323554,9 @@
           "ho ngola",
           "ngole"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.122"
+        "gloss_source": "Casalis, read from the page image, PDF p.122",
+        "example": "...engrave on it, like the engraving of a signet...",
+        "example_sesotho": "...u ngole holim ’a lona ka mongolo o fatiloeng o kang oa tiiso..."
       }
     ],
     "thesaurus": {
@@ -327034,7 +327031,9 @@
         "sesotho_term": [
           "moroallo oa metsi"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.125"
+        "gloss_source": "Casalis, read from the page image, PDF p.125",
+        "example": "And behold, I Myself am bringing floodwaters on the earth.",
+        "example_sesotho": "Ke tlisetsa moroallo oa metsi holim'a lefatše."
       }
     ],
     "thesaurus": {
@@ -329646,7 +329645,9 @@
           "nosetsa",
           "nosetsang"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.127"
+        "gloss_source": "Casalis, read from the page image, PDF p.127",
+        "example": "Now there was a river flowing out of Eʹden to water the garden, and from there it divided into four rivers.",
+        "example_sesotho": "Ho ne ho e-na le noka e tsoang Edene e nosetsang serapa seo 'me ho tloha moo e ne e arohana e e-ba linoka tse 'nè."
       }
     ],
     "thesaurus": {
@@ -334560,7 +334561,9 @@
         "sesotho_term": [
           "thipa"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.132"
+        "gloss_source": "Casalis, read from the page image, PDF p.132",
+        "example": "...he took the fire and the slaughtering knife.",
+        "example_sesotho": "...a nka mollo le thipa e selakhang."
       }
     ],
     "thesaurus": {
@@ -334604,7 +334607,9 @@
         "sesotho_term": [
           "molamu"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.132"
+        "gloss_source": "Casalis, read from the page image, PDF p.132",
+        "example": "...and the staff that is in your hand.",
+        "example_sesotho": "...le molamu o letsohong la hao."
       }
     ],
     "thesaurus": {
@@ -334742,7 +334747,9 @@
         "sesotho_term": [
           "ho tseba"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.132"
+        "gloss_source": "Casalis, read from the page image, PDF p.132",
+        "example": "The tree of the knowledge of good and evil.",
+        "example_sesotho": "Sefate sa ho tseba botle le bobe."
       }
     ],
     "thesaurus": {
@@ -335105,7 +335112,9 @@
         "sesotho_term": [
           "mosebetsi"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.133"
+        "gloss_source": "Casalis, read from the page image, PDF p.133",
+        "example": "And God went on to bless the seventh day and to declare it sacred, for on it God has been resting from all the work that he has created, all that he purposed to make.",
+        "example_sesotho": "Molimo a hlohonolofatsa letsatsi la bosupa 'me a re lea halalela hobane letsatsing leo o ile a phomola ka mor'a mosebetsi oohle oo a o entseng."
       }
     ],
     "thesaurus": {
@@ -335550,7 +335559,9 @@
         "sesotho_term": [
           "mofumahali"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.133"
+        "gloss_source": "Casalis, read from the page image, PDF p.133",
+        "example": "...her mistress began to be despised in her eyes.",
+        "example_sesotho": "...mofumahali oa hae a nyeliseha mahlong a hae."
       }
     ],
     "thesaurus": {
@@ -336986,7 +336997,9 @@
         "sesotho_term": [
           "e khōlō"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.134"
+        "gloss_source": "Casalis, read from the page image, PDF p.134",
+        "example": "...from the river of Egypt to the great river...",
+        "example_sesotho": "...ho nka nōkeng ea Egepeta ho isa nōkeng e khōlō..."
       }
     ],
     "thesaurus": {
@@ -337422,7 +337435,9 @@
         "sesotho_term": [
           "e qetellang"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.134"
+        "gloss_source": "Casalis, read from the page image, PDF p.134",
+        "example": "...let me tell you what will happen to you in the final part of the days.",
+        "example_sesotho": "...ke le bolelle se tla le etsahalla karolong e qetellang ea matsatsi."
       }
     ],
     "thesaurus": {
@@ -338075,7 +338090,9 @@
         "sesotho_term": [
           "molao"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.135"
+        "gloss_source": "Casalis, read from the page image, PDF p.135",
+        "example": "Do not owe anything to anyone except to love one another; for whoever loves his fellow man has fulfilled the law.",
+        "example_sesotho": "Le se ke la kolota mang kapa mang letho haese lerato kaha ea ratang oa habo o phethahalitse molao."
       }
     ],
     "thesaurus": {
@@ -338385,7 +338402,9 @@
         "sesotho_term": [
           "ho tsamaisa"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.135"
+        "gloss_source": "Casalis, read from the page image, PDF p.135",
+        "example": "...a pillar of cloud to lead them on the way...",
+        "example_sesotho": "...topallo ea leru ho ba tsamaisa tseleng..."
       }
     ],
     "thesaurus": {
@@ -338820,7 +338839,9 @@
         "sesotho_term": [
           "selekane"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.136"
+        "gloss_source": "Casalis, read from the page image, PDF p.136",
+        "example": "To such as keep His covenant, And to those who remember His commandments to do them.",
+        "example_sesotho": "O etsa joalo ho ba bolokang selekane sa haeLe ho ba ikemiselitseng ho latela litaelo tsa hae."
       }
     ],
     "thesaurus": {
@@ -339450,7 +339471,9 @@
           "tōmōso",
           "tomoso"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.136"
+        "gloss_source": "Casalis, read from the page image, PDF p.136",
+        "example": "...he baked unleavened bread, and they ate.",
+        "example_sesotho": "...a baka bohobe bo se nang tomoso yaba a a ja."
       }
     ],
     "thesaurus": {
@@ -341710,7 +341733,9 @@
         "sesotho_term": [
           "bophelo"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.138"
+        "gloss_source": "Casalis, read from the page image, PDF p.138",
+        "example": "Thus Jehovah God made to grow out of the ground every tree that was pleasing to look at and good for food and also the tree of life in the middle of the garden and the tree of the knowledge of good and bad.",
+        "example_sesotho": "Jehova Molimo a melisa lifate tsohle tse ntle le tseo litholoana tsa tsona li ka jeoang a ba a melisa sefate sa bophelo hammoho le sefate sa tsebo ea botle le bobe har'a serapa."
       }
     ],
     "thesaurus": {
@@ -342721,7 +342746,9 @@
         "sesotho_term": [
           "moeli"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.139"
+        "gloss_source": "Casalis, read from the page image, PDF p.139",
+        "example": "the border of the Canaanites was from Sidon.",
+        "example_sesotho": "moeli oa Mokanana oa e-ba ho tloha Sidone."
       }
     ],
     "thesaurus": {
@@ -344332,7 +344359,9 @@
         "sesotho_term": [
           "e phelang"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.140"
+        "gloss_source": "Casalis, read from the page image, PDF p.140",
+        "example": "Then God said: “Let the earth bring forth living creatures according to their kinds, domestic animals and creeping animals and wild animals of the earth according to their kinds.” And it was so.",
+        "example_sesotho": "Molimo a tsoela pele ho re: “Lefatše le ke le hlahise meea e phelang ho ea ka mefuta ea eona, phoofolo e ruuoang le phoofolo e hahabang le sebata sa lefatše ho ea ka mofuta oa sona.” ’Me ha e-ba joalo."
       }
     ],
     "thesaurus": {
@@ -345675,7 +345704,9 @@
         "sesotho_term": [
           "e telele"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.141"
+        "gloss_source": "Casalis, read from the page image, PDF p.141",
+        "example": "They argued for a long time about politics.",
+        "example_sesotho": "Ba ile ba ngangisana ka nako e telele ka lipolotiki."
       }
     ],
     "thesaurus": {
@@ -345895,7 +345926,9 @@
         "sesotho_term": [
           "ho talima"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.141"
+        "gloss_source": "Casalis, read from the page image, PDF p.141",
+        "example": "Moses looked over all the work.",
+        "example_sesotho": "Moshe a talima mosebetsi oohle."
       }
     ],
     "thesaurus": {
@@ -348766,7 +348799,9 @@
         "sesotho_term": [
           "e benyang"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.144"
+        "gloss_source": "Casalis, read from the page image, PDF p.144",
+        "example": "...and a flaming sword which turned every way...",
+        "example_sesotho": "...le sabole e benyang e fetohang ka litsela tsohle..."
       }
     ],
     "thesaurus": {
@@ -349565,7 +349600,9 @@
         "sesotho_term": [
           "lekhabunyane"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.145"
+        "gloss_source": "Casalis, read from the page image, PDF p.145",
+        "example": "...she had an Egyptian maidservant.",
+        "example_sesotho": "...o ne a e-na le lekhabunyane la Moegepeta."
       }
     ],
     "thesaurus": {
@@ -354232,7 +354269,9 @@
         "sesotho_term": [
           "tekanyo"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.150"
+        "gloss_source": "Casalis, read from the page image, PDF p.150",
+        "example": "...Quickly, make ready three measures of fine meal...",
+        "example_sesotho": "...Akofa o lokise tekanyo tse tharo tsa phofo e thumisehileng..."
       }
     ],
     "thesaurus": {
@@ -356066,7 +356105,9 @@
         "sesotho_term": [
           "mohau"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.152"
+        "gloss_source": "Casalis, read from the page image, PDF p.152",
+        "example": "Jehovah is merciful and compassionate,Slow to anger and abundant in loyal love.",
+        "example_sesotho": "Jehova o mohau 'me o na le kutloelo-bohloko,O lieha ho halefa ebile o lerato."
       }
     ],
     "thesaurus": {
@@ -357185,7 +357226,9 @@
         "sesotho_term": [
           "e matla"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.153"
+        "gloss_source": "Casalis, read from the page image, PDF p.153",
+        "example": "...whenever the stronger livestock conceived.",
+        "example_sesotho": "...neng kapa neng ha mehlape e matla e palesa."
       }
     ],
     "thesaurus": {
@@ -357494,7 +357537,9 @@
           "lebese",
           "lēbēsē"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.153"
+        "gloss_source": "Casalis, read from the page image, PDF p.153",
+        "example": "So he took butter and milk and the calf...",
+        "example_sesotho": "A nka sereleli le lebese le namane..."
       }
     ],
     "thesaurus": {
@@ -358487,7 +358532,9 @@
         "sesotho_term": [
           "mohlolo"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.154"
+        "gloss_source": "Casalis, read from the page image, PDF p.154",
+        "example": "...Show a miracle for yourselves...",
+        "example_sesotho": "...Itlhahisetseng mohlolo..."
       }
     ],
     "thesaurus": {
@@ -360374,7 +360421,9 @@
         "sesotho_term": [
           "mofumahali"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.155"
+        "gloss_source": "Casalis, read from the page image, PDF p.155",
+        "example": "...her mistress began to be despised in her eyes.",
+        "example_sesotho": "...mofumahali oa hae a nyeliseha mahlong a hae."
       }
     ],
     "thesaurus": {
@@ -360967,7 +361016,9 @@
         "sesotho_term": [
           "ho soma"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.155"
+        "gloss_source": "Casalis, read from the page image, PDF p.155",
+        "example": "...the son of Hagar... was mocking.",
+        "example_sesotho": "...mora oa Hagare... a ntse a soma."
       }
     ],
     "thesaurus": {
@@ -362067,7 +362118,9 @@
         "sesotho_term": [
           "chelete"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.156"
+        "gloss_source": "Casalis, read from the page image, PDF p.156",
+        "example": "I am going to the bank to withdraw money.",
+        "example_sesotho": "Ke ea banka ho ntša chelete."
       }
     ],
     "thesaurus": {
@@ -363143,7 +363196,9 @@
         "sesotho_term": [
           "e fetang"
         ],
-        "gloss_source": "Casalis, read from the page image, PDF p.157"
+        "gloss_source": "Casalis, read from the page image, PDF p.157",
+        "example": "The rich shall not give more than half a shekel.",
+        "example_sesotho": "Ea ruileng ha aa lokela ho ntša ho fetang halofo ea shekele."
       }
     ],
     "thesaurus": {

@@ -56,6 +56,13 @@ example-less entries are historical OCR records whose definitions are
 themselves damaged (`a dumb`, `the rites of initia-`), so a derived example
 would only copy the corruption.
 
+## Rejected examples
+
+`pipeline/enrichment/rejected_corpus_examples.tsv` lists entries whose best
+corpus match shows another meaning (`e khōlō` "great" under *Much*). P1 and
+P1b skip them. After a batch of re-reads, review the new matches before
+writing them, and add the poor ones to that file.
+
 ## P2: Corpus variants
 
 Adds the spellings the corpus actually uses to `headword_sesotho` so that a

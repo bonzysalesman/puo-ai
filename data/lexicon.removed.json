@@ -628213,5 +628213,50 @@
       "antonyms_st": []
     },
     "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_H_bd21760a",
+    "headword_english": "Harp",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "harepa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "harepa"
+    ],
+    "morphology": {
+      "root": "harepa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_H_bd21760a.sense_1",
+        "definition_en": "harepa.",
+        "sesotho_term": [
+          "harepa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.103",
+        "example": "He was the father of all those who play the harp and flute.",
+        "example_sesotho": "E bile ntat'a bohle ba tšoarang harepa le phala."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
   }
 ]
