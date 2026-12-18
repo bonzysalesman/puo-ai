@@ -351568,48 +351568,6 @@
     }
   },
   {
-    "entry_id": "st_CAS_M_8a69ee6c",
-    "headword_english": "Munner",
-    "pos": [
-      {
-        "tag": "noun",
-        "full": "Noun"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "mokhon",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "mokhon"
-    ],
-    "morphology": {
-      "root": "mokhon",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_CAS_M_8a69ee6c.sense_1",
-        "definition_en": "mokhon, ‘môpo, t$obotsi ; in a manner it is true, ka nga e ngue ke ‘nete; cv what ma-nner? ka mokhoa o yuang ?",
-        "sesotho_term": [
-          "mokhon"
-        ],
-        "example": "Munner: mokhon, ‘môpo, t$obotsi ; in a manner it is true, ka nga e ngue ke ‘nete; cv what ma-nner? ka mokhoa o yuang ?"
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "st_CAS_M_9ec3e127",
     "headword_english": "Manners",
     "pos": [
@@ -352745,48 +352703,6 @@
     }
   },
   {
-    "entry_id": "st_CAS_M_fa0c9b2e",
-    "headword_english": "Murry",
-    "pos": [
-      {
-        "tag": "verb",
-        "full": "Verb"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "(to give in ma riage ) ho nynlisa",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "(to give in ma riage ) ho nynlisa"
-    ],
-    "morphology": {
-      "root": "(to give in ma riage ) ho nynlisa",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_CAS_M_fa0c9b2e.sense_1",
-        "definition_en": "(to give in ma riage ) ho nynlisa, kop:",
-        "sesotho_term": [
-          "(to give in ma riage ) ho nynlisa"
-        ],
-        "example": "Murry: (to give in ma riage ) ho nynlisa, kop:"
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
     "entry_id": "st_CAS_M_4313eebb",
     "headword_english": "Martyr",
     "pos": [
@@ -352970,7 +352886,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_fa0c9b2e"
+    ]
   },
   {
     "entry_id": "st_CAS_M_879b520b",
@@ -364121,19 +364040,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "(waste land ) naha e sa lengoang",
+        "orthographic": "naha e sa lengoang",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "(waste land ) naha e sa lengoang"
+      "naha e sa lengoang"
     ],
     "morphology": {
       "root": "(waste land ) naha e sa lengoang",
@@ -364143,11 +364063,55 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_04a645fc.sense_1",
-        "definition_en": "(waste land ) naha e sa lengoang, e mpe, @ mohlaka.",
+        "definition_en": "(waste land) naha e sa lengoang, e mpe, e mohlaka.",
         "sesotho_term": [
-          "(waste land ) naha e sa lengoang"
+          "naha e sa lengoang"
         ],
-        "example": "Moor: (waste land ) naha e sa lengoang, e mpe, @ mohlaka."
+        "example": "Moor: (waste land ) naha e sa lengoang, e mpe, @ mohlaka.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P157_785907dd",
+    "headword_english": "Moor",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho emisa sekèpè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho emisa sekèpè"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P157_785907dd.sense_1",
+        "definition_en": "(to moor a ship) ho emisa sekèpè.",
+        "sesotho_term": [
+          "ho emisa sekèpè"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364163,19 +364127,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ho hlônama",
+        "orthographic": "ho hlōnama",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ho hlônama"
+      "ho hlōnama"
     ],
     "morphology": {
       "root": "ho hlônama",
@@ -364185,11 +364150,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_7052059f.sense_1",
-        "definition_en": "ho hlônama.",
+        "definition_en": "ho hlōnama.",
         "sesotho_term": [
-          "ho hlônama"
+          "ho hlōnama"
         ],
-        "example": "Mope: ho hlônama."
+        "example": "Mope: ho hlônama.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364205,19 +364171,20 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ea bobe kapa ea botle ba mekhoa ea mo tho",
+        "orthographic": "ea bobe kapa ea botle ba mekhoa ea mothō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ea bobe kapa ea botle ba mekhoa ea mo tho"
+      "ea bobe kapa ea botle ba mekhoa ea mothō"
     ],
     "morphology": {
       "root": "ea bobe kapa ea botle ba mekhoa ea mo tho",
@@ -364227,11 +364194,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_bf378aa1.sense_1",
-        "definition_en": "ea bobe kapa ea botle ba mekhoa ea mo tho ; e lokileng ; n. thuto.",
+        "definition_en": "ea bobe kapa ea botle ba mekhoa ea mothō; e lōkileng; n. thuto.",
         "sesotho_term": [
-          "ea bobe kapa ea botle ba mekhoa ea mo tho"
+          "ea bobe kapa ea botle ba mekhoa ea mothō"
         ],
-        "example": "Moral: ea bobe kapa ea botle ba mekhoa ea mo tho ; e lokileng ; n. thuto."
+        "example": "Moral: ea bobe kapa ea botle ba mekhoa ea mo tho ; e lokileng ; n. thuto.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364239,7 +364207,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_44e62d27"
+    ]
   },
   {
     "entry_id": "st_CAS_M_6735200d",
@@ -364247,19 +364218,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "botle kapa bobe ba mekhon ea motho",
+        "orthographic": "botle kapa bobe ba mekhoa ea motho",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "botle kapa bobe ba mekhon ea motho"
+      "botle kapa bobe ba mekhoa ea motho"
     ],
     "morphology": {
       "root": "botle kapa bobe ba mekhon ea motho",
@@ -364269,11 +364241,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_6735200d.sense_1",
-        "definition_en": "botle kapa bobe ba mekhon ea motho.",
+        "definition_en": "botle kapa bobe ba mekhoa ea motho.",
         "sesotho_term": [
-          "botle kapa bobe ba mekhon ea motho"
+          "botle kapa bobe ba mekhoa ea motho"
         ],
-        "example": "Morality: botle kapa bobe ba mekhon ea motho."
+        "example": "Morality: botle kapa bobe ba mekhon ea motho.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364289,19 +364262,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "mekhos le litsua-nelo tsa bophelo",
+        "orthographic": "mekhoa le litšuanelo tsa bophelo",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "mekhos le litsua-nelo tsa bophelo"
+      "mekhoa le litšuanelo tsa bophelo"
     ],
     "morphology": {
       "root": "mekhos le litsua-nelo tsa bophelo",
@@ -364311,11 +364285,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_49f49330.sense_1",
-        "definition_en": "mekhos le litsua-nelo tsa bophelo.",
+        "definition_en": "mekhoa le litšuanelo tsa bophelo.",
         "sesotho_term": [
-          "mekhos le litsua-nelo tsa bophelo"
+          "mekhoa le litšuanelo tsa bophelo"
         ],
-        "example": "Morals: mekhos le litsua-nelo tsa bophelo."
+        "example": "Morals: mekhos le litsua-nelo tsa bophelo.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364323,7 +364298,13 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "litšuanelo",
+        "modern": "litšoanelo"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_2277a1d1",
@@ -364332,7 +364313,7 @@
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -364358,7 +364339,8 @@
         "sesotho_term": [
           "mohlaka"
         ],
-        "example": "Morass: mohlaka."
+        "example": "Morass: mohlaka.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364376,7 +364358,8 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -364402,7 +364385,8 @@
         "sesotho_term": [
           "e sa iketlang"
         ],
-        "example": "Morbid: e sa iketlang, mpe."
+        "example": "Morbid: e sa iketlang, mpe.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364412,7 +364396,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_85bec1ff"
+    ]
   },
   {
     "entry_id": "st_CAS_M_1cecefbf",
@@ -364420,7 +364407,8 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -364442,11 +364430,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_1cecefbf.sense_1",
-        "definition_en": "e fetang ; adv. ha-hôlô ho, ho feta, ho e-na le; it exists no more, ha e su le eo; give him much more, mo fe haho-16 hape ; more and more, hape-hape.",
+        "definition_en": "e fetang; adv. hahōlō ho, ho feta, ho e-na le; it exists no more, ha e sa le eo; give him much more, mo fe hahōlō hape; more and more, hape-hape.",
         "sesotho_term": [
           "e fetang"
         ],
-        "example": "More: e fetang ; adv. ha-hôlô ho, ho feta, ho e-na le; it exists no more, ha e su le eo; give him much more, mo fe haho-16 hape ; more and more, hape-hape."
+        "example": "More: e fetang ; adv. ha-hôlô ho, ho feta, ho e-na le; it exists no more, ha e su le eo; give him much more, mo fe haho-16 hape ; more and more, hape-hape.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364462,7 +364451,8 @@
     "pos": [
       {
         "tag": "adverb",
-        "full": "Adverb"
+        "full": "Adverb",
+        "source_tag": "adv."
       }
     ],
     "headword_sesotho": [
@@ -364488,7 +364478,8 @@
         "sesotho_term": [
           "hape"
         ],
-        "example": "Moreover: hape."
+        "example": "Moreover: hape.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364502,23 +364493,24 @@
   },
   {
     "entry_id": "st_CAS_M_f67be553",
-    "headword_english": "Mor",
+    "headword_english": "Morn and morning",
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "and morning",
+        "orthographic": "hōsasa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "and morning"
+      "hōsasa"
     ],
     "morphology": {
       "root": "and morning",
@@ -364528,11 +364520,55 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_f67be553.sense_1",
-        "definition_en": "and morning, n. bôsasa ; karôlô ea pele ea letsatsi; this morning. hosasane ; the early morning, meso. Morning star, n. Mphatlula-tsane",
+        "definition_en": "hōsasa; karōlō ea pele ea letsatsi; this morning, hōsasane; the early morning, meso.",
         "sesotho_term": [
-          "and morning"
+          "hōsasa"
         ],
-        "example": "Mor: and morning, n. bôsasa ; karôlô ea pele ea letsatsi; this morning. hosasane ; the early morning, meso. Morning star, n. Mphatlula-tsane"
+        "example": "Mor: and morning, n. bôsasa ; karôlô ea pele ea letsatsi; this morning. hosasane ; the early morning, meso. Morning star, n. Mphatlula-tsane",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P157_be5d8239",
+    "headword_english": "Morning star",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "Mphatlalatsane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "Mphatlalatsane"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P157_be5d8239.sense_1",
+        "definition_en": "Mphatlalatsane.",
+        "sesotho_term": [
+          "Mphatlalatsane"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364548,19 +364584,20 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "e hlénameng",
+        "orthographic": "e hlōnameng",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "e hlénameng"
+      "e hlōnameng"
     ],
     "morphology": {
       "root": "e hlénameng",
@@ -364570,11 +364607,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_ee8cb5cd.sense_1",
-        "definition_en": "e hlénameng",
+        "definition_en": "e hlōnameng.",
         "sesotho_term": [
-          "e hlénameng"
+          "e hlōnameng"
         ],
-        "example": "Morose: e hlénameng"
+        "example": "Morose: e hlénameng",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364590,19 +364628,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "hdsasane",
+        "orthographic": "hōsasane",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "hdsasane"
+      "hōsasane"
     ],
     "morphology": {
       "root": "hdsasane",
@@ -364612,11 +364651,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_33faca1a.sense_1",
-        "definition_en": "hdsasane, môso ; to morraw, hôsasune, ka",
+        "definition_en": "hōsasane, mōso; to morrow, hōsasane, ka mōso.",
         "sesotho_term": [
-          "hdsasane"
+          "hōsasane"
         ],
-        "example": "Morrow: hdsasane, môso ; to morraw, hôsasune, ka"
+        "example": "Morrow: hdsasane, môso ; to morraw, hôsasune, ka",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364632,19 +364672,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "thathans",
+        "orthographic": "thathana",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "thathans"
+      "thathana"
     ],
     "morphology": {
       "root": "thathans",
@@ -364654,11 +364695,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_724cf050.sense_1",
-        "definition_en": "thathans, sengua-tho.",
+        "definition_en": "thathana, senguathō.",
         "sesotho_term": [
-          "thathans"
+          "thathana"
         ],
-        "example": "Morsel: thathans, sengua-tho."
+        "example": "Morsel: thathans, sengua-tho.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364666,7 +364708,13 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "senguathō",
+        "modern": "sengoathō"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_9faf6faf",
@@ -364674,19 +364722,20 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "( destined to die ) e shuang",
+        "orthographic": "e shuang",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "( destined to die ) e shuang"
+      "e shuang"
     ],
     "morphology": {
       "root": "( destined to die ) e shuang",
@@ -364696,11 +364745,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_9faf6faf.sense_1",
-        "definition_en": "( destined to die ) e shuang; (deadly) e hlahisang lefu, isang ho shueng; n. ea busoang ke lefu.",
+        "definition_en": "(destined to die) e shuang; (deadly) e hlahisang lefu, isang ho shueng; n. ea busoang ke lefu.",
         "sesotho_term": [
-          "( destined to die ) e shuang"
+          "e shuang"
         ],
-        "example": "Mortal: ( destined to die ) e shuang; (deadly) e hlahisang lefu, isang ho shueng; n. ea busoang ke lefu."
+        "example": "Mortal: ( destined to die ) e shuang; (deadly) e hlahisang lefu, isang ho shueng; n. ea busoang ke lefu.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364708,7 +364758,17 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "shuang",
+        "modern": "shoang"
+      },
+      {
+        "printed": "shueng",
+        "modern": "shoeng"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_39e3b359",
@@ -364716,19 +364776,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "(a cement) serè-tsè se lubiloeng",
+        "orthographic": "serètsè se lubiloeng",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "(a cement) serè-tsè se lubiloeng"
+      "serètsè se lubiloeng"
     ],
     "morphology": {
       "root": "(a cement) serè-tsè se lubiloeng",
@@ -364738,11 +364799,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_39e3b359.sense_1",
-        "definition_en": "(a cement) serè-tsè se lubiloeng.",
+        "definition_en": "(a cement) serètsè se lubiloeng.",
         "sesotho_term": [
-          "(a cement) serè-tsè se lubiloeng"
+          "serètsè se lubiloeng"
         ],
-        "example": "Mortar: (a cement) serè-tsè se lubiloeng."
+        "example": "Mortar: (a cement) serè-tsè se lubiloeng.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364753,24 +364815,74 @@
     }
   },
   {
-    "entry_id": "st_CAS_M_4bd706e5",
-    "headword_english": "Mortify",
+    "entry_id": "st_CAS_P157_8b542f75",
+    "headword_english": "Mortar",
     "pos": [
       {
-        "tag": "verb",
-        "full": "Verb"
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "(to subdue) ho shuésa",
+        "orthographic": "pitsa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "(to subdue) ho shuésa"
+      "pitsa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P157_8b542f75.sense_1",
+        "definition_en": "(a vessel) pitsa (ea ho thulanya lihlare ho li tsuakanya).",
+        "sesotho_term": [
+          "pitsa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "tsuakanya",
+        "modern": "tsoakanya"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_M_4bd706e5",
+    "headword_english": "Mortify",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho shuésa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho shuésa"
     ],
     "morphology": {
       "root": "(to subdue) ho shuésa",
@@ -364780,11 +364892,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_4bd706e5.sense_1",
-        "definition_en": "(to subdue) ho shuésa, thapisa, suabisa ; (to become corrupt ) ho bola, senyeha ; (to be sub. dued ) ho suaba, ho ko-kohèla.",
+        "definition_en": "(to subdue) ho shuésa, thapisa, suabisa; (to become corrupt) ho bōla, senyeha; (to be subdued) ho suaba, ho kokobèla.",
         "sesotho_term": [
-          "(to subdue) ho shuésa"
+          "ho shuésa"
         ],
-        "example": "Mortify: (to subdue) ho shuésa, thapisa, suabisa ; (to become corrupt ) ho bola, senyeha ; (to be sub. dued ) ho suaba, ho ko-kohèla."
+        "example": "Mortify: (to subdue) ho shuésa, thapisa, suabisa ; (to become corrupt ) ho bola, senyeha ; (to be sub. dued ) ho suaba, ho ko-kohèla.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364792,7 +364905,21 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "shuésa",
+        "modern": "shoesa"
+      },
+      {
+        "printed": "suabisa",
+        "modern": "soabisa"
+      },
+      {
+        "printed": "suaba",
+        "modern": "soaba"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_5861a627",
@@ -364800,19 +364927,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "mothd oa thuto ea Mahomede",
+        "orthographic": "mothō oa thuto ea Mahomede",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "mothd oa thuto ea Mahomede"
+      "mothō oa thuto ea Mahomede"
     ],
     "morphology": {
       "root": "mothd oa thuto ea Mahomede",
@@ -364822,11 +364950,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_5861a627.sense_1",
-        "definition_en": "mothd oa thuto ea Mahomede.",
+        "definition_en": "mothō oa thuto ea Mahomede.",
         "sesotho_term": [
-          "mothd oa thuto ea Mahomede"
+          "mothō oa thuto ea Mahomede"
         ],
-        "example": "Moslem: mothd oa thuto ea Mahomede."
+        "example": "Moslem: mothd oa thuto ea Mahomede.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364842,19 +364971,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ntlô ea thapelo ea ba-Mahomede",
+        "orthographic": "ntlō ea thapelo ea ba-Mahomede",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ntlô ea thapelo ea ba-Mahomede"
+      "ntlō ea thapelo ea ba-Mahomede"
     ],
     "morphology": {
       "root": "ntlô ea thapelo ea ba-Mahomede",
@@ -364864,11 +364994,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_8729f780.sense_1",
-        "definition_en": "ntlô ea thapelo ea ba-Mahomede.",
+        "definition_en": "ntlō ea thapelo ea ba-Mahomede.",
         "sesotho_term": [
-          "ntlô ea thapelo ea ba-Mahomede"
+          "ntlō ea thapelo ea ba-Mahomede"
         ],
-        "example": "Mosque: ntlô ea thapelo ea ba-Mahomede."
+        "example": "Mosque: ntlô ea thapelo ea ba-Mahomede.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364884,7 +365015,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -364910,7 +365042,8 @@
         "sesotho_term": [
           "monoang"
         ],
-        "example": "Mosquito: monoang."
+        "example": "Mosquito: monoang.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364926,7 +365059,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -364948,11 +365082,55 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_a4858836.sense_1",
-        "definition_en": "boriba, boléle. Most, »dj. hahdlo; n. bohôlô bo fetisang ; adv. haho-lo-hdlo.",
+        "definition_en": "boriba, bolèlè.",
         "sesotho_term": [
           "boriba"
         ],
-        "example": "Moss: boriba, boléle. Most, »dj. hahdlo; n. bohôlô bo fetisang ; adv. haho-lo-hdlo."
+        "example": "Moss: boriba, boléle. Most, »dj. hahdlo; n. bohôlô bo fetisang ; adv. haho-lo-hdlo.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P157_77ae9396",
+    "headword_english": "Most",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "hahōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "hahōlō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P157_77ae9396.sense_1",
+        "definition_en": "hahōlō; n. bohōlō bo fetisang; adv. hahōlō-hōlō.",
+        "sesotho_term": [
+          "hahōlō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -364968,19 +365146,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "nthoanyuna e nye-nyane hehdld-héld",
+        "orthographic": "nthoanyana e nyenyane hahōlō-hōlō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "nthoanyuna e nye-nyane hehdld-héld"
+      "nthoanyana e nyenyane hahōlō-hōlō"
     ],
     "morphology": {
       "root": "nthoanyuna e nye-nyane hehdld-héld",
@@ -364990,11 +365169,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_b8e57620.sense_1",
-        "definition_en": "nthoanyuna e nye-nyane hehdld-héld.",
+        "definition_en": "nthoanyana e nyenyane hahōlō-hōlō.",
         "sesotho_term": [
-          "nthoanyuna e nye-nyane hehdld-héld"
+          "nthoanyana e nyenyane hahōlō-hōlō"
         ],
-        "example": "Mote: nthoanyuna e nye-nyane hehdld-héld."
+        "example": "Mote: nthoanyuna e nye-nyane hehdld-héld.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -365010,19 +365190,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "täuèlé",
+        "orthographic": "tšuèlè",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "täuèlé"
+      "tšuèlè"
     ],
     "morphology": {
       "root": "täuèlé",
@@ -365032,11 +365213,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_eaf5ecc0.sense_1",
-        "definition_en": "täuèlé.",
+        "definition_en": "tšuèlè.",
         "sesotho_term": [
-          "täuèlé"
+          "tšuèlè"
         ],
-        "example": "Moth: täuèlé."
+        "example": "Moth: täuèlé.",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -365044,7 +365226,13 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "tšuèlè",
+        "modern": "tšoele"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_29730f97",
@@ -365052,19 +365240,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "‘m'a motho",
+        "orthographic": "'m'a motho",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "‘m'a motho"
+      "'m'a motho"
     ],
     "morphology": {
       "root": "‘m'a motho",
@@ -365074,11 +365263,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_29730f97.sense_1",
-        "definition_en": "‘m'a motho; my mother, ’md; your mo. ther, ‘m'ao ('mé-oa-hao) ;",
+        "definition_en": "'m'a motho; my mother, 'mè; your mother, 'm'ao ('mè-oa-hao); their mother, 'm'a bona, etc.",
         "sesotho_term": [
-          "‘m'a motho"
+          "'m'a motho"
         ],
-        "example": "Mother: ‘m'a motho; my mother, ’md; your mo. ther, ‘m'ao ('mé-oa-hao) ;"
+        "example": "Mother: ‘m'a motho; my mother, ’md; your mo. ther, ‘m'ao ('mé-oa-hao) ;",
+        "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
     ],
     "thesaurus": {
@@ -365088,49 +365278,10 @@
       "synonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_CAS_M_44e62d27",
-    "headword_english": "Moraly",
-    "pos": [
-      {
-        "tag": "adjective",
-        "full": "Adjective"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "ea bobe kapa ea botle ba meklioa ea nio tlio",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "ea bobe kapa ea botle ba meklioa ea nio tlio"
-    ],
-    "morphology": {
-      "root": "ea bobe kapa ea botle ba meklioa ea nio tlio",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
     },
-    "senses": [
-      {
-        "sense_id": "st_CAS_M_44e62d27.sense_1",
-        "definition_en": "ea bobe kapa ea botle ba meklioa ea nio tlio ; e lokileug ; ii. thuto. yfnialitij, n. botle kapa bobe ba mekhoa ea njotho.",
-        "sesotho_term": [
-          "ea bobe kapa ea botle ba meklioa ea nio tlio"
-        ],
-        "example": "Moraly: ea bobe kapa ea botle ba meklioa ea nio tlio ; e lokileug ; ii. thuto. yfnialitij, n. botle kapa bobe ba mekhoa ea njotho."
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
+    "merged_from": [
+      "st_CAS_M_54d44cbe"
+    ]
   },
   {
     "entry_id": "st_CAS_P147_632a6e1d",
@@ -365179,24 +365330,24 @@
   },
   {
     "entry_id": "st_CAS_M_11fd8c83",
-    "headword_english": "Mother-i",
+    "headword_english": "Mother-in-law",
     "pos": [
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "law",
+        "orthographic": "mohoehali",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "law"
+      "mohoehali"
     ],
     "morphology": {
       "root": "law",
@@ -365206,11 +365357,55 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_11fd8c83.sense_1",
-        "definition_en": "law, n. mohoehali Motherless, dj. e timele. tsoeng ke ’m'a eona.",
+        "definition_en": "mohoehali.",
         "sesotho_term": [
-          "law"
+          "mohoehali"
         ],
-        "example": "Mother-i: law, n. mohoehali Motherless, dj. e timele. tsoeng ke ’m'a eona."
+        "example": "Mother-i: law, n. mohoehali Motherless, dj. e timele. tsoeng ke ’m'a eona.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P158_1819cee3",
+    "headword_english": "Motherless",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e timeletsoeng ke 'm'a eona",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e timeletsoeng ke 'm'a eona"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P158_1819cee3.sense_1",
+        "definition_en": "e timeletsoeng ke 'm'a eona.",
+        "sesotho_term": [
+          "e timeletsoeng ke 'm'a eona"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365226,7 +365421,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -365248,11 +365444,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_a31dc005.sense_1",
-        "definition_en": "motsamao, ho tsa maea.",
+        "definition_en": "motsamao, ho tsamaea.",
         "sesotho_term": [
           "motsamao"
         ],
-        "example": "Motion: motsamao, ho tsa maea."
+        "example": "Motion: motsamao, ho tsa maea.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365270,7 +365467,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -365292,11 +365490,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_047009ea.sense_1",
-        "definition_en": "lebaka, sesôsa. Motley, adj e mebala bala.",
+        "definition_en": "lebaka, sesōsa.",
         "sesotho_term": [
           "lebaka"
         ],
-        "example": "Motive: lebaka, sesôsa. Motley, adj e mebala bala."
+        "example": "Motive: lebaka, sesôsa. Motley, adj e mebala bala.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365310,12 +365509,56 @@
     }
   },
   {
+    "entry_id": "st_CAS_P158_684f3d9c",
+    "headword_english": "Motley",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e mebala bala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e mebala bala"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P158_684f3d9c.sense_1",
+        "definition_en": "e mebala bala.",
+        "sesotho_term": [
+          "e mebala bala"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
     "entry_id": "st_CAS_M_e284fa39",
     "headword_english": "Mottled",
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -365341,7 +365584,8 @@
         "sesotho_term": [
           "e matheba"
         ],
-        "example": "Mottled: e matheba."
+        "example": "Mottled: e matheba.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365358,19 +365602,19 @@
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lepecho",
+        "orthographic": "lepechō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lepecho"
+      "lepechō"
     ],
     "morphology": {
       "root": "lepecho",
@@ -365380,11 +365624,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_728fb3bd.sense_1",
-        "definition_en": "lepecho.",
+        "definition_en": "lepechō.",
         "sesotho_term": [
-          "lepecho"
+          "lepechō"
         ],
-        "example": "Motto: lepecho."
+        "example": "Motto: lepecho.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365400,19 +365645,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "(earth) mobu « motle",
+        "orthographic": "mobu o motle",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "(earth) mobu « motle"
+      "mobu o motle"
     ],
     "morphology": {
       "root": "(earth) mobu « motle",
@@ -365422,12 +365668,98 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_5f7894ed.sense_1",
-        "definition_en": "(earth) mobu « motle, o bonolo, oa he lema meroho.",
+        "definition_en": "(earth) mobu o motle, o bonolo, oa ho lema meroho.",
         "sesotho_term": [
-          "(earth) mobu « motle",
-          "mobung"
+          "mobu o motle"
         ],
-        "example": "Mould: (earth) mobu « motle, o bonolo, oa he lema meroho."
+        "example": "Mould: (earth) mobu « motle, o bonolo, oa he lema meroho.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P158_efe3b18e",
+    "headword_english": "Mould",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho foroma",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho foroma"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P158_efe3b18e.sense_1",
+        "definition_en": "(to cast) ho foroma, chata, bōpa; n. foromo.",
+        "sesotho_term": [
+          "ho foroma"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P158_17732565",
+    "headword_english": "Mould",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho bola",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho bola"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P158_17732565.sense_1",
+        "definition_en": "(to become mouldy) ho bola, senella, pherehlana, puta.",
+        "sesotho_term": [
+          "ho bola"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365443,7 +365775,8 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -365465,11 +365798,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_de9162e9.sense_1",
-        "definition_en": "e bolileng, pu: tileng.",
+        "definition_en": "e bolileng, putileng.",
         "sesotho_term": [
           "e bolileng"
         ],
-        "example": "Mouldy: e bolileng, pu: tileng."
+        "example": "Mouldy: e bolileng, pu: tileng.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365485,19 +365819,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ho süla",
+        "orthographic": "ho sōla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ho süla"
+      "ho sōla"
     ],
     "morphology": {
       "root": "ho süla",
@@ -365507,11 +365842,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_2140375f.sense_1",
-        "definition_en": "ho süla.",
+        "definition_en": "ho sōla.",
         "sesotho_term": [
-          "ho süla"
+          "ho sōla"
         ],
-        "example": "Moult: ho süla."
+        "example": "Moult: ho süla.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365527,7 +365863,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -365549,11 +365886,57 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_66caf148.sense_1",
-        "definition_en": "tutulu, setika. Mount, and mountain, à. tha-ba, lelôti; a mountain range, malôti a koloka. neng.",
+        "definition_en": "tutulu, sefika.",
         "sesotho_term": [
           "tutulu"
         ],
-        "example": "Mound: tutulu, setika. Mount, and mountain, à. tha-ba, lelôti; a mountain range, malôti a koloka. neng."
+        "example": "Mound: tutulu, setika. Mount, and mountain, à. tha-ba, lelôti; a mountain range, malôti a koloka. neng.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P158_13fc1bcc",
+    "headword_english": "Mount and mountain",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "thaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "thaba"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P158_13fc1bcc.sense_1",
+        "definition_en": "thaba, lelōti; a mountain range, malōti a kolokaneng.",
+        "sesotho_term": [
+          "thaba"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.158",
+        "example": "The artist was painting the mountain beautifully.",
+        "example_sesotho": "Artist (moetsi oa litšoantšo) o ne a taka thaba hantle."
       }
     ],
     "thesaurus": {
@@ -365569,19 +365952,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "(to uscend) ho hloa",
+        "orthographic": "ho hloa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "(to uscend) ho hloa"
+      "ho hloa"
     ],
     "morphology": {
       "root": "(to uscend) ho hloa",
@@ -365591,11 +365975,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_7a103162.sense_1",
-        "definition_en": "(to uscend) ho hloa, nyéloha, phahama; ( to raise) ho phahami-sa; (fo mount a horse ) ho kalla, palama; ( procure a horse) ho ba-",
+        "definition_en": "(to ascend) ho hloa, nyōlōha, phahama; (to raise) ho phahamisa; (to mount a horse) ho kalla, palama; (to procure a horse) ho batlela e mong pèrè.",
         "sesotho_term": [
-          "(to uscend) ho hloa"
+          "ho hloa"
         ],
-        "example": "Mount: (to uscend) ho hloa, nyéloha, phahama; ( to raise) ho phahami-sa; (fo mount a horse ) ho kalla, palama; ( procure a horse) ho ba-"
+        "example": "Mount: (to uscend) ho hloa, nyéloha, phahama; ( to raise) ho phahami-sa; (fo mount a horse ) ho kalla, palama; ( procure a horse) ho ba-",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365612,19 +365997,19 @@
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ea phelang | malôting. Mountainous",
+        "orthographic": "ea phelang malōting",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ea phelang | malôting. Mountainous"
+      "ea phelang malōting"
     ],
     "morphology": {
       "root": "ea phelang | malôting. Mountainous",
@@ -365634,11 +366019,55 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_2c9c41ef.sense_1",
-        "definition_en": "ea phelang | malôting. Mountainous, n. e lithaba.",
+        "definition_en": "ea phelang malōting.",
         "sesotho_term": [
-          "ea phelang | malôting. Mountainous"
+          "ea phelang malōting"
         ],
-        "example": "Mountaineer: ea phelang | malôting. Mountainous, n. e lithaba."
+        "example": "Mountaineer: ea phelang | malôting. Mountainous, n. e lithaba.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P158_b6c0934a",
+    "headword_english": "Mountainous",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e lithaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e lithaba"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P158_b6c0934a.sense_1",
+        "definition_en": "e lithaba.",
+        "sesotho_term": [
+          "e lithaba"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365654,19 +366083,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ho Na",
+        "orthographic": "ho lla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ho Na"
+      "ho lla"
     ],
     "morphology": {
       "root": "ho Na",
@@ -365676,11 +366106,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_570f013f.sense_1",
-        "definition_en": "ho Na, lula ka bo-fifi, ho Hela.",
+        "definition_en": "ho lla, lula ka bofifi, ho llela.",
         "sesotho_term": [
-          "ho Na"
+          "ho lla"
         ],
-        "example": "Mourn: ho Na, lula ka bo-fifi, ho Hela."
+        "example": "Mourn: ho Na, lula ka bo-fifi, ho Hela.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365696,7 +366127,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -365722,7 +366154,8 @@
         "sesotho_term": [
           "bofifi"
         ],
-        "example": "Mourning: bofifi, liaparo tsa bofifi, lillo, malla."
+        "example": "Mourning: bofifi, liaparo tsa bofifi, lillo, malla.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365738,7 +366171,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -365760,11 +366194,62 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_35522b72.sense_1",
-        "definition_en": "tuèba, lephôh.",
+        "definition_en": "tuèba, lephōhō.",
         "sesotho_term": [
           "tuèba"
         ],
-        "example": "Mouse: tuèba, lephôh."
+        "example": "Mouse: tuèba, lephôh.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "tuèba",
+        "modern": "toeba"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_M_b9df1c98",
+    "headword_english": "Moustaches",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "litelu tse holim'a molomo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "litelu tse holim'a molomo"
+    ],
+    "morphology": {
+      "root": "plur. litelu tse holim’a molomo. > Mouth",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_b9df1c98.sense_1",
+        "definition_en": "plur. litelu tse holim'a molomo.",
+        "sesotho_term": [
+          "litelu tse holim'a molomo"
+        ],
+        "example": "Moustaches: plur. litelu tse holim’a molomo. > Mouth, n. molomo. > Mouth and foot disease, n. mokaka. Mouthful, n mothamo, se ka tlatsang molomo.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365775,40 +366260,82 @@
     }
   },
   {
-    "entry_id": "st_CAS_M_b9df1c98",
-    "headword_english": "Moustaches",
+    "entry_id": "st_CAS_P158_daf34257",
+    "headword_english": "Mouth",
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "plur. litelu tse holim’a molomo. > Mouth",
+        "orthographic": "molomo",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "plur. litelu tse holim’a molomo. > Mouth"
+      "molomo"
     ],
     "morphology": {
-      "root": "plur. litelu tse holim’a molomo. > Mouth",
-      "derivation": "Historical Entry",
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
       "noun_class": "unknown"
     },
     "senses": [
       {
-        "sense_id": "st_CAS_M_b9df1c98.sense_1",
-        "definition_en": "plur. litelu tse holim’a molomo. > Mouth, n. molomo. > Mouth and foot disease, n. mokaka. Mouthful, n mothamo, se ka tlatsang molomo.",
+        "sense_id": "st_CAS_P158_daf34257.sense_1",
+        "definition_en": "molomo.",
         "sesotho_term": [
-          "plur. litelu tse holim’a molomo. > Mouth",
-          "molomong",
-          "melomong"
+          "molomo"
         ],
-        "example": "Moustaches: plur. litelu tse holim’a molomo. > Mouth, n. molomo. > Mouth and foot disease, n. mokaka. Mouthful, n mothamo, se ka tlatsang molomo."
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P158_093bbe6a",
+    "headword_english": "Mouth and foot disease",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mokaka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mokaka"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P158_093bbe6a.sense_1",
+        "definition_en": "mokaka.",
+        "sesotho_term": [
+          "mokaka"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365824,19 +366351,20 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "e ka tlôsoang",
+        "orthographic": "e ka tlōsoang",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "e ka tlôsoang"
+      "e ka tlōsoang"
     ],
     "morphology": {
       "root": "e ka tlôsoang",
@@ -365846,11 +366374,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_464469c0.sense_1",
-        "definition_en": "e ka tlôsoang, | ka sisingoang. Move, v. ( to carry or convey ) ho tlosa, phahla, suthisu, suebehla; (to arouse, affect, persuade ) ho sisi. nya, susumetsa; (to change one's residence) ho | tloha, sutha, falla; fo | be moved, ho sisa pelô, ( perama.",
+        "definition_en": "e ka tlōsoang, ka sisingoang.",
         "sesotho_term": [
-          "e ka tlôsoang"
+          "e ka tlōsoang"
         ],
-        "example": "Movable: e ka tlôsoang, | ka sisingoang. Move, v. ( to carry or convey ) ho tlosa, phahla, suthisu, suebehla; (to arouse, affect, persuade ) ho sisi. nya, susumetsa; (to change one's residence) ho | tloha, sutha, falla; fo | be moved, ho sisa pelô, ( perama."
+        "example": "Movable: e ka tlôsoang, | ka sisingoang. Move, v. ( to carry or convey ) ho tlosa, phahla, suthisu, suebehla; (to arouse, affect, persuade ) ho sisi. nya, susumetsa; (to change one's residence) ho | tloha, sutha, falla; fo | be moved, ho sisa pelô, ( perama.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365867,7 +366396,7 @@
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -365889,12 +366418,13 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_057738a1.sense_1",
-        "definition_en": "ho tsamaea, ho | sisinyeha. Mow, v. ho héla yoang; n. | setha sa yoang bo he. tsoeng. . Much, adj e khélo, ngata, te-lele; adv. hah6lô, ha-",
+        "definition_en": "ho tsamaea, ho sisinyeha.",
         "sesotho_term": [
           "ho tsamaea",
           "tsamaee"
         ],
-        "example": "Movement: ho tsamaea, ho | sisinyeha. Mow, v. ho héla yoang; n. | setha sa yoang bo he. tsoeng. . Much, adj e khélo, ngata, te-lele; adv. hah6lô, ha-"
+        "example": "Movement: ho tsamaea, ho | sisinyeha. Mow, v. ho héla yoang; n. | setha sa yoang bo he. tsoeng. . Much, adj e khélo, ngata, te-lele; adv. hah6lô, ha-",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365911,7 +366441,7 @@
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -365937,7 +366467,8 @@
         "sesotho_term": [
           "mothamo"
         ],
-        "example": "Mouthful: mothamo, se ka tlatsang molomo."
+        "example": "Mouthful: mothamo, se ka tlatsang molomo.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365953,19 +366484,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "( to carry or convey ) ho tlosa",
+        "orthographic": "ho tlosa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "( to carry or convey ) ho tlosa"
+      "ho tlosa"
     ],
     "morphology": {
       "root": "( to carry or convey ) ho tlosa",
@@ -365975,11 +366507,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_58ab8256.sense_1",
-        "definition_en": "( to carry or convey ) ho tlosa, pbabia, sutblsa, suebebla ; ( to arouse, affect, persuade ) ho sisi* nya, susumetsa; (to clionqe one's residence) ho tloha, sufcha, falla ; to be moved, ho sisa peld, perama.",
+        "definition_en": "(to carry or convey) ho tlosa, phahla, suthisa, suebehla; (to arouse, affect, persuade) ho sisinya, susumetsa; (to change one's residence) ho tloha, sutha, falla; to be moved, ho sisa pelō, perama.",
         "sesotho_term": [
-          "( to carry or convey ) ho tlosa"
+          "ho tlosa"
         ],
-        "example": "Move: ( to carry or convey ) ho tlosa, pbabia, sutblsa, suebebla ; ( to arouse, affect, persuade ) ho sisi* nya, susumetsa; (to clionqe one's residence) ho tloha, sufcha, falla ; to be moved, ho sisa peld, perama."
+        "example": "Move: ( to carry or convey ) ho tlosa, pbabia, sutblsa, suebebla ; ( to arouse, affect, persuade ) ho sisi* nya, susumetsa; (to clionqe one's residence) ho tloha, sufcha, falla ; to be moved, ho sisa peld, perama.",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
       }
     ],
     "thesaurus": {
@@ -365987,7 +366520,13 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "suebehla",
+        "modern": "soebehla"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_cdf53deb",
@@ -365995,19 +366534,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "bo bela yoang",
+        "orthographic": "ho hèla yoang",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "bo bela yoang"
+      "ho hèla yoang"
     ],
     "morphology": {
       "root": "bo bela yoang",
@@ -366017,11 +366557,63 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_cdf53deb.sense_1",
-        "definition_en": "bo bela yoang ; n. setha sa yoang bo be-isoeiig. Much, adj e kbolo, ngata, te-lele : sidv. hah old, ha-",
+        "definition_en": "ho hèla yoang; n. setha sa yoang bo hetsoeng.",
         "sesotho_term": [
-          "bo bela yoang"
+          "ho hèla yoang"
         ],
-        "example": "Mow: bo bela yoang ; n. setha sa yoang bo be-isoeiig. Much, adj e kbolo, ngata, te-lele : sidv. hah old, ha-"
+        "example": "Mow: bo bela yoang ; n. setha sa yoang bo be-isoeiig. Much, adj e kbolo, ngata, te-lele : sidv. hah old, ha-",
+        "gloss_source": "Casalis, read from the page image, PDF p.158"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "yoang",
+        "modern": "joang"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P158_46960a47",
+    "headword_english": "Much",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e khōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e khōlō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P158_46960a47.sense_1",
+        "definition_en": "e khōlō, ngata, telele; adv. hahōlō, hangata; n. bohōlō, bongata; too much, hahōlō, ho feta tekanyo; so much, hakana, hakalo; how much? hakae? ho le hokae? to make much of, ho hlonepha.",
+        "sesotho_term": [
+          "e khōlō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.158",
+        "example": "...from the river of Egypt to the great river...",
+        "example_sesotho": "...ho nka nōkeng ea Egepeta ho isa nōkeng e khōlō..."
       }
     ],
     "thesaurus": {
@@ -366037,19 +366629,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "serétse",
+        "orthographic": "serètsè",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "serétse"
+      "serètsè"
     ],
     "morphology": {
       "root": "serétse",
@@ -366059,11 +366652,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_f6739721.sense_1",
-        "definition_en": "serétse, mobu o metsi, qhafutso ; te walk in the mud, ho khotlèla. Muddle, x. ho luka, fapanya, tsuakanya; n molube-lube.",
+        "definition_en": "serètsè, mobu o metsi, qhafutso; to walk in the mud, ho khotlèla.",
         "sesotho_term": [
-          "serétse"
+          "serètsè"
         ],
-        "example": "Mud: serétse, mobu o metsi, qhafutso ; te walk in the mud, ho khotlèla. Muddle, x. ho luka, fapanya, tsuakanya; n molube-lube."
+        "example": "Mud: serétse, mobu o metsi, qhafutso ; te walk in the mud, ho khotlèla. Muddle, x. ho luka, fapanya, tsuakanya; n molube-lube.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366074,24 +366668,74 @@
     }
   },
   {
-    "entry_id": "st_CAS_M_dea8244c",
-    "headword_english": "Muddy",
+    "entry_id": "st_CAS_P159_820152fb",
+    "headword_english": "Muddle",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective"
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "e serètsè. e litsi-la",
+        "orthographic": "ho luka",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "e serètsè. e litsi-la"
+      "ho luka"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P159_820152fb.sense_1",
+        "definition_en": "ho luka, fapanya, tsuakanya; n. molubelube.",
+        "sesotho_term": [
+          "ho luka"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "tsuakanya",
+        "modern": "tsoakanya"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_M_dea8244c",
+    "headword_english": "Muddy",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e serètsè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e serètsè"
     ],
     "morphology": {
       "root": "e serètsè. e litsi-la",
@@ -366101,11 +366745,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_dea8244c.sense_1",
-        "definition_en": "e serètsè. e litsi-la, e mpe.",
+        "definition_en": "e serètsè, e litšila, e mpe.",
         "sesotho_term": [
-          "e serètsè. e litsi-la"
+          "e serètsè"
         ],
-        "example": "Muddy: e serètsè. e litsi-la, e mpe."
+        "example": "Muddy: e serètsè. e litsi-la, e mpe.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366117,11 +366762,12 @@
   },
   {
     "entry_id": "st_CAS_M_d6794f4b",
-    "headword_english": "Mujiler",
+    "headword_english": "Muffler",
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -366147,7 +366793,8 @@
         "sesotho_term": [
           "sekhafo"
         ],
-        "example": "Mujiler: sekhafo."
+        "example": "Mujiler: sekhafo.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366163,19 +366810,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "senôelo",
+        "orthographic": "senōelo",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "senôelo"
+      "senōelo"
     ],
     "morphology": {
       "root": "senôelo",
@@ -366185,13 +366833,14 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_06384972.sense_1",
-        "definition_en": "senôelo, lebekere.",
+        "definition_en": "senōelo, lebekere.",
         "sesotho_term": [
-          "senôelo",
+          "senōelo",
           "senoelo",
           "senoelong"
         ],
-        "example": "Mug: senôelo, lebekere."
+        "example": "Mug: senôelo, lebekere.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366207,19 +366856,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "mondkotsuai oa banna",
+        "orthographic": "monōkotšuai oa banna",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "mondkotsuai oa banna"
+      "monōkotšuai oa banna"
     ],
     "morphology": {
       "root": "mondkotsuai oa banna",
@@ -366229,11 +366879,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_839cec50.sense_1",
-        "definition_en": "mondkotsuai oa banna.",
+        "definition_en": "monōkotšuai oa banna.",
         "sesotho_term": [
-          "mondkotsuai oa banna"
+          "monōkotšuai oa banna"
         ],
-        "example": "Mulberry: mondkotsuai oa banna."
+        "example": "Mulberry: mondkotsuai oa banna.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366241,7 +366892,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "monōkotšuai",
+        "modern": "monokotšoai"
+      }
+    ],
+    "merged_from": [
+      "st_CAS_M_b461746e"
+    ]
   },
   {
     "entry_id": "st_CAS_M_3abc551c",
@@ -366249,19 +366909,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "malete",
+        "orthographic": "molete",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "malete"
+      "molete"
     ],
     "morphology": {
       "root": "malete",
@@ -366271,11 +366932,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_3abc551c.sense_1",
-        "definition_en": "malete.",
+        "definition_en": "molete.",
         "sesotho_term": [
-          "malete"
+          "molete"
         ],
-        "example": "Mule: malete."
+        "example": "Mule: malete.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366291,7 +366953,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -366317,7 +366980,8 @@
         "sesotho_term": [
           "katiso"
         ],
-        "example": "Multiplication: katiso."
+        "example": "Multiplication: katiso.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366327,7 +366991,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_46ecae89"
+    ]
   },
   {
     "entry_id": "st_CAS_M_05938b42",
@@ -366335,19 +367002,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "(to add to) ho atisa",
+        "orthographic": "ho atisa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "(to add to) ho atisa"
+      "ho atisa"
     ],
     "morphology": {
       "root": "(to add to) ho atisa",
@@ -366357,11 +367025,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_05938b42.sense_1",
-        "definition_en": "(to add to) ho atisa, anafatsa, ngatata-tea, phaella; (to grow in number ) ho ata, ato-léha, anafala, ngatafala",
+        "definition_en": "(to add to) ho atisa, anafatsa, ngatafatsa, phaella; (to grow in number) ho ata, atolōha, anafala, ngatafala.",
         "sesotho_term": [
-          "(to add to) ho atisa"
+          "ho atisa"
         ],
-        "example": "Multiply: (to add to) ho atisa, anafatsa, ngatata-tea, phaella; (to grow in number ) ho ata, ato-léha, anafala, ngatafala"
+        "example": "Multiply: (to add to) ho atisa, anafatsa, ngatata-tea, phaella; (to grow in number ) ho ata, ato-léha, anafala, ngatafala",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366377,7 +367046,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -366399,11 +367069,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_5f2ee775.sense_1",
-        "definition_en": "bongata, letsué-lé, boieaue, melilima",
+        "definition_en": "bongata, letšuélé, boieane, melilima.",
         "sesotho_term": [
           "bongata"
         ],
-        "example": "Multitude: bongata, letsué-lé, boieaue, melilima"
+        "example": "Multitude: bongata, letsué-lé, boieaue, melilima",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366411,7 +367082,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "letšuélé",
+        "modern": "letšoele"
+      }
+    ],
+    "merged_from": [
+      "st_CAS_M_640084b2"
+    ]
   },
   {
     "entry_id": "st_CAS_M_08709433",
@@ -366419,19 +367099,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ho mokônvetsa",
+        "orthographic": "ho mokōnyetsa",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ho mokônvetsa"
+      "ho mokōnyetsa"
     ],
     "morphology": {
       "root": "ho mokônvetsa",
@@ -366441,11 +367122,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_08709433.sense_1",
-        "definition_en": "ho mokônvetsa",
+        "definition_en": "ho mokōnyetsa.",
         "sesotho_term": [
-          "ho mokônvetsa"
+          "ho mokōnyetsa"
         ],
-        "example": "Mumble: ho mokônvetsa"
+        "example": "Mumble: ho mokônvetsa",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366453,7 +367135,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_6d932cd0"
+    ]
   },
   {
     "entry_id": "st_CAS_M_42532a92",
@@ -366461,19 +367146,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "setopo sa motho se hdlokiloeng ka linôko",
+        "orthographic": "setōpō sa mothō se bōlōkiloeng ka linōkō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "setopo sa motho se hdlokiloeng ka linôko"
+      "setōpō sa mothō se bōlōkiloeng ka linōkō"
     ],
     "morphology": {
       "root": "setopo sa motho se hdlokiloeng ka linôko",
@@ -366483,11 +367169,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_42532a92.sense_1",
-        "definition_en": "setopo sa motho se hdlokiloeng ka linôko",
+        "definition_en": "setōpō sa mothō se bōlōkiloeng ka linōkō.",
         "sesotho_term": [
-          "setopo sa motho se hdlokiloeng ka linôko"
+          "setōpō sa mothō se bōlōkiloeng ka linōkō"
         ],
-        "example": "Mummy: setopo sa motho se hdlokiloeng ka linôko"
+        "example": "Mummy: setopo sa motho se hdlokiloeng ka linôko",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366503,7 +367190,8 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
@@ -366529,7 +367217,8 @@
         "sesotho_term": [
           "ho bebenya"
         ],
-        "example": "Mump: ho bebenya."
+        "example": "Mump: ho bebenya.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366545,19 +367234,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "plur. litemetoaue",
+        "orthographic": "litemetoane",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "plur. litemetoaue"
+      "litemetoane"
     ],
     "morphology": {
       "root": "plur. litemetoaue",
@@ -366567,11 +367257,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_9e4a6891.sense_1",
-        "definition_en": "plur. litemetoaue.",
+        "definition_en": "plur. litemetoane.",
         "sesotho_term": [
-          "plur. litemetoaue"
+          "litemetoane"
         ],
-        "example": "Mumps: plur. litemetoaue."
+        "example": "Mumps: plur. litemetoaue.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366587,19 +367278,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ho qhôba mothu-",
+        "orthographic": "ho qhōba mothamo",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ho qhôba mothu-"
+      "ho qhōba mothamo"
     ],
     "morphology": {
       "root": "ho qhôba mothu-",
@@ -366609,11 +367301,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_f1144f4f.sense_1",
-        "definition_en": "ho qhôba mothu-",
+        "definition_en": "ho qhōba mothamo, hlafuna.",
         "sesotho_term": [
-          "ho qhôba mothu-"
+          "ho qhōba mothamo"
         ],
-        "example": "Munch: ho qhôba mothu-"
+        "example": "Munch: ho qhôba mothu-",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366621,7 +367314,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_360bb7cb"
+    ]
   },
   {
     "entry_id": "st_CAS_M_36a4eacd",
@@ -366630,19 +367326,19 @@
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "lekhôtla la motse",
+        "orthographic": "lekhōtla la motse",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "lekhôtla la motse"
+      "lekhōtla la motse"
     ],
     "morphology": {
       "root": "lekhôtla la motse",
@@ -366652,12 +367348,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_36a4eacd.sense_1",
-        "definition_en": "lekhôtla la motse.",
+        "definition_en": "lekhōtla la motse.",
         "sesotho_term": [
-          "lekhôtla la motse",
-          "motseng"
+          "lekhōtla la motse"
         ],
-        "example": "Municipality: lekhôtla la motse."
+        "example": "Municipality: lekhôtla la motse.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366673,7 +367369,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -366695,11 +367392,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_e28f371c.sense_1",
-        "definition_en": "ho fana, phano",
+        "definition_en": "ho fana, phano.",
         "sesotho_term": [
           "ho fana"
         ],
-        "example": "Munificence: ho fana, phano"
+        "example": "Munificence: ho fana, phano",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366715,19 +367413,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "polao ea sehlôhô",
+        "orthographic": "pōlao ea sehlōhō",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "polao ea sehlôhô"
+      "pōlao ea sehlōhō"
     ],
     "morphology": {
       "root": "polao ea sehlôhô",
@@ -366737,11 +367436,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_96a7562f.sense_1",
-        "definition_en": "polao ea sehlôh6 ; v ho bülaéa ka sehlôho.",
+        "definition_en": "pōlao ea sehlōhō; v. ho bōlaéa ka sehlōhō.",
         "sesotho_term": [
-          "polao ea sehlôhô"
+          "pōlao ea sehlōhō"
         ],
-        "example": "Murder: polao ea sehlôh6 ; v ho bülaéa ka sehlôho."
+        "example": "Murder: polao ea sehlôh6 ; v ho bülaéa ka sehlôho.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366757,19 +367457,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "‘mdlai. Murmur",
+        "orthographic": "'mōlai",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "‘mdlai. Murmur"
+      "'mōlai"
     ],
     "morphology": {
       "root": "‘mdlai. Murmur",
@@ -366779,11 +367480,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_4cee2bd4.sense_1",
-        "definition_en": "‘mdlai. Murmur, vy ho Iuma-luma, koma-koma, korotla; n. meluma-lumo, korotlo",
+        "definition_en": "'mōlai.",
         "sesotho_term": [
-          "‘mdlai. Murmur"
+          "'mōlai"
         ],
-        "example": "Murderer: ‘mdlai. Murmur, vy ho Iuma-luma, koma-koma, korotla; n. meluma-lumo, korotlo"
+        "example": "Murderer: ‘mdlai. Murmur, vy ho Iuma-luma, koma-koma, korotla; n. meluma-lumo, korotlo",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366795,12 +367497,12 @@
   },
   {
     "entry_id": "st_CAS_M_e320e877",
-    "headword_english": "Murmuriny",
+    "headword_english": "Murmuring",
     "pos": [
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -366826,7 +367528,8 @@
         "sesotho_term": [
           "meluma-lumo"
         ],
-        "example": "Murmuriny: meluma-lumo, korotlo."
+        "example": "Murmuriny: meluma-lumo, korotlo.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366834,7 +367537,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_9a07aa40"
+    ]
   },
   {
     "entry_id": "st_CAS_M_6d07ec4c",
@@ -366842,7 +367548,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -366864,11 +367571,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_6d07ec4c.sense_1",
-        "definition_en": "mosifa",
+        "definition_en": "mosifa.",
         "sesotho_term": [
           "mosifa"
         ],
-        "example": "Muscle: mosifa"
+        "example": "Muscle: mosifa",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366884,7 +367592,8 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -366910,7 +367619,8 @@
         "sesotho_term": [
           "e matla"
         ],
-        "example": "Muscular: e matla."
+        "example": "Muscular: e matla.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366932,19 +367642,19 @@
       {
         "tag": "verb",
         "full": "Verb",
-        "source_tag": "v"
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ho nahaua",
+        "orthographic": "ho nahana",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ho nahaua"
+      "ho nahana"
     ],
     "morphology": {
       "root": "ho nahaua",
@@ -366954,11 +367664,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_0e7b2c4a.sense_1",
-        "definition_en": "ho nahaua, imamela.",
+        "definition_en": "ho nahana, imamela.",
         "sesotho_term": [
-          "ho nahaua"
+          "ho nahana"
         ],
-        "example": "Muse: ho nahaua, imamela."
+        "example": "Muse: ho nahaua, imamela.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -366974,7 +367685,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -367000,7 +367712,8 @@
         "sesotho_term": [
           "khuaéane"
         ],
-        "example": "Mushroom: khuaéane."
+        "example": "Mushroom: khuaéane.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367008,7 +367721,13 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "khuaéane",
+        "modern": "khoaeane"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_65742275",
@@ -367016,7 +367735,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -367038,11 +367758,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_65742275.sense_1",
-        "definition_en": "molumo o monate oa lipina, oa thomô, oa liletsa.",
+        "definition_en": "molumo o monate oa lipina, oa thomō, oa liletsa.",
         "sesotho_term": [
           "molumo o monate oa lipina"
         ],
-        "example": "Music: molumo o monate oa lipina, oa thomô, oa liletsa."
+        "example": "Music: molumo o monate oa lipina, oa thomô, oa liletsa.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367052,7 +367773,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_43dea038"
+    ]
   },
   {
     "entry_id": "st_CAS_M_51938062",
@@ -367061,19 +367785,19 @@
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "setètla",
+        "orthographic": "sefètla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "setètla"
+      "sefètla"
     ],
     "morphology": {
       "root": "setètla",
@@ -367083,11 +367807,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_51938062.sense_1",
-        "definition_en": "setètla.",
+        "definition_en": "sefètla.",
         "sesotho_term": [
-          "setètla"
+          "sefètla"
         ],
-        "example": "Musk: setètla."
+        "example": "Musk: setètla.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367104,7 +367829,7 @@
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -367130,7 +367855,8 @@
         "sesotho_term": [
           "khase"
         ],
-        "example": "Muslin: khase."
+        "example": "Muslin: khase.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367138,7 +367864,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_1d324874"
+    ]
   },
   {
     "entry_id": "st_CAS_M_14c0baf3",
@@ -367147,19 +367876,19 @@
       {
         "tag": "verb",
         "full": "Verb",
-        "source_tag": "v"
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ho ténanela",
+        "orthographic": "ho tšuanela",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ho ténanela"
+      "ho tšuanela"
     ],
     "morphology": {
       "root": "ho ténanela",
@@ -367169,11 +367898,61 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_14c0baf3.sense_1",
-        "definition_en": "ho ténanela, khona ; you must do it, e ka khona u ho etse. Mustard, 1 mosetareda",
+        "definition_en": "ho tšuanela, khona; you must do it, e ka khona u ho etse.",
         "sesotho_term": [
-          "ho ténanela"
+          "ho tšuanela"
         ],
-        "example": "Must: ho ténanela, khona ; you must do it, e ka khona u ho etse. Mustard, 1 mosetareda"
+        "example": "Must: ho ténanela, khona ; you must do it, e ka khona u ho etse. Mustard, 1 mosetareda",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "tšuanela",
+        "modern": "tšoanela"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P159_c3b15d4b",
+    "headword_english": "Mustard",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mosetareda",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mosetareda"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P159_c3b15d4b.sense_1",
+        "definition_en": "mosetareda.",
+        "sesotho_term": [
+          "mosetareda"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367189,19 +367968,20 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "ho lekôla",
+        "orthographic": "ho lekōla",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "ho lekôla"
+      "ho lekōla"
     ],
     "morphology": {
       "root": "ho lekôla",
@@ -367211,11 +367991,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_ddf8bd2e.sense_1",
-        "definition_en": "ho lekôla, hlopho-lla; fo be mustering, ho phutheha, phuthehela hlahlôbo.",
+        "definition_en": "ho lekōla, hlōphōlla; to be mustering, ho phutheha, phuthehela hlahlōbo.",
         "sesotho_term": [
-          "ho lekôla"
+          "ho lekōla"
         ],
-        "example": "Muster: ho lekôla, hlopho-lla; fo be mustering, ho phutheha, phuthehela hlahlôbo."
+        "example": "Muster: ho lekôla, hlopho-lla; fo be mustering, ho phutheha, phuthehela hlahlôbo.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367231,19 +368012,20 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "e bolileag",
+        "orthographic": "e bolileng",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "e bolileag"
+      "e bolileng"
     ],
     "morphology": {
       "root": "e bolileag",
@@ -367253,11 +368035,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_d90630bb.sense_1",
-        "definition_en": "e bolileag, puti-leng.",
+        "definition_en": "e bolileng, putileng.",
         "sesotho_term": [
-          "e bolileag"
+          "e bolileng"
         ],
-        "example": "Musty: e bolileag, puti-leng."
+        "example": "Musty: e bolileag, puti-leng.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367265,7 +368048,10 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "merged_from": [
+      "st_CAS_M_a2cded52"
+    ]
   },
   {
     "entry_id": "st_CAS_M_05d73ee2",
@@ -367273,19 +368059,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "phethoho",
+        "orthographic": "phethōho",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "phethoho"
+      "phethōho"
     ],
     "morphology": {
       "root": "phethoho",
@@ -367295,11 +368082,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_05d73ee2.sense_1",
-        "definition_en": "phethoho.",
+        "definition_en": "phethōho.",
         "sesotho_term": [
-          "phethoho"
+          "phethōho"
         ],
-        "example": "Mutability: phethoho."
+        "example": "Mutability: phethoho.",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367315,7 +368103,8 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -367337,11 +368126,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_0dafef03.sense_1",
-        "definition_en": "e semumu, e sa",
+        "definition_en": "e semumu, e sa bueng; n. semumu.",
         "sesotho_term": [
           "e semumu"
         ],
-        "example": "Mute: e semumu, e sa"
+        "example": "Mute: e semumu, e sa",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367360,7 +368150,7 @@
       {
         "tag": "verb",
         "full": "Verb",
-        "source_tag": "v"
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
@@ -367382,53 +368172,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_117c2988.sense_1",
-        "definition_en": "ho luma-luma, konia-kouia, korotla ; n. mehima-lumo, korotlo",
+        "definition_en": "ho luma-luma, koma-koma, korotla; n. meluma-lumo, korotlo.",
         "sesotho_term": [
           "ho luma-luma"
         ],
-        "example": "Murmur: ho luma-luma, konia-kouia, korotla ; n. mehima-lumo, korotlo"
-      }
-    ],
-    "thesaurus": {
-      "synonyms_en": [],
-      "antonyms_en": [],
-      "synonyms_st": [],
-      "antonyms_st": []
-    }
-  },
-  {
-    "entry_id": "st_CAS_M_a2cded52",
-    "headword_english": "Mufty",
-    "pos": [
-      {
-        "tag": "adjective",
-        "full": "Adjective"
-      }
-    ],
-    "headword_sesotho": [
-      {
-        "orthographic": "e bolilenjf",
-        "tone_marked": "",
-        "ipa": "",
-        "tone_pattern": ""
-      }
-    ],
-    "syllables": [
-      "e bolilenjf"
-    ],
-    "morphology": {
-      "root": "e bolilenjf",
-      "derivation": "Historical Entry",
-      "noun_class": "unknown"
-    },
-    "senses": [
-      {
-        "sense_id": "st_CAS_M_a2cded52.sense_1",
-        "definition_en": "e bolilenjf, puti-leiig.",
-        "sesotho_term": [
-          "e bolilenjf"
-        ],
-        "example": "Mufty: e bolilenjf, puti-leiig."
+        "example": "Murmur: ho luma-luma, konia-kouia, korotla ; n. mehima-lumo, korotlo",
+        "gloss_source": "Casalis, read from the page image, PDF p.159"
       }
     ],
     "thesaurus": {
@@ -367444,7 +368193,8 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
@@ -367466,11 +368216,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_d8133de7.sense_1",
-        "definition_en": "ho holofatsa, po-ma setho.",
+        "definition_en": "ho holofatsa, pōma setho.",
         "sesotho_term": [
           "ho holofatsa"
         ],
-        "example": "Mutilate: ho holofatsa, po-ma setho."
+        "example": "Mutilate: ho holofatsa, po-ma setho.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367486,19 +368237,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "mofetôheli. mo-kuenehi",
+        "orthographic": "mofetōheli",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "mofetôheli. mo-kuenehi"
+      "mofetōheli"
     ],
     "morphology": {
       "root": "mofetôheli. mo-kuenehi",
@@ -367508,11 +368260,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_ce04e0d6.sense_1",
-        "definition_en": "mofetôheli. mo-kuenehi",
+        "definition_en": "mofetōheli, mokuenehi.",
         "sesotho_term": [
-          "mofetôheli. mo-kuenehi"
+          "mofetōheli"
         ],
-        "example": "Mutineer: mofetôheli. mo-kuenehi"
+        "example": "Mutineer: mofetôheli. mo-kuenehi",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367520,7 +368273,13 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "mokuenehi",
+        "modern": "mokoenehi"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_5adddf2c",
@@ -367528,19 +368287,20 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "phetôhelo ea ma-sole",
+        "orthographic": "phetōhelo ea masole",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "phetôhelo ea ma-sole"
+      "phetōhelo ea masole"
     ],
     "morphology": {
       "root": "phetôhelo ea ma-sole",
@@ -367550,11 +368310,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_5adddf2c.sense_1",
-        "definition_en": "phetôhelo ea ma-sole; v. ho fetôhela, kueneha",
+        "definition_en": "phetōhelo ea masole; v. ho fetōhela, kueneha.",
         "sesotho_term": [
-          "phetôhelo ea ma-sole"
+          "phetōhelo ea masole"
         ],
-        "example": "Mutiny: phetôhelo ea ma-sole; v. ho fetôhela, kueneha"
+        "example": "Mutiny: phetôhelo ea ma-sole; v. ho fetôhela, kueneha",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367562,7 +368323,13 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "kueneha",
+        "modern": "koeneha"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_edcc6008",
@@ -367570,7 +368337,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -367596,7 +368364,8 @@
         "sesotho_term": [
           "bomumu"
         ],
-        "example": "Mutism: bomumu."
+        "example": "Mutism: bomumu.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367612,7 +368381,8 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
@@ -367638,7 +368408,8 @@
         "sesotho_term": [
           "ho bua hasesane"
         ],
-        "example": "Mutter: ho bua hasesane, korotla."
+        "example": "Mutter: ho bua hasesane, korotla.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367654,7 +368425,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -367676,11 +368448,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_dd33e787.sense_1",
-        "definition_en": "nama ea nku; « mutton chop, lehopo la nku le halikoang.",
+        "definition_en": "nama ea nku; a mutton chop, lehopo la nku le halikoang.",
         "sesotho_term": [
           "nama ea nku"
         ],
-        "example": "Mutton: nama ea nku; « mutton chop, lehopo la nku le halikoang."
+        "example": "Mutton: nama ea nku; « mutton chop, lehopo la nku le halikoang.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367696,7 +368469,8 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
@@ -367722,7 +368496,8 @@
         "sesotho_term": [
           "e ananelang"
         ],
-        "example": "Mutual: e ananelang."
+        "example": "Mutual: e ananelang.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367738,7 +368513,8 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
@@ -367760,13 +368536,103 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_2d91ac33.sense_1",
-        "definition_en": "ho thiba molomo ka ntho; n molomo le nko e& phoofolo, ea se-thunya. My, poss. pron. ea ka. oa ka, sa ka, etc. . Myself, pers. pron. ka sebele sa ka. ‘na ka sebele sa ka.",
+        "definition_en": "ho thiba molomo ka ntho; n. molomo le nko ea phoofolo, ea sethunya.",
         "sesotho_term": [
           "ho thiba molomo ka ntho",
           "molomong",
           "melomong"
         ],
-        "example": "Muzzle: ho thiba molomo ka ntho; n molomo le nko e& phoofolo, ea se-thunya. My, poss. pron. ea ka. oa ka, sa ka, etc. . Myself, pers. pron. ka sebele sa ka. ‘na ka sebele sa ka."
+        "example": "Muzzle: ho thiba molomo ka ntho; n molomo le nko e& phoofolo, ea se-thunya. My, poss. pron. ea ka. oa ka, sa ka, etc. . Myself, pers. pron. ka sebele sa ka. ‘na ka sebele sa ka.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P160_0944e69d",
+    "headword_english": "My",
+    "pos": [
+      {
+        "tag": "pronoun",
+        "full": "Pronoun (possessive)",
+        "features": [
+          "possessive"
+        ],
+        "source_tag": "poss. pron."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea ka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea ka"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P160_0944e69d.sense_1",
+        "definition_en": "ea ka, oa ka, sa ka, etc.",
+        "sesotho_term": [
+          "ea ka"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P160_4e4279b2",
+    "headword_english": "Myself",
+    "pos": [
+      {
+        "tag": "pronoun",
+        "full": "Pronoun",
+        "source_tag": "pers. pron."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ka sebele sa ka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ka sebele sa ka"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P160_4e4279b2.sense_1",
+        "definition_en": "ka sebele sa ka, 'na ka sebele sa ka.",
+        "sesotho_term": [
+          "ka sebele sa ka"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367782,19 +368648,20 @@
     "pos": [
       {
         "tag": "adjective",
-        "full": "Adjective"
+        "full": "Adjective",
+        "source_tag": "adj."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "e sa utluisi-soeng",
+        "orthographic": "e sa utluisisoeng",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "e sa utluisi-soeng"
+      "e sa utluisisoeng"
     ],
     "morphology": {
       "root": "e sa utluisi-soeng",
@@ -367804,11 +368671,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_0f7c09af.sense_1",
-        "definition_en": "e sa utluisi-soeng, patiloeng, ea le-kunutu.",
+        "definition_en": "e sa utluisisoeng, patiloeng, ea lekunutu.",
         "sesotho_term": [
-          "e sa utluisi-soeng"
+          "e sa utluisisoeng"
         ],
-        "example": "Mysterious: e sa utluisi-soeng, patiloeng, ea le-kunutu."
+        "example": "Mysterious: e sa utluisi-soeng, patiloeng, ea le-kunutu.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367816,7 +368684,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "utluisisoeng",
+        "modern": "utloisisoeng"
+      }
+    ],
+    "merged_from": [
+      "st_CAS_M_0ad6fb06"
+    ]
   },
   {
     "entry_id": "st_CAS_M_6b6e5552",
@@ -367824,7 +368701,8 @@
     "pos": [
       {
         "tag": "noun",
-        "full": "Noun"
+        "full": "Noun",
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
@@ -367850,7 +368728,8 @@
         "sesotho_term": [
           "lekunutu"
         ],
-        "example": "Mystery: lekunutu, sephiri."
+        "example": "Mystery: lekunutu, sephiri.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367866,7 +368745,8 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
@@ -367888,11 +368768,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_79570b26.sense_1",
-        "definition_en": "ho thetsa, phoma.",
+        "definition_en": "ho thetsa, phōma.",
         "sesotho_term": [
           "ho thetsa"
         ],
-        "example": "Mystify: ho thetsa, phoma."
+        "example": "Mystify: ho thetsa, phoma.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -367913,19 +368794,19 @@
       {
         "tag": "noun",
         "full": "Noun",
-        "source_tag": "n"
+        "source_tag": "n."
       }
     ],
     "headword_sesotho": [
       {
-        "orthographic": "tšdmo",
+        "orthographic": "tšōmo",
         "tone_marked": "",
         "ipa": "",
         "tone_pattern": ""
       }
     ],
     "syllables": [
-      "tšdmo"
+      "tšōmo"
     ],
     "morphology": {
       "root": "tšdmo",
@@ -367935,11 +368816,12 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_38badbcb.sense_1",
-        "definition_en": "t8dmo.",
+        "definition_en": "tšōmo.",
         "sesotho_term": [
-          "tšdmo"
+          "tšōmo"
         ],
-        "example": "Myth: t8dmo."
+        "example": "Myth: t8dmo.",
+        "gloss_source": "Casalis, read from the page image, PDF p.160"
       }
     ],
     "thesaurus": {
@@ -369343,6 +370225,9 @@
         "printed": "yuang",
         "modern": "joang"
       }
+    ],
+    "merged_from": [
+      "st_CAS_M_8a69ee6c"
     ]
   },
   {
