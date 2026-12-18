@@ -4,9 +4,9 @@
 165,Noise,n.,lerata,lerata,"lerata, molamo; v. (to spread abroad ) ho tumisa, hasa; ( to sound loud ) ho etsa lerata, ho luma, tlerôla.","lerata, molumo; v. (to spread abroad) ho tumisa, hasa; (to sound loud) ho etsa lerata, ho luma, tlerōla.",correct,,,,st_CAS_N_1db36287
 165,Noiseless,adj.,e hlokang lera ta,e hlokang lerata,"e hlokang lera ta, khutsitseng. | Noisiness, n. lerata.","e hlokang lerata, khutsitseng.",correct,,"The line breaks after ""lera"" with no hyphen printed; joined as one word",,st_CAS_N_2d877945
 165,Noisiness,n.,lerata,lerata,lerata.,lerata.,correct,,,,st_CAS_N_2944ef7b
-165,Noisy,adj.,e etsang lerata,e etsang lerata,"e etsang lerata ; to be noisy, ho perdha. Noïisomeness,n. monko o mobe.","e etsang lerata; to be noisy, ho perōha.",correct,,"CHECK: ""perōha"" is clear on the page but is found nowhere else in our data; is it the right word?",,st_CAS_N_c8401134
+165,Noisy,adj.,e etsang lerata,e etsang lerata,"e etsang lerata ; to be noisy, ho perdha. Noïisomeness,n. monko o mobe.","e etsang lerata; to be noisy, ho perōha.",correct,,"""perōha"" is clear on the page but is found nowhere else in our data",Not known to the reviewer; keep as printed,st_CAS_N_c8401134
 165,Noisomeness,n.,,monko o mobe,,monko o mobe.,add (missing),,,,st_CAS_P165_fd633049
-165,Nomad,n.,moleleri. molele,moleleri,"moleleri. molele, mosôlli.","moleleri, molele, mosōlli.",correct,,"CHECK: ""molele"" is clear on the page but is found nowhere else in our data; is it the right word?",,st_CAS_N_315510fe
+165,Nomad,n.,moleleri. molele,moleleri,"moleleri. molele, mosôlli.","moleleri, molele, mosōlli.",correct,,"""molele"" is clear on the page, beside ""moleleri"", but is found nowhere else in our data; kept as printed",Reviewer: moleleri,st_CAS_N_315510fe
 165,Nominal,adj.,e leng teng ka lebitso,e leng teng ka lebitso,"e leng teng ka lebitso, e séng ka bo-eona. Nominate, +. ho rèa lebitso, khètha, béa.","e leng teng ka lebitso, e séng ka boeona.",correct,,,,st_CAS_N_ed47d79d
 165,Nominate,v.,ho rea lebitso,ho rèa lebitso,"ho rea lebitso, khetha, bea.","ho rèa lebitso, khètha, bèa.",correct,,,,st_CAS_N_c2adc642
 165,Nomination,n.,khétho,khètho,"khétho, pèo.","khètho, pèo.",correct,,,,st_CAS_N_c02816ba
@@ -14,7 +14,7 @@
 165,Non compliance,n.,,ho sé lumele,,ho sé lumele.,add (missing),,,,st_CAS_P165_2b5a06b5
 165,None,adj.,ho se le a mong,ho se le a mong,"ho se le a mong, ha ho e mong, ha a eo.","ho se le a mong, ha ho e mong, ha a éo.",correct,,,,st_CAS_N_49f499aa
 165,Nonentity,n.,ho sé be teng,ho sé be teng,"ho sé be teng, ntho e leng sieo ; 7f is a nonentity, ke nthoe leng siéo.","ho sé be teng, ntho e leng sieo; it is a nonentity, ke ntho e leng siéo.",correct,,,,st_CAS_N_40967e95
-165,Nonsense,n.,moentsie a sa utluahaleny,mantsue a sa utluahaleng,"moentsie a sa utluahaleny, a sa tsebi-","mantsue a sa utluahaleng, a sa tsebisahaleng; to speak nonsense, ho itlantla.",correct,mantsue = mantsoe; utluahaleng = utloahaleng,"CHECK: ""mantsue"" is worn and could be ""mantsuo""; is it ""mantsoe"" today?",,st_CAS_N_b418c439
+165,Nonsense,n.,moentsie a sa utluahaleny,mantsue a sa utluahaleng,"moentsie a sa utluahaleny, a sa tsebi-","mantsue a sa utluahaleng, a sa tsebisahaleng; to speak nonsense, ho itlantla.",correct,utluahaleng = utloahaleng,"""mantsue"" is worn and could be ""mantsuo""; no modern spelling given",Not known to the reviewer; keep as printed,st_CAS_N_b418c439
 165,Nook,n.,kou,kou,"kou, sekhutloana.","kou, sekhutloana.",correct,,,,st_CAS_N_adefa282
 165,Noon,n.,motseare o mohôlô,motšeare o mohōlō,motseare o moh6l6.,motšeare o mohōlō.,correct,,,,st_CAS_N_7bf686a4
 165,Noose,v.,ho téunsa. Nor,ho tšuasa,"ho téunsa. Nor, con]. leha e le.",ho tšuasa.,correct,tšuasa = tšoasa,,,st_CAS_N_05196755
@@ -28,13 +28,13 @@
 165,Nostril,n.,linko,linko,linko.,linko.,correct,,,,st_CAS_N_22678c35
 165,Not,adv.,sé,sé,"sé, ha, hasé.","sé, ha, hasé.",correct,,,,st_CAS_N_5564cdb8
 165,Notable,adj.,e tumileng,e tumileng,e tumileng.,e tumileng.,correct,,,,st_CAS_N_70ee393e
-165,Notch,n.,kueno,kueno,"kueno, sekotjana ; v. ho fura; to make a notch, ho kuena.","kueno, sekotjana; v. ho fura; to make a notch, ho kuena.",correct,kueno = koeno; kuena = koena,"CHECK: ""kueno"" and ""ho kuena"" are clear on the page; are they ""koeno"" and ""ho koena"" today?",,st_CAS_N_fbe1f774
+165,Notch,n.,kueno,kueno,"kueno, sekotjana ; v. ho fura; to make a notch, ho kuena.","kueno, sekotjana; v. ho fura; to make a notch, ho kuena.",correct,,"""kueno"" and ""ho kuena"" are clear on the page; no modern spelling given",Not known to the reviewer; keep as printed,st_CAS_N_fbe1f774
 165,Note,n.,(a sign) letëuav,letšuao,"(a sign) letëuav; (a letter) lengolonyana, hlalôso ; ( of music ) bla-ku e ngue ea pina; v. ( to write) ho ngola ; (to observe ) ho lemühn, Note book, n. buka e ngoloang taba tse téuanelang ho hopôlos.","(a sign) letšuao; (a letter) lengolonyana, hlalōso; (of music) hlaku e ngue ea pina; v. (to write) ho ngola; (to observe) ho lemōha.",correct,letšuao = letšoao; ngue = ngoe,,,st_CAS_N_8c20bd75
 165,Note book,n.,,buka e ngoloang taba tse tšuanelang ho hopōloa,,buka e ngoloang taba tse tšuanelang ho hopōloa.,add (missing),tšuanelang = tšoanelang,,,st_CAS_P165_ad049b69
 165,Noted,adj.,e tumileng,e tumileng,"e tumileng, tse-yoang.","e tumileng, tseyoang.",correct,tseyoang = tsejoang,,,st_CAS_N_5cc72dac
 165,Noteworthy,adj.,e lôketseng,e lōketseng ho tuma,e 16ketseng,"e lōketseng ho tuma, ho tseyoa.",correct,tseyoa = tsejoa,,,st_CAS_N_5d879a91
-166,Nothing,n.,ha ho letho,ha ho letho,"ha ho letho, khui la, lifôtle, lelea ; adv. | henyenyane ; to make n thing of, ho se utiuisis","ha ho letho, khuèla, lifōtle, lelea; adv. le hanyenyane; to make nothing of, ho se utluisise.",correct,khuèla = khoela; utluisise = utloisise,"CHECK: ""khuèla"", ""lifōtle"" and ""lelea"" are clear on the page but are found nowhere else in our data; are they right?",,st_CAS_N_de2f6c57
-166,Nothingness,n.,lefèèla,lefèèla,"lefèèla, bos: oana, lefèèla-felane, 1 lea, selala.","lefèèla, bosaoana, lefèèla-felane, lelea, selala.",correct,,"CHECK: ""bosaoana"" and ""selala"" are clear on the page but are found nowhere else in our data; are they right?",,st_CAS_N_b6da946f
+166,Nothing,n.,ha ho letho,ha ho letho,"ha ho letho, khui la, lifôtle, lelea ; adv. | henyenyane ; to make n thing of, ho se utiuisis","ha ho letho, khuèla, lifōtle, lelea; adv. le hanyenyane; to make nothing of, ho se utluisise.",correct,utluisise = utloisise,"""khuèla"", ""lifōtle"" and ""lelea"" are clear on the page but are found nowhere else in our data; no modern spelling given",Not known to the reviewer; keep as printed,st_CAS_N_de2f6c57
+166,Nothingness,n.,lefèèla,lefèèla,"lefèèla, bos: oana, lefèèla-felane, 1 lea, selala.","lefèèla, bosaoana, lefèèla-felane, lelea, selala.",correct,,,"OK: bosaoana, selala",st_CAS_N_b6da946f
 166,Notice,n.,temôüho,temōho,"temôüho, temos tsebiso; v. ho lemüh èla hloko.","temōho, temōso, tsebiso; v. ho lemōha, èla hloko.",correct,,,,st_CAS_N_e87a3b73
 166,Notify,v.,ho tsebisa,ho tsebisa,"ho tsebisa, tumis","ho tsebisa, tumisa.",correct,,,,st_CAS_N_0c4c025f
 166,Notion,n.,tekanyo,tekanyo,"tekanyo, khüpol","tekanyo, khōpōlo.",correct,,,,st_CAS_N_ec51731d
@@ -85,11 +85,11 @@
 167,Obdurate,adj.,e pelô e thata,e pelō e thata,e pelô e thata.,e pelō e thata.,correct,,,,st_CAS_O_a96f3283
 167,Obedience,n.,kutluo,kutluo,"kutluo, mamelo. — | Obedient. adj e utiuang.","kutluo, mamelo.",correct,kutluo = kutloo,,,st_CAS_O_0e15af08
 167,Obedient,adj.,,e utluang,,e utluang.,add (missing),utluang = utloang,,,st_CAS_P167_1c4397c0
-167,Obeisance,n.,kinamo,kinamo,"kinamo, kobo— ( telo. r","kinamo, kobotelo.",correct,,"CHECK: ""kinamo"" and ""kobotelo"" are clear on the page but are found nowhere else in our data; are they right?",,st_CAS_O_801a4a46
-167,Obesity,n.,monyenya,monyenya,"monyenya, boha. | kolo.","monyenya, bohakōlo.",correct,,"CHECK: ""monyenya"" and ""bohakōlo"" are found nowhere else in our data, and the ""b"" of ""bohakōlo"" is worn; are they right?",,st_CAS_O_07471822
+167,Obeisance,n.,kinamo,kinamo,"kinamo, kobo— ( telo. r","kinamo, kobotelo.",correct,,,"OK: kinamo, kobotelo",st_CAS_O_801a4a46
+167,Obesity,n.,monyenya,monyenya,"monyenya, boha. | kolo.","monyenya, bohakōlo.",correct,,"""monyenya"" and ""bohakōlo"" are found nowhere else in our data, and the ""b"" of ""bohakōlo"" is worn",Not known to the reviewer; keep as printed,st_CAS_O_07471822
 167,Obey,v.,ho utlua. mamela,ho utlua,"ho utlua. mamela, ( ipèa ho.","ho utlua, mamela, ipèa ho.",correct,utlua = utloa,,,st_CAS_O_4b680891
-167,Object,n.,(a thing) utho e hôpéloang,ntho e hōpōloang,"(a thing) utho e hôpéloang, ¢ beoang pe| l'a mahlo a mothô; (a purpose ) pheelo, phihle-lo, sepheo, maime.","(a thing) ntho e hōpōloang, e beoang pel'a mahlo a mothō; (a purpose) pheelo, phihlelo, sephéo, maime.",correct,,"CHECK: ""maime"" is clear on the page but is found nowhere else in our data; is it the right word?",,st_CAS_O_c9756118
-167,Object,v.,,ho hana,,"ho hana, halala, belaela, nyatsa.",add (missing),,"CHECK: ""halala"" is clear on the page; is it right for ""to object""?",,st_CAS_P167_e74cd4b5
+167,Object,n.,(a thing) utho e hôpéloang,ntho e hōpōloang,"(a thing) utho e hôpéloang, ¢ beoang pe| l'a mahlo a mothô; (a purpose ) pheelo, phihle-lo, sepheo, maime.","(a thing) ntho e hōpōloang, e beoang pel'a mahlo a mothō; (a purpose) pheelo, phihlelo, sephéo, maime.",correct,,"""maime"" is clear on the page but is found nowhere else in our data",Not known to the reviewer; keep as printed,st_CAS_O_c9756118
+167,Object,v.,,ho hana,,"ho hana, halala, belaela, nyatsa.",add (missing),,"""halala"" is clear on the page; its use for ""to object"" is not confirmed",Not known to the reviewer; keep as printed,st_CAS_P167_e74cd4b5
 167,Objection,n.,khano,khano,"khano, taba eo | ho hanoung ka baka la","khano, taba eo ho hanoang ka baka la eona.",correct,,,,st_CAS_O_a35dc516
 167,Objectionable,adj.,e hanehi-,e hanehileng,e hanehi-,"e hanehileng, hanoang.",correct,,,,st_CAS_O_5134ae82
 167,Objurgate,v.,ho khalemela,ho khalemela,"ho khalemela, nyatsa.","ho khalemela, nyatsa.",correct,,,,st_CAS_O_4c5727ac
@@ -110,7 +110,7 @@
 168,Obsequious,adj.,e lumelang fèèla,e lumelang fèèla,"e lumelang fèèla, e ikokobetsang hahdlo.","e lumelang fèèla, e ikokobetsang hahōlō.",correct,,,,st_CAS_O_ebe489f9
 168,Observation,n.,temodho,temōho,"temodho, te. moso.","temōho, temōso.",correct,,,,st_CAS_O_111ff164
 168,Observatory,n.,mohaho on ho talima linaleli,mohaho oa ho talima linaleli,mohaho on ho talima linaleli.,mohaho oa ho talima linaleli.,correct,,,,st_CAS_O_922c27a0
-168,Observe,v.,(to take notice of ) ho lemodha,ho lemōha,"(to take notice of ) ho lemodha, èla hloko èla sel; (to behold with attention ) bo quaëla. qamaka ; to observe the stars, ho lepa linaleli.","(to take notice of) ho lemōha, èla hloko, èla seli; (to behold with attention) ho quaèla, qamaka; to observe the stars, ho lepa linaleli.",correct,quaèla = qoaela,"CHECK: ""quaèla"" is clear on the page but is found nowhere else in our data; is it ""qoaela"" today?",,st_CAS_O_d2118df7
+168,Observe,v.,(to take notice of ) ho lemodha,ho lemōha,"(to take notice of ) ho lemodha, èla hloko èla sel; (to behold with attention ) bo quaëla. qamaka ; to observe the stars, ho lepa linaleli.","(to take notice of) ho lemōha, èla hloko, èla seli; (to behold with attention) ho quaèla, qamaka; to observe the stars, ho lepa linaleli.",correct,,"""quaèla"" is clear on the page but is found nowhere else in our data; no modern spelling given",Not known to the reviewer; keep as printed,st_CAS_O_d2118df7
 168,Observer,n.,molemôhi,molemōhi,"molemôhi, mo. hlokomeli, molepi. Obsolete, adj ea khale, eo ho sa sebetsoeng ka eona mehleng ea kayeno.","molemōhi, mohlokomeli, molepi.",correct,,,,st_CAS_O_c5d787f1
 168,Obsolete,adj.,,ea khale,,"ea khale, eo ho sa sebetsoeng ka eona mehleng ea kayenō.",add (missing),kayenō = kajeno,,,st_CAS_P168_cdcb8941
 168,Obstacle,n.,thibelo,thibelo,"thibelo, khérele-tso.","thibelo, khōreletso.",correct,,,,st_CAS_O_7e5c0157
