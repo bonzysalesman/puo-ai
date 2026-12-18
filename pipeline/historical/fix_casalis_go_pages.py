@@ -72,6 +72,8 @@ _POS = {
     "int": ("interjection", []),
     "pron.": ("pronoun", []),
     "pron. poss.": ("pronoun", ["possessive"]),
+    "poss. pron.": ("pronoun", ["possessive"]),
+    "pers. pron.": ("pronoun", []),
     "pron. pers. sing.": ("pronoun", []),  # the lexicon keeps no person or number
 }
 
@@ -134,6 +136,17 @@ DUPLICATES = {
     "st_CAS_M_d5184beb": "st_CAS_M_6110bf7c",  # "Misapend" = Misspend
     "st_CAS_M_e559d025": "st_CAS_M_915e4819",  # "Moa" = Moan
     "st_CAS_M_39c99ff2": "st_CAS_M_1d1cfc04",  # "McnasterJj" = Monastery
+    "st_CAS_M_85bec1ff": "st_CAS_M_152f4531",  # "Mftrbiff" = Morbid
+    "st_CAS_M_54d44cbe": "st_CAS_M_29730f97",  # "Motlier" = Mother
+    "st_CAS_M_b461746e": "st_CAS_M_839cec50",  # "Mulhcrnj" = Mulberry
+    "st_CAS_M_46ecae89": "st_CAS_M_ecacc339",  # "MultipUcatum" = Multiplication
+    "st_CAS_M_640084b2": "st_CAS_M_5f2ee775",  # "Mnltitnde" = Multitude
+    "st_CAS_M_6d932cd0": "st_CAS_M_08709433",  # "Mumhley" = Mumble
+    "st_CAS_M_360bb7cb": "st_CAS_M_f1144f4f",  # "Minich" = Munch
+    "st_CAS_M_9a07aa40": "st_CAS_M_e320e877",  # "Murrnnriinj" = Murmuring
+    "st_CAS_M_43dea038": "st_CAS_M_65742275",  # "Mtisic" = Music
+    "st_CAS_M_1d324874": "st_CAS_M_94588eec",  # "Musli" = Muslin
+    "st_CAS_M_0ad6fb06": "st_CAS_M_0f7c09af",  # "Mysterivus" = Mysterious
 }
 # injected entry: the entry it repeats. Both copies reached the lexicon; the
 # second is folded into the first's merged_from and recorded as removed.
@@ -154,6 +167,10 @@ LEX_DUPLICATES = {
     "st_CAS_M_de130a3f": "st_CAS_M_0aad1057",  # "Maase" = Manse
     "st_CAS_M_de678064": "st_CAS_M_879b520b",  # Marrow
     "st_CAS_M_759df290": "st_CAS_M_91da9b50",  # "Misquide" = Misguide
+    "st_CAS_M_44e62d27": "st_CAS_M_bf378aa1",  # "Moraly" = Moral
+    "st_CAS_M_a2cded52": "st_CAS_M_d90630bb",  # "Mufty" = Musty
+    "st_CAS_M_8a69ee6c": "st_CAS_M_9b8d4c42",  # "Munner" = Manner
+    "st_CAS_M_fa0c9b2e": "st_CAS_M_906985a7",  # "Murry" = Marry
 }
 # entry: a sense that only repeats its first one ("machini." under Machine).
 DROP_SENSES = {
@@ -219,6 +236,16 @@ def _terms(existing, base):
     return existing if existing and existing[0] == base else [base]
 
 
+def _drop_scan_example(sense):
+    """Drop an example that only repeats the OCR text this read replaces.
+
+    The staging step filled `example` with "Headword: <OCR definition>" and no
+    Sesotho sentence; examples attached from the corpus always have one.
+    """
+    if not sense.get("example_sesotho"):
+        sense.pop("example", None)
+
+
 def _fill(e, r):
     e["headword_english"] = r["english"]
     e["pos"] = pos_items(r["pos"])
@@ -230,6 +257,7 @@ def _fill(e, r):
     s["definition_en"] = r["gloss"]
     s["sesotho_term"] = _terms(s.get("sesotho_term"), r["sesotho"])
     s["gloss_source"] = SOURCE.format(r["page"])
+    _drop_scan_example(s)
 
 
 def _new(r):
@@ -264,7 +292,9 @@ def apply(lexicon, rows, held, modern=None):
             new = dict(s, definition_en=r["gloss"],
                        sesotho_term=_terms(s.get("sesotho_term"), r["sesotho"]),
                        gloss_source=SOURCE.format(r["page"]))
+            _drop_scan_example(new)
             if new != s:
+                s.clear()
                 s.update(new)
                 changed.append(eid)
             continue

@@ -28,6 +28,14 @@ STOPWORDS = {
     'hoba', 'hore', 'ena', 'eo', 'sena', 'seo', 'tseo', 'batho', 'motho',
 }
 
+REJECTED = Path(__file__).with_name('rejected_corpus_examples.tsv')
+
+
+def load_rejected(path: Path = REJECTED) -> Set[str]:
+    """IDs of entries a reviewer ruled out; their corpus matches show another meaning."""
+    lines = Path(path).read_text(encoding='utf-8').splitlines()
+    return {line.split('\t')[0] for line in lines if line and not line.startswith('#')}
+
 
 def normalize_tokens(text: str) -> List[str]:
     text = (text or '').lower().replace('\u2019', "'").replace('\u2018', "'")
@@ -111,14 +119,16 @@ def find_best_corpus_row(
     return best_index, best_score
 
 
-def attach_examples(lexicon: List[dict], corpus: List[dict], min_score: int = 5):
+def attach_examples(
+    lexicon: List[dict], corpus: List[dict], min_score: int = 5, rejected: Set[str] = frozenset()
+):
     sequences = build_corpus_index(corpus)
     changed = 0
     added = 0
     samples = []
 
     for entry in lexicon:
-        if has_example(entry):
+        if has_example(entry) or entry.get('entry_id') in rejected:
             continue
         if entry.get('headword_sesotho') and not clean_headwords(entry):
             # Every headword carries OCR debris, so no phrase is trustworthy.
@@ -175,7 +185,8 @@ def main() -> None:
     lexicon = json.loads(lexicon_path.read_text(encoding='utf-8'))
     corpus = json.loads(Path(args.corpus).read_text(encoding='utf-8'))
 
-    changed, added, samples = attach_examples(lexicon, corpus, args.min_score)
+    changed, added, samples = attach_examples(
+        lexicon, corpus, args.min_score, load_rejected())
     print(f'entries={len(lexicon)}')
     print(f'entries_changed={changed}')
     print(f'examples_added={added}')

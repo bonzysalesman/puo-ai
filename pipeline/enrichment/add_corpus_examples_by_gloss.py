@@ -21,9 +21,13 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 from typing import Dict, List, Set, Tuple
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from add_corpus_examples import load_rejected  # noqa: E402
 
 STOPWORDS = {
     'ho', 'ka', 'ea', 'e', 'le', 'la', 'a', 'ba', 'bo', 'ha', 'ke', 'mo', 'oa',
@@ -136,7 +140,9 @@ def find_verse(
     return best_index, best_keys
 
 
-def attach_examples(lexicon: List[dict], corpus: List[dict], limit_report: int = 10):
+def attach_examples(
+    lexicon: List[dict], corpus: List[dict], limit_report: int = 10, rejected: Set[str] = frozenset()
+):
     corpus_sesotho, corpus_english = build_corpus_index(corpus)
     generic = generic_english_keys(corpus_english)
 
@@ -144,6 +150,8 @@ def attach_examples(lexicon: List[dict], corpus: List[dict], limit_report: int =
     samples: List[dict] = []
 
     for entry in lexicon:
+        if entry.get('entry_id') in rejected:
+            continue
         if any(sense.get('example') for sense in entry.get('senses', [])):
             continue
         core_terms = entry_core_terms(entry)
@@ -201,7 +209,7 @@ def main() -> None:
     lexicon = json.loads(lexicon_path.read_text(encoding='utf-8'))
     corpus = json.loads(Path(args.corpus).read_text(encoding='utf-8'))
 
-    changed, samples = attach_examples(lexicon, corpus, args.limit)
+    changed, samples = attach_examples(lexicon, corpus, args.limit, load_rejected())
 
     total = len(lexicon)
     with_example = sum(

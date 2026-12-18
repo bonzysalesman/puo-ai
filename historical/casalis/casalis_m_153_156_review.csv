@@ -1,4 +1,4 @@
-﻿PDF page,English,POS,Sesotho headword now,Sesotho headword proposed,Full text now,Full text proposed (as printed),Action,Modern spelling suggested (printed = modern),Unclear on the page,Reviewer: OK or correction,entry_id
+﻿PDF page,English,POS,Sesotho headword now,Sesotho headword proposed,Full text now,Full text proposed (as printed),Action,Modern spelling (printed = modern),Unclear on the page,Reviewer: OK or correction,entry_id
 153,Middle,adj.,,e hare,,"e hare; n. bohare, lehare, halōfō; in the middle of, har'a, mahareng a, pakeng tsa.",add (missing),,,,st_CAS_P153_53fbe5dc
 153,Middling,adj.,e mahareng,e mahareng,e mahareng,e mahareng.,correct,,,,st_CAS_M_0dac3916
 153,Midnight,n.,bosiu bo bohôlo,bosiu bo bohōlō,"bosiu bo bohôlo, seroko.","bosiu bo bohōlō, seroko.",correct,,,,st_CAS_M_62a27500
@@ -24,29 +24,29 @@
 153,Mind,n.,kelello,kelello,"kelello; v. ho ela hloko, hlokomela. Mine, pron. pos. ea ka, sa ka, la ka, ete.","kelello; v. ho ela hloko, hlokomela.",correct,,,,st_CAS_M_82455686
 153,Mine,pron. poss.,,ea ka,,"ea ka, sa ka, la ka, etc.",add (missing),,"The book prints the label as ""pron. pos.""",,st_CAS_P153_5a924dcc
 153,Mine,n.,morafo,morafo,"morafo; v. ho rafa, cheka.","morafo; v. ho rafa, cheka.",correct,,,,st_CAS_M_fe8e8bc9
-153,Mineral,n.,leyoe la mofuta ofe le ofe,leyoe la mofuta ofe le ofe,leyoe la mofuta ofe le ofe.,leyoe la mofuta ofe le ofe.,correct,leyoe = lejoe,,,st_CAS_M_4a4a16b2
-153,Mineralogy,n.,tsebo ea ma-yoe ka mefuta ea ‘ona,tsebo ea mayoe ka mefuta ea 'ona,tsebo ea ma-yoe ka mefuta ea ‘ona.,tsebo ea mayoe ka mefuta ea 'ona.,correct,mayoe = majoe,,,st_CAS_M_3765e701
-153,Mingle,v.,( to miz ) ho tsua-ka,ho tsuaka,"( to miz ) ho tsua-ka, tsuakanya; (to join with others) ho kopana.","(to mix) ho tsuaka, tsuakanya; (to join with others) ho kopana.",correct,tsuaka = tsoaka; tsuakanya = tsoakanya,,,st_CAS_M_cb87c250
+153,Mineral,n.,leyoe la mofuta ofe le ofe,leyoe la mofuta ofe le ofe,leyoe la mofuta ofe le ofe.,leyoe la mofuta ofe le ofe.,correct,leyoe = lejoe,,OK; modern spelling confirmed,st_CAS_M_4a4a16b2
+153,Mineralogy,n.,tsebo ea ma-yoe ka mefuta ea ‘ona,tsebo ea mayoe ka mefuta ea 'ona,tsebo ea ma-yoe ka mefuta ea ‘ona.,tsebo ea mayoe ka mefuta ea 'ona.,correct,mayoe = majoe,,OK; modern spelling confirmed,st_CAS_M_3765e701
+153,Mingle,v.,( to miz ) ho tsua-ka,ho tsuaka,"( to miz ) ho tsua-ka, tsuakanya; (to join with others) ho kopana.","(to mix) ho tsuaka, tsuakanya; (to join with others) ho kopana.",correct,tsuaka = tsoaka; tsuakanya = tsoakanya,,OK; modern spelling confirmed,st_CAS_M_cb87c250
 153,Minister,n.,mohlanka,mohlanka,"mohlanka, le-ngésa, moruti; v. ho sebetsa, ho sebeletsa, bo thusa. Ministry, vu. bolisa, boruti ; lekhotla le sebetsang ta-ba tsa ‘muso.","mohlanka, lenǵōsa, moruti; v. ho sebetsa, ho sebeletsa, ho thusa.",correct,,,,st_CAS_M_dddffeb5
 153,Ministry,n.,bolisa,bolisa,"bolisa, boruti ; lekhotia lesebetnang ta* ba tsa 'muso.","bolisa, boruti; lekhōtla le sebetsang taba tsa 'muso.",correct,,,,st_CAS_M_c55f77f0
-153,Minority,n.,bonyenyaue,bonyenyane,"bonyenyaue, bo-nguana.","bonyenyane, bonguana.",correct,bonguana = bongoana,"CHECK: ""bonyenyane"" or ""bonyenyaue"": the last ""n"" is worn and can look like ""u""",,st_CAS_M_1cc4360b
+153,Minority,n.,bonyenyaue,bonyenyane,"bonyenyaue, bo-nguana.","bonyenyane, bonguana.",correct,bonguana = bongoana,"CHECK: ""bonyenyane"" or ""bonyenyaue"": the last ""n"" is worn and can look like ""u""",OK; modern spelling confirmed,st_CAS_M_1cc4360b
 153,Mint,v.,(to coin) ho tea chelete,ho tèa chelete,(to coin) ho tea chelete; n ntlô moo chelete e téoang.,(to coin) ho tèa chelete; n. ntlō moo chelete e tèoang.,correct,,,,st_CAS_M_0b6626e0
-153,Mint,n.,,kuena,,(a plant) kuena.,add (missing),kuena = koena,,,st_CAS_P153_c2df4880
+153,Mint,n.,,kuena,,(a plant) kuena.,add (missing),kuena = koena,,OK; modern spelling confirmed,st_CAS_P153_c2df4880
 154,Minute,n.,karolo ea mash me a teletseng ea hor,karōlo ea mashome a tšeletseng ea hora,karolo ea mash me a teletseng ea hor,karōlo ea mashome a tšeletseng ea hora.,correct,,,,st_CAS_M_5e186dcb
 154,Minute,adj.,,e nyenyane,,"e nyenyane, tšesanyane.",add (missing),,,,st_CAS_P154_b7d092bb
 154,Miracle,n.,mohlolo,mohlolo,"mohlolo, makats pabatso, moéka.","mohlolo, makatso, pabatso, moèka.",correct,,,,st_CAS_M_8fc55f28
 154,Mirage,n.,liphalana tsa sel mo,liphalana tsa selemo,liphalana tsa sel mo.,liphalana tsa selemo.,correct,,,,st_CAS_M_e512ee83
-154,Mire,n.,serètsè,serètsè,"serètsè, tèbè-tèb qhafutso, lepoq.","serètsè, tèbè-tèbè, qhafutso, lepōqō.",correct,,"CHECK: the mark over the first ""o"" of ""lepōqō"" is worn to a dot",,st_CAS_M_87a82a6d
+154,Mire,n.,serètsè,serètsè,"serètsè, tèbè-tèb qhafutso, lepoq.","serètsè, tèbè-tèbè, qhafutso, lepōqō.",correct,,"CHECK: the mark over the first ""o"" of ""lepōqō"" is worn to a dot",OK,st_CAS_M_87a82a6d
 154,Mirror,n.,seipone sa il ipona,seipone sa ho ipona,seipone sa il ipona.,seipone sa ho ipona.,correct,,,,st_CAS_M_6f3d408b
 154,Mirth,n.,nyakallo,nyakallo,"nyakallo, thabo.","nyakallo, thabo.",correct,,,,st_CAS_M_f00caf54
 154,Miry,adj.,e tletseng seréts,e tletseng serètsè,e tletseng seréts,e tletseng serètsè.,correct,,,,st_CAS_M_d8694b18
 154,Misadventure,n.,tsietsi,tsietsi,tsietsi.,tsietsi.,correct,,,,st_CAS_M_20954d44
 154,Misanthropy,n.,ho se ra batho,ho se rate bathō,ho se ra batho.,ho se rate bathō.,correct,,,,st_CAS_M_0aa93813
-154,Misapprehend,v.,ho se utlu sise,ho sé utluisise,ho se utlu sise,ho sé utluisise.,correct,utluisise = utloisise,,,st_CAS_M_b61e7e41
+154,Misapprehend,v.,ho se utlu sise,ho sé utluisise,ho se utlu sise,ho sé utluisise.,correct,utluisise = utloisise,,OK; modern spelling confirmed,st_CAS_M_b61e7e41
 154,Misbehave,v.,ho itsamae hampe,ho itsamaela hampe,ho itsamae hampe.,ho itsamaela hampe.,correct,,,,st_CAS_M_b4cc02b5
-154,Miscarry,v.,ho. tsua mp folotsa,ho tsua mpa,ho. tsua mp folotsa.,"ho tsua mpa, fōlōtsa.",correct,tsua = tsoa,,,st_CAS_M_cd4bbb27
+154,Miscarry,v.,ho. tsua mp folotsa,ho tsua mpa,ho. tsua mp folotsa.,"ho tsua mpa, fōlōtsa.",correct,tsua = tsoa,,OK; modern spelling confirmed,st_CAS_M_cd4bbb27
 154,Mischief,n.,«otsi,kotsi,"«otsi, babe ; do mischief, ho sèba.","kotsi, bōbe; to do mischief, ho sèba.",correct,,"""kotsi"" has no line over the ""o"" here; ""kōtsi"" under Mishap has one",,st_CAS_M_79be1f03
-154,Mischievous,adj.,e louya,e lōnya,e louya.,e lōnya.,correct,,"CHECK: ""lōnya"" or ""lōuya"": the letter after ""ō"" is worn and looks more like ""u""",,st_CAS_M_111ed113
+154,Mischievous,adj.,e louya,e lōnya,e louya.,e lōnya.,correct,,"CHECK: ""lōnya"" or ""lōuya"": the letter after ""ō"" is worn and looks more like ""u""",OK,st_CAS_M_111ed113
 154,Misconduct,n.,motsamao mobe,motsamao o mobe,motsamao mobe.,motsamao o mobe.,correct,,,,st_CAS_M_9a06ec04
 154,Misdeed,n.,ketso e mpe,ketso e mpe,ketso e mpe.,ketso e mpe.,correct,,,,st_CAS_M_10c304c6
 154,Miser,n.,lekhônatha,lekhōnatha,lekhônatha.,lekhōnatha.,correct,,,,st_CAS_M_0bd92919
@@ -58,12 +58,12 @@
 154,Misgiving,n.,pelaelo,pelaelo,pelaelo.,pelaelo.,correct,,,,st_CAS_M_48f4d307
 154,Misguide,v.,ho tsamaisa ha-mpe,ho tsamaisa hampe,"ho tsamaisa ha-mpe, khelosa.","ho tsamaisa hampe, khelōsa.",correct,,,,st_CAS_M_91da9b50
 154,Mishap,n.,tsietsi,tsietsi,"tsietsi, kütsi.","tsietsi, kōtsi.",correct,,,,st_CAS_M_fa8ffe44
-154,Misinterpret,v.,ho hlelôsa è. hampe,ho hlalōsa hampe,"ho hlelôsa è. hampe, utluisisa hampe.","ho hlalōsa hampe, utluisisa hampe.",correct,utluisisa = utloisisa,,,st_CAS_M_44780f5f
+154,Misinterpret,v.,ho hlelôsa è. hampe,ho hlalōsa hampe,"ho hlelôsa è. hampe, utluisisa hampe.","ho hlalōsa hampe, utluisisa hampe.",correct,utluisisa = utloisisa,,OK; modern spelling confirmed,st_CAS_M_44780f5f
 154,Misjudge,v.,ho abléla ka ho te sé loke,ho ahlōla ka ho sé lōke,"ho abléla ka ho te sé loke, ka phoso.","ho ahlōla ka ho sé lōke, ka phoso.",correct,,,,st_CAS_M_5507be52
 154,Mislay,v.,ho lahleheloa ke. iMislead,ho lahleheloa ke,"ho lahleheloa ke. iMislead, v. ho khelôsa, . fa-posa. la Misplace v. ho bea ntho moo e séng tulong ea eona. a, Miss, n. lebitso la mornetsana la hlonepho. to Miss, v. (to miss the mark) ho fosa, khikhiritsa; (fo perceive the awant af ) ho ts) hloka ; to be missing, ho hlokeha; n. phoso, hlo-ko.",ho lahleheloa ke.,correct,,,,st_CAS_M_33d0da29
 154,Mislead,v.,ho khelosa,ho khelōsa,"ho khelosa, fu-","ho khelōsa, fapōsa.",correct,,,,st_CAS_M_c93ee989
 154,Misplace,v.,ho bea ntho moo e si'ng tulong ea eona. Miss J n. lebitso la mornetsana posa. la hlonepho,ho bèa ntho moo e séng tulong ea eona,ho bea ntho moo e si'ng tulong ea eona. Miss J n. lebitso la mornetsana posa. la hlonepho.,ho bèa ntho moo e séng tulong ea eona.,correct,,,,st_CAS_M_13144e2f
-154,Miss,n.,,lebitso la moruetsana la hlonepho,,lebitso la moruetsana la hlonepho.,add (missing),moruetsana = moroetsana,,,st_CAS_P154_e0f579a1
+154,Miss,n.,,lebitso la moruetsana la hlonepho,,lebitso la moruetsana la hlonepho.,add (missing),moruetsana = moroetsana,,OK; modern spelling confirmed,st_CAS_P154_e0f579a1
 154,Miss,v.,(to miss the mark J hofosa,ho fosa,"(to miss the mark J hofosa, khikhiritsa; fto perceive the want of) ho hloka ; to be missing, ho hlokeha ; n. phoso, hlo-ko.","(to miss the mark) ho fosa, khikhiritsa; (to perceive the want of) ho hloka; to be missing, ho hlokeha; n. phoso, hloko.",correct,,,,st_CAS_M_5e35f67b
 154,Missile,n.,sebetsa,sebetsa,"sebetsa, ntho e ‘ka e, betsoang, e ka akhe-0, loung.","sebetsa, ntho e ka betsoang, e ka akheloang.",correct,,,,st_CAS_M_eb8906d0
 154,Missing,adj.,ehlokahalang. 10 Jahlehileng,e hlokahalang,ehlokahalang. 10 Jahlehileng.,"e hlokahalang, lahlehileng.",correct,,,,st_CAS_M_6d03d9a3
@@ -74,38 +74,38 @@
 155,Misspend,v.,ho senya,ho senya,"ho senya, lahla.","ho senya, lahla.",correct,,,,st_CAS_M_6110bf7c
 155,Misstatement,n.,ho bolela taba ka phoso,ho bolela taba ka phoso,ho bolela taba ka phoso.,ho bolela taba ka phoso.,correct,,,,st_CAS_M_95a45be2
 155,Mist,n.,mohôli,mohōli,mohôli.,mohōli.,correct,,,,st_CAS_M_c2cbe8aa
-155,Mistake,n.,phoso,phoso,"phoso, bofosi; v ho se utluisise, ho fosa. thelleloa. ;","phoso, bofosi; v. ho se utluisise, ho fosa, thelleloa.",correct,utluisise = utloisise,,,st_CAS_M_833df484
+155,Mistake,n.,phoso,phoso,"phoso, bofosi; v ho se utluisise, ho fosa. thelleloa. ;","phoso, bofosi; v. ho se utluisise, ho fosa, thelleloa.",correct,utluisise = utloisise,,OK; modern spelling confirmed,st_CAS_M_833df484
 155,Mister,n.,vénghali,mōnghali,vénghali.,mōnghali.,correct,,"The first letter is damaged; read as ""m"", as in ""mōnghali"" under Master",,st_CAS_M_a757b322
 155,Mistress,n.,mofuma»ahali,mofumahali,mofuma»ahali.,mofumahali.,correct,,,,st_CAS_M_e0f1286a
 155,Mistrust,n.,ho sé tsépe,ho sé tšèpe,"ho sé tsépe, pela-elo; v. ho sé t&épe, ho belnela ka.","ho sé tšèpe, pelaelo; v. ho sé tšèpe, ho belaela ka.",correct,,,,st_CAS_M_3ad86128
-155,Misunderstand,v.,ho sé utlui-sise,ho sé utluisise,ho sé utlui-sise,ho sé utluisise.,correct,utluisise = utloisise,,,st_CAS_M_b65d7d79
+155,Misunderstand,v.,ho sé utlui-sise,ho sé utluisise,ho sé utlui-sise,ho sé utluisise.,correct,utluisise = utloisise,,OK; modern spelling confirmed,st_CAS_M_b65d7d79
 155,Misunderstanding,n.,fôfôtho,fōfōtho,fôfôtho.,fōfōtho.,correct,,,,st_CAS_M_ff122e33
 155,Misuse,v.,ho etsa e mong hampe,ho etsa e mong hampe,ho etsa e mong hampe.,ho etsa e mong hampe.,correct,,,,st_CAS_M_fbecf95c
 155,Mite,n.,kokoanyana. Mitigate,kokoanyana,"kokoanyana. Mitigate, y (to lessen ) ho fokotsn ; (to soothe) ho khotsisa",kokoanyana.,correct,,,,st_CAS_M_fb40a31c
 155,Mitigate,v.,,ho fōkōtsa,,(to lessen) ho fōkōtsa; (to soothe) ho khutsisa.,add (missing),,,,st_CAS_P155_5a21d25d
 155,Mittens,n.,plur. kausi ea letsoho,kausi ea letsoho,plur. kausi ea letsoho.,plur. kausi ea letsoho.,correct,,,,st_CAS_M_264caf87
-155,Mix,v.,,ho tsuaka,,"ho tsuaka, tsuakanya, sokanya, tsuebera, kopanya; to become mixed, ho kopana, tsuakana.",add (missing),tsuaka = tsoaka; tsuakanya = tsoakanya; tsuebera = tsoebera; tsuakana = tsoakana,"CHECK: ""tsuebera"" is worn and breaks at ""tsue-/bera""; is the word right, and is ""tsoebera"" its modern spelling?",,st_CAS_P155_724383e4
-155,Mixture,n.,tsuakano,tsuakano,"tsuakano, mo-horé-hérd.","tsuakano, mohōrō-hōrō.",correct,tsuakano = tsoakano,,,st_CAS_M_79b47dcf
+155,Mix,v.,,ho tsuaka,,"ho tsuaka, tsuakanya, sokanya, tsuebera, kopanya; to become mixed, ho kopana, tsuakana.",add (missing),tsuaka = tsoaka; tsuakanya = tsoakanya; tsuebera = tsoebera; tsuakana = tsoakana,"CHECK: ""tsuebera"" is worn and breaks at ""tsue-/bera""; is the word right, and is ""tsoebera"" its modern spelling?",OK; modern spelling confirmed,st_CAS_P155_724383e4
+155,Mixture,n.,tsuakano,tsuakano,"tsuakano, mo-horé-hérd.","tsuakano, mohōrō-hōrō.",correct,tsuakano = tsoakano,,OK; modern spelling confirmed,st_CAS_M_79b47dcf
 155,Moan,v.,ho bôbüla,ho bōbōla,"ho bôbüla, lumaela, luma-Inma; n. podbdlo ; the wind is moaning, mo-ea oa puka.","ho bōbōla, lumaela, luma-luma; n. pōbōlo; the wind is moaning, moea oa puka.",correct,,,,st_CAS_M_915e4819
 155,Moat,n.,ford e tletseng me-tsi e sireletsang qhobo sheane,fōrō e tletseng metsi e sireletsang qhobosheane,ford e tletseng me-tsi e sireletsang qhobo sheane.,fōrō e tletseng metsi e sireletsang qhobosheane.,correct,,"""qhobo/sheane"" breaks at the line end with no hyphen printed; joined as one word",,st_CAS_M_f6a91aa3
 155,Mob,n.,mahôô-hôô,mahōō-hōō,"mahôô-h66, bathd ba bangata ba etsang lerata.","mahōō-hōō, bathō ba bangata ba etsang lerata.",correct,,,,st_CAS_M_a9ee14c8
-155,Mock,v.,ho soma,ho soma,"ho soma, tSéha ka, thetsa, soholla; they made a mock of him, ba mo soma, ba mo suenye-tsa.","ho soma, tšèha ka, thetsa, soholla; they made a mock of him, ba mo soma, ba mo suenyetsa.",correct,suenyetsa = soenyetsa,"CHECK: ""suenyetsa"" is clear on the page; is ""soenyetsa"" its modern spelling?",,st_CAS_M_27dc3bc8
+155,Mock,v.,ho soma,ho soma,"ho soma, tSéha ka, thetsa, soholla; they made a mock of him, ba mo soma, ba mo suenye-tsa.","ho soma, tšèha ka, thetsa, soholla; they made a mock of him, ba mo soma, ba mo suenyetsa.",correct,suenyetsa = soenyetsa,"CHECK: ""suenyetsa"" is clear on the page; is ""soenyetsa"" its modern spelling?",OK; modern spelling confirmed,st_CAS_M_27dc3bc8
 155,Mode,n.,a mode of living,mokhoa oa ho phela,"a mode of living, mo-khoa oa ho phela ; @ mo-de of dressing, mokhoa oa ho apara.","a mode of living, mokhoa oa ho phela; a mode of dressing, mokhoa oa ho apara.",correct,,,,st_CAS_M_98b11138
 155,Mocker,n.,mosomi,mosomi,"mosomi, sesoholi.","mosomi, sesoholi.",correct,,,,st_CAS_M_d0318d49
 155,Mockery,n.,tomo,tšomo,tomo.,tšomo.,correct,,,,st_CAS_M_1757f18e
 155,Model,n.,patrone,patrone,patrone.,patrone.,correct,,,,st_CAS_M_95c97821
-155,Moderate,adj.,e loketseny,e lōketseng,"e loketseny, le-kaneng; v. ho tsuara, thibela; to be moderate, ho kokobela, ho se ha-lefe. Moderator, 0. motsamaisi on phutheho.","e lōketseng, lekaneng; v. ho tšuara, thibela; to be moderate, ho kokobela, ho se halefe.",correct,tšuara = tšoara,,,st_CAS_M_5fd6eaf5
+155,Moderate,adj.,e loketseny,e lōketseng,"e loketseny, le-kaneng; v. ho tsuara, thibela; to be moderate, ho kokobela, ho se ha-lefe. Moderator, 0. motsamaisi on phutheho.","e lōketseng, lekaneng; v. ho tšuara, thibela; to be moderate, ho kokobela, ho se halefe.",correct,tšuara = tšoara,,OK; modern spelling confirmed,st_CAS_M_5fd6eaf5
 155,Moderator,n.,motsamaisi oa phutheho. M(Hi€ ration,motsamaisi oa phutheho,"motsamaisi oa phutheho. M(Hi€ ration, n. tekuno, boi-itiuaro",motsamaisi oa phutheho.,correct,,,,st_CAS_M_1b992a50
-155,Moderation,n.,tekano,tekano,"tekano, boi-itéuaro","tekano, boitšuaro.",correct,boitšuaro = boitšoaro,,,st_CAS_M_fc92f722
-156,Modern,adj.,ea mehla ea kayeno,ea mehla ea kayeno,ea mehla ea kayeno.,ea mehla ea kayeno.,correct,kayeno = kajeno,,,st_CAS_M_85aca862
-156,Modest,adj.,e ikokobetsang,e ikokobetsang,"e ikokobetsang, e itSnarang.","e ikokobetsang, e itšuarang.",correct,itšuarang = itšoarang,,,st_CAS_M_74d0e8b1
+155,Moderation,n.,tekano,tekano,"tekano, boi-itéuaro","tekano, boitšuaro.",correct,boitšuaro = boitšoaro,,OK; modern spelling confirmed,st_CAS_M_fc92f722
+156,Modern,adj.,ea mehla ea kayeno,ea mehla ea kayeno,ea mehla ea kayeno.,ea mehla ea kayeno.,correct,kayeno = kajeno,,OK; modern spelling confirmed,st_CAS_M_85aca862
+156,Modest,adj.,e ikokobetsang,e ikokobetsang,"e ikokobetsang, e itSnarang.","e ikokobetsang, e itšuarang.",correct,itšuarang = itšoarang,,OK; modern spelling confirmed,st_CAS_M_74d0e8b1
 156,Modify,v.,ho fetôla,ho fetōla,"ho fetôla, isa ho sele","ho fetōla, isa ho sele.",correct,,,,st_CAS_M_c1295399
 156,Mohair,n.,boéa ba seiboko,boéa ba seiboko,boéa ba seiboko.,boéa ba seiboko.,correct,,,,st_CAS_M_56cbe699
-156,Moist,adj.,e mongobo,e mongobo,"e mongobo, e le-sue, e metsi.","e mongobo, e lesue, e metsi.",correct,lesue = lesoe,"CHECK: ""lesue"" is clear on the page; is ""lesoe"" its modern spelling?",,st_CAS_M_f1226705
-156,Moisten,v.,ho kolobisa,ho kolobisa,"ho kolobisa, nynéa. Moistness, and moisture, n. mongobo, lesue.","ho kolobisa, nyaéa.",correct,,"CHECK: the first ""a"" of ""nyaéa"" is worn; is the word right?",,st_CAS_M_d4a80310
-156,Moistness and moisture,n.,,mongobo,,"mongobo, lesue.",add (missing),lesue = lesoe,"See Moist for ""lesue""",,st_CAS_P156_8e14b7b5
-156,Mole,n.,(the animal ) khuiti,khuiti,"(the animal ) khuiti, mokunyane, pua, mo: : kuru.","(the animal) khuiti, mokunyane, pua, mokuru.",correct,khuiti = khoiti,"CHECK: ""khuiti"" and ""pua"" are clear on the page; is ""khoiti"" the modern spelling, and does ""pua"" have one?",,st_CAS_M_e734e2cb
-156,Molest,v.,ho t$uenya,ho tšuenya,"ho t$uenya, kha-thatsa.","ho tšuenya, khathatsa.",correct,tšuenya = tšoenya,,,st_CAS_M_2cf618a6
+156,Moist,adj.,e mongobo,e mongobo,"e mongobo, e le-sue, e metsi.","e mongobo, e lesue, e metsi.",correct,lesue = lesoe,"CHECK: ""lesue"" is clear on the page; is ""lesoe"" its modern spelling?",OK; modern spelling confirmed,st_CAS_M_f1226705
+156,Moisten,v.,ho kolobisa,ho kolobisa,"ho kolobisa, nynéa. Moistness, and moisture, n. mongobo, lesue.","ho kolobisa, nyaéa.",correct,,"CHECK: the first ""a"" of ""nyaéa"" is worn; is the word right?",OK,st_CAS_M_d4a80310
+156,Moistness and moisture,n.,,mongobo,,"mongobo, lesue.",add (missing),lesue = lesoe,"See Moist for ""lesue""",OK; modern spelling confirmed,st_CAS_P156_8e14b7b5
+156,Mole,n.,(the animal ) khuiti,khuiti,"(the animal ) khuiti, mokunyane, pua, mo: : kuru.","(the animal) khuiti, mokunyane, pua, mokuru.",correct,khuiti = khoiti,"CHECK: ""khuiti"" and ""pua"" are clear on the page; is ""khoiti"" the modern spelling, and does ""pua"" have one?",OK; modern spelling confirmed,st_CAS_M_e734e2cb
+156,Molest,v.,ho t$uenya,ho tšuenya,"ho t$uenya, kha-thatsa.","ho tšuenya, khathatsa.",correct,tšuenya = tšoenya,,OK; modern spelling confirmed,st_CAS_M_2cf618a6
 156,Mollify,v.,ho nolofatsa,ho nolofatsa,ho nolofatsa.,ho nolofatsa.,correct,,,,st_CAS_M_559c2bb9
 156,Molten,adj.,e qhibilisitsoeng,e qhibilisitsoeng,"e qhibilisitsoeng, t8oldtsoeng","e qhibilisitsoeng, tšōlōtsoeng.",correct,,,,st_CAS_M_55485edb
 156,Moment,n.,(an instant) nako-p nyana,nakonyana,"(an instant) nako-p nyana, motsôtsô, motsé-tsoana ; ( importance ) boh6lô ; matters of great moment, taba tse khélo hahdlo.","(an instant) nakonyana, motsōtsō, motsōtsoana; (importance) bohōlō; matters of great moment, taba tse khōlō hahōlō.",correct,,,,st_CAS_M_5c08f7c4
@@ -116,18 +116,18 @@
 156,Money,n.,chelete,chelete,"chelete, mali.","chelete, mali.",correct,,"The last letter of ""mali"" is damaged and looks like ""j""",,st_CAS_M_106a53d5
 156,Monition,n.,taco,taéo,"taco, keletso, temôüso.","taéo, keletso, temōso.",correct,,,,st_CAS_M_0c0b3d8c
 156,Monk,n.,mo-monke,mo-monke,mo-monke.,mo-monke.,correct,,,,st_CAS_M_dcfaa90f
-156,Monkey,n.,téuene. Monogamy,tšuene,"téuene. Monogamy, a ho nyala mo-sali a le mong.",tšuene.,correct,tšuene = tšoene,,,st_CAS_M_213654d3
+156,Monkey,n.,téuene. Monogamy,tšuene,"téuene. Monogamy, a ho nyala mo-sali a le mong.",tšuene.,correct,tšuene = tšoene,,OK; modern spelling confirmed,st_CAS_M_213654d3
 156,Monogamy,n.,ho nyala mo-safi a le mong,ho nyala mosali a le mong,ho nyala mo-safi a le mong.,ho nyala mosali a le mong.,correct,,,,st_CAS_M_b754bffb
 156,Monotony,n.,ho éa kapa ho Inma ka mokhoa o le mong,ho éa kapa ho luma ka mokhoa o le mong,"ho éa kapa ho Inma ka mokhoa o le mong, ho se fetôhe.","ho éa kapa ho luma ka mokhoa o le mong, ho se fetōhe.",correct,,,,st_CAS_M_a0bab2ca
 156,Monster,n.,ntho e t“abehang ka bobe,ntho e tšabehang ka bobe,ntho e t“abehang ka bobe.,ntho e tšabehang ka bobe.,correct,,,,st_CAS_M_0ec8e895
-156,Month,n.,khueli,khueli,khueli.,khueli.,correct,khueli = khoeli,,,st_CAS_M_f245591f
-156,Monthly,adj.,ka khueli e ngue le e ngue,ka khueli e ngue le e ngue,ka khueli e ngue le e ngue,ka khueli e ngue le e ngue.,correct,khueli = khoeli; ngue = ngoe,,,st_CAS_M_6c3f804d
+156,Month,n.,khueli,khueli,khueli.,khueli.,correct,khueli = khoeli,,OK; modern spelling confirmed,st_CAS_M_f245591f
+156,Monthly,adj.,ka khueli e ngue le e ngue,ka khueli e ngue le e ngue,ka khueli e ngue le e ngue,ka khueli e ngue le e ngue.,correct,khueli = khoeli; ngue = ngoe,,OK; modern spelling confirmed,st_CAS_M_6c3f804d
 156,Monument,n.,ntlo ea kho-pôtso,ntlō ea khōpōtsō,"ntlo ea kho-pôtso, sefika, seémshale.","ntlō ea khōpōtsō, sefika, seèmahale.",correct,,,,st_CAS_M_fd8910e4
 156,Mood,n.,sebdpeho,sebōpeho,"sebdpeho, ho Inia ha pelo.","sebōpeho, ho lula ha pelō.",correct,,,,st_CAS_M_a9610992
-156,Moody,adj.,ea liqebo,ea liqebo,"ea liqebo, ea sna-bileng","ea liqebo, ea suabileng.",correct,suabileng = soabileng,"CHECK: there is a small mark over the second ""ea""; read as a speck, not ""éa""",,st_CAS_M_8fbb2c6e
-156,Moon,n.,khueli,khueli,"khueli, ngueli; the new moon, khueli e thoa-| sitse, e rohile; the full moon, khueli e tôlôkile; the first and last quarter of the moon, khueli e khephohile. e qhetsd-hile.","khueli, ngueli; the new moon, khueli e thoasitse, e rōhile; the full moon, khueli e tōlōkile; the first and last quarter of the moon, khueli e khephōhile, e qhetsōhile.",correct,khueli = khoeli; ngueli = ngoeli,,,st_CAS_M_2bda85a4
-156,Moonlight,adj. and n.,and n. ngueli,ngueli,"and n. ngueli ; abright moonlight, khueli e lenyèta.","ngueli; a bright moonlight, khueli e lenyèta.",correct,ngueli = ngoeli; khueli = khoeli,,,st_CAS_M_06bb7b26
-156,Moonshine,n.,leseli la khueli,leseli la khueli,"leseli la khueli ; (a mere show ) ntho e se nang ’nete, seriti feela, |","leseli la khueli; (a mere show) ntho e se nang 'nete, seriti feela.",correct,khueli = khoeli,,,st_CAS_M_4c6db0cb
+156,Moody,adj.,ea liqebo,ea liqebo,"ea liqebo, ea sna-bileng","ea liqebo, ea suabileng.",correct,suabileng = soabileng,"CHECK: there is a small mark over the second ""ea""; read as a speck, not ""éa""",OK; modern spelling confirmed,st_CAS_M_8fbb2c6e
+156,Moon,n.,khueli,khueli,"khueli, ngueli; the new moon, khueli e thoa-| sitse, e rohile; the full moon, khueli e tôlôkile; the first and last quarter of the moon, khueli e khephohile. e qhetsd-hile.","khueli, ngueli; the new moon, khueli e thoasitse, e rōhile; the full moon, khueli e tōlōkile; the first and last quarter of the moon, khueli e khephōhile, e qhetsōhile.",correct,khueli = khoeli; ngueli = ngoeli,,OK; modern spelling confirmed,st_CAS_M_2bda85a4
+156,Moonlight,adj. and n.,and n. ngueli,ngueli,"and n. ngueli ; abright moonlight, khueli e lenyèta.","ngueli; a bright moonlight, khueli e lenyèta.",correct,ngueli = ngoeli; khueli = khoeli,,OK; modern spelling confirmed,st_CAS_M_06bb7b26
+156,Moonshine,n.,leseli la khueli,leseli la khueli,"leseli la khueli ; (a mere show ) ntho e se nang ’nete, seriti feela, |","leseli la khueli; (a mere show) ntho e se nang 'nete, seriti feela.",correct,khueli = khoeli,,OK; modern spelling confirmed,st_CAS_M_4c6db0cb
 153,MilUr,,,,mong a leloMla.,,close held duplicate of Miller,,,,st_CAS_M_6f6c3614 -> st_CAS_M_c19141ff
 154,Mifchievous,,,,e louya.,,close held duplicate of Mischievous,,,,st_CAS_M_3db143b2 -> st_CAS_M_111ed113
 155,Missio,,,,1:,,close held duplicate of Mission,,,,st_CAS_M_35cb56ff -> st_CAS_M_5a917bdd

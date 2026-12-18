@@ -628041,5 +628041,222 @@
       "antonyms_st": []
     },
     "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_8a69ee6c",
+    "headword_english": "Munner",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mokhon",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mokhon"
+    ],
+    "morphology": {
+      "root": "mokhon",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_8a69ee6c.sense_1",
+        "definition_en": "mokhon, ‘môpo, t$obotsi ; in a manner it is true, ka nga e ngue ke ‘nete; cv what ma-nner? ka mokhoa o yuang ?",
+        "sesotho_term": [
+          "mokhon"
+        ],
+        "example": "Munner: mokhon, ‘môpo, t$obotsi ; in a manner it is true, ka nga e ngue ke ‘nete; cv what ma-nner? ka mokhoa o yuang ?"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_fa0c9b2e",
+    "headword_english": "Murry",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "(to give in ma riage ) ho nynlisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "(to give in ma riage ) ho nynlisa"
+    ],
+    "morphology": {
+      "root": "(to give in ma riage ) ho nynlisa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_fa0c9b2e.sense_1",
+        "definition_en": "(to give in ma riage ) ho nynlisa, kop:",
+        "sesotho_term": [
+          "(to give in ma riage ) ho nynlisa"
+        ],
+        "example": "Murry: (to give in ma riage ) ho nynlisa, kop:"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_44e62d27",
+    "headword_english": "Moraly",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea bobe kapa ea botle ba meklioa ea nio tlio",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea bobe kapa ea botle ba meklioa ea nio tlio"
+    ],
+    "morphology": {
+      "root": "ea bobe kapa ea botle ba meklioa ea nio tlio",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_44e62d27.sense_1",
+        "definition_en": "ea bobe kapa ea botle ba meklioa ea nio tlio ; e lokileug ; ii. thuto. yfnialitij, n. botle kapa bobe ba mekhoa ea njotho.",
+        "sesotho_term": [
+          "ea bobe kapa ea botle ba meklioa ea nio tlio"
+        ],
+        "example": "Moraly: ea bobe kapa ea botle ba meklioa ea nio tlio ; e lokileug ; ii. thuto. yfnialitij, n. botle kapa bobe ba mekhoa ea njotho."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_M_a2cded52",
+    "headword_english": "Mufty",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e bolilenjf",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e bolilenjf"
+    ],
+    "morphology": {
+      "root": "e bolilenjf",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_M_a2cded52.sense_1",
+        "definition_en": "e bolilenjf, puti-leiig.",
+        "sesotho_term": [
+          "e bolilenjf"
+        ],
+        "example": "Mufty: e bolilenjf, puti-leiig."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_H_bd21760a",
+    "headword_english": "Harp",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "harepa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "harepa"
+    ],
+    "morphology": {
+      "root": "harepa",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_H_bd21760a.sense_1",
+        "definition_en": "harepa.",
+        "sesotho_term": [
+          "harepa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.103",
+        "example": "He was the father of all those who play the harp and flute.",
+        "example_sesotho": "E bile ntat'a bohle ba tšoarang harepa le phala."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "duplicate_headword_merge"
   }
 ]
