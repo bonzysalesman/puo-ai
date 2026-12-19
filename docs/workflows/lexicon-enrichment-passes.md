@@ -63,6 +63,9 @@ corpus match shows another meaning (`e khōlō` "great" under *Much*). P1 and
 P1b skip them. After a batch of re-reads, review the new matches before
 writing them, and add the poor ones to that file.
 
+An example the Sesotho reader supplies instead carries `example_source` (see
+*Overcast*); the passes never replace an existing Sesotho example.
+
 ## P2: Corpus variants
 
 Adds the spellings the corpus actually uses to `headword_sesotho` so that a

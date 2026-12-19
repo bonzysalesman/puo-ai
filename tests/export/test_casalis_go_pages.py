@@ -130,6 +130,10 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertEqual(orthography, "mokhoa o lōkileng oa ho ngola mantsue ho se phoso: mongolo.")
         self.assertEqual(self.lex["st_CAS_O_9bb11772"]["headword_english"], "Outlet")  # was "Outlt't"
         self.assertNotIn("modern_spellings", self.lex["st_CAS_O_64134b8f"])  # Overhear: not confirmed
+        overcast = self.lex["st_CAS_O_48b357b4"]["senses"][0]
+        self.assertEqual(overcast["definition_en"], "e kuahetsoeng ke maru.")
+        self.assertEqual(overcast["example_sesotho"], "Maru a koahetse.")  # given by the reader, not the corpus
+        self.assertIn("example_source", overcast)
         self.assertNotIn("st_CAS_O_8fa913d7", self.lex)  # "Oa-"
         self.assertIn("st_CAS_O_8fa913d7", self.lex["st_CAS_O_6a1b95d3"]["merged_from"])  # Ox
         by_en = {e["headword_english"]: e for i, e in self.lex.items() if i.startswith("st_CAS_P17")}
