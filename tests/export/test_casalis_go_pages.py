@@ -69,6 +69,28 @@ class CasalisGoPagesTests(unittest.TestCase):
                          [{"printed": "tsuaka", "modern": "tsoaka"},
                           {"printed": "tsuakanya", "modern": "tsoakanya"}])
 
+    def test_m_pages_157_160(self):
+        self.assertEqual(self.lex["st_CAS_M_f67be553"]["headword_english"], "Morn and morning")  # was "Mor"
+        self.assertEqual(self.lex["st_CAS_P158_daf34257"]["senses"][0]["definition_en"], "molomo.")  # was missing
+        self.assertEqual(self.lex["st_CAS_P160_4e4279b2"]["pos"][0]["tag"], "pronoun")
+        self.assertEqual(self.lex["st_CAS_M_3abc551c"]["headword_sesotho"][0]["orthographic"], "molete")  # Mule
+        self.assertNotIn("Motherless", self.lex["st_CAS_M_11fd8c83"]["senses"][0]["definition_en"])  # split off
+        for dup, host in (("44e62d27", "bf378aa1"), ("a2cded52", "d90630bb"),
+                          ("8a69ee6c", "9b8d4c42"), ("fa0c9b2e", "906985a7")):  # Moral, Musty, Manner, Marry
+            self.assertNotIn("st_CAS_M_" + dup, self.lex)
+            self.assertIn("st_CAS_M_" + dup, self.lex["st_CAS_M_" + host]["merged_from"])
+        self.assertIn("st_CAS_M_85bec1ff", self.lex["st_CAS_M_152f4531"]["merged_from"])  # held Morbid
+        self.assertEqual(self.lex["st_CAS_M_9faf6faf"]["modern_spellings"],
+                         [{"printed": "shuang", "modern": "shoang"}, {"printed": "shueng", "modern": "shoeng"}])
+
+    def test_no_scan_text_examples(self):
+        # an example without a Sesotho sentence only repeats the replaced OCR text
+        left = [s["sense_id"] for e in self.lex.values() for s in e["senses"]
+                if (s.get("gloss_source") or "").startswith("Casalis, read from the page image")
+                and s.get("example") and not s.get("example_sesotho")]
+        self.assertEqual(left, [])
+        self.assertIn("example", self.lex["st_CAS_P158_13fc1bcc"]["senses"][0])  # corpus example kept
+
     def test_spot_checks(self):
         hall = self.lex["st_CAS_H_53aa261d"]
         self.assertEqual(hall["headword_sesotho"][0]["orthographic"], "kamore e khōlōhali")
