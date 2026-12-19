@@ -70,6 +70,10 @@ word is discoverable in the form it appears in running text. Rules cover tone
 and diacritic differences, locative `-ng`, `li-/di-/me-` plurals, and final
 `-a/-e` variation.
 
+`pipeline/enrichment/rejected_corpus_variants.tsv` lists forms a reviewer ruled
+out for an entry (`eea` under *On!*, which matches only part of `e-éa pele`).
+P2 skips them.
+
 This pass is what makes P1 applicable to a further set of entries, which is why
 P1 is re-run after P2 rather than only once.
 

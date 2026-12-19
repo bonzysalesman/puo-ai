@@ -12,7 +12,8 @@ already holds that term. Headwords are never changed, so no new duplicate
 headword pairs can be created.
 
 Filters: skip proper nouns (capitalised in the corpus), stopwords, tokens of
-two characters or fewer, and any form already present in the entry.
+two characters or fewer, any form already present in the entry, and the forms
+a reviewer ruled out for an entry (rejected_corpus_variants.tsv).
 
 Dry-run by default. Writes only with --write.
 """
@@ -24,7 +25,7 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
-from typing import Dict, Iterable, List, Set
+from typing import Dict, Iterable, List, Optional, Set
 
 STOPWORDS = {
     'ho', 'ka', 'ea', 'e', 'le', 'la', 'a', 'ba', 'bo', 'ha', 'ke', 'mo', 'oa',
@@ -33,6 +34,8 @@ STOPWORDS = {
     'hoba', 'hore', 'ena', 'eo', 'sena', 'seo', 'tseo', 'batho', 'motho',
     'tsohle', 'ntho',
 }
+
+REJECTED = Path(__file__).with_name('rejected_corpus_variants.tsv')
 
 CAPITALISED = re.compile(r"\b[A-ZÀ-Ý][a-zà-ÿ’'\-]+\b")
 
@@ -142,7 +145,19 @@ def build_variant_map(
     return mapping
 
 
-def apply_variants(lexicon: List[dict], mapping: Dict[str, str]) -> tuple[int, int, List[dict]]:
+def load_rejected(path: Path = REJECTED) -> Dict[str, Set[str]]:
+    """Entry ID -> the variants a reviewer ruled out for that entry."""
+    rejected: Dict[str, Set[str]] = defaultdict(set)
+    for line in Path(path).read_text(encoding='utf-8').splitlines():
+        if line and not line.startswith('#'):
+            entry_id, _english, variant = line.split('\t')
+            rejected[entry_id].add(variant)
+    return rejected
+
+
+def apply_variants(
+    lexicon: List[dict], mapping: Dict[str, str], rejected: Optional[Dict[str, Set[str]]] = None,
+) -> tuple[int, int, List[dict]]:
     reverse: Dict[str, Set[str]] = defaultdict(set)
     for variant, base in mapping.items():
         reverse[base].add(variant)
@@ -152,7 +167,7 @@ def apply_variants(lexicon: List[dict], mapping: Dict[str, str]) -> tuple[int, i
     samples: List[dict] = []
 
     for entry in lexicon:
-        present: Set[str] = set()
+        present: Set[str] = set((rejected or {}).get(entry.get('entry_id'), ()))
         for headword in entry.get('headword_sesotho', []):
             present.update(normalize_tokens(headword.get('orthographic', '')))
         for sense in entry.get('senses', []):
@@ -216,7 +231,7 @@ def main() -> None:
     corpus = json.loads(Path(args.corpus).read_text(encoding='utf-8'))
 
     mapping = build_variant_map(lexicon, corpus)
-    changed, added, samples = apply_variants(lexicon, mapping)
+    changed, added, samples = apply_variants(lexicon, mapping, load_rejected())
 
     print(f'variant_forms_found={len(mapping)}')
     print(f'entries_changed={changed}')
