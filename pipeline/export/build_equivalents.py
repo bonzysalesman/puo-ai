@@ -74,6 +74,37 @@ def classify(st_text: str) -> Tuple[str, Optional[str]]:
     return "phrase", None
 
 
+# Words whose full stop does not end an item.
+_ABBREVIATIONS = {"n", "v", "t", "i", "adj", "adv", "prep", "conj", "interj", "pron", "plur", "pl", "sing", "etc"}
+
+
+def is_reread_casalis(sense: Dict) -> bool:
+    """Casalis text read from the page image, whose full stops are really printed.
+
+    The old scans are full of stray stops, and Mabille's glosses are English prose.
+    """
+    return str(sense.get("gloss_source", "")).startswith("Casalis, read from the page image")
+
+
+def split_at_stops(text: str) -> str:
+    """'lehalapa. lebaleba.' -> 'lehalapa, lebaleba.': a printed stop ends an item.
+
+    It reads as a comma, so the next item keeps the English context, or as a
+    semicolon before a new label or bracket: 'khale. v. ho lakatsa'.
+    Stops inside brackets, after a label or abbreviation, and in '...' stay.
+    """
+    out, depth = [], 0
+    for i, ch in enumerate(text):
+        depth = max(0, depth + (ch == "(") - (ch == ")"))
+        if ch == "." and depth == 0 and text[i + 1:i + 2].isspace() and text[i + 1:].strip():
+            word = re.search(r"([^\W\d_]*)$", text[:i]).group(1).lower()
+            if word not in _ABBREVIATIONS and text[i - 1:i] != ".":
+                rest = text[i + 1:].lstrip()
+                ch = ";" if rest.startswith("(") or split_label(rest)[0] else ","
+        out.append(ch)
+    return "".join(out)
+
+
 def parse_translations(text: str) -> List[Tuple[Optional[str], str]]:
     """Split 'x, y; (context) z' into [(None, x), (None, y), (context, z)]."""
     return [(ctx, st) for ctx, _, st in parse_items(text)]
@@ -152,7 +183,8 @@ def build(lexicon: List[Dict], records: List[Dict]) -> Tuple[List[Dict], List[Di
                 record_id, source_id = model_record_id(entry["entry_id"]), MODEL_SOURCE
             definition = str(sense.get("definition_en", ""))
             if _definition_holds_sesotho(entry, definition):
-                items = parse_items(definition)
+                printed = split_at_stops(definition) if is_reread_casalis(sense) else definition
+                items = parse_items(printed)
                 origin = "definition_en"
             else:
                 # English definition (e.g. Gemini entries): the Sesotho is the term list.

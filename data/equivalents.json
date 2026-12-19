@@ -69422,7 +69422,7 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_06b704658a6d9589",
+    "equivalent_id": "eq_aad423df52bc9407",
     "record_id": "rec_entry_4ae15666b9bc601a",
     "entry_id": "entry_4ae15666b9bc601a",
     "sense_id": "st_CAS_K_adb621c4.sense_1",
@@ -69430,10 +69430,25 @@
     "en_terms": [
       "Knowledge"
     ],
-    "st_text": "tsebo. ho ruteha",
-    "st_kind": "phrase",
+    "st_text": "tsebo",
+    "st_kind": "word",
     "position": 0,
     "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_4a087686a3d7292a",
+    "record_id": "rec_entry_4ae15666b9bc601a",
+    "entry_id": "entry_4ae15666b9bc601a",
+    "sense_id": "st_CAS_K_adb621c4.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Knowledge"
+    ],
+    "st_text": "ho ruteha",
+    "st_kind": "infinitive",
+    "position": 1,
+    "origin": "definition_en",
+    "stem_hint": "-ruteha"
   },
   {
     "equivalent_id": "eq_3c03021fa3dd057d",
@@ -105881,7 +105896,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_c10ed86cd0c03994",
+    "equivalent_id": "eq_72a426360457db17",
     "record_id": "rec_st_CAS_H_fcb6d418",
     "entry_id": "st_CAS_H_fcb6d418",
     "sense_id": "st_CAS_H_fcb6d418.sense_1",
@@ -105889,13 +105904,27 @@
     "en_terms": [
       "Happen"
     ],
-    "st_text": "ho ba teng. I happened to arrive just then",
+    "st_text": "ho ba teng",
     "st_kind": "infinitive_phrase",
     "position": 3,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_f89ef7c87d59accd",
+    "equivalent_id": "eq_9df5aac7be5a7f8d",
+    "record_id": "rec_st_CAS_H_fcb6d418",
+    "entry_id": "st_CAS_H_fcb6d418",
+    "sense_id": "st_CAS_H_fcb6d418.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Happen"
+    ],
+    "st_text": "I happened to arrive just then",
+    "st_kind": "phrase",
+    "position": 4,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_fb9212084f3945c1",
     "record_id": "rec_st_CAS_H_fcb6d418",
     "entry_id": "st_CAS_H_fcb6d418",
     "sense_id": "st_CAS_H_fcb6d418.sense_1",
@@ -105905,7 +105934,7 @@
     ],
     "st_text": "ka tšoha ka fihla hona ka nako ena",
     "st_kind": "phrase",
-    "position": 4,
+    "position": 5,
     "origin": "definition_en"
   },
   {
@@ -122926,7 +122955,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_a14eb52a76943286",
+    "equivalent_id": "eq_2a397e120bdefb32",
     "record_id": "rec_st_CAS_I_f22302d1",
     "entry_id": "st_CAS_I_f22302d1",
     "sense_id": "st_CAS_I_f22302d1.sense_1",
@@ -122934,9 +122963,24 @@
     "en_terms": [
       "Indulge"
     ],
-    "st_text": "ho lumella. lèmalla",
-    "st_kind": "infinitive_phrase",
+    "st_text": "ho lumella",
+    "st_kind": "infinitive",
     "position": 0,
+    "origin": "definition_en",
+    "stem_hint": "-lumella"
+  },
+  {
+    "equivalent_id": "eq_3278e7795c2427aa",
+    "record_id": "rec_st_CAS_I_f22302d1",
+    "entry_id": "st_CAS_I_f22302d1",
+    "sense_id": "st_CAS_I_f22302d1.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Indulge"
+    ],
+    "st_text": "lèmalla",
+    "st_kind": "word",
+    "position": 1,
     "origin": "definition_en"
   },
   {
@@ -123657,7 +123701,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_03849189dc077144",
+    "equivalent_id": "eq_f0e6103060c68a0b",
     "record_id": "rec_st_CAS_P121_af175ed1",
     "entry_id": "st_CAS_P121_af175ed1",
     "sense_id": "st_CAS_P121_af175ed1.sense_1",
@@ -123665,13 +123709,13 @@
     "en_terms": [
       "Inferior"
     ],
-    "st_text": "e katlase. nyenyane",
+    "st_text": "e katlase",
     "st_kind": "phrase",
     "position": 0,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_b23b668bf6e6ae60",
+    "equivalent_id": "eq_74fb59190cd041e2",
     "record_id": "rec_st_CAS_P121_af175ed1",
     "entry_id": "st_CAS_P121_af175ed1",
     "sense_id": "st_CAS_P121_af175ed1.sense_1",
@@ -123679,11 +123723,53 @@
     "en_terms": [
       "Inferior"
     ],
-    "st_text": "motho ea leng tlase ho e mong. moen'a motho. mosha",
-    "st_kind": "phrase",
+    "st_text": "nyenyane",
+    "st_kind": "word",
     "position": 1,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_2941f926ef560763",
+    "record_id": "rec_st_CAS_P121_af175ed1",
+    "entry_id": "st_CAS_P121_af175ed1",
+    "sense_id": "st_CAS_P121_af175ed1.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Inferior"
+    ],
+    "st_text": "motho ea leng tlase ho e mong",
+    "st_kind": "phrase",
+    "position": 2,
     "origin": "definition_en",
     "label": "n."
+  },
+  {
+    "equivalent_id": "eq_65b97f75c43a1218",
+    "record_id": "rec_st_CAS_P121_af175ed1",
+    "entry_id": "st_CAS_P121_af175ed1",
+    "sense_id": "st_CAS_P121_af175ed1.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Inferior"
+    ],
+    "st_text": "moen'a motho",
+    "st_kind": "phrase",
+    "position": 3,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_48debd32e1ebe1bb",
+    "record_id": "rec_st_CAS_P121_af175ed1",
+    "entry_id": "st_CAS_P121_af175ed1",
+    "sense_id": "st_CAS_P121_af175ed1.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Inferior"
+    ],
+    "st_text": "mosha",
+    "st_kind": "word",
+    "position": 4,
+    "origin": "definition_en"
   },
   {
     "equivalent_id": "eq_be5734f6132d2fc6",
@@ -129212,7 +129298,7 @@
     "stem_hint": "-kolla"
   },
   {
-    "equivalent_id": "eq_f09c0a7a5f780157",
+    "equivalent_id": "eq_44766319ecbbb976",
     "record_id": "rec_st_CAS_P127_422e0425",
     "entry_id": "st_CAS_P127_422e0425",
     "sense_id": "st_CAS_P127_422e0425.sense_1",
@@ -129220,14 +129306,14 @@
     "en_terms": [
       "Issue"
     ],
-    "st_text": "se latelang. se tsuang ho",
-    "st_kind": "phrase",
+    "st_text": "se latelang",
+    "st_kind": "relative",
     "position": 2,
     "origin": "definition_en",
     "en_context": "a result"
   },
   {
-    "equivalent_id": "eq_cf892d8a7e7fff9c",
+    "equivalent_id": "eq_0c5a5a03e581261c",
     "record_id": "rec_st_CAS_P127_422e0425",
     "entry_id": "st_CAS_P127_422e0425",
     "sense_id": "st_CAS_P127_422e0425.sense_1",
@@ -129235,14 +129321,44 @@
     "en_terms": [
       "Issue"
     ],
-    "st_text": "qetello. phetho",
-    "st_kind": "phrase",
+    "st_text": "se tsuang ho",
+    "st_kind": "relative",
     "position": 3,
     "origin": "definition_en",
     "en_context": "a result"
   },
   {
-    "equivalent_id": "eq_88e267d941e4eec5",
+    "equivalent_id": "eq_b1ce5b7343308d09",
+    "record_id": "rec_st_CAS_P127_422e0425",
+    "entry_id": "st_CAS_P127_422e0425",
+    "sense_id": "st_CAS_P127_422e0425.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Issue"
+    ],
+    "st_text": "qetello",
+    "st_kind": "word",
+    "position": 4,
+    "origin": "definition_en",
+    "en_context": "a result"
+  },
+  {
+    "equivalent_id": "eq_15c6e4c6251f051c",
+    "record_id": "rec_st_CAS_P127_422e0425",
+    "entry_id": "st_CAS_P127_422e0425",
+    "sense_id": "st_CAS_P127_422e0425.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Issue"
+    ],
+    "st_text": "phetho",
+    "st_kind": "word",
+    "position": 5,
+    "origin": "definition_en",
+    "en_context": "a result"
+  },
+  {
+    "equivalent_id": "eq_b331334f0f37badc",
     "record_id": "rec_st_CAS_P127_422e0425",
     "entry_id": "st_CAS_P127_422e0425",
     "sense_id": "st_CAS_P127_422e0425.sense_1",
@@ -129252,7 +129368,7 @@
     ],
     "st_text": "bana",
     "st_kind": "word",
-    "position": 4,
+    "position": 6,
     "origin": "definition_en",
     "en_context": "children"
   },
@@ -136251,7 +136367,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_7fdd1e4eb9b9cc18",
+    "equivalent_id": "eq_707c2ecd2fe98304",
     "record_id": "rec_st_CAS_L_612ddc41",
     "entry_id": "st_CAS_L_612ddc41",
     "sense_id": "st_CAS_L_612ddc41.sense_1",
@@ -136259,9 +136375,23 @@
     "en_terms": [
       "Latch"
     ],
-    "st_text": "senotlolo sa lemati. berebere",
+    "st_text": "senotlolo sa lemati",
     "st_kind": "phrase",
     "position": 0,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_85a5e672b38d8868",
+    "record_id": "rec_st_CAS_L_612ddc41",
+    "entry_id": "st_CAS_L_612ddc41",
+    "sense_id": "st_CAS_L_612ddc41.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Latch"
+    ],
+    "st_text": "berebere",
+    "st_kind": "word",
+    "position": 1,
     "origin": "definition_en"
   },
   {
@@ -138584,7 +138714,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_ea0362f5a12e564e",
+    "equivalent_id": "eq_2e443eb97387a49f",
     "record_id": "rec_st_CAS_L_8730c8d8",
     "entry_id": "st_CAS_L_8730c8d8",
     "sense_id": "st_CAS_L_8730c8d8.sense_1",
@@ -138592,9 +138722,23 @@
     "en_terms": [
       "Leisure"
     ],
-    "st_text": "phōmōlō. boikètlo",
-    "st_kind": "phrase",
+    "st_text": "phōmōlō",
+    "st_kind": "word",
     "position": 1,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_5b2730e3dd89872a",
+    "record_id": "rec_st_CAS_L_8730c8d8",
+    "entry_id": "st_CAS_L_8730c8d8",
+    "sense_id": "st_CAS_L_8730c8d8.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Leisure"
+    ],
+    "st_text": "boikètlo",
+    "st_kind": "word",
+    "position": 2,
     "origin": "definition_en"
   },
   {
@@ -141074,7 +141218,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_a5db9b525a3c308f",
+    "equivalent_id": "eq_d9f9f5b945abaad1",
     "record_id": "rec_st_CAS_P139_b7f81613",
     "entry_id": "st_CAS_P139_b7f81613",
     "sense_id": "st_CAS_P139_b7f81613.sense_1",
@@ -141082,13 +141226,29 @@
     "en_terms": [
       "Like"
     ],
-    "st_text": "ka ho tšuana. v. ho rata",
+    "st_text": "ka ho tšuana",
     "st_kind": "phrase",
     "position": 8,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_a3038f124ce7f86c",
+    "equivalent_id": "eq_12c6cf1cffb76a58",
+    "record_id": "rec_st_CAS_P139_b7f81613",
+    "entry_id": "st_CAS_P139_b7f81613",
+    "sense_id": "st_CAS_P139_b7f81613.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Like"
+    ],
+    "st_text": "ho rata",
+    "st_kind": "infinitive",
+    "position": 9,
+    "origin": "definition_en",
+    "label": "v.",
+    "stem_hint": "-rata"
+  },
+  {
+    "equivalent_id": "eq_ec3eddcb5440e5b9",
     "record_id": "rec_st_CAS_P139_b7f81613",
     "entry_id": "st_CAS_P139_b7f81613",
     "sense_id": "st_CAS_P139_b7f81613.sense_1",
@@ -141098,11 +141258,11 @@
     ],
     "st_text": "khahloa ke",
     "st_kind": "phrase",
-    "position": 9,
+    "position": 10,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_f9605e3e08d32e93",
+    "equivalent_id": "eq_e8533337d86b52b8",
     "record_id": "rec_st_CAS_P139_b7f81613",
     "entry_id": "st_CAS_P139_b7f81613",
     "sense_id": "st_CAS_P139_b7f81613.sense_1",
@@ -141112,11 +141272,11 @@
     ],
     "st_text": "khètha",
     "st_kind": "word",
-    "position": 10,
+    "position": 11,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_972da75e873f72ff",
+    "equivalent_id": "eq_5af937676fb1d3ee",
     "record_id": "rec_st_CAS_P139_b7f81613",
     "entry_id": "st_CAS_P139_b7f81613",
     "sense_id": "st_CAS_P139_b7f81613.sense_1",
@@ -141126,14 +141286,14 @@
     ],
     "st_text": "likes and dislikes",
     "st_kind": "phrase",
-    "position": 11,
+    "position": 12,
     "origin": "definition_en",
     "flags": [
       "looks_english"
     ]
   },
   {
-    "equivalent_id": "eq_786c1276c08c57f8",
+    "equivalent_id": "eq_5b6b49802679a53e",
     "record_id": "rec_st_CAS_P139_b7f81613",
     "entry_id": "st_CAS_P139_b7f81613",
     "sense_id": "st_CAS_P139_b7f81613.sense_1",
@@ -141143,7 +141303,7 @@
     ],
     "st_text": "ho rata le ho se rate",
     "st_kind": "infinitive_phrase",
-    "position": 12,
+    "position": 13,
     "origin": "definition_en"
   },
   {
@@ -143707,7 +143867,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_544d886a9eca1f81",
+    "equivalent_id": "eq_3b1ed17a03c9d497",
     "record_id": "rec_st_CAS_L_63bd025a",
     "entry_id": "st_CAS_L_63bd025a",
     "sense_id": "st_CAS_L_63bd025a.sense_1",
@@ -143715,13 +143875,28 @@
     "en_terms": [
       "Long"
     ],
-    "st_text": "khale hahōlō. v. ho lakatsa hahōlō",
+    "st_text": "khale hahōlō",
     "st_kind": "phrase",
     "position": 5,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_9458c42e5d8628a7",
+    "equivalent_id": "eq_3b2ddc1a9cfbfdb1",
+    "record_id": "rec_st_CAS_L_63bd025a",
+    "entry_id": "st_CAS_L_63bd025a",
+    "sense_id": "st_CAS_L_63bd025a.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Long"
+    ],
+    "st_text": "ho lakatsa hahōlō",
+    "st_kind": "infinitive_phrase",
+    "position": 6,
+    "origin": "definition_en",
+    "label": "v."
+  },
+  {
+    "equivalent_id": "eq_eac0300ea825e372",
     "record_id": "rec_st_CAS_L_63bd025a",
     "entry_id": "st_CAS_L_63bd025a",
     "sense_id": "st_CAS_L_63bd025a.sense_1",
@@ -143731,11 +143906,11 @@
     ],
     "st_text": "laba-labela",
     "st_kind": "word",
-    "position": 6,
+    "position": 7,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_3a88534b6459de20",
+    "equivalent_id": "eq_dbf201bdafc11527",
     "record_id": "rec_st_CAS_L_63bd025a",
     "entry_id": "st_CAS_L_63bd025a",
     "sense_id": "st_CAS_L_63bd025a.sense_1",
@@ -143745,14 +143920,14 @@
     ],
     "st_text": "to long for",
     "st_kind": "phrase",
-    "position": 7,
+    "position": 8,
     "origin": "definition_en",
     "flags": [
       "looks_english"
     ]
   },
   {
-    "equivalent_id": "eq_f1a8902277a46b3a",
+    "equivalent_id": "eq_4826c213d69ec958",
     "record_id": "rec_st_CAS_L_63bd025a",
     "entry_id": "st_CAS_L_63bd025a",
     "sense_id": "st_CAS_L_63bd025a.sense_1",
@@ -143762,7 +143937,7 @@
     ],
     "st_text": "ho hlèlèheloa",
     "st_kind": "infinitive",
-    "position": 8,
+    "position": 9,
     "origin": "definition_en",
     "stem_hint": "-hlèlèheloa"
   },
@@ -144286,7 +144461,7 @@
     ]
   },
   {
-    "equivalent_id": "eq_25a2b21ed12878ae",
+    "equivalent_id": "eq_f32924bcb44905b4",
     "record_id": "rec_st_CAS_L_6269834f",
     "entry_id": "st_CAS_L_6269834f",
     "sense_id": "st_CAS_L_6269834f.sense_1",
@@ -144294,13 +144469,30 @@
     "en_terms": [
       "Look"
     ],
-    "st_text": "ho lèlala. n. (act of looking) chalimo",
-    "st_kind": "infinitive_phrase",
+    "st_text": "ho lèlala",
+    "st_kind": "infinitive",
     "position": 27,
-    "origin": "definition_en"
+    "origin": "definition_en",
+    "stem_hint": "-lèlala"
   },
   {
-    "equivalent_id": "eq_3fff946529adc6e4",
+    "equivalent_id": "eq_67752f68f044d5ab",
+    "record_id": "rec_st_CAS_L_6269834f",
+    "entry_id": "st_CAS_L_6269834f",
+    "sense_id": "st_CAS_L_6269834f.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Look"
+    ],
+    "st_text": "chalimo",
+    "st_kind": "word",
+    "position": 28,
+    "origin": "definition_en",
+    "en_context": "act of looking",
+    "label": "n."
+  },
+  {
+    "equivalent_id": "eq_279a6ae030f69f7a",
     "record_id": "rec_st_CAS_L_6269834f",
     "entry_id": "st_CAS_L_6269834f",
     "sense_id": "st_CAS_L_6269834f.sense_1",
@@ -144310,11 +144502,12 @@
     ],
     "st_text": "chèbo",
     "st_kind": "word",
-    "position": 28,
-    "origin": "definition_en"
+    "position": 29,
+    "origin": "definition_en",
+    "en_context": "act of looking"
   },
   {
-    "equivalent_id": "eq_3176836b403cdb41",
+    "equivalent_id": "eq_18f044ce592859ec",
     "record_id": "rec_st_CAS_L_6269834f",
     "entry_id": "st_CAS_L_6269834f",
     "sense_id": "st_CAS_L_6269834f.sense_1",
@@ -144324,11 +144517,12 @@
     ],
     "st_text": "pono",
     "st_kind": "word",
-    "position": 29,
-    "origin": "definition_en"
+    "position": 30,
+    "origin": "definition_en",
+    "en_context": "act of looking"
   },
   {
-    "equivalent_id": "eq_75320c950529fdd8",
+    "equivalent_id": "eq_24fc6130a7b97113",
     "record_id": "rec_st_CAS_L_6269834f",
     "entry_id": "st_CAS_L_6269834f",
     "sense_id": "st_CAS_L_6269834f.sense_1",
@@ -144338,12 +144532,12 @@
     ],
     "st_text": "sebōpeho",
     "st_kind": "word",
-    "position": 30,
+    "position": 31,
     "origin": "definition_en",
     "en_context": "appearance"
   },
   {
-    "equivalent_id": "eq_c6965ec033dcaf13",
+    "equivalent_id": "eq_d7e215f3e0b971ca",
     "record_id": "rec_st_CAS_L_6269834f",
     "entry_id": "st_CAS_L_6269834f",
     "sense_id": "st_CAS_L_6269834f.sense_1",
@@ -144353,12 +144547,12 @@
     ],
     "st_text": "tsobōtsi",
     "st_kind": "word",
-    "position": 31,
+    "position": 32,
     "origin": "definition_en",
     "en_context": "appearance"
   },
   {
-    "equivalent_id": "eq_540d0a08ca56ebe5",
+    "equivalent_id": "eq_2916cb2cad709c50",
     "record_id": "rec_st_CAS_L_6269834f",
     "entry_id": "st_CAS_L_6269834f",
     "sense_id": "st_CAS_L_6269834f.sense_1",
@@ -144368,11 +144562,11 @@
     ],
     "st_text": "we admire her good looks",
     "st_kind": "phrase",
-    "position": 32,
+    "position": 33,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_7a4fc9a8cc3124af",
+    "equivalent_id": "eq_e51e87970992baca",
     "record_id": "rec_st_CAS_L_6269834f",
     "entry_id": "st_CAS_L_6269834f",
     "sense_id": "st_CAS_L_6269834f.sense_1",
@@ -144382,7 +144576,7 @@
     ],
     "st_text": "re tsota botle ba hae",
     "st_kind": "phrase",
-    "position": 33,
+    "position": 34,
     "origin": "definition_en"
   },
   {
@@ -145745,7 +145939,7 @@
     "en_context": "soft"
   },
   {
-    "equivalent_id": "eq_849343db9d22300a",
+    "equivalent_id": "eq_ad7c66f42f3c68f3",
     "record_id": "rec_st_CAS_L_2271c170",
     "entry_id": "st_CAS_L_2271c170",
     "sense_id": "st_CAS_L_2271c170.sense_1",
@@ -145753,11 +145947,26 @@
     "en_terms": [
       "Low"
     ],
-    "st_text": "lentsoe le lesèsane. v. ho lia ha khomo",
+    "st_text": "lentsoe le lesèsane",
     "st_kind": "phrase",
     "position": 8,
     "origin": "definition_en",
     "en_context": "soft"
+  },
+  {
+    "equivalent_id": "eq_9878018151db76c7",
+    "record_id": "rec_st_CAS_L_2271c170",
+    "entry_id": "st_CAS_L_2271c170",
+    "sense_id": "st_CAS_L_2271c170.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Low"
+    ],
+    "st_text": "ho lia ha khomo",
+    "st_kind": "infinitive_phrase",
+    "position": 9,
+    "origin": "definition_en",
+    "label": "v."
   },
   {
     "equivalent_id": "eq_809f3526cd1bc381",
@@ -157144,7 +157353,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_9e51d729d0def4eb",
+    "equivalent_id": "eq_082b6355534be266",
     "record_id": "rec_st_CAS_M_f67be553",
     "entry_id": "st_CAS_M_f67be553",
     "sense_id": "st_CAS_M_f67be553.sense_1",
@@ -157152,7 +157361,7 @@
     "en_terms": [
       "Morn and morning"
     ],
-    "st_text": "this morning. hōsasane",
+    "st_text": "this morning",
     "st_kind": "phrase",
     "position": 2,
     "origin": "definition_en",
@@ -157161,7 +157370,21 @@
     ]
   },
   {
-    "equivalent_id": "eq_d4bc884e5e325471",
+    "equivalent_id": "eq_e1c16f786779a129",
+    "record_id": "rec_st_CAS_M_f67be553",
+    "entry_id": "st_CAS_M_f67be553",
+    "sense_id": "st_CAS_M_f67be553.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Morn and morning"
+    ],
+    "st_text": "hōsasane",
+    "st_kind": "word",
+    "position": 3,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_92c64bdc3e065205",
     "record_id": "rec_st_CAS_M_f67be553",
     "entry_id": "st_CAS_M_f67be553",
     "sense_id": "st_CAS_M_f67be553.sense_1",
@@ -157171,14 +157394,14 @@
     ],
     "st_text": "the early morning",
     "st_kind": "phrase",
-    "position": 3,
+    "position": 4,
     "origin": "definition_en",
     "flags": [
       "looks_english"
     ]
   },
   {
-    "equivalent_id": "eq_858947c1f9457bf2",
+    "equivalent_id": "eq_d3f46b7ac4eda677",
     "record_id": "rec_st_CAS_M_f67be553",
     "entry_id": "st_CAS_M_f67be553",
     "sense_id": "st_CAS_M_f67be553.sense_1",
@@ -157188,7 +157411,7 @@
     ],
     "st_text": "meso",
     "st_kind": "word",
-    "position": 4,
+    "position": 5,
     "origin": "definition_en"
   },
   {
@@ -157676,7 +157899,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_158a2d0ab9555468",
+    "equivalent_id": "eq_f98799c829bc6fe5",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157684,13 +157907,27 @@
     "en_terms": [
       "Mother"
     ],
-    "st_text": "my mother. 'mè",
+    "st_text": "my mother",
     "st_kind": "phrase",
     "position": 1,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_35878cdb9a2d82fe",
+    "equivalent_id": "eq_1ef49baafc5cf30c",
+    "record_id": "rec_st_CAS_M_29730f97",
+    "entry_id": "st_CAS_M_29730f97",
+    "sense_id": "st_CAS_M_29730f97.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Mother"
+    ],
+    "st_text": "'mè",
+    "st_kind": "word",
+    "position": 2,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_fc72ab67fb77b551",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157700,11 +157937,11 @@
     ],
     "st_text": "your mother",
     "st_kind": "phrase",
-    "position": 2,
+    "position": 3,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_877cb1ee69a7bbbf",
+    "equivalent_id": "eq_0c7aefb77574e028",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157714,11 +157951,11 @@
     ],
     "st_text": "'m'ao ('mè-oa-hao)",
     "st_kind": "phrase",
-    "position": 3,
+    "position": 4,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_b15135312e3b0891",
+    "equivalent_id": "eq_ddc71475cc1a44d7",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157728,14 +157965,14 @@
     ],
     "st_text": "their mother",
     "st_kind": "phrase",
-    "position": 4,
+    "position": 5,
     "origin": "definition_en",
     "flags": [
       "looks_english"
     ]
   },
   {
-    "equivalent_id": "eq_a6ede836de2e151d",
+    "equivalent_id": "eq_3e982d2b3e70721b",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157745,11 +157982,11 @@
     ],
     "st_text": "'m'a bona",
     "st_kind": "phrase",
-    "position": 5,
+    "position": 6,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_5f17aa95933c0644",
+    "equivalent_id": "eq_7596d549c7778144",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157759,7 +157996,7 @@
     ],
     "st_text": "etc",
     "st_kind": "word",
-    "position": 6,
+    "position": 7,
     "origin": "definition_en"
   },
   {
@@ -160353,7 +160590,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_5f1c757cbe8e1d62",
+    "equivalent_id": "eq_ce2494b248cfac0b",
     "record_id": "rec_st_CAS_P160_0944e69d",
     "entry_id": "st_CAS_P160_0944e69d",
     "sense_id": "st_CAS_P160_0944e69d.sense_1",
@@ -160361,13 +160598,41 @@
     "en_terms": [
       "My"
     ],
-    "st_text": "ea ka. oa ka. sa ka",
+    "st_text": "ea ka",
     "st_kind": "phrase",
     "position": 0,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_b440e90cb816ce87",
+    "equivalent_id": "eq_437cd6b47c491078",
+    "record_id": "rec_st_CAS_P160_0944e69d",
+    "entry_id": "st_CAS_P160_0944e69d",
+    "sense_id": "st_CAS_P160_0944e69d.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "My"
+    ],
+    "st_text": "oa ka",
+    "st_kind": "phrase",
+    "position": 1,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_0d4ebc9bde5d3f51",
+    "record_id": "rec_st_CAS_P160_0944e69d",
+    "entry_id": "st_CAS_P160_0944e69d",
+    "sense_id": "st_CAS_P160_0944e69d.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "My"
+    ],
+    "st_text": "sa ka",
+    "st_kind": "phrase",
+    "position": 2,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_3010fd80e92338ac",
     "record_id": "rec_st_CAS_P160_0944e69d",
     "entry_id": "st_CAS_P160_0944e69d",
     "sense_id": "st_CAS_P160_0944e69d.sense_1",
@@ -160377,11 +160642,11 @@
     ],
     "st_text": "etc",
     "st_kind": "word",
-    "position": 1,
+    "position": 3,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_024427e79878bf63",
+    "equivalent_id": "eq_1fb83b2005de4be5",
     "record_id": "rec_st_CAS_P160_4e4279b2",
     "entry_id": "st_CAS_P160_4e4279b2",
     "sense_id": "st_CAS_P160_4e4279b2.sense_1",
@@ -160389,9 +160654,23 @@
     "en_terms": [
       "Myself"
     ],
-    "st_text": "ka sebele sa ka. 'na ka sebele sa ka",
+    "st_text": "ka sebele sa ka",
     "st_kind": "phrase",
     "position": 0,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_bacf8c6e8ee9f857",
+    "record_id": "rec_st_CAS_P160_4e4279b2",
+    "entry_id": "st_CAS_P160_4e4279b2",
+    "sense_id": "st_CAS_P160_4e4279b2.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Myself"
+    ],
+    "st_text": "'na ka sebele sa ka",
+    "st_kind": "phrase",
+    "position": 1,
     "origin": "definition_en"
   },
   {
@@ -162596,7 +162875,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_b71d6d8ec52d2916",
+    "equivalent_id": "eq_6bef511546966c0f",
     "record_id": "rec_st_CAS_N_7356baa4",
     "entry_id": "st_CAS_N_7356baa4",
     "sense_id": "st_CAS_N_7356baa4.sense_1",
@@ -162604,9 +162883,23 @@
     "en_terms": [
       "Nakedness"
     ],
-    "st_text": "bofèèla. pōnō-pōnō",
-    "st_kind": "phrase",
+    "st_text": "bofèèla",
+    "st_kind": "word",
     "position": 1,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_a798726ff861ccd2",
+    "record_id": "rec_st_CAS_N_7356baa4",
+    "entry_id": "st_CAS_N_7356baa4",
+    "sense_id": "st_CAS_N_7356baa4.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Nakedness"
+    ],
+    "st_text": "pōnō-pōnō",
+    "st_kind": "word",
+    "position": 2,
     "origin": "definition_en"
   },
   {
@@ -178349,7 +178642,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_fe1273ead5ba68d5",
+    "equivalent_id": "eq_2ea19fd93f6fabf7",
     "record_id": "rec_st_CAS_P177_949d88dc",
     "entry_id": "st_CAS_P177_949d88dc",
     "sense_id": "st_CAS_P177_949d88dc.sense_1",
@@ -178357,9 +178650,23 @@
     "en_terms": [
       "Palate"
     ],
-    "st_text": "lehalapa. lebaleba",
-    "st_kind": "phrase",
+    "st_text": "lehalapa",
+    "st_kind": "word",
     "position": 0,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_e94851bbd2028ff3",
+    "record_id": "rec_st_CAS_P177_949d88dc",
+    "entry_id": "st_CAS_P177_949d88dc",
+    "sense_id": "st_CAS_P177_949d88dc.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Palate"
+    ],
+    "st_text": "lebaleba",
+    "st_kind": "word",
+    "position": 1,
     "origin": "definition_en"
   },
   {

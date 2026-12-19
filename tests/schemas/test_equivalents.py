@@ -4,7 +4,7 @@ import json
 import unittest
 from pathlib import Path
 
-from build_equivalents import build, classify, looks_english, parse_items, parse_translations, split_label
+from build_equivalents import build, classify, looks_english, parse_items, parse_translations, split_at_stops, split_label
 from build_source_records import model_sense_ids
 
 try:
@@ -71,6 +71,29 @@ class CommittedEquivalentsTests(unittest.TestCase):
 
 
 class ParsingTests(unittest.TestCase):
+    def test_printed_stops_end_an_item(self):
+        self.assertEqual(split_at_stops("lehalapa. lebaleba."), "lehalapa, lebaleba.")
+        self.assertEqual(split_at_stops("khale hahōlō. v. ho lakatsa."), "khale hahōlō; v. ho lakatsa.")
+        self.assertEqual(parse_translations(split_at_stops("(a result) qetello. phetho.")),
+                         [("a result", "qetello"), ("a result", "phetho")])
+        for text in ("ho lèlala; n. (act of looking) chalimo.", "rèna holim'a... ka matla.",
+                     "letšèho (plur. litšeho).", "ea rōna, etc. tsa rōna."):
+            self.assertEqual(split_at_stops(text), text)
+
+    def test_stops_split_only_reread_casalis_text(self):
+        def texts(citation):
+            sense = {"sense_id": "x.s1", "definition_en": "lehalapa. lebaleba.", "sesotho_term": ["lehalapa"]}
+            if citation:
+                sense["gloss_source"] = citation
+            entry = {"entry_id": "x", "headword_english": "Palate", "senses": [sense],
+                     "headword_sesotho": [{"orthographic": "lehalapa"}]}
+            record = {"record_id": "rec_x", "entry_id": "x", "source_id": "casalis_esv",
+                      "status": "current", "direction": "en_to_st"}
+            return [e["st_text"] for e in build([entry], [record])[0]]
+        self.assertEqual(texts("Casalis, read from the page image, PDF p.177"), ["lehalapa", "lebaleba"])
+        self.assertEqual(texts(None), ["lehalapa. lebaleba"])
+        self.assertEqual(texts("Mabille, re-read from the page image, PDF p.54"), ["lehalapa. lebaleba"])
+
     def test_labels_are_taken_off(self):
         self.assertEqual(parse_items("sehato, motsamao; v. ho hata, tsamaéa."),
                          [(None, None, "sehato"), (None, None, "motsamao"),
