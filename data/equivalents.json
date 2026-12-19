@@ -157144,7 +157144,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_082b6355534be266",
+    "equivalent_id": "eq_9e51d729d0def4eb",
     "record_id": "rec_st_CAS_M_f67be553",
     "entry_id": "st_CAS_M_f67be553",
     "sense_id": "st_CAS_M_f67be553.sense_1",
@@ -157152,7 +157152,7 @@
     "en_terms": [
       "Morn and morning"
     ],
-    "st_text": "this morning",
+    "st_text": "this morning. hōsasane",
     "st_kind": "phrase",
     "position": 2,
     "origin": "definition_en",
@@ -157161,21 +157161,7 @@
     ]
   },
   {
-    "equivalent_id": "eq_e1c16f786779a129",
-    "record_id": "rec_st_CAS_M_f67be553",
-    "entry_id": "st_CAS_M_f67be553",
-    "sense_id": "st_CAS_M_f67be553.sense_1",
-    "source_id": "casalis_esv",
-    "en_terms": [
-      "Morn and morning"
-    ],
-    "st_text": "hōsasane",
-    "st_kind": "word",
-    "position": 3,
-    "origin": "definition_en"
-  },
-  {
-    "equivalent_id": "eq_92c64bdc3e065205",
+    "equivalent_id": "eq_d4bc884e5e325471",
     "record_id": "rec_st_CAS_M_f67be553",
     "entry_id": "st_CAS_M_f67be553",
     "sense_id": "st_CAS_M_f67be553.sense_1",
@@ -157185,14 +157171,14 @@
     ],
     "st_text": "the early morning",
     "st_kind": "phrase",
-    "position": 4,
+    "position": 3,
     "origin": "definition_en",
     "flags": [
       "looks_english"
     ]
   },
   {
-    "equivalent_id": "eq_d3f46b7ac4eda677",
+    "equivalent_id": "eq_858947c1f9457bf2",
     "record_id": "rec_st_CAS_M_f67be553",
     "entry_id": "st_CAS_M_f67be553",
     "sense_id": "st_CAS_M_f67be553.sense_1",
@@ -157202,11 +157188,11 @@
     ],
     "st_text": "meso",
     "st_kind": "word",
-    "position": 5,
+    "position": 4,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_b0040479147b25b5",
+    "equivalent_id": "eq_3b38aad14989846d",
     "record_id": "rec_st_CAS_P157_be5d8239",
     "entry_id": "st_CAS_P157_be5d8239",
     "sense_id": "st_CAS_P157_be5d8239.sense_1",
@@ -157214,7 +157200,7 @@
     "en_terms": [
       "Morning star"
     ],
-    "st_text": "Mphatlalatsane",
+    "st_text": "Mphatlulatsane",
     "st_kind": "word",
     "position": 0,
     "origin": "definition_en"
@@ -157648,7 +157634,7 @@
     "label": "adv."
   },
   {
-    "equivalent_id": "eq_0273da5887cb4a52",
+    "equivalent_id": "eq_5bf9def913d94dfd",
     "record_id": "rec_st_CAS_M_b8e57620",
     "entry_id": "st_CAS_M_b8e57620",
     "sense_id": "st_CAS_M_b8e57620.sense_1",
@@ -157656,7 +157642,7 @@
     "en_terms": [
       "Mote"
     ],
-    "st_text": "nthoanyana e nyenyane hahōlō-hōlō",
+    "st_text": "nthoanyuna e nyenyane hahōlō-hōlō",
     "st_kind": "phrase",
     "position": 0,
     "origin": "definition_en"
@@ -157690,7 +157676,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_f98799c829bc6fe5",
+    "equivalent_id": "eq_158a2d0ab9555468",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157698,27 +157684,13 @@
     "en_terms": [
       "Mother"
     ],
-    "st_text": "my mother",
+    "st_text": "my mother. 'mè",
     "st_kind": "phrase",
     "position": 1,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_1ef49baafc5cf30c",
-    "record_id": "rec_st_CAS_M_29730f97",
-    "entry_id": "st_CAS_M_29730f97",
-    "sense_id": "st_CAS_M_29730f97.sense_1",
-    "source_id": "casalis_esv",
-    "en_terms": [
-      "Mother"
-    ],
-    "st_text": "'mè",
-    "st_kind": "word",
-    "position": 2,
-    "origin": "definition_en"
-  },
-  {
-    "equivalent_id": "eq_fc72ab67fb77b551",
+    "equivalent_id": "eq_35878cdb9a2d82fe",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157728,11 +157700,11 @@
     ],
     "st_text": "your mother",
     "st_kind": "phrase",
-    "position": 3,
+    "position": 2,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_0c7aefb77574e028",
+    "equivalent_id": "eq_877cb1ee69a7bbbf",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157742,11 +157714,11 @@
     ],
     "st_text": "'m'ao ('mè-oa-hao)",
     "st_kind": "phrase",
-    "position": 4,
+    "position": 3,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_ddc71475cc1a44d7",
+    "equivalent_id": "eq_b15135312e3b0891",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157756,14 +157728,14 @@
     ],
     "st_text": "their mother",
     "st_kind": "phrase",
-    "position": 5,
+    "position": 4,
     "origin": "definition_en",
     "flags": [
       "looks_english"
     ]
   },
   {
-    "equivalent_id": "eq_3e982d2b3e70721b",
+    "equivalent_id": "eq_a6ede836de2e151d",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157773,11 +157745,11 @@
     ],
     "st_text": "'m'a bona",
     "st_kind": "phrase",
-    "position": 6,
+    "position": 5,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_7596d549c7778144",
+    "equivalent_id": "eq_5f17aa95933c0644",
     "record_id": "rec_st_CAS_M_29730f97",
     "entry_id": "st_CAS_M_29730f97",
     "sense_id": "st_CAS_M_29730f97.sense_1",
@@ -157787,7 +157759,7 @@
     ],
     "st_text": "etc",
     "st_kind": "word",
-    "position": 7,
+    "position": 6,
     "origin": "definition_en"
   },
   {
@@ -160381,7 +160353,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_ce2494b248cfac0b",
+    "equivalent_id": "eq_5f1c757cbe8e1d62",
     "record_id": "rec_st_CAS_P160_0944e69d",
     "entry_id": "st_CAS_P160_0944e69d",
     "sense_id": "st_CAS_P160_0944e69d.sense_1",
@@ -160389,41 +160361,13 @@
     "en_terms": [
       "My"
     ],
-    "st_text": "ea ka",
+    "st_text": "ea ka. oa ka. sa ka",
     "st_kind": "phrase",
     "position": 0,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_437cd6b47c491078",
-    "record_id": "rec_st_CAS_P160_0944e69d",
-    "entry_id": "st_CAS_P160_0944e69d",
-    "sense_id": "st_CAS_P160_0944e69d.sense_1",
-    "source_id": "casalis_esv",
-    "en_terms": [
-      "My"
-    ],
-    "st_text": "oa ka",
-    "st_kind": "phrase",
-    "position": 1,
-    "origin": "definition_en"
-  },
-  {
-    "equivalent_id": "eq_0d4ebc9bde5d3f51",
-    "record_id": "rec_st_CAS_P160_0944e69d",
-    "entry_id": "st_CAS_P160_0944e69d",
-    "sense_id": "st_CAS_P160_0944e69d.sense_1",
-    "source_id": "casalis_esv",
-    "en_terms": [
-      "My"
-    ],
-    "st_text": "sa ka",
-    "st_kind": "phrase",
-    "position": 2,
-    "origin": "definition_en"
-  },
-  {
-    "equivalent_id": "eq_3010fd80e92338ac",
+    "equivalent_id": "eq_b440e90cb816ce87",
     "record_id": "rec_st_CAS_P160_0944e69d",
     "entry_id": "st_CAS_P160_0944e69d",
     "sense_id": "st_CAS_P160_0944e69d.sense_1",
@@ -160433,11 +160377,11 @@
     ],
     "st_text": "etc",
     "st_kind": "word",
-    "position": 3,
+    "position": 1,
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_1fb83b2005de4be5",
+    "equivalent_id": "eq_024427e79878bf63",
     "record_id": "rec_st_CAS_P160_4e4279b2",
     "entry_id": "st_CAS_P160_4e4279b2",
     "sense_id": "st_CAS_P160_4e4279b2.sense_1",
@@ -160445,23 +160389,9 @@
     "en_terms": [
       "Myself"
     ],
-    "st_text": "ka sebele sa ka",
+    "st_text": "ka sebele sa ka. 'na ka sebele sa ka",
     "st_kind": "phrase",
     "position": 0,
-    "origin": "definition_en"
-  },
-  {
-    "equivalent_id": "eq_bacf8c6e8ee9f857",
-    "record_id": "rec_st_CAS_P160_4e4279b2",
-    "entry_id": "st_CAS_P160_4e4279b2",
-    "sense_id": "st_CAS_P160_4e4279b2.sense_1",
-    "source_id": "casalis_esv",
-    "en_terms": [
-      "Myself"
-    ],
-    "st_text": "'na ka sebele sa ka",
-    "st_kind": "phrase",
-    "position": 1,
     "origin": "definition_en"
   },
   {
@@ -162666,7 +162596,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_6bef511546966c0f",
+    "equivalent_id": "eq_b71d6d8ec52d2916",
     "record_id": "rec_st_CAS_N_7356baa4",
     "entry_id": "st_CAS_N_7356baa4",
     "sense_id": "st_CAS_N_7356baa4.sense_1",
@@ -162674,23 +162604,9 @@
     "en_terms": [
       "Nakedness"
     ],
-    "st_text": "bofèèla",
-    "st_kind": "word",
+    "st_text": "bofèèla. pōnō-pōnō",
+    "st_kind": "phrase",
     "position": 1,
-    "origin": "definition_en"
-  },
-  {
-    "equivalent_id": "eq_a798726ff861ccd2",
-    "record_id": "rec_st_CAS_N_7356baa4",
-    "entry_id": "st_CAS_N_7356baa4",
-    "sense_id": "st_CAS_N_7356baa4.sense_1",
-    "source_id": "casalis_esv",
-    "en_terms": [
-      "Nakedness"
-    ],
-    "st_text": "pōnō-pōnō",
-    "st_kind": "word",
-    "position": 2,
     "origin": "definition_en"
   },
   {
@@ -178433,7 +178349,7 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_2ea19fd93f6fabf7",
+    "equivalent_id": "eq_fe1273ead5ba68d5",
     "record_id": "rec_st_CAS_P177_949d88dc",
     "entry_id": "st_CAS_P177_949d88dc",
     "sense_id": "st_CAS_P177_949d88dc.sense_1",
@@ -178441,23 +178357,9 @@
     "en_terms": [
       "Palate"
     ],
-    "st_text": "lehalapa",
-    "st_kind": "word",
+    "st_text": "lehalapa. lebaleba",
+    "st_kind": "phrase",
     "position": 0,
-    "origin": "definition_en"
-  },
-  {
-    "equivalent_id": "eq_e94851bbd2028ff3",
-    "record_id": "rec_st_CAS_P177_949d88dc",
-    "entry_id": "st_CAS_P177_949d88dc",
-    "sense_id": "st_CAS_P177_949d88dc.sense_1",
-    "source_id": "casalis_esv",
-    "en_terms": [
-      "Palate"
-    ],
-    "st_text": "lebaleba",
-    "st_kind": "word",
-    "position": 1,
     "origin": "definition_en"
   },
   {

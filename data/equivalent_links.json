@@ -23799,16 +23799,7 @@
     "ambiguous": true
   },
   {
-    "equivalent_id": "eq_e1c16f786779a129",
-    "lexical_entry_ids": [
-      "le_5706ef4ca641c75f",
-      "le_d48e06bd1decd7c5"
-    ],
-    "match": "word",
-    "ambiguous": true
-  },
-  {
-    "equivalent_id": "eq_d3f46b7ac4eda677",
+    "equivalent_id": "eq_858947c1f9457bf2",
     "lexical_entry_ids": [
       "le_e5247e346f5ec669"
     ],
@@ -23901,15 +23892,6 @@
     ],
     "match": "word",
     "ambiguous": false
-  },
-  {
-    "equivalent_id": "eq_1ef49baafc5cf30c",
-    "lexical_entry_ids": [
-      "le_3431d5c1ae895804",
-      "le_58136e67d21537d6"
-    ],
-    "match": "word",
-    "ambiguous": true
   },
   {
     "equivalent_id": "eq_a25181d0f42679f9",
@@ -24573,14 +24555,6 @@
     "equivalent_id": "eq_4df09b464fbfc087",
     "lexical_entry_ids": [
       "le_f3ea6a3a47cd7b18"
-    ],
-    "match": "word",
-    "ambiguous": false
-  },
-  {
-    "equivalent_id": "eq_6bef511546966c0f",
-    "lexical_entry_ids": [
-      "le_af05d14bbcc0b5b3"
     ],
     "match": "word",
     "ambiguous": false

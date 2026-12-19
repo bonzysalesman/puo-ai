@@ -338999,7 +338999,7 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_f67be553.sense_1",
-        "definition_en": "hōsasa; karōlō ea pele ea letsatsi; this morning, hōsasane; the early morning, meso.",
+        "definition_en": "hōsasa; karōlō ea pele ea letsatsi; this morning. hōsasane; the early morning, meso.",
         "sesotho_term": [
           "hōsasa"
         ],
@@ -339025,11 +339025,11 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "Mphatlalatsane"
+        "orthographic": "Mphatlulatsane"
       }
     ],
     "syllables": [
-      "Mphatlalatsane"
+      "Mphatlulatsane"
     ],
     "morphology": {
       "root": "",
@@ -339039,9 +339039,9 @@
     "senses": [
       {
         "sense_id": "st_CAS_P157_be5d8239.sense_1",
-        "definition_en": "Mphatlalatsane.",
+        "definition_en": "Mphatlulatsane",
         "sesotho_term": [
-          "Mphatlalatsane"
+          "Mphatlulatsane"
         ],
         "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
@@ -339051,7 +339051,13 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "Mphatlulatsane",
+        "modern": "Mphatlalatsane"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_ee8cb5cd",
@@ -339581,11 +339587,11 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "nthoanyana e nyenyane hahōlō-hōlō"
+        "orthographic": "nthoanyuna e nyenyane hahōlō-hōlō"
       }
     ],
     "syllables": [
-      "nthoanyana e nyenyane hahōlō-hōlō"
+      "nthoanyuna e nyenyane hahōlō-hōlō"
     ],
     "morphology": {
       "root": "nthoanyuna e nye-nyane hehdld-héld",
@@ -339595,9 +339601,9 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_b8e57620.sense_1",
-        "definition_en": "nthoanyana e nyenyane hahōlō-hōlō.",
+        "definition_en": "nthoanyuna e nyenyane hahōlō-hōlō.",
         "sesotho_term": [
-          "nthoanyana e nyenyane hahōlō-hōlō"
+          "nthoanyuna e nyenyane hahōlō-hōlō"
         ],
         "gloss_source": "Casalis, read from the page image, PDF p.157"
       }
@@ -339607,7 +339613,13 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "modern_spellings": [
+      {
+        "printed": "nthoanyuna",
+        "modern": "nthoanyana"
+      }
+    ]
   },
   {
     "entry_id": "st_CAS_M_eaf5ecc0",
@@ -339681,7 +339693,7 @@
     "senses": [
       {
         "sense_id": "st_CAS_M_29730f97.sense_1",
-        "definition_en": "'m'a motho; my mother, 'mè; your mother, 'm'ao ('mè-oa-hao); their mother, 'm'a bona, etc.",
+        "definition_en": "'m'a motho; my mother. 'mè; your mother, 'm'ao ('mè-oa-hao); their mother, 'm'a bona, etc.",
         "sesotho_term": [
           "'m'a motho"
         ],
@@ -342721,7 +342733,7 @@
     "senses": [
       {
         "sense_id": "st_CAS_P160_0944e69d.sense_1",
-        "definition_en": "ea ka, oa ka, sa ka, etc.",
+        "definition_en": "ea ka. oa ka. sa ka, etc.",
         "sesotho_term": [
           "ea ka"
         ],
@@ -342761,7 +342773,7 @@
     "senses": [
       {
         "sense_id": "st_CAS_P160_4e4279b2.sense_1",
-        "definition_en": "ka sebele sa ka, 'na ka sebele sa ka.",
+        "definition_en": "ka sebele sa ka. 'na ka sebele sa ka.",
         "sesotho_term": [
           "ka sebele sa ka"
         ],
@@ -345197,7 +345209,7 @@
     "senses": [
       {
         "sense_id": "st_CAS_N_7356baa4.sense_1",
-        "definition_en": "phollatsi, bofèèla, pōnō-pōnō.",
+        "definition_en": "phollatsi, bofèèla. pōnō-pōnō.",
         "sesotho_term": [
           "phollatsi"
         ],
@@ -365133,7 +365145,7 @@
     "senses": [
       {
         "sense_id": "st_CAS_P177_949d88dc.sense_1",
-        "definition_en": "lehalapa, lebaleba.",
+        "definition_en": "lehalapa. lebaleba.",
         "sesotho_term": [
           "lehalapa"
         ],

@@ -83,11 +83,24 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertIn("st_CAS_M_85bec1ff", self.lex["st_CAS_M_152f4531"]["merged_from"])  # held Morbid
         self.assertEqual(self.lex["st_CAS_M_9faf6faf"]["modern_spellings"],
                          [{"printed": "shuang", "modern": "shoang"}, {"printed": "shueng", "modern": "shoeng"}])
+        morning_star = self.lex["st_CAS_P157_be5d8239"]
+        self.assertEqual(morning_star["headword_sesotho"][0]["orthographic"], "Mphatlulatsane")
+        self.assertEqual(morning_star["senses"][0]["definition_en"], "Mphatlulatsane")
+        self.assertEqual(morning_star["modern_spellings"],
+                         [{"printed": "Mphatlulatsane", "modern": "Mphatlalatsane"}])
+        mote = self.lex["st_CAS_M_b8e57620"]
+        self.assertEqual(mote["headword_sesotho"][0]["orthographic"], "nthoanyuna e nyenyane hahōlō-hōlō")
+        self.assertEqual(mote["senses"][0]["definition_en"], "nthoanyuna e nyenyane hahōlō-hōlō.")
+        self.assertEqual(mote["modern_spellings"], [{"printed": "nthoanyuna", "modern": "nthoanyana"}])
+        self.assertTrue(self.lex["st_CAS_M_29730f97"]["senses"][0]["definition_en"].endswith("my mother. 'mè; your mother, 'm'ao ('mè-oa-hao); their mother, 'm'a bona, etc."))
+        self.assertEqual(self.lex["st_CAS_P160_0944e69d"]["senses"][0]["definition_en"], "ea ka. oa ka. sa ka, etc.")
 
     def test_n_pages_161_164(self):
         naked = self.lex["st_CAS_N_7356baa4"]
         self.assertEqual(naked["headword_english"], "Nakedness")  # was "Nakednesx"
-        self.assertEqual(naked["senses"][0]["definition_en"], "phollatsi, bofèèla, pōnō-pōnō.")
+        self.assertEqual(naked["senses"][0]["definition_en"], "phollatsi, bofèèla. pōnō-pōnō.")
+        self.assertEqual(self.lex["st_CAS_N_b418c439"]["senses"][0]["definition_en"],
+                         "mantsue a sa utluahaleng, a sa tsebisahaleng; to speak nonsense, ho itlantla.")  # confirmed spelling
         nineteen = self.lex["st_CAS_N_13a35928"]["senses"][0]["definition_en"]
         self.assertEqual(nineteen, "leshōme le metso e robileng mono o le mong.")  # Ninety to Nobility split off
         by_en = {e["headword_english"]: e for i, e in self.lex.items() if i.startswith("st_CAS_P16")}
@@ -151,6 +164,7 @@ class CasalisGoPagesTests(unittest.TestCase):
             by_en.setdefault(e["headword_english"], []).append(e)
         self.assertEqual(sorted(k for k, v in by_en.items() if len(v) > 1), ["Pale", "Pass"])
         self.assertEqual(by_en["Pastoral"][0]["senses"][0]["definition_en"], "seo e leng sa bolisa.")  # ends on p. 180
+        self.assertEqual(by_en["Palate"][0]["senses"][0]["definition_en"], "lehalapa. lebaleba.")
         self.assertEqual(by_en["Particularly"][0]["pos"][0]["tag"], "adverb")  # printed "adj."
         modern = {m["printed"]: m["modern"] for m in by_en["Pain"][0]["modern_spellings"]}
         self.assertEqual(modern["hlōmōho"], "thlomoho")  # the reader's spelling
