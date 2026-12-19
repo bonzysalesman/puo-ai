@@ -1600,8 +1600,8 @@ st_CAS_M_2277a1d1	157	Morass	n.	mohlaka	mohlaka.
 st_CAS_M_152f4531	157	Morbid	adj.	e sa iketlang	e sa iketlang, mpe.
 st_CAS_M_1cecefbf	157	More	adj.	e fetang	e fetang; adv. hahōlō ho, ho feta, ho e-na le; it exists no more, ha e sa le eo; give him much more, mo fe hahōlō hape; more and more, hape-hape.
 st_CAS_M_b4b08fcc	157	Moreover	adv.	hape	hape.
-st_CAS_M_f67be553	157	Morn and morning	n.	hōsasa	hōsasa; karōlō ea pele ea letsatsi; this morning, hōsasane; the early morning, meso.
-st_CAS_P157_be5d8239	157	Morning star	n.	Mphatlalatsane	Mphatlalatsane.
+st_CAS_M_f67be553	157	Morn and morning	n.	hōsasa	hōsasa; karōlō ea pele ea letsatsi; this morning. hōsasane; the early morning, meso.
+st_CAS_P157_be5d8239	157	Morning star	n.	Mphatlulatsane	Mphatlulatsane
 st_CAS_M_ee8cb5cd	157	Morose	adj.	e hlōnameng	e hlōnameng.
 st_CAS_M_33faca1a	157	Morrow	n.	hōsasane	hōsasane, mōso; to morrow, hōsasane, ka mōso.
 st_CAS_M_724cf050	157	Morsel	n.	thathana	thathana, senguathō.
@@ -1614,9 +1614,9 @@ st_CAS_M_8729f780	157	Mosque	n.	ntlō ea thapelo ea ba-Mahomede	ntlō ea thapelo
 st_CAS_M_1ff1b743	157	Mosquito	n.	monoang	monoang.
 st_CAS_M_a4858836	157	Moss	n.	boriba	boriba, bolèlè.
 st_CAS_P157_77ae9396	157	Most	adj.	hahōlō	hahōlō; n. bohōlō bo fetisang; adv. hahōlō-hōlō.
-st_CAS_M_b8e57620	157	Mote	n.	nthoanyana e nyenyane hahōlō-hōlō	nthoanyana e nyenyane hahōlō-hōlō.
+st_CAS_M_b8e57620	157	Mote	n.	nthoanyuna e nyenyane hahōlō-hōlō	nthoanyuna e nyenyane hahōlō-hōlō.
 st_CAS_M_eaf5ecc0	157	Moth	n.	tšuèlè	tšuèlè.
-st_CAS_M_29730f97	157	Mother	n.	'm'a motho	'm'a motho; my mother, 'mè; your mother, 'm'ao ('mè-oa-hao); their mother, 'm'a bona, etc.
+st_CAS_M_29730f97	157	Mother	n.	'm'a motho	'm'a motho; my mother. 'mè; your mother, 'm'ao ('mè-oa-hao); their mother, 'm'a bona, etc.
 st_CAS_M_11fd8c83	158	Mother-in-law	n.	mohoehali	mohoehali.
 st_CAS_P158_1819cee3	158	Motherless	adj.	e timeletsoeng ke 'm'a eona	e timeletsoeng ke 'm'a eona.
 st_CAS_M_a31dc005	158	Motion	n.	motsamao	motsamao, ho tsamaea.
@@ -1688,8 +1688,8 @@ st_CAS_M_43ad4005	160	Mutter	v.	ho bua hasesane	ho bua hasesane, korotla.
 st_CAS_M_dd33e787	160	Mutton	n.	nama ea nku	nama ea nku; a mutton chop, lehopo la nku le halikoang.
 st_CAS_M_c1920c41	160	Mutual	adj.	e ananelang	e ananelang.
 st_CAS_M_2d91ac33	160	Muzzle	v.	ho thiba molomo ka ntho	ho thiba molomo ka ntho; n. molomo le nko ea phoofolo, ea sethunya.
-st_CAS_P160_0944e69d	160	My	poss. pron.	ea ka	ea ka, oa ka, sa ka, etc.
-st_CAS_P160_4e4279b2	160	Myself	pers. pron.	ka sebele sa ka	ka sebele sa ka, 'na ka sebele sa ka.
+st_CAS_P160_0944e69d	160	My	poss. pron.	ea ka	ea ka. oa ka. sa ka, etc.
+st_CAS_P160_4e4279b2	160	Myself	pers. pron.	ka sebele sa ka	ka sebele sa ka. 'na ka sebele sa ka.
 st_CAS_M_0f7c09af	160	Mysterious	adj.	e sa utluisisoeng	e sa utluisisoeng, patiloeng, ea lekunutu.
 st_CAS_M_6b6e5552	160	Mystery	n.	lekunutu	lekunutu, sephiri.
 st_CAS_M_79570b26	160	Mystify	v.	ho thetsa	ho thetsa, phōma.
