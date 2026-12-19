@@ -141,6 +141,21 @@ class CasalisGoPagesTests(unittest.TestCase):
             self.assertIn(en, by_en)
         self.assertEqual(by_en["Ourselves"]["pos"][0]["tag"], "pronoun")
 
+    def test_p_pages_176_179(self):
+        # the old import stopped at O: every P entry is new
+        rows = {i: e for i, e in self.lex.items() if i.startswith(("st_CAS_P176_", "st_CAS_P177_",
+                                                                  "st_CAS_P178_", "st_CAS_P179_"))}
+        self.assertEqual(len(rows), 116)
+        by_en = {}
+        for e in rows.values():
+            by_en.setdefault(e["headword_english"], []).append(e)
+        self.assertEqual(sorted(k for k, v in by_en.items() if len(v) > 1), ["Pale", "Pass"])
+        self.assertEqual(by_en["Pastoral"][0]["senses"][0]["definition_en"], "seo e leng sa bolisa.")  # ends on p. 180
+        self.assertEqual(by_en["Particularly"][0]["pos"][0]["tag"], "adverb")  # printed "adj."
+        modern = {m["printed"]: m["modern"] for m in by_en["Pain"][0]["modern_spellings"]}
+        self.assertEqual(modern["hlōmōho"], "thlomoho")  # the reader's spelling
+        self.assertNotIn("modern_spellings", by_en["Parotid"][0])  # manketea: not known to the reader
+
     def test_no_scan_text_examples(self):
         # an example without a Sesotho sentence only repeats the replaced OCR text
         left = [s["sense_id"] for e in self.lex.values() for s in e["senses"]

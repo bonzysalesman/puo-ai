@@ -1,117 +1,117 @@
 ﻿PDF page,English,POS,Sesotho headword now,Sesotho headword proposed,Full text now,Full text proposed (as printed),Action,Modern spelling suggested (printed = modern),Unclear on the page,Reviewer: OK or correction,entry_id
-176,Pace,n.,,sehato,,"sehato, motsamao; v. ho hata, tsamaéa.",add (missing),,,,st_CAS_P176_356849a3
-176,Pacific,adj.,,e ratang khotso,,"e ratang khotso, khutsitseng.",add (missing),,,,st_CAS_P176_5cb988a6
+176,Pace,n.,,sehato,,"sehato, motsamao; v. ho hata, tsamaéa.",add (missing),,,OK,st_CAS_P176_356849a3
+176,Pacific,adj.,,e ratang khotso,,"e ratang khotso, khutsitseng.",add (missing),,,OK,st_CAS_P176_5cb988a6
 176,Pacification,n.,,ho etsa khotso,,"ho etsa khotso, khahiso.",add (missing),,"""khahiso"" is clear on the page but is probably a misprint: the reader knows it only as ""exceeding, outdoing"", which does not fit; kept as printed",Likely misprint; keep as printed,st_CAS_P176_5912383b
-176,Pacify,v.,,ho hlahisa khotso,,"ho hlahisa khotso, khutsisa.",add (missing),,,,st_CAS_P176_1c9a807c
+176,Pacify,v.,,ho hlahisa khotso,,"ho hlahisa khotso, khutsisa.",add (missing),,,OK,st_CAS_P176_1c9a807c
 176,Pack,n.,,phahlo,,"phahlo, thōtō, peleso, moyaro; v. (to tie up) ho phutha; (to send off in a hurry) ho khutlisa ka pōtlako; (to leave in a hurry) ho tlōha ka pōtlako.",add (missing),moyaro = mojaro,,modern spelling confirmed,st_CAS_P176_93a97439
-176,Package,n.,,phahlo e phuthetsoeng,,phahlo e phuthetsoeng.,add (missing),,,,st_CAS_P176_f694508b
-176,Pack-horse,n.,,pelesa ea pèrè,,pelesa ea pèrè.,add (missing),,,,st_CAS_P176_c7d491a3
-176,Packing,n.,,ketso ea ho phutha,,ketso ea ho phutha.,add (missing),,,,st_CAS_P176_4484bbda
-176,Pack-saddle,n.,,qhana ea ho belesa,,qhana ea ho belesa.,add (missing),,,,st_CAS_P176_035ddf29
-176,Pact,n.,,tumellano,,"tumellano, selekane.",add (missing),,,,st_CAS_P176_a36a41cf
-176,Paddle,v.,,ho bapala metsing,,(to play in the water) ho bapala metsing; (to propel with oars) ho soka sekèpènyana; n. lesokoana la sekèpè.,add (missing),,,,st_CAS_P176_161be35c
-176,Padlock,n.,,seloto,,seloto.,add (missing),,,,st_CAS_P176_9c871719
-176,Pagan,n.,,mohedene,,mohedene.,add (missing),,,,st_CAS_P176_2bde489a
-176,Paganism,n.,,bohedene,,bohedene.,add (missing),,,,st_CAS_P176_561fba47
+176,Package,n.,,phahlo e phuthetsoeng,,phahlo e phuthetsoeng.,add (missing),,,OK,st_CAS_P176_f694508b
+176,Pack-horse,n.,,pelesa ea pèrè,,pelesa ea pèrè.,add (missing),,,OK,st_CAS_P176_c7d491a3
+176,Packing,n.,,ketso ea ho phutha,,ketso ea ho phutha.,add (missing),,,OK,st_CAS_P176_4484bbda
+176,Pack-saddle,n.,,qhana ea ho belesa,,qhana ea ho belesa.,add (missing),,,OK,st_CAS_P176_035ddf29
+176,Pact,n.,,tumellano,,"tumellano, selekane.",add (missing),,,OK,st_CAS_P176_a36a41cf
+176,Paddle,v.,,ho bapala metsing,,(to play in the water) ho bapala metsing; (to propel with oars) ho soka sekèpènyana; n. lesokoana la sekèpè.,add (missing),,,OK,st_CAS_P176_161be35c
+176,Padlock,n.,,seloto,,seloto.,add (missing),,,OK,st_CAS_P176_9c871719
+176,Pagan,n.,,mohedene,,mohedene.,add (missing),,,OK,st_CAS_P176_2bde489a
+176,Paganism,n.,,bohedene,,bohedene.,add (missing),,,OK,st_CAS_P176_561fba47
 176,Page,n.,,leqèphè,,"(leaf of a book) leqèphè; (attendant) mohlanka, lehlahana.",add (missing),,,"OK (lehlahana: an assistant, subordinate or follower)",st_CAS_P176_af149769
-176,Pail,n.,,khamelo,,khamelo.,add (missing),,,,st_CAS_P176_12e8787a
-176,Pain,n.,,bohlōkō,,"bohlōkō, hlōmōho, masuabi, tlokōtsi, hlōkōfalo; v. ho utluisa bohlōkō, suabisa, hlōkōfatsa.",add (missing),masuabi = masoabi; utluisa = utloisa; suabisa = soabisa,"CHECK: ""hlōmōho"", ""hlōkōfalo"" are clear on the page but are found nowhere else in our data; are they right?",,st_CAS_P176_227dd7a2
+176,Pail,n.,,khamelo,,khamelo.,add (missing),,,OK,st_CAS_P176_12e8787a
+176,Pain,n.,,bohlōkō,,"bohlōkō, hlōmōho, masuabi, tlokōtsi, hlōkōfalo; v. ho utluisa bohlōkō, suabisa, hlōkōfatsa.",add (missing),hlōmōho = thlomoho; hlōkōfalo = thlokofalo; masuabi = masoabi; utluisa = utloisa; suabisa = soabisa,,OK; modern spelling confirmed,st_CAS_P176_227dd7a2
 176,Painless,adj.,,e sa utluiseng bohlōkō,,e sa utluiseng bohlōkō.,add (missing),utluiseng = utloiseng,,modern spelling confirmed,st_CAS_P176_d0628f0d
 176,Painful,adj.,,e utluisang bohlōkō,,e utluisang bohlōkō.,add (missing),utluisang = utloisang,,modern spelling confirmed,st_CAS_P176_12a5c73d
-176,Painstaking,adj.,,e sebetsang hahōlō,,e sebetsang hahōlō; n. mosebetsi.,add (missing),,,,st_CAS_P176_e80fbd61
-176,Paint,v.,,ho tlotsa ka fèrèfè,,"ho tlotsa ka fèrèfè, taka, fèrèfa; n. fèrèfè.",add (missing),,,,st_CAS_P176_b9cb2e3b
-176,Painter,n.,,ea fèrèfang,,ea fèrèfang.,add (missing),,,,st_CAS_P176_c7b10e63
+176,Painstaking,adj.,,e sebetsang hahōlō,,e sebetsang hahōlō; n. mosebetsi.,add (missing),,,OK,st_CAS_P176_e80fbd61
+176,Paint,v.,,ho tlotsa ka fèrèfè,,"ho tlotsa ka fèrèfè, taka, fèrèfa; n. fèrèfè.",add (missing),,,OK,st_CAS_P176_b9cb2e3b
+176,Painter,n.,,ea fèrèfang,,ea fèrèfang.,add (missing),,,OK,st_CAS_P176_c7b10e63
 176,Painting,n.,,tsebo ea ho etsa litšuantšo ka fèrèfè,,tsebo ea ho etsa litšuantšo ka fèrèfè.,add (missing),litšuantšo = litšoantšo,,modern spelling confirmed,st_CAS_P176_7773ab61
 176,Pair,n.,,ntho tse peli tse tšuanang,,"ntho tse peli tse tšuanang, bobeli; v. ho kopanya ka bobeli.",add (missing),tšuanang = tšoanang,,modern spelling confirmed,st_CAS_P176_7a58e447
-176,Palace,n.,,ntlō ea borèna,,ntlō ea borèna.,add (missing),,,,st_CAS_P176_8b193abf
+176,Palace,n.,,ntlō ea borèna,,ntlō ea borèna.,add (missing),,,OK,st_CAS_P176_8b193abf
 176,Palatable,adj.,,e latsuehang,,"e latsuehang, hlabōsang, e monate.",add (missing),latsuehang = latsoehang,,OK; modern spelling confirmed,st_CAS_P176_3d3ef38c
 177,Palate,n.,,lehalapa,,"lehalapa, lebaleba.",add (missing),,"""lebaleba"" is clear on the page but is found nowhere else in our data",Not known to the reviewer; keep as printed,st_CAS_P177_949d88dc
-177,Palaver,n.,,pitso ea marèna,,pitso ea marèna.,add (missing),,,,st_CAS_P177_497a0d6d
-177,Pale,adj.,,e hloentseng,,"e hloentseng, sèhlèfetseng, tšèhla; to become pale, ho hloenya.",add (missing),,,,st_CAS_P177_98d0315d
+177,Palaver,n.,,pitso ea marèna,,pitso ea marèna.,add (missing),,,OK,st_CAS_P177_497a0d6d
+177,Pale,adj.,,e hloentseng,,"e hloentseng, sèhlèfetseng, tšèhla; to become pale, ho hloenya.",add (missing),,,OK,st_CAS_P177_98d0315d
 177,Pale,n.,,lithupa tse lintlha tsa ho etsa motèro,,(for fencing) lithupa tse lintlha tsa ho etsa motèro; v. ho etsa motèro ka lithupa tse yualo.,add (missing),yualo = joalo,,modern spelling confirmed,st_CAS_P177_aecf2459
-177,Paleness,n.,,hloenyo,,"hloenyo, ho sèhlèfala, bosèhla.",add (missing),,,,st_CAS_P177_3cc40837
-177,Paling,n.,,motèro o entsoeng ka lithupa,,motèro o entsoeng ka lithupa.,add (missing),,,,st_CAS_P177_a51a9bc4
+177,Paleness,n.,,hloenyo,,"hloenyo, ho sèhlèfala, bosèhla.",add (missing),,,OK,st_CAS_P177_3cc40837
+177,Paling,n.,,motèro o entsoeng ka lithupa,,motèro o entsoeng ka lithupa.,add (missing),,,OK,st_CAS_P177_a51a9bc4
 177,Palliate,v.,,ho fōkōtsa litaba ka lipuo tse monate,,"ho fōkōtsa litaba ka lipuo tse monate, khuerehanya.",add (missing),khuerehanya = khoerehanya,,OK; modern spelling confirmed,st_CAS_P177_c7d05bef
 177,Palliative,n.,,ntho e nolofatsang,,"ntho e nolofatsang, atho e khuerehanyang.",add (missing),khuerehanyang = khoerehanyang,"The book prints ""atho"", a misprint for ""ntho""; kept as printed",modern spelling confirmed,st_CAS_P177_1fd07c35
-177,Pallid,adj.,,e hloentseng,,e hloentseng.,add (missing),,,,st_CAS_P177_99353b73
-177,Pallor,n.,,hloenyo,,hloenyo.,add (missing),,,,st_CAS_P177_0e95fcc8
-177,Palm,n.,,seatla,,"seatla, bophara ba letsoho.",add (missing),,,,st_CAS_P177_715cf5ec
-177,Palm-tree,n.,,sefate sa palema,,sefate sa palema.,add (missing),,"""pale ma"" is split over two lines without a hyphen; joined",,st_CAS_P177_6bb82c05
+177,Pallid,adj.,,e hloentseng,,e hloentseng.,add (missing),,,OK,st_CAS_P177_99353b73
+177,Pallor,n.,,hloenyo,,hloenyo.,add (missing),,,OK,st_CAS_P177_0e95fcc8
+177,Palm,n.,,seatla,,"seatla, bophara ba letsoho.",add (missing),,,OK,st_CAS_P177_715cf5ec
+177,Palm-tree,n.,,sefate sa palema,,sefate sa palema.,add (missing),,"""pale ma"" is split over two lines without a hyphen; joined",OK,st_CAS_P177_6bb82c05
 177,Palpable,adj.,,e ka phōphōletsoang,,"e ka phōphōletsoang, tōbōketsoang.",add (missing),,,OK,st_CAS_P177_fb1ae284
 177,Palpitation,n.,,ho uba ha pelō,,ho uba ha pelō.,add (missing),,,OK,st_CAS_P177_f0f6ae09
-177,Palsy,n.,,komello ea litho,,komello ea litho.,add (missing),,,,st_CAS_P177_e8f516ac
-177,Paltry,adj.,,e nyatsehang,,"e nyatsehang, e nyenyane.",add (missing),,,,st_CAS_P177_262223ae
-177,Pan,n.,,pane,,pane.,add (missing),,,,st_CAS_P177_6107179f
-177,Pane,n.,,seipone,,"seipone, galase ea sefenstere.",add (missing),,,,st_CAS_P177_0c05ddbd
-177,Pang,n.,,bohlōkō bo bohōlō,,bohlōkō bo bohōlō.,add (missing),,,,st_CAS_P177_35443380
-177,Panic,n.,,letsōso,,"letsōso, sehlōhō.",add (missing),,,,st_CAS_P177_f6aabbff
+177,Palsy,n.,,komello ea litho,,komello ea litho.,add (missing),,,OK,st_CAS_P177_e8f516ac
+177,Paltry,adj.,,e nyatsehang,,"e nyatsehang, e nyenyane.",add (missing),,,OK,st_CAS_P177_262223ae
+177,Pan,n.,,pane,,pane.,add (missing),,,OK,st_CAS_P177_6107179f
+177,Pane,n.,,seipone,,"seipone, galase ea sefenstere.",add (missing),,,OK,st_CAS_P177_0c05ddbd
+177,Pang,n.,,bohlōkō bo bohōlō,,bohlōkō bo bohōlō.,add (missing),,,OK,st_CAS_P177_35443380
+177,Panic,n.,,letsōso,,"letsōso, sehlōhō.",add (missing),,,OK,st_CAS_P177_f6aabbff
 177,Panorama,n.,,tšenōla,,tšenōla.,add (missing),,,"OK (tšenōla: that which reveals, the revealer)",st_CAS_P177_d787e2cb
 177,Pant,v.,,ho feheloa,,"ho feheloa, sisimōha.",add (missing),,,OK,st_CAS_P177_908f9339
 177,Pantry,n.,,ntlō eo ho bōlōkeloang liyo ho eona,,ntlō eo ho bōlōkeloang liyo ho eona.,add (missing),liyo = lijo,,modern spelling confirmed,st_CAS_P177_e8708c07
 177,Pap,n.,,lehala,,"lehala, motoho, leshele-shele, sehlèhè, seqhaqhabōla.",add (missing),leshele-shele = lesheleshele,"""sehlèhè"" and ""seqhaqhabōla"" are clear on the page but are found nowhere else in our data",Not known to the reviewer; keep as printed; modern spelling confirmed,st_CAS_P177_303e9378
-177,Paper,n.,,pampiri,,pampiri; adj. ea pampiri; v. ho maneha ka pampiri.,add (missing),,,,st_CAS_P177_e54e29df
+177,Paper,n.,,pampiri,,pampiri; adj. ea pampiri; v. ho maneha ka pampiri.,add (missing),,,OK,st_CAS_P177_e54e29df
 177,Parable,n.,,setšuantšo,,"setšuantšo, papiso.",add (missing),setšuantšo = setšoantšo,,modern spelling confirmed,st_CAS_P177_2d6fd83a
-177,Paradise,n.,,paradeise,,paradeise.,add (missing),,,,st_CAS_P177_aeb86385
-177,Paraffine oil,n.,,parafini,,parafini.,add (missing),,,,st_CAS_P177_726b7125
-177,Paragraph,n.,,karōlo,,"karōlo, khaōlo ea lengolo, ea buka.",add (missing),,,,st_CAS_P177_ef3a98a4
-177,Parallel,adj.,,e bapileng kahohle,,"e bapileng kahohle; to be parallel to, ho sika le, ho bapa le, ho ba malōka le.",add (missing),,,,st_CAS_P177_88899e5e
-177,Paralyse,v.,,ho hloka matla,,"to be paralysed, ho hloka matla.",add (missing),,,,st_CAS_P177_9a86c0f2
-177,Paralytic,n. and adj.,,e omeletseng litho,,e omeletseng litho.,add (missing),,,,st_CAS_P177_93c12aa9
-177,Paramount,adj.,,e khōlō,,"e khōlō, e fetang tse ling ka bohōlō; the paramount chief, morèna e mohōlō.",add (missing),,,,st_CAS_P177_0157c4c5
-177,Paramour,n.,,serabu-rabu,,"serabu-rabu, nyatsi.",add (missing),,,,st_CAS_P177_f9caccbf
-178,Paraphrase,n.,,hlalōso,,hlalōso.,add (missing),,,,st_CAS_P178_73308b3b
+177,Paradise,n.,,paradeise,,paradeise.,add (missing),,,OK,st_CAS_P177_aeb86385
+177,Paraffine oil,n.,,parafini,,parafini.,add (missing),,,OK,st_CAS_P177_726b7125
+177,Paragraph,n.,,karōlo,,"karōlo, khaōlo ea lengolo, ea buka.",add (missing),,,OK,st_CAS_P177_ef3a98a4
+177,Parallel,adj.,,e bapileng kahohle,,"e bapileng kahohle; to be parallel to, ho sika le, ho bapa le, ho ba malōka le.",add (missing),,,OK,st_CAS_P177_88899e5e
+177,Paralyse,v.,,ho hloka matla,,"to be paralysed, ho hloka matla.",add (missing),,,OK,st_CAS_P177_9a86c0f2
+177,Paralytic,n. and adj.,,e omeletseng litho,,e omeletseng litho.,add (missing),,,OK,st_CAS_P177_93c12aa9
+177,Paramount,adj.,,e khōlō,,"e khōlō, e fetang tse ling ka bohōlō; the paramount chief, morèna e mohōlō.",add (missing),,,OK,st_CAS_P177_0157c4c5
+177,Paramour,n.,,serabu-rabu,,"serabu-rabu, nyatsi.",add (missing),,,OK,st_CAS_P177_f9caccbf
+178,Paraphrase,n.,,hlalōso,,hlalōso.,add (missing),,,OK,st_CAS_P178_73308b3b
 178,Parcel,n.,,karōlo,,"(a portion) karōlo, sekoto; (a package) phahlonyana, seshōba; v. ho arōla.",add (missing),,,OK (seshōba: a parcel or package),st_CAS_P178_886ef938
 178,Parch,v.,,ho omella hahōlō,,"ho omella hahōlō, ho tlabōla.",add (missing),,,OK,st_CAS_P178_cb9a16fa
-178,Parchment,n.,,letlalo leo ho ngoloang holim'a lona,,letlalo leo ho ngoloang holim'a lona.,add (missing),,,,st_CAS_P178_d06de916
+178,Parchment,n.,,letlalo leo ho ngoloang holim'a lona,,letlalo leo ho ngoloang holim'a lona.,add (missing),,,OK,st_CAS_P178_d06de916
 178,Pardon,n.,,tšuarelo ea libe,,"tšuarelo ea libe, tesèlo; v. ho tšuarèla.",add (missing),tšuarelo = tšoarelo; tšuarèla = tšoarela,,modern spelling confirmed,st_CAS_P178_5b14b0bd
-178,Pare,v.,,ho ebōla,,ho ebōla.,add (missing),,,,st_CAS_P178_37a8a843
+178,Pare,v.,,ho ebōla,,ho ebōla.,add (missing),,,OK,st_CAS_P178_37a8a843
 178,Parent,n.,,ntate kapa 'mè oa mothō,,"ntate kapa 'mè oa mothō; motsuali, mohōlō.",add (missing),motsuali = motsoali,,modern spelling confirmed,st_CAS_P178_ab5c2df6
-178,Parish,n.,,setereke sa kereke,,setereke sa kereke.,add (missing),,,,st_CAS_P178_f439d641
+178,Parish,n.,,setereke sa kereke,,setereke sa kereke.,add (missing),,,OK,st_CAS_P178_f439d641
 178,Parity,n.,,ho lekana,,"ho lekana, ho tšuana.",add (missing),tšuana = tšoana,,modern spelling confirmed,st_CAS_P178_11846f78
-178,Park,n.,,serapa sa lifate se likelitsoeng,,serapa sa lifate se likelitsoeng.,add (missing),,,,st_CAS_P178_aec1448b
-178,Parley,n.,,puisano,,puisano.,add (missing),,,,st_CAS_P178_6f12e246
-178,Parliament,n.,,lekhōtla la sechaba,,"lekhōtla la sechaba, parlamente.",add (missing),,,,st_CAS_P178_d264cb17
+178,Park,n.,,serapa sa lifate se likelitsoeng,,serapa sa lifate se likelitsoeng.,add (missing),,,OK,st_CAS_P178_aec1448b
+178,Parley,n.,,puisano,,puisano.,add (missing),,,OK,st_CAS_P178_6f12e246
+178,Parliament,n.,,lekhōtla la sechaba,,"lekhōtla la sechaba, parlamente.",add (missing),,,OK,st_CAS_P178_d264cb17
 178,Parole,n.,,ho itlama ka kano hore u ke ke ua balèha,,"to give one's parole, ho itlama ka kano hore u ke ke ua balèha.",add (missing),ua = oa,,modern spelling confirmed,st_CAS_P178_368c96bb
 178,Parotid,n.,,manketea,,manketea.,add (missing),,"""manketea"" is clear on the page but is found nowhere else in our data",Not known to the reviewer; keep as printed,st_CAS_P178_bede67d9
-178,Parricide,n.,,'mōlai oa ntat'ae,,'mōlai oa ntat'ae.,add (missing),,,,st_CAS_P178_9d5b9212
+178,Parricide,n.,,'mōlai oa ntat'ae,,'mōlai oa ntat'ae.,add (missing),,,OK,st_CAS_P178_9d5b9212
 178,Parry,v.,,ho qoba,,"ho qoba, phema, kuela, thasa.",add (missing),kuela = koela,"""thasa"" is clear on the page but is found nowhere else in our data",Not known to the reviewer; keep as printed; modern spelling confirmed,st_CAS_P178_67134301
-178,Parsimony,n.,,bokhōnatha,,bokhōnatha.,add (missing),,,,st_CAS_P178_707eac8c
-178,Parson,n.,,moruti oa kereke,,moruti oa kereke.,add (missing),,,,st_CAS_P178_11a487ea
-178,Part,n.,,karōlo,,"karōlo, khaōlo, sekoto, seabo; v. (to quit each other) ho khaohana, arohana; (to divide) ho arōla, khaōla; (to break) ho khaoha, arōha.",add (missing),,,,st_CAS_P178_f1e982b1
-178,Partake,v.,,ho ba le kabelo ho,,ho ba le kabelo ho.,add (missing),,,,st_CAS_P178_7518c4e5
-178,Parted,adj.,,e khaōhaneng,,e khaōhaneng.,add (missing),,,,st_CAS_P178_02310c7c
+178,Parsimony,n.,,bokhōnatha,,bokhōnatha.,add (missing),,,OK,st_CAS_P178_707eac8c
+178,Parson,n.,,moruti oa kereke,,moruti oa kereke.,add (missing),,,OK,st_CAS_P178_11a487ea
+178,Part,n.,,karōlo,,"karōlo, khaōlo, sekoto, seabo; v. (to quit each other) ho khaohana, arohana; (to divide) ho arōla, khaōla; (to break) ho khaoha, arōha.",add (missing),,,OK,st_CAS_P178_f1e982b1
+178,Partake,v.,,ho ba le kabelo ho,,ho ba le kabelo ho.,add (missing),,,OK,st_CAS_P178_7518c4e5
+178,Parted,adj.,,e khaōhaneng,,e khaōhaneng.,add (missing),,,OK,st_CAS_P178_02310c7c
 178,Partiality,n.,,leèma,,"leèma, leèmè, ho éa ka tšōbōtsi.",add (missing),leèma = leeme,,OK; modern spelling confirmed,st_CAS_P178_d051fad5
-178,Participate,v.,,ho ba le kabelo ho,,ho ba le kabelo ho.,add (missing),,,,st_CAS_P178_f4820a2f
-178,Particle,n.,,karōlonyana,,"karōlonyana, sekotonyana.",add (missing),,,,st_CAS_P178_0a878943
-178,Particular,adj.,,e ikhethang,,"(distinctive) e ikhethang, e khethang; (attentive to small things) e elang tse nyenyane hloko.",add (missing),,,,st_CAS_P178_eeccb888
-178,Particularity,n.,,ntho e khethang e mong ho e mong,,ntho e khethang e mong ho e mong.,add (missing),,,,st_CAS_P178_bdd3b2ed
-178,Particularise,v.,,ho khètha,,"ho khètha, khethahanya.",add (missing),,,,st_CAS_P178_a960ef06
-178,Particularly,adv.,,ka ho khètha hahōlō,,ka ho khètha hahōlō.,add (missing),,"The book prints the label ""adj.""; ""adv."" is meant",,st_CAS_P178_af693556
-178,Parting,n.,,khaōhano,,"khaōhano, karōhano, tumelisano.",add (missing),,,,st_CAS_P178_7d3deff8
-178,Partisan,n.,,ea emelang hahōlō mothō kapa morèro o itseng,,ea emelang hahōlō mothō kapa morèro o itseng.,add (missing),,,,st_CAS_P178_65bf31ff
-178,Partition,n.,,khaōhanyo,,"khaōhanyo, karōhanyo.",add (missing),,,,st_CAS_P178_9e376ef3
+178,Participate,v.,,ho ba le kabelo ho,,ho ba le kabelo ho.,add (missing),,,OK,st_CAS_P178_f4820a2f
+178,Particle,n.,,karōlonyana,,"karōlonyana, sekotonyana.",add (missing),,,OK,st_CAS_P178_0a878943
+178,Particular,adj.,,e ikhethang,,"(distinctive) e ikhethang, e khethang; (attentive to small things) e elang tse nyenyane hloko.",add (missing),,,OK,st_CAS_P178_eeccb888
+178,Particularity,n.,,ntho e khethang e mong ho e mong,,ntho e khethang e mong ho e mong.,add (missing),,,OK,st_CAS_P178_bdd3b2ed
+178,Particularise,v.,,ho khètha,,"ho khètha, khethahanya.",add (missing),,,OK,st_CAS_P178_a960ef06
+178,Particularly,adv.,,ka ho khètha hahōlō,,ka ho khètha hahōlō.,add (missing),,"The book prints the label ""adj.""; ""adv."" is meant",OK,st_CAS_P178_af693556
+178,Parting,n.,,khaōhano,,"khaōhano, karōhano, tumelisano.",add (missing),,,OK,st_CAS_P178_7d3deff8
+178,Partisan,n.,,ea emelang hahōlō mothō kapa morèro o itseng,,ea emelang hahōlō mothō kapa morèro o itseng.,add (missing),,,OK,st_CAS_P178_65bf31ff
+178,Partition,n.,,khaōhanyo,,"khaōhanyo, karōhanyo.",add (missing),,,OK,st_CAS_P178_9e376ef3
 179,Partly,adv.,,ka nǵ'e ngue,,"ka nǵ'e ngue, hanyenyane (e seng kaofela ha eona).",add (missing),ngue = ngoe,,modern spelling confirmed,st_CAS_P179_79835ae8
 179,Partner,n.,,ea tšuereng mosebetsi le e mong,,(an associate) ea tšuereng mosebetsi le e mong; (a husband or wife) mohats'a mothō.,add (missing),tšuereng = tšoereng,,modern spelling confirmed,st_CAS_P179_17b31797
 179,Partridge,n.,,khuale,,khuale.,add (missing),khuale = khoale,,modern spelling confirmed,st_CAS_P179_b72f7dcd
 179,Party,n.,,ba kopaneng ho loantša ba bang,,"(a faction) ba kopaneng ho loantša ba bang; (a body) letšuélé, lekhōtla.",add (missing),letšuélé = letšoele,,modern spelling confirmed,st_CAS_P179_ce90b3c5
-179,Paschal,adj.,,seo e leng sa mokete oa Paseka,,seo e leng sa mokete oa Paseka.,add (missing),,"The book prints the label ""adv.""; ""adj."" is meant",,st_CAS_P179_a16f32a4
+179,Paschal,adj.,,seo e leng sa mokete oa Paseka,,seo e leng sa mokete oa Paseka.,add (missing),,"The book prints the label ""adv.""; ""adj."" is meant",OK,st_CAS_P179_a16f32a4
 179,Pass,v.,,ho tsamaéa,,"(to move onward) ho tsamaéa; (to go beyond) ho feta; (to be received) ho amōheloa; to pass away, ho shua; to pass by, ho nyelisa, lebala; to pass over, ho tšuarela; to pass one's word, ho itlama, ikana; to come to pass, ho etsahala, ho hlaha; to bring to pass, ho etsahatsa.",add (missing),shua = shoa; tšuarela = tšoarela,,modern spelling confirmed,st_CAS_P179_13b1c0ce
-179,Pass,n.,,pasa,,(a permission) pasa; (a narrow entrance) khoro.,add (missing),,,,st_CAS_P179_cd9b6332
-179,Passable,adj.,,e ka tšeloang,,e ka tšeloang; e ka amōheloang.,add (missing),,,,st_CAS_P179_547a2783
-179,Passage,n.,,leèto,,(voyage) leèto; (a narrow road) monyetla.,add (missing),,,,st_CAS_P179_8b2b9997
+179,Pass,n.,,pasa,,(a permission) pasa; (a narrow entrance) khoro.,add (missing),,,OK,st_CAS_P179_cd9b6332
+179,Passable,adj.,,e ka tšeloang,,e ka tšeloang; e ka amōheloang.,add (missing),,,OK,st_CAS_P179_547a2783
+179,Passage,n.,,leèto,,(voyage) leèto; (a narrow road) monyetla.,add (missing),,,OK,st_CAS_P179_8b2b9997
 179,Passably,adv.,,ka mokhoa o motlenyane,,ka mokhoa o motlenyane.,add (missing),,"""motlenyane"" is clear on the page but is found nowhere else in our data",Not known to the reviewer; keep as printed,st_CAS_P179_01ef12ac
-179,Passenger,n.,,moeti,,moeti.,add (missing),,,,st_CAS_P179_6f43dc2b
+179,Passenger,n.,,moeti,,moeti.,add (missing),,,OK,st_CAS_P179_6f43dc2b
 179,Passion,n.,,ho itšèna hahōlō,,"(anger) ho itšèna hahōlō, khalefo e befileng; (love) lerato le lehōlō; the Passion, mahlōmōla a Morèna Yesu Kreste.",add (missing),Yesu = Jesu,,modern spelling confirmed,st_CAS_P179_cd7b3f89
-179,Passionate,adj.,,e halefang fèèla,,e halefang fèèla.,add (missing),,,,st_CAS_P179_0e42668b
+179,Passionate,adj.,,e halefang fèèla,,e halefang fèèla.,add (missing),,,OK,st_CAS_P179_0e42668b
 179,Passion-week,n.,,veke ea mahlōmōla a Yesu,,"veke ea mahlōmōla a Yesu, veke e hlahlangoang ke Paseka.",add (missing),Yesu = Jesu,,"OK (hlahlangoang: followed by, succeeded by); modern spelling confirmed",st_CAS_P179_70cdd74b
-179,Passive,adj.,,e mamellang,,"e mamellang, e sa hanang.",add (missing),,,,st_CAS_P179_64b30e99
-179,Passiveness,n.,,mamello,,mamello.,add (missing),,,,st_CAS_P179_1d214d25
-179,Passover,n.,,mokete oa Paseka,,mokete oa Paseka.,add (missing),,,,st_CAS_P179_a992c556
-179,Passport,n.,,lengolo la pasa,,lengolo la pasa.,add (missing),,,,st_CAS_P179_81c0fca1
-179,Past,adj.,,e fetileng,,"e fetileng; the past, mehla e fetileng; prep. he went past me, a mpheta.",add (missing),,,,st_CAS_P179_b15a92ea
-179,Paste,n.,,motoho,,"motoho, hlama; v. ho maneha ka bōka, manamisa ka motoho.",add (missing),,,,st_CAS_P179_3d733b6e
-179,Pasteboard,n.,,pampiri e tenya hahōlō,,pampiri e tenya hahōlō.,add (missing),,,,st_CAS_P179_3c374d92
-179,Pastern,n.,,tlhakō ea pèrè,,tlhakō ea pèrè.,add (missing),,,,st_CAS_P179_4bb3a765
+179,Passive,adj.,,e mamellang,,"e mamellang, e sa hanang.",add (missing),,,OK,st_CAS_P179_64b30e99
+179,Passiveness,n.,,mamello,,mamello.,add (missing),,,OK,st_CAS_P179_1d214d25
+179,Passover,n.,,mokete oa Paseka,,mokete oa Paseka.,add (missing),,,OK,st_CAS_P179_a992c556
+179,Passport,n.,,lengolo la pasa,,lengolo la pasa.,add (missing),,,OK,st_CAS_P179_81c0fca1
+179,Past,adj.,,e fetileng,,"e fetileng; the past, mehla e fetileng; prep. he went past me, a mpheta.",add (missing),,,OK,st_CAS_P179_b15a92ea
+179,Paste,n.,,motoho,,"motoho, hlama; v. ho maneha ka bōka, manamisa ka motoho.",add (missing),,,OK,st_CAS_P179_3d733b6e
+179,Pasteboard,n.,,pampiri e tenya hahōlō,,pampiri e tenya hahōlō.,add (missing),,,OK,st_CAS_P179_3c374d92
+179,Pastern,n.,,tlhakō ea pèrè,,tlhakō ea pèrè.,add (missing),,,OK,st_CAS_P179_4bb3a765
 179,Pastime,n.,,se fetisang linako hamonate,,se fetisang linako hamonate (yualeka papali).,add (missing),yualeka = joaleka,,modern spelling confirmed,st_CAS_P179_ca7bc2b9
-179,Pastor,n.,,molisa,,"molisa (oa linku, kapa oa kereke).",add (missing),,,,st_CAS_P179_c0a1a7ad
-179,Pastoral,adj.,,seo e leng sa bolisa,,seo e leng sa bolisa.,add (missing),,The last word is at the top of page 180,,st_CAS_P179_77985bc9
+179,Pastor,n.,,molisa,,"molisa (oa linku, kapa oa kereke).",add (missing),,,OK,st_CAS_P179_c0a1a7ad
+179,Pastoral,adj.,,seo e leng sa bolisa,,seo e leng sa bolisa.,add (missing),,The last word is at the top of page 180,OK,st_CAS_P179_77985bc9

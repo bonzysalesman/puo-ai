@@ -390084,6 +390084,5192 @@
     ]
   },
   {
+    "entry_id": "st_CAS_P176_356849a3",
+    "headword_english": "Pace",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "sehato",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "sehato"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_356849a3.sense_1",
+        "definition_en": "sehato, motsamao; v. ho hata, tsamaéa.",
+        "sesotho_term": [
+          "sehato"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_5cb988a6",
+    "headword_english": "Pacific",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e ratang khotso",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e ratang khotso"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_5cb988a6.sense_1",
+        "definition_en": "e ratang khotso, khutsitseng.",
+        "sesotho_term": [
+          "e ratang khotso"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_5912383b",
+    "headword_english": "Pacification",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho etsa khotso",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho etsa khotso"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_5912383b.sense_1",
+        "definition_en": "ho etsa khotso, khahiso.",
+        "sesotho_term": [
+          "ho etsa khotso"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_1c9a807c",
+    "headword_english": "Pacify",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho hlahisa khotso",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho hlahisa khotso"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_1c9a807c.sense_1",
+        "definition_en": "ho hlahisa khotso, khutsisa.",
+        "sesotho_term": [
+          "ho hlahisa khotso"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_93a97439",
+    "headword_english": "Pack",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "phahlo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "phahlo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_93a97439.sense_1",
+        "definition_en": "phahlo, thōtō, peleso, moyaro; v. (to tie up) ho phutha; (to send off in a hurry) ho khutlisa ka pōtlako; (to leave in a hurry) ho tlōha ka pōtlako.",
+        "sesotho_term": [
+          "phahlo"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "moyaro",
+        "modern": "mojaro"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P176_f694508b",
+    "headword_english": "Package",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "phahlo e phuthetsoeng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "phahlo e phuthetsoeng"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_f694508b.sense_1",
+        "definition_en": "phahlo e phuthetsoeng.",
+        "sesotho_term": [
+          "phahlo e phuthetsoeng"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_c7d491a3",
+    "headword_english": "Pack-horse",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "pelesa ea pèrè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "pelesa ea pèrè"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_c7d491a3.sense_1",
+        "definition_en": "pelesa ea pèrè.",
+        "sesotho_term": [
+          "pelesa ea pèrè"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_4484bbda",
+    "headword_english": "Packing",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ketso ea ho phutha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ketso ea ho phutha"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_4484bbda.sense_1",
+        "definition_en": "ketso ea ho phutha.",
+        "sesotho_term": [
+          "ketso ea ho phutha"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_035ddf29",
+    "headword_english": "Pack-saddle",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "qhana ea ho belesa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "qhana ea ho belesa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_035ddf29.sense_1",
+        "definition_en": "qhana ea ho belesa.",
+        "sesotho_term": [
+          "qhana ea ho belesa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_a36a41cf",
+    "headword_english": "Pact",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tumellano",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tumellano"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_a36a41cf.sense_1",
+        "definition_en": "tumellano, selekane.",
+        "sesotho_term": [
+          "tumellano"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176",
+        "example": "We made a good bargain (agreement).",
+        "example_sesotho": "Re entse tumellano e ntle."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_161be35c",
+    "headword_english": "Paddle",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho bapala metsing",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho bapala metsing"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_161be35c.sense_1",
+        "definition_en": "(to play in the water) ho bapala metsing; (to propel with oars) ho soka sekèpènyana; n. lesokoana la sekèpè.",
+        "sesotho_term": [
+          "ho bapala metsing"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_9c871719",
+    "headword_english": "Padlock",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "seloto",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "seloto"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_9c871719.sense_1",
+        "definition_en": "seloto.",
+        "sesotho_term": [
+          "seloto"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_2bde489a",
+    "headword_english": "Pagan",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mohedene",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mohedene"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_2bde489a.sense_1",
+        "definition_en": "mohedene.",
+        "sesotho_term": [
+          "mohedene"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_561fba47",
+    "headword_english": "Paganism",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bohedene",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bohedene"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_561fba47.sense_1",
+        "definition_en": "bohedene.",
+        "sesotho_term": [
+          "bohedene"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_af149769",
+    "headword_english": "Page",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "leqèphè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "leqèphè"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_af149769.sense_1",
+        "definition_en": "(leaf of a book) leqèphè; (attendant) mohlanka, lehlahana.",
+        "sesotho_term": [
+          "leqèphè"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_12e8787a",
+    "headword_english": "Pail",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "khamelo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "khamelo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_12e8787a.sense_1",
+        "definition_en": "khamelo.",
+        "sesotho_term": [
+          "khamelo"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_227dd7a2",
+    "headword_english": "Pain",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bohlōkō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bohlōkō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_227dd7a2.sense_1",
+        "definition_en": "bohlōkō, hlōmōho, masuabi, tlokōtsi, hlōkōfalo; v. ho utluisa bohlōkō, suabisa, hlōkōfatsa.",
+        "sesotho_term": [
+          "bohlōkō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "hlōmōho",
+        "modern": "thlomoho"
+      },
+      {
+        "printed": "hlōkōfalo",
+        "modern": "thlokofalo"
+      },
+      {
+        "printed": "masuabi",
+        "modern": "masoabi"
+      },
+      {
+        "printed": "utluisa",
+        "modern": "utloisa"
+      },
+      {
+        "printed": "suabisa",
+        "modern": "soabisa"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P176_d0628f0d",
+    "headword_english": "Painless",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e sa utluiseng bohlōkō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e sa utluiseng bohlōkō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_d0628f0d.sense_1",
+        "definition_en": "e sa utluiseng bohlōkō.",
+        "sesotho_term": [
+          "e sa utluiseng bohlōkō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "utluiseng",
+        "modern": "utloiseng"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P176_12a5c73d",
+    "headword_english": "Painful",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e utluisang bohlōkō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e utluisang bohlōkō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_12a5c73d.sense_1",
+        "definition_en": "e utluisang bohlōkō.",
+        "sesotho_term": [
+          "e utluisang bohlōkō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "utluisang",
+        "modern": "utloisang"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P176_e80fbd61",
+    "headword_english": "Painstaking",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e sebetsang hahōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e sebetsang hahōlō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_e80fbd61.sense_1",
+        "definition_en": "e sebetsang hahōlō; n. mosebetsi.",
+        "sesotho_term": [
+          "e sebetsang hahōlō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_b9cb2e3b",
+    "headword_english": "Paint",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho tlotsa ka fèrèfè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho tlotsa ka fèrèfè"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_b9cb2e3b.sense_1",
+        "definition_en": "ho tlotsa ka fèrèfè, taka, fèrèfa; n. fèrèfè.",
+        "sesotho_term": [
+          "ho tlotsa ka fèrèfè"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_c7b10e63",
+    "headword_english": "Painter",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea fèrèfang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea fèrèfang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_c7b10e63.sense_1",
+        "definition_en": "ea fèrèfang.",
+        "sesotho_term": [
+          "ea fèrèfang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_7773ab61",
+    "headword_english": "Painting",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tsebo ea ho etsa litšuantšo ka fèrèfè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tsebo ea ho etsa litšuantšo ka fèrèfè"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_7773ab61.sense_1",
+        "definition_en": "tsebo ea ho etsa litšuantšo ka fèrèfè.",
+        "sesotho_term": [
+          "tsebo ea ho etsa litšuantšo ka fèrèfè"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "litšuantšo",
+        "modern": "litšoantšo"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P176_7a58e447",
+    "headword_english": "Pair",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntho tse peli tse tšuanang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntho tse peli tse tšuanang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_7a58e447.sense_1",
+        "definition_en": "ntho tse peli tse tšuanang, bobeli; v. ho kopanya ka bobeli.",
+        "sesotho_term": [
+          "ntho tse peli tse tšuanang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "tšuanang",
+        "modern": "tšoanang"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P176_8b193abf",
+    "headword_english": "Palace",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntlō ea borèna",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntlō ea borèna"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_8b193abf.sense_1",
+        "definition_en": "ntlō ea borèna.",
+        "sesotho_term": [
+          "ntlō ea borèna"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P176_3d3ef38c",
+    "headword_english": "Palatable",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e latsuehang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e latsuehang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P176_3d3ef38c.sense_1",
+        "definition_en": "e latsuehang, hlabōsang, e monate.",
+        "sesotho_term": [
+          "e latsuehang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.176"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "latsuehang",
+        "modern": "latsoehang"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P177_949d88dc",
+    "headword_english": "Palate",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lehalapa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lehalapa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_949d88dc.sense_1",
+        "definition_en": "lehalapa, lebaleba.",
+        "sesotho_term": [
+          "lehalapa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_497a0d6d",
+    "headword_english": "Palaver",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "pitso ea marèna",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "pitso ea marèna"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_497a0d6d.sense_1",
+        "definition_en": "pitso ea marèna.",
+        "sesotho_term": [
+          "pitso ea marèna"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_98d0315d",
+    "headword_english": "Pale",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e hloentseng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e hloentseng"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_98d0315d.sense_1",
+        "definition_en": "e hloentseng, sèhlèfetseng, tšèhla; to become pale, ho hloenya.",
+        "sesotho_term": [
+          "e hloentseng"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_aecf2459",
+    "headword_english": "Pale",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lithupa tse lintlha tsa ho etsa motèro",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lithupa tse lintlha tsa ho etsa motèro"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_aecf2459.sense_1",
+        "definition_en": "(for fencing) lithupa tse lintlha tsa ho etsa motèro; v. ho etsa motèro ka lithupa tse yualo.",
+        "sesotho_term": [
+          "lithupa tse lintlha tsa ho etsa motèro"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "yualo",
+        "modern": "joalo"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P177_3cc40837",
+    "headword_english": "Paleness",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "hloenyo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "hloenyo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_3cc40837.sense_1",
+        "definition_en": "hloenyo, ho sèhlèfala, bosèhla.",
+        "sesotho_term": [
+          "hloenyo"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_a51a9bc4",
+    "headword_english": "Paling",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "motèro o entsoeng ka lithupa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "motèro o entsoeng ka lithupa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_a51a9bc4.sense_1",
+        "definition_en": "motèro o entsoeng ka lithupa.",
+        "sesotho_term": [
+          "motèro o entsoeng ka lithupa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_c7d05bef",
+    "headword_english": "Palliate",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho fōkōtsa litaba ka lipuo tse monate",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho fōkōtsa litaba ka lipuo tse monate"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_c7d05bef.sense_1",
+        "definition_en": "ho fōkōtsa litaba ka lipuo tse monate, khuerehanya.",
+        "sesotho_term": [
+          "ho fōkōtsa litaba ka lipuo tse monate"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "khuerehanya",
+        "modern": "khoerehanya"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P177_1fd07c35",
+    "headword_english": "Palliative",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntho e nolofatsang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntho e nolofatsang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_1fd07c35.sense_1",
+        "definition_en": "ntho e nolofatsang, atho e khuerehanyang.",
+        "sesotho_term": [
+          "ntho e nolofatsang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "khuerehanyang",
+        "modern": "khoerehanyang"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P177_99353b73",
+    "headword_english": "Pallid",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e hloentseng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e hloentseng"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_99353b73.sense_1",
+        "definition_en": "e hloentseng.",
+        "sesotho_term": [
+          "e hloentseng"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_0e95fcc8",
+    "headword_english": "Pallor",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "hloenyo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "hloenyo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_0e95fcc8.sense_1",
+        "definition_en": "hloenyo.",
+        "sesotho_term": [
+          "hloenyo"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_715cf5ec",
+    "headword_english": "Palm",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "seatla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "seatla"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_715cf5ec.sense_1",
+        "definition_en": "seatla, bophara ba letsoho.",
+        "sesotho_term": [
+          "seatla"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_6bb82c05",
+    "headword_english": "Palm-tree",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "sefate sa palema",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "sefate sa palema"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_6bb82c05.sense_1",
+        "definition_en": "sefate sa palema.",
+        "sesotho_term": [
+          "sefate sa palema"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_fb1ae284",
+    "headword_english": "Palpable",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e ka phōphōletsoang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e ka phōphōletsoang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_fb1ae284.sense_1",
+        "definition_en": "e ka phōphōletsoang, tōbōketsoang.",
+        "sesotho_term": [
+          "e ka phōphōletsoang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_f0f6ae09",
+    "headword_english": "Palpitation",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho uba ha pelō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho uba ha pelō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_f0f6ae09.sense_1",
+        "definition_en": "ho uba ha pelō.",
+        "sesotho_term": [
+          "ho uba ha pelō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_e8f516ac",
+    "headword_english": "Palsy",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "komello ea litho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "komello ea litho"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_e8f516ac.sense_1",
+        "definition_en": "komello ea litho.",
+        "sesotho_term": [
+          "komello ea litho"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_262223ae",
+    "headword_english": "Paltry",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e nyatsehang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e nyatsehang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_262223ae.sense_1",
+        "definition_en": "e nyatsehang, e nyenyane.",
+        "sesotho_term": [
+          "e nyatsehang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_6107179f",
+    "headword_english": "Pan",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "pane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "pane"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_6107179f.sense_1",
+        "definition_en": "pane.",
+        "sesotho_term": [
+          "pane"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_0c05ddbd",
+    "headword_english": "Pane",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "seipone",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "seipone"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_0c05ddbd.sense_1",
+        "definition_en": "seipone, galase ea sefenstere.",
+        "sesotho_term": [
+          "seipone"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_35443380",
+    "headword_english": "Pang",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bohlōkō bo bohōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bohlōkō bo bohōlō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_35443380.sense_1",
+        "definition_en": "bohlōkō bo bohōlō.",
+        "sesotho_term": [
+          "bohlōkō bo bohōlō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_f6aabbff",
+    "headword_english": "Panic",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "letsōso",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "letsōso"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_f6aabbff.sense_1",
+        "definition_en": "letsōso, sehlōhō.",
+        "sesotho_term": [
+          "letsōso"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_d787e2cb",
+    "headword_english": "Panorama",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tšenōla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tšenōla"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_d787e2cb.sense_1",
+        "definition_en": "tšenōla.",
+        "sesotho_term": [
+          "tšenōla"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_908f9339",
+    "headword_english": "Pant",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho feheloa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho feheloa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_908f9339.sense_1",
+        "definition_en": "ho feheloa, sisimōha.",
+        "sesotho_term": [
+          "ho feheloa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_e8708c07",
+    "headword_english": "Pantry",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntlō eo ho bōlōkeloang liyo ho eona",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntlō eo ho bōlōkeloang liyo ho eona"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_e8708c07.sense_1",
+        "definition_en": "ntlō eo ho bōlōkeloang liyo ho eona.",
+        "sesotho_term": [
+          "ntlō eo ho bōlōkeloang liyo ho eona"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "liyo",
+        "modern": "lijo"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P177_303e9378",
+    "headword_english": "Pap",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lehala",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lehala"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_303e9378.sense_1",
+        "definition_en": "lehala, motoho, leshele-shele, sehlèhè, seqhaqhabōla.",
+        "sesotho_term": [
+          "lehala"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "leshele-shele",
+        "modern": "lesheleshele"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P177_e54e29df",
+    "headword_english": "Paper",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "pampiri",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "pampiri"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_e54e29df.sense_1",
+        "definition_en": "pampiri; adj. ea pampiri; v. ho maneha ka pampiri.",
+        "sesotho_term": [
+          "pampiri"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_2d6fd83a",
+    "headword_english": "Parable",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "setšuantšo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "setšuantšo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_2d6fd83a.sense_1",
+        "definition_en": "setšuantšo, papiso.",
+        "sesotho_term": [
+          "setšuantšo"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "setšuantšo",
+        "modern": "setšoantšo"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P177_aeb86385",
+    "headword_english": "Paradise",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "paradeise",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "paradeise"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_aeb86385.sense_1",
+        "definition_en": "paradeise.",
+        "sesotho_term": [
+          "paradeise"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_726b7125",
+    "headword_english": "Paraffine oil",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "parafini",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "parafini"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_726b7125.sense_1",
+        "definition_en": "parafini.",
+        "sesotho_term": [
+          "parafini"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_ef3a98a4",
+    "headword_english": "Paragraph",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "karōlo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "karōlo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_ef3a98a4.sense_1",
+        "definition_en": "karōlo, khaōlo ea lengolo, ea buka.",
+        "sesotho_term": [
+          "karōlo"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_88899e5e",
+    "headword_english": "Parallel",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e bapileng kahohle",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e bapileng kahohle"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_88899e5e.sense_1",
+        "definition_en": "e bapileng kahohle; to be parallel to, ho sika le, ho bapa le, ho ba malōka le.",
+        "sesotho_term": [
+          "e bapileng kahohle"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_9a86c0f2",
+    "headword_english": "Paralyse",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho hloka matla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho hloka matla"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_9a86c0f2.sense_1",
+        "definition_en": "to be paralysed, ho hloka matla.",
+        "sesotho_term": [
+          "ho hloka matla"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_93c12aa9",
+    "headword_english": "Paralytic",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      },
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e omeletseng litho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e omeletseng litho"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_93c12aa9.sense_1",
+        "definition_en": "e omeletseng litho.",
+        "sesotho_term": [
+          "e omeletseng litho"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_0157c4c5",
+    "headword_english": "Paramount",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e khōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e khōlō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_0157c4c5.sense_1",
+        "definition_en": "e khōlō, e fetang tse ling ka bohōlō; the paramount chief, morèna e mohōlō.",
+        "sesotho_term": [
+          "e khōlō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177",
+        "example": "...from the river of Egypt to the great river...",
+        "example_sesotho": "...ho nka nōkeng ea Egepeta ho isa nōkeng e khōlō..."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P177_f9caccbf",
+    "headword_english": "Paramour",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "serabu-rabu",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "serabu-rabu"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P177_f9caccbf.sense_1",
+        "definition_en": "serabu-rabu, nyatsi.",
+        "sesotho_term": [
+          "serabu-rabu"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.177"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_73308b3b",
+    "headword_english": "Paraphrase",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "hlalōso",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "hlalōso"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_73308b3b.sense_1",
+        "definition_en": "hlalōso.",
+        "sesotho_term": [
+          "hlalōso"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_886ef938",
+    "headword_english": "Parcel",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "karōlo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "karōlo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_886ef938.sense_1",
+        "definition_en": "(a portion) karōlo, sekoto; (a package) phahlonyana, seshōba; v. ho arōla.",
+        "sesotho_term": [
+          "karōlo"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_cb9a16fa",
+    "headword_english": "Parch",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho omella hahōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho omella hahōlō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_cb9a16fa.sense_1",
+        "definition_en": "ho omella hahōlō, ho tlabōla.",
+        "sesotho_term": [
+          "ho omella hahōlō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_d06de916",
+    "headword_english": "Parchment",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "letlalo leo ho ngoloang holim'a lona",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "letlalo leo ho ngoloang holim'a lona"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_d06de916.sense_1",
+        "definition_en": "letlalo leo ho ngoloang holim'a lona.",
+        "sesotho_term": [
+          "letlalo leo ho ngoloang holim'a lona",
+          "lōna"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_5b14b0bd",
+    "headword_english": "Pardon",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tšuarelo ea libe",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tšuarelo ea libe"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_5b14b0bd.sense_1",
+        "definition_en": "tšuarelo ea libe, tesèlo; v. ho tšuarèla.",
+        "sesotho_term": [
+          "tšuarelo ea libe"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "tšuarelo",
+        "modern": "tšoarelo"
+      },
+      {
+        "printed": "tšuarèla",
+        "modern": "tšoarela"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P178_37a8a843",
+    "headword_english": "Pare",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho ebōla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho ebōla"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_37a8a843.sense_1",
+        "definition_en": "ho ebōla.",
+        "sesotho_term": [
+          "ho ebōla"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_ab5c2df6",
+    "headword_english": "Parent",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntate kapa 'mè oa mothō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntate kapa 'mè oa mothō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_ab5c2df6.sense_1",
+        "definition_en": "ntate kapa 'mè oa mothō; motsuali, mohōlō.",
+        "sesotho_term": [
+          "ntate kapa 'mè oa mothō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "motsuali",
+        "modern": "motsoali"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P178_f439d641",
+    "headword_english": "Parish",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "setereke sa kereke",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "setereke sa kereke"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_f439d641.sense_1",
+        "definition_en": "setereke sa kereke.",
+        "sesotho_term": [
+          "setereke sa kereke"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_11846f78",
+    "headword_english": "Parity",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho lekana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho lekana"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_11846f78.sense_1",
+        "definition_en": "ho lekana, ho tšuana.",
+        "sesotho_term": [
+          "ho lekana"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "tšuana",
+        "modern": "tšoana"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P178_aec1448b",
+    "headword_english": "Park",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "serapa sa lifate se likelitsoeng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "serapa sa lifate se likelitsoeng"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_aec1448b.sense_1",
+        "definition_en": "serapa sa lifate se likelitsoeng.",
+        "sesotho_term": [
+          "serapa sa lifate se likelitsoeng"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_6f12e246",
+    "headword_english": "Parley",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "puisano",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "puisano"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_6f12e246.sense_1",
+        "definition_en": "puisano.",
+        "sesotho_term": [
+          "puisano"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_d264cb17",
+    "headword_english": "Parliament",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lekhōtla la sechaba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lekhōtla la sechaba"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_d264cb17.sense_1",
+        "definition_en": "lekhōtla la sechaba, parlamente.",
+        "sesotho_term": [
+          "lekhōtla la sechaba"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_368c96bb",
+    "headword_english": "Parole",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho itlama ka kano hore u ke ke ua balèha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho itlama ka kano hore u ke ke ua balèha"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_368c96bb.sense_1",
+        "definition_en": "to give one's parole, ho itlama ka kano hore u ke ke ua balèha.",
+        "sesotho_term": [
+          "ho itlama ka kano hore u ke ke ua balèha"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "ua",
+        "modern": "oa"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P178_bede67d9",
+    "headword_english": "Parotid",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "manketea",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "manketea"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_bede67d9.sense_1",
+        "definition_en": "manketea.",
+        "sesotho_term": [
+          "manketea"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_9d5b9212",
+    "headword_english": "Parricide",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "'mōlai oa ntat'ae",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "'mōlai oa ntat'ae"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_9d5b9212.sense_1",
+        "definition_en": "'mōlai oa ntat'ae.",
+        "sesotho_term": [
+          "'mōlai oa ntat'ae"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_67134301",
+    "headword_english": "Parry",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho qoba",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho qoba"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_67134301.sense_1",
+        "definition_en": "ho qoba, phema, kuela, thasa.",
+        "sesotho_term": [
+          "ho qoba"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "kuela",
+        "modern": "koela"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P178_707eac8c",
+    "headword_english": "Parsimony",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bokhōnatha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bokhōnatha"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_707eac8c.sense_1",
+        "definition_en": "bokhōnatha.",
+        "sesotho_term": [
+          "bokhōnatha"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_11a487ea",
+    "headword_english": "Parson",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "moruti oa kereke",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "moruti oa kereke"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_11a487ea.sense_1",
+        "definition_en": "moruti oa kereke.",
+        "sesotho_term": [
+          "moruti oa kereke"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_f1e982b1",
+    "headword_english": "Part",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "karōlo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "karōlo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_f1e982b1.sense_1",
+        "definition_en": "karōlo, khaōlo, sekoto, seabo; v. (to quit each other) ho khaohana, arohana; (to divide) ho arōla, khaōla; (to break) ho khaoha, arōha.",
+        "sesotho_term": [
+          "karōlo"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_7518c4e5",
+    "headword_english": "Partake",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho ba le kabelo ho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho ba le kabelo ho"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_7518c4e5.sense_1",
+        "definition_en": "ho ba le kabelo ho.",
+        "sesotho_term": [
+          "ho ba le kabelo ho"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_02310c7c",
+    "headword_english": "Parted",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e khaōhaneng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e khaōhaneng"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_02310c7c.sense_1",
+        "definition_en": "e khaōhaneng.",
+        "sesotho_term": [
+          "e khaōhaneng"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_d051fad5",
+    "headword_english": "Partiality",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "leèma",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "leèma"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_d051fad5.sense_1",
+        "definition_en": "leèma, leèmè, ho éa ka tšōbōtsi.",
+        "sesotho_term": [
+          "leèma"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "leèma",
+        "modern": "leeme"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P178_f4820a2f",
+    "headword_english": "Participate",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho ba le kabelo ho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho ba le kabelo ho"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_f4820a2f.sense_1",
+        "definition_en": "ho ba le kabelo ho.",
+        "sesotho_term": [
+          "ho ba le kabelo ho"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_0a878943",
+    "headword_english": "Particle",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "karōlonyana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "karōlonyana"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_0a878943.sense_1",
+        "definition_en": "karōlonyana, sekotonyana.",
+        "sesotho_term": [
+          "karōlonyana"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_eeccb888",
+    "headword_english": "Particular",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e ikhethang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e ikhethang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_eeccb888.sense_1",
+        "definition_en": "(distinctive) e ikhethang, e khethang; (attentive to small things) e elang tse nyenyane hloko.",
+        "sesotho_term": [
+          "e ikhethang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_bdd3b2ed",
+    "headword_english": "Particularity",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntho e khethang e mong ho e mong",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ntho e khethang e mong ho e mong"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_bdd3b2ed.sense_1",
+        "definition_en": "ntho e khethang e mong ho e mong.",
+        "sesotho_term": [
+          "ntho e khethang e mong ho e mong"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_a960ef06",
+    "headword_english": "Particularise",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho khètha",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho khètha"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_a960ef06.sense_1",
+        "definition_en": "ho khètha, khethahanya.",
+        "sesotho_term": [
+          "ho khètha"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_af693556",
+    "headword_english": "Particularly",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ka ho khètha hahōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ka ho khètha hahōlō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_af693556.sense_1",
+        "definition_en": "ka ho khètha hahōlō.",
+        "sesotho_term": [
+          "ka ho khètha hahōlō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_7d3deff8",
+    "headword_english": "Parting",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "khaōhano",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "khaōhano"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_7d3deff8.sense_1",
+        "definition_en": "khaōhano, karōhano, tumelisano.",
+        "sesotho_term": [
+          "khaōhano"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_65bf31ff",
+    "headword_english": "Partisan",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea emelang hahōlō mothō kapa morèro o itseng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea emelang hahōlō mothō kapa morèro o itseng"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_65bf31ff.sense_1",
+        "definition_en": "ea emelang hahōlō mothō kapa morèro o itseng.",
+        "sesotho_term": [
+          "ea emelang hahōlō mothō kapa morèro o itseng"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P178_9e376ef3",
+    "headword_english": "Partition",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "khaōhanyo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "khaōhanyo"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P178_9e376ef3.sense_1",
+        "definition_en": "khaōhanyo, karōhanyo.",
+        "sesotho_term": [
+          "khaōhanyo"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.178"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_79835ae8",
+    "headword_english": "Partly",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ka nǵ'e ngue",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ka nǵ'e ngue"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_79835ae8.sense_1",
+        "definition_en": "ka nǵ'e ngue, hanyenyane (e seng kaofela ha eona).",
+        "sesotho_term": [
+          "ka nǵ'e ngue"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "ngue",
+        "modern": "ngoe"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P179_17b31797",
+    "headword_english": "Partner",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea tšuereng mosebetsi le e mong",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea tšuereng mosebetsi le e mong"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_17b31797.sense_1",
+        "definition_en": "(an associate) ea tšuereng mosebetsi le e mong; (a husband or wife) mohats'a mothō.",
+        "sesotho_term": [
+          "ea tšuereng mosebetsi le e mong"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "tšuereng",
+        "modern": "tšoereng"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P179_b72f7dcd",
+    "headword_english": "Partridge",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "khuale",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "khuale"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_b72f7dcd.sense_1",
+        "definition_en": "khuale.",
+        "sesotho_term": [
+          "khuale"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "khuale",
+        "modern": "khoale"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P179_ce90b3c5",
+    "headword_english": "Party",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ba kopaneng ho loantša ba bang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ba kopaneng ho loantša ba bang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_ce90b3c5.sense_1",
+        "definition_en": "(a faction) ba kopaneng ho loantša ba bang; (a body) letšuélé, lekhōtla.",
+        "sesotho_term": [
+          "ba kopaneng ho loantša ba bang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "letšuélé",
+        "modern": "letšoele"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P179_a16f32a4",
+    "headword_english": "Paschal",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "seo e leng sa mokete oa Paseka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "seo e leng sa mokete oa Paseka"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_a16f32a4.sense_1",
+        "definition_en": "seo e leng sa mokete oa Paseka.",
+        "sesotho_term": [
+          "seo e leng sa mokete oa Paseka"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_13b1c0ce",
+    "headword_english": "Pass",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb",
+        "source_tag": "v."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho tsamaéa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho tsamaéa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_13b1c0ce.sense_1",
+        "definition_en": "(to move onward) ho tsamaéa; (to go beyond) ho feta; (to be received) ho amōheloa; to pass away, ho shua; to pass by, ho nyelisa, lebala; to pass over, ho tšuarela; to pass one's word, ho itlama, ikana; to come to pass, ho etsahala, ho hlaha; to bring to pass, ho etsahatsa.",
+        "sesotho_term": [
+          "ho tsamaéa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "shua",
+        "modern": "shoa"
+      },
+      {
+        "printed": "tšuarela",
+        "modern": "tšoarela"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P179_cd9b6332",
+    "headword_english": "Pass",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "pasa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "pasa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_cd9b6332.sense_1",
+        "definition_en": "(a permission) pasa; (a narrow entrance) khoro.",
+        "sesotho_term": [
+          "pasa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_547a2783",
+    "headword_english": "Passable",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e ka tšeloang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e ka tšeloang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_547a2783.sense_1",
+        "definition_en": "e ka tšeloang; e ka amōheloang.",
+        "sesotho_term": [
+          "e ka tšeloang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_8b2b9997",
+    "headword_english": "Passage",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "leèto",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "leèto"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_8b2b9997.sense_1",
+        "definition_en": "(voyage) leèto; (a narrow road) monyetla.",
+        "sesotho_term": [
+          "leèto"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_01ef12ac",
+    "headword_english": "Passably",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb",
+        "source_tag": "adv."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ka mokhoa o motlenyane",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ka mokhoa o motlenyane"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_01ef12ac.sense_1",
+        "definition_en": "ka mokhoa o motlenyane.",
+        "sesotho_term": [
+          "ka mokhoa o motlenyane"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_6f43dc2b",
+    "headword_english": "Passenger",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "moeti",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "moeti"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_6f43dc2b.sense_1",
+        "definition_en": "moeti.",
+        "sesotho_term": [
+          "moeti"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_cd7b3f89",
+    "headword_english": "Passion",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho itšèna hahōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho itšèna hahōlō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_cd7b3f89.sense_1",
+        "definition_en": "(anger) ho itšèna hahōlō, khalefo e befileng; (love) lerato le lehōlō; the Passion, mahlōmōla a Morèna Yesu Kreste.",
+        "sesotho_term": [
+          "ho itšèna hahōlō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "Yesu",
+        "modern": "Jesu"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P179_0e42668b",
+    "headword_english": "Passionate",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e halefang fèèla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e halefang fèèla"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_0e42668b.sense_1",
+        "definition_en": "e halefang fèèla.",
+        "sesotho_term": [
+          "e halefang fèèla"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_70cdd74b",
+    "headword_english": "Passion-week",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "veke ea mahlōmōla a Yesu",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "veke ea mahlōmōla a Yesu"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_70cdd74b.sense_1",
+        "definition_en": "veke ea mahlōmōla a Yesu, veke e hlahlangoang ke Paseka.",
+        "sesotho_term": [
+          "veke ea mahlōmōla a Yesu"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "Yesu",
+        "modern": "Jesu"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P179_64b30e99",
+    "headword_english": "Passive",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e mamellang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e mamellang"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_64b30e99.sense_1",
+        "definition_en": "e mamellang, e sa hanang.",
+        "sesotho_term": [
+          "e mamellang"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_1d214d25",
+    "headword_english": "Passiveness",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mamello",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mamello"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_1d214d25.sense_1",
+        "definition_en": "mamello.",
+        "sesotho_term": [
+          "mamello"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_a992c556",
+    "headword_english": "Passover",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "mokete oa Paseka",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "mokete oa Paseka"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_a992c556.sense_1",
+        "definition_en": "mokete oa Paseka.",
+        "sesotho_term": [
+          "mokete oa Paseka"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_81c0fca1",
+    "headword_english": "Passport",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lengolo la pasa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lengolo la pasa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_81c0fca1.sense_1",
+        "definition_en": "lengolo la pasa.",
+        "sesotho_term": [
+          "lengolo la pasa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_b15a92ea",
+    "headword_english": "Past",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e fetileng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e fetileng"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_b15a92ea.sense_1",
+        "definition_en": "e fetileng; the past, mehla e fetileng; prep. he went past me, a mpheta.",
+        "sesotho_term": [
+          "e fetileng"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_3d733b6e",
+    "headword_english": "Paste",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "motoho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "motoho"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_3d733b6e.sense_1",
+        "definition_en": "motoho, hlama; v. ho maneha ka bōka, manamisa ka motoho.",
+        "sesotho_term": [
+          "motoho"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_3c374d92",
+    "headword_english": "Pasteboard",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "pampiri e tenya hahōlō",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "pampiri e tenya hahōlō"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_3c374d92.sense_1",
+        "definition_en": "pampiri e tenya hahōlō.",
+        "sesotho_term": [
+          "pampiri e tenya hahōlō"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_4bb3a765",
+    "headword_english": "Pastern",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tlhakō ea pèrè",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tlhakō ea pèrè"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_4bb3a765.sense_1",
+        "definition_en": "tlhakō ea pèrè.",
+        "sesotho_term": [
+          "tlhakō ea pèrè"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_ca7bc2b9",
+    "headword_english": "Pastime",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "se fetisang linako hamonate",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "se fetisang linako hamonate"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_ca7bc2b9.sense_1",
+        "definition_en": "se fetisang linako hamonate (yualeka papali).",
+        "sesotho_term": [
+          "se fetisang linako hamonate"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "modern_spellings": [
+      {
+        "printed": "yualeka",
+        "modern": "joaleka"
+      }
+    ]
+  },
+  {
+    "entry_id": "st_CAS_P179_c0a1a7ad",
+    "headword_english": "Pastor",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "molisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "molisa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_c0a1a7ad.sense_1",
+        "definition_en": "molisa (oa linku, kapa oa kereke).",
+        "sesotho_term": [
+          "molisa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179",
+        "example": "Abel was a keeper of sheep.",
+        "example_sesotho": "Abela e ne e le molisa oa linku."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P179_77985bc9",
+    "headword_english": "Pastoral",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective",
+        "source_tag": "adj."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "seo e leng sa bolisa",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "seo e leng sa bolisa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P179_77985bc9.sense_1",
+        "definition_en": "seo e leng sa bolisa.",
+        "sesotho_term": [
+          "seo e leng sa bolisa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
     "entry_id": "st_PAR_7e8cda32",
     "headword_english": "",
     "pos": [
