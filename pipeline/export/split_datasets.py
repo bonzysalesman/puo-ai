@@ -53,14 +53,8 @@ def normalize_headword_sesotho(value) -> List[Dict[str, str]]:
             orth = clean_sesotho(item)
             if not orth:
                 continue
-            normalized.append(
-                {
-                    "orthographic": orth,
-                    "tone_marked": "",
-                    "ipa": "",
-                    "tone_pattern": "",
-                }
-            )
+            # Tone and IPA are optional: absent until someone records them.
+            normalized.append({"orthographic": orth})
             continue
 
         if not isinstance(item, dict):
@@ -69,14 +63,12 @@ def normalize_headword_sesotho(value) -> List[Dict[str, str]]:
         orth = clean_sesotho(str(item.get("orthographic", "")))
         if not orth:
             continue
-        normalized.append(
-            {
-                "orthographic": orth,
-                "tone_marked": str(item.get("tone_marked", "")).strip(),
-                "ipa": str(item.get("ipa", "")).strip(),
-                "tone_pattern": str(item.get("tone_pattern", "")).strip(),
-            }
-        )
+        form = {"orthographic": orth}
+        for key in ("tone_marked", "ipa", "tone_pattern"):
+            value = str(item.get(key, "") or "").strip()
+            if value:
+                form[key] = value
+        normalized.append(form)
     return normalized
 
 
