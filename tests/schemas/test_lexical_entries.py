@@ -155,6 +155,14 @@ class GroupingRuleTests(unittest.TestCase):
         self.assertEqual(len(entries), 1)
         self.assertEqual(queue[0]["reason"], "draft_pos_differs")
 
+    def test_draft_noun_conflicts_with_a_verb_stem(self):
+        # Gemini called "ja" (to eat) a noun; the verb's lemma is "-ja".
+        entries, queue = group_units([self._u("p1", "paroz_1946", key="-ja"),
+                                      self._u("g1", "gemini_conversation", key="ja", pos="noun", draft=True)])
+        self.assertEqual([e["lemma"] for e in entries], ["-ja"])
+        self.assertEqual([(q["entry_id"], q["reason"], q["attested_pos"]) for q in queue],
+                         [("g1", "draft_pos_differs", ["verb"])])
+
 
 if __name__ == "__main__":
     unittest.main()

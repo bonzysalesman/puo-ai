@@ -481,6 +481,24 @@
     ]
   },
   {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_MED_03",
+    "lemma": "araba",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G35_EX_03",
+    "lemma": "beleha",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
     "reason": "homograph_assignment",
     "entry_id": "st_A_043",
     "lemma": "bobebe",
@@ -540,6 +558,15 @@
     ]
   },
   {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_C_0088",
+    "lemma": "bōpa",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
     "reason": "homograph_assignment",
     "entry_id": "st_G3_007",
     "lemma": "bora",
@@ -585,7 +612,44 @@
     "lemma": "eka",
     "pos": "noun",
     "attested_pos": [
-      "conjunction"
+      "conjunction",
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_EX18_01",
+    "lemma": "eletsa",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G_01",
+    "lemma": "fa",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_F_02",
+    "lemma": "fumana",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G45_EX_03",
+    "lemma": "futsaneha",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
     ]
   },
   {
@@ -594,7 +658,17 @@
     "lemma": "hana",
     "pos": "noun",
     "attested_pos": [
-      "particle"
+      "particle",
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G37_EX_04",
+    "lemma": "hlahloba",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
     ]
   },
   {
@@ -619,6 +693,24 @@
     ]
   },
   {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G42_EX_01",
+    "lemma": "inama",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_E_03",
+    "lemma": "ja",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
     "reason": "homograph_assignment",
     "entry_id": "st_JAC_b7dd93d5",
     "lemma": "ka",
@@ -630,11 +722,47 @@
   },
   {
     "reason": "draft_pos_differs",
+    "entry_id": "st_G37_EX_02",
+    "lemma": "khalemela",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
     "entry_id": "st_G2_014",
     "lemma": "khopo",
     "pos": "noun",
     "attested_pos": [
       "adjective"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_MED_02",
+    "lemma": "koahela",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_C_02",
+    "lemma": "laela",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G2_009",
+    "lemma": "lema",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
     ]
   },
   {
@@ -719,11 +847,182 @@
   },
   {
     "reason": "draft_pos_differs",
+    "entry_id": "st_G46_EX_04",
+    "lemma": "lokisa",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_ENG_MED_02",
+    "lemma": "lula",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G43_EX_04",
+    "lemma": "makala",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
     "entry_id": "st_G30_EX_05",
     "lemma": "matla",
     "pos": "adjective",
     "attested_pos": [
       "noun"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_EX1_01",
+    "lemma": "ngatafala",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_LEV20_02",
+    "lemma": "rua",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G2_028",
+    "lemma": "siea",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_NUM17_02",
+    "lemma": "timela",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_B_02",
+    "lemma": "tlisa",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_D_03",
+    "lemma": "tloha",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_EX13_02",
+    "lemma": "tsamaisa",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_EX22_03",
+    "lemma": "tsoala",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G5_002",
+    "lemma": "tsoala",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_CRIT_01",
+    "lemma": "tsoala",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_A_01",
+    "lemma": "tsoha",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G28_EX_05",
+    "lemma": "tšabeha",
+    "pos": "adjective",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_G28_EX_04",
+    "lemma": "tšabeha",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_EX17_02",
+    "lemma": "tšehetsa",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_NUM14_02",
+    "lemma": "tšoarela",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
+    ]
+  },
+  {
+    "reason": "draft_pos_differs",
+    "entry_id": "st_H_01",
+    "lemma": "utloa",
+    "pos": "noun",
+    "attested_pos": [
+      "verb"
     ]
   }
 ]

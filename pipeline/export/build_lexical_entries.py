@@ -31,7 +31,8 @@ Rules (decided 19 Dec 2026)
   part of speech, they are homographs: each stays its own entry, and any other
   record with that lemma goes to the review queue rather than being guessed.
 * A draft whose part of speech disagrees with every attested entry of the same
-  lemma goes to review (Gemini part-of-speech tags are unreliable).
+  lemma goes to review (Gemini part-of-speech tags are unreliable). The hyphen
+  of a stem is ignored here: the draft noun ``ja`` conflicts with ``-ja``.
 
 lexicon.json is unchanged. Safe to run repeatedly.
 """
@@ -178,23 +179,25 @@ def group_units(units: List[Dict]) -> Tuple[List[Dict], List[Dict]]:
     by_key_pos: Dict[Tuple[str, str], List[Dict]] = defaultdict(list)
     for u in units:
         by_key_pos[(u["key"], u["pos"])].append(u)
+    # Keyed without the stem hyphen, which only verbs and adjective stems carry.
     attested_pos_by_key: Dict[str, set] = defaultdict(set)
     for (key, pos), us in by_key_pos.items():
         if any(not u["draft"] for u in us):
-            attested_pos_by_key[key].add(pos)
+            attested_pos_by_key[key.lstrip("-")].add(pos)
 
     entries, queue = [], []
     for (key, pos), us in sorted(by_key_pos.items()):
         attested = [u for u in us if not u["draft"]]
         drafts = [u for u in us if u["draft"]]
-        if not attested and attested_pos_by_key.get(key):
+        attested_pos = attested_pos_by_key.get(key.lstrip("-"), set())
+        if not attested and attested_pos and pos not in attested_pos:
             for u in drafts:
                 queue.append({
                     "reason": "draft_pos_differs",
                     "entry_id": u["entry_id"],
                     "lemma": u["lemma"],
                     "pos": pos,
-                    "attested_pos": sorted(attested_pos_by_key[key]),
+                    "attested_pos": sorted(attested_pos),
                 })
             continue
         per_source = defaultdict(list)
