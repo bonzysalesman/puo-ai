@@ -22,7 +22,8 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertEqual(len({r["entry_id"] for r in self.rows}), len(self.rows))
         for r in self.rows:
             cg.pos_items(r["pos"])  # every label maps
-            self.assertTrue(r["entry_id"].startswith("st_CAS_"), r)
+            # Oath's Casalis text was merged into a general entry under that entry's own ID
+            self.assertTrue(r["entry_id"].startswith("st_CAS_") or r["entry_id"] == "st_G21_EX_05_s1", r)
             self.assertIn(r["sesotho"].split(" (")[0].split(",")[0], r["gloss"], r)
 
     def test_committed_lexicon_is_applied(self):
@@ -82,6 +83,63 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertIn("st_CAS_M_85bec1ff", self.lex["st_CAS_M_152f4531"]["merged_from"])  # held Morbid
         self.assertEqual(self.lex["st_CAS_M_9faf6faf"]["modern_spellings"],
                          [{"printed": "shuang", "modern": "shoang"}, {"printed": "shueng", "modern": "shoeng"}])
+
+    def test_n_pages_161_164(self):
+        naked = self.lex["st_CAS_N_7356baa4"]
+        self.assertEqual(naked["headword_english"], "Nakedness")  # was "Nakednesx"
+        self.assertEqual(naked["senses"][0]["definition_en"], "phollatsi, bofèèla, pōnō-pōnō.")
+        nineteen = self.lex["st_CAS_N_13a35928"]["senses"][0]["definition_en"]
+        self.assertEqual(nineteen, "leshōme le metso e robileng mono o le mong.")  # Ninety to Nobility split off
+        by_en = {e["headword_english"]: e for i, e in self.lex.items() if i.startswith("st_CAS_P16")}
+        for en in ("Narcotic", "Neglect", "Newish", "Nobility", "Noble"):  # were missing
+            self.assertIn(en, by_en)
+        self.assertEqual(by_en["Neglect"]["modern_spellings"], [{"printed": "khuahlapatsa", "modern": "khoahlapetsa"}])
+        self.assertNotIn("sa hore", by_en["Nobility"]["senses"][0]["definition_en"])  # misprint left out
+        self.assertNotIn("st_CAS_N_7ccad9e7", self.lex)  # "Nech"
+        self.assertIn("st_CAS_N_7ccad9e7", self.lex["st_CAS_N_636aa52d"]["merged_from"])
+
+    def test_n_o_pages_165_168(self):
+        obedience = self.lex["st_CAS_O_0e15af08"]
+        self.assertEqual(obedience["senses"][0]["definition_en"], "kutluo, mamelo.")  # Obedient split off
+        self.assertEqual(obedience["modern_spellings"], [{"printed": "kutluo", "modern": "kutlo"}])
+        oh = self.lex["st_CAS_P167_f08b3888"]
+        self.assertEqual((oh["headword_english"], oh["pos"][0]["tag"]), ("O!", "interjection"))
+        by_en = {e["headword_english"] for i, e in self.lex.items() if i.startswith("st_CAS_P16")}
+        for en in ("Number", "Nullify", "Obedient", "Oblique", "Obsolete"):  # were missing
+            self.assertIn(en, by_en)
+        oath = [s["definition_en"] for s in self.lex["st_G21_EX_05"]["senses"]]
+        self.assertEqual(oath, ["A solemn promise or statement of truth, often invoking God.",  # general sense kept
+                                "kano, hlapanyo, hlapa; to take an oath, ho hlapanya, ana."])
+        self.assertNotIn("st_CAS_O_45c3f6ad", self.lex)  # "Ohetity"
+        self.assertIn("st_CAS_O_45c3f6ad", self.lex["st_CAS_O_07471822"]["merged_from"])
+
+    def test_o_pages_169_172(self):
+        odour = self.lex["st_CAS_O_784f0175"]
+        self.assertEqual(odour["headword_english"], "Odour")  # was "Odowr"
+        self.assertEqual(odour["senses"][0]["definition_en"], "monko, monkho, fōfōnelo.")
+        self.assertIn("st_CAS_O_9113bbab", odour["merged_from"])  # "Odonr"
+        self.assertNotIn("st_CAS_O_9113bbab", self.lex)
+        self.assertEqual(self.lex["st_CAS_O_00827f81"]["senses"][0]["definition_en"], "eie.")  # Only split off
+        self.assertEqual(self.lex["st_CAS_O_ad59480d"]["modern_spellings"], [{"printed": "bongue", "modern": "bongoe"}])
+        by_en = {e["headword_english"] for i, e in self.lex.items() if i.startswith(("st_CAS_P169", "st_CAS_P17"))}
+        for en in ("Oculist", "Off", "Oh!", "Old age", "On", "Opprobrious", "Orifice"):  # were missing
+            self.assertIn(en, by_en)
+
+    def test_o_pages_173_175(self):
+        orthography = self.lex["st_CAS_O_010e3854"]["senses"][0]["definition_en"]
+        self.assertEqual(orthography, "mokhoa o lōkileng oa ho ngola mantsue ho se phoso: mongolo.")
+        self.assertEqual(self.lex["st_CAS_O_9bb11772"]["headword_english"], "Outlet")  # was "Outlt't"
+        self.assertNotIn("modern_spellings", self.lex["st_CAS_O_64134b8f"])  # Overhear: not confirmed
+        overcast = self.lex["st_CAS_O_48b357b4"]["senses"][0]
+        self.assertEqual(overcast["definition_en"], "e kuahetsoeng ke maru.")
+        self.assertEqual(overcast["example_sesotho"], "Maru a koahetse.")  # given by the reader, not the corpus
+        self.assertIn("example_source", overcast)
+        self.assertNotIn("st_CAS_O_8fa913d7", self.lex)  # "Oa-"
+        self.assertIn("st_CAS_O_8fa913d7", self.lex["st_CAS_O_6a1b95d3"]["merged_from"])  # Ox
+        by_en = {e["headword_english"]: e for i, e in self.lex.items() if i.startswith("st_CAS_P17")}
+        for en in ("Otter", "Ought", "Our", "Outcast", "Outfit", "Overpower", "Own"):  # were missing
+            self.assertIn(en, by_en)
+        self.assertEqual(by_en["Ourselves"]["pos"][0]["tag"], "pronoun")
 
     def test_no_scan_text_examples(self):
         # an example without a Sesotho sentence only repeats the replaced OCR text
