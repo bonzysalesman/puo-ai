@@ -83,6 +83,17 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertIn("st_CAS_M_85bec1ff", self.lex["st_CAS_M_152f4531"]["merged_from"])  # held Morbid
         self.assertEqual(self.lex["st_CAS_M_9faf6faf"]["modern_spellings"],
                          [{"printed": "shuang", "modern": "shoang"}, {"printed": "shueng", "modern": "shoeng"}])
+        morning_star = self.lex["st_CAS_P157_be5d8239"]
+        self.assertEqual(morning_star["headword_sesotho"][0]["orthographic"], "Mphatlulatsane")
+        self.assertEqual(morning_star["senses"][0]["definition_en"], "Mphatlulatsane")
+        self.assertEqual(morning_star["modern_spellings"],
+                         [{"printed": "Mphatlulatsane", "modern": "Mphatlalatsane"}])
+        mote = self.lex["st_CAS_M_b8e57620"]
+        self.assertEqual(mote["headword_sesotho"][0]["orthographic"], "nthoanyuna e nyenyane hahōlō-hōlō")
+        self.assertEqual(mote["senses"][0]["definition_en"], "nthoanyuna e nyenyane hahōlō-hōlō.")
+        self.assertEqual(mote["modern_spellings"], [{"printed": "nthoanyuna", "modern": "nthoanyana"}])
+        self.assertTrue(self.lex["st_CAS_M_29730f97"]["senses"][0]["definition_en"].endswith("my mother. 'mè; your mother, 'm'ao ('mè-oa-hao); their mother, 'm'a bona, etc."))
+        self.assertEqual(self.lex["st_CAS_P160_0944e69d"]["senses"][0]["definition_en"], "ea ka. oa ka. sa ka, etc.")
 
     def test_n_pages_161_164(self):
         naked = self.lex["st_CAS_N_7356baa4"]
