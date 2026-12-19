@@ -10540,14 +10540,27 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_0135b086051cbce2",
+    "equivalent_id": "eq_c03f77f2b804544c",
     "record_id": "rec_st_G43_EX_04",
+    "entry_id": "st_G43_EX_04",
+    "sense_id": "st_G43_EX_04.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "To wonder"
+    ],
+    "st_text": "makala",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_52ddcbb39ea32069",
+    "record_id": "rec_st_G43_EX_04__gemini_conversation",
     "entry_id": "st_G43_EX_04",
     "sense_id": "st_G43_EX_04.ment_01",
     "source_id": "gemini_conversation",
     "en_terms": [
-      "Astonishment",
-      "Wonder"
+      "To wonder"
     ],
     "st_text": "makala",
     "st_kind": "word",
@@ -35230,8 +35243,8 @@
     "sense_id": "st_G3_002.sense_1",
     "source_id": "gemini_conversation",
     "en_terms": [
-      "Cunning",
-      "Shrewd"
+      "Wisdom",
+      "Cunning"
     ],
     "st_text": "bohlale",
     "st_kind": "word",
@@ -68820,14 +68833,59 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_2965a8e107d9f262",
+    "equivalent_id": "eq_607ab89fa805ce45",
     "record_id": "rec_st_LEV20_02",
+    "entry_id": "st_LEV20_02",
+    "sense_id": "st_LEV20_02.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "Inherit",
+      "Become rich in"
+    ],
+    "st_text": "rua",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_b5d04b79cbac0fb2",
+    "record_id": "rec_st_LEV20_02",
+    "entry_id": "st_LEV20_02",
+    "sense_id": "st_LEV20_02.reader_2",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "Inherit",
+      "Become rich in"
+    ],
+    "st_text": "rua",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_fbb1b59d04ce0a3a",
+    "record_id": "rec_st_LEV20_02",
+    "entry_id": "st_LEV20_02",
+    "sense_id": "st_LEV20_02.reader_3",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "Inherit",
+      "Become rich in"
+    ],
+    "st_text": "rua",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_31a7e7b28e38d97b",
+    "record_id": "rec_st_LEV20_02__gemini_conversation",
     "entry_id": "st_LEV20_02",
     "sense_id": "st_LEV20_02.prop_01",
     "source_id": "gemini_conversation",
     "en_terms": [
       "Inherit",
-      "Possess"
+      "Become rich in"
     ],
     "st_text": "rua",
     "st_kind": "word",
@@ -68936,13 +68994,28 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_3c6d92347cce35a2",
+    "equivalent_id": "eq_aace340b3681bb7c",
     "record_id": "rec_st_NUM14_02",
+    "entry_id": "st_NUM14_02",
+    "sense_id": "st_NUM14_02.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "To forgive",
+      "Pardon"
+    ],
+    "st_text": "tšoarela",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_45de476ee47204ca",
+    "record_id": "rec_st_NUM14_02__gemini_conversation",
     "entry_id": "st_NUM14_02",
     "sense_id": "st_NUM14_02.rel_03",
     "source_id": "gemini_conversation",
     "en_terms": [
-      "Intercession",
+      "To forgive",
       "Pardon"
     ],
     "st_text": "tšoarela",
@@ -68966,8 +69039,23 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_3fd272e602ab9219",
+    "equivalent_id": "eq_14788b3c06be481d",
     "record_id": "rec_st_EX22_03",
+    "entry_id": "st_EX22_03",
+    "sense_id": "st_EX22_03.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "Interest",
+      "Usury"
+    ],
+    "st_text": "tsoala",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_4bf66507a276864c",
+    "record_id": "rec_st_EX22_03__gemini_conversation",
     "entry_id": "st_EX22_03",
     "sense_id": "st_EX22_03.fin_01",
     "source_id": "gemini_conversation",
@@ -72149,8 +72237,22 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_81ea80b2a82dd1ed",
+    "equivalent_id": "eq_23a1bb6e9d0d459a",
     "record_id": "rec_st_G2_014",
+    "entry_id": "st_G2_014",
+    "sense_id": "st_G2_014.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "Rib"
+    ],
+    "st_text": "khopo",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_d8d42f3cdcade0cd",
+    "record_id": "rec_st_G2_014__gemini_conversation",
     "entry_id": "st_G2_014",
     "sense_id": "st_G2_014.sense_1",
     "source_id": "gemini_conversation",
@@ -72163,8 +72265,8 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_bf95cbb229789af1",
-    "record_id": "rec_st_G2_014",
+    "equivalent_id": "eq_cf6eac708b87ee94",
+    "record_id": "rec_st_G2_014__gemini_conversation",
     "entry_id": "st_G2_014",
     "sense_id": "st_G2_014.sense_1",
     "source_id": "gemini_conversation",
@@ -73443,8 +73545,7 @@
     "sense_id": "st_G30_EX_05.phys_02",
     "source_id": "gemini_conversation",
     "en_terms": [
-      "Strong",
-      "Robust"
+      "Strength"
     ],
     "st_text": "matla",
     "st_kind": "word",
@@ -75112,14 +75213,14 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_ded4b29995ad2c89",
+    "equivalent_id": "eq_39d8f42db511e689",
     "record_id": "rec_st_EX22_02",
     "entry_id": "st_EX22_02",
-    "sense_id": "st_EX22_02.soc_01",
-    "source_id": "gemini_conversation",
+    "sense_id": "st_EX22_02.reader_1",
+    "source_id": "sesotho_reader",
     "en_terms": [
       "To entice",
-      "Seduce"
+      "Betray"
     ],
     "st_text": "eka",
     "st_kind": "word",
@@ -75127,14 +75228,44 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_61cc155dcffda634",
+    "equivalent_id": "eq_6e8629d6c413a3bd",
     "record_id": "rec_st_EX22_02",
+    "entry_id": "st_EX22_02",
+    "sense_id": "st_EX22_02.reader_2",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "To entice",
+      "Betray"
+    ],
+    "st_text": "eka",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_28d829909cabbb44",
+    "record_id": "rec_st_EX22_02__gemini_conversation",
+    "entry_id": "st_EX22_02",
+    "sense_id": "st_EX22_02.soc_01",
+    "source_id": "gemini_conversation",
+    "en_terms": [
+      "To entice",
+      "Betray"
+    ],
+    "st_text": "eka",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_1d023ae2a4a98dd6",
+    "record_id": "rec_st_EX22_02__gemini_conversation",
     "entry_id": "st_EX22_02",
     "sense_id": "st_EX22_02.st_MAB_B9_5ba6670d_s1",
     "source_id": "gemini_conversation",
     "en_terms": [
       "To entice",
-      "Seduce"
+      "Betray"
     ],
     "st_text": "eka",
     "st_kind": "word",
@@ -76041,14 +76172,41 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_4d1f5994a133d25e",
+    "equivalent_id": "eq_132f374a0fe3c2c3",
     "record_id": "rec_st_G37_EX_04",
+    "entry_id": "st_G37_EX_04",
+    "sense_id": "st_G37_EX_04.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "To examine"
+    ],
+    "st_text": "hlahloba",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_0ac3b7082d3e4fa7",
+    "record_id": "rec_st_G37_EX_04",
+    "entry_id": "st_G37_EX_04",
+    "sense_id": "st_G37_EX_04.reader_2",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "To examine"
+    ],
+    "st_text": "hlahloba",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_00241025e3b8a758",
+    "record_id": "rec_st_G37_EX_04__gemini_conversation",
     "entry_id": "st_G37_EX_04",
     "sense_id": "st_G37_EX_04.perc_01",
     "source_id": "gemini_conversation",
     "en_terms": [
-      "To recognize",
-      "Identify"
+      "To examine"
     ],
     "st_text": "hlahloba",
     "st_kind": "word",

@@ -19,6 +19,8 @@ Rules (decided 19 Dec 2026)
   entries take part as unconfirmed drafts: an entry made only of drafts has
   status ``draft_unconfirmed``; it becomes ``attested`` when a printed source
   joins it.
+* A meaning given by a Sesotho reader is evidence too, whichever language its
+  entry is headed in, so it can attest a word no dictionary prints.
 * An entry can hold senses from a dictionary and from the Gemini conversation.
   The conversation's senses form their own draft, so they stay unconfirmed.
 * An equivalent that matches nothing as printed is looked up by the modern
@@ -49,6 +51,7 @@ from build_source_records import model_record_id, model_sense_ids
 
 BASE_SOURCES = {"mabille_sed", "jacottet_1906", "paroz_1946", "legacy_unattributed"}
 DRAFT_SOURCES = {"gemini_conversation"}
+READER_SOURCE = "sesotho_reader"
 STEM_POS = {"verb"}
 CARON = "\u030c"
 
@@ -105,7 +108,7 @@ def collect_units(lexicon: List[Dict], records: List[Dict]) -> List[Dict]:
             continue
         sid = r["source_id"]
         is_draft = sid in DRAFT_SOURCES
-        if not is_draft and not (sid in BASE_SOURCES and r["direction"] == "st_to_en"):
+        if not is_draft and sid != READER_SOURCE and not (sid in BASE_SOURCES and r["direction"] == "st_to_en"):
             continue
         e = entries[r["entry_id"]]
         forms = [f.get("orthographic", "") for f in e.get("headword_sesotho", []) if f.get("orthographic", "").strip()]

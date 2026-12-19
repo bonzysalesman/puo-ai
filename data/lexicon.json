@@ -7318,8 +7318,8 @@
     "headword_english": "Arose / Arisen",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -7334,7 +7334,7 @@
     "morphology": {
       "root": "tsoha",
       "derivation": "Historical Entry",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -9830,11 +9830,11 @@
   },
   {
     "entry_id": "st_G43_EX_04",
-    "headword_english": "Astonishment / Wonder",
+    "headword_english": "To wonder",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -9849,9 +9849,17 @@
     "morphology": {
       "root": "makala",
       "derivation": "Verb for being surprised",
-      "noun_class": "1/3 [AUDIT_REQUIRED]"
+      "noun_class": "unknown"
     },
     "senses": [
+      {
+        "sense_id": "st_G43_EX_04.reader_1",
+        "definition_en": "to wonder (noun: makalo)",
+        "sesotho_term": [
+          "makala"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
       {
         "sense_id": "st_G43_EX_04.ment_01",
         "definition_en": "A feeling of great surprise or amazement.",
@@ -10856,7 +10864,7 @@
         "courage",
         "energy",
         "fortitude",
-        "strong / robust",
+        "strength",
         "force"
       ],
       "antonyms_en": [],
@@ -32395,8 +32403,8 @@
     "headword_english": "Childbirth / To labor",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -32411,7 +32419,7 @@
     "morphology": {
       "root": "beleha",
       "derivation": "Primary verb",
-      "noun_class": "1"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -35190,7 +35198,7 @@
     ],
     "thesaurus": {
       "synonyms_en": [
-        "cunning / shrewd"
+        "wisdom / cunning"
       ],
       "antonyms_en": [],
       "synonyms_st": [],
@@ -46834,7 +46842,7 @@
       "synonyms_en": [
         "energy",
         "fortitude",
-        "strong / robust",
+        "strength",
         "force",
         "authority"
       ],
@@ -47769,8 +47777,8 @@
     "headword_english": "Create",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -47950,8 +47958,8 @@
     "headword_english": "Cultivate",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -48029,12 +48037,11 @@
   },
   {
     "entry_id": "st_G3_002",
-    "headword_english": "Cunning / Shrewd",
+    "headword_english": "Wisdom / Cunning",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective",
-        "source_tag": "adj."
+        "tag": "noun",
+        "full": "Noun"
       }
     ],
     "headword_sesotho": [
@@ -69401,7 +69408,7 @@
         "energy",
         "essay",
         "fortitude",
-        "strong / robust"
+        "strength"
       ],
       "antonyms_en": [],
       "synonyms_st": [
@@ -72922,7 +72929,7 @@
         "courage",
         "energy",
         "fortitude",
-        "strong / robust",
+        "strength",
         "force"
       ],
       "antonyms_en": [],
@@ -72971,7 +72978,7 @@
         "courage",
         "eagerness",
         "fortitude",
-        "strong / robust",
+        "strength",
         "force"
       ],
       "antonyms_en": [],
@@ -87109,7 +87116,7 @@
         "courage",
         "energy",
         "fortitude",
-        "strong / robust",
+        "strength",
         "force"
       ],
       "antonyms_en": [],
@@ -91936,7 +91943,7 @@
         "courage",
         "energy",
         "fortitude",
-        "strong / robust",
+        "strength",
         "authority"
       ],
       "antonyms_en": [],
@@ -93622,7 +93629,7 @@
       "synonyms_en": [
         "courage",
         "energy",
-        "strong / robust",
+        "strength",
         "force",
         "authority"
       ],
@@ -100464,8 +100471,8 @@
     "headword_english": "Heard",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -101846,8 +101853,8 @@
     "headword_english": "Increased abundantly / Swarmed",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -101862,7 +101869,7 @@
     "morphology": {
       "root": "ngata",
       "derivation": "To become many; to increase in quantity",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -101926,11 +101933,11 @@
   },
   {
     "entry_id": "st_LEV20_02",
-    "headword_english": "Inherit / Possess",
+    "headword_english": "Inherit / Become rich in",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -101948,6 +101955,32 @@
       "noun_class": "unknown"
     },
     "senses": [
+      {
+        "sense_id": "st_LEV20_02.reader_1",
+        "definition_en": "to inherit",
+        "sesotho_term": [
+          "rua"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
+      {
+        "sense_id": "st_LEV20_02.reader_2",
+        "definition_en": "to become rich in (something)",
+        "sesotho_term": [
+          "rua"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026",
+        "example": "ho rua tsebo"
+      },
+      {
+        "sense_id": "st_LEV20_02.reader_3",
+        "definition_en": "to raise animals",
+        "sesotho_term": [
+          "rua"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026",
+        "example": "ho rua liphoofolo"
+      },
       {
         "sense_id": "st_LEV20_02.prop_01",
         "definition_en": "To take ownership of the land promised by God as a permanent heritage.",
@@ -102155,11 +102188,11 @@
   },
   {
     "entry_id": "st_NUM14_02",
-    "headword_english": "Intercession / Pardon",
+    "headword_english": "To forgive / Pardon",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -102174,9 +102207,17 @@
     "morphology": {
       "root": "tšoara",
       "derivation": "Historical Entry",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
+      {
+        "sense_id": "st_NUM14_02.reader_1",
+        "definition_en": "to forgive, to pardon",
+        "sesotho_term": [
+          "tšoarela"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
       {
         "sense_id": "st_NUM14_02.rel_03",
         "definition_en": "The act of granting forgiveness or cancelling a debt/sin based on a plea.",
@@ -102261,6 +102302,14 @@
     },
     "senses": [
       {
+        "sense_id": "st_EX22_03.reader_1",
+        "definition_en": "interest on a loan",
+        "sesotho_term": [
+          "tsoala"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
+      {
         "sense_id": "st_EX22_03.fin_01",
         "definition_en": "Money paid regularly at a particular rate for the use of money lent.",
         "sesotho_term": [
@@ -102270,10 +102319,7 @@
       }
     ],
     "thesaurus": {
-      "synonyms_en": [
-        "to beget / to give birth",
-        "to beget / give birth"
-      ],
+      "synonyms_en": [],
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
@@ -103414,8 +103460,8 @@
     "headword_english": "Leave",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -108368,8 +108414,8 @@
     "headword_english": "Refused",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -108384,7 +108430,7 @@
     "morphology": {
       "root": "hana",
       "derivation": "Primary verb for rejection",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -109132,6 +109178,14 @@
       "noun_class": "9"
     },
     "senses": [
+      {
+        "sense_id": "st_G2_014.reader_1",
+        "definition_en": "rib",
+        "sesotho_term": [
+          "khopo"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
       {
         "sense_id": "st_G2_014.sense_1",
         "definition_en": "One of the curved bones of the chest that protect the internal organs.",
@@ -112361,12 +112415,11 @@
   },
   {
     "entry_id": "st_G30_EX_05",
-    "headword_english": "Strong / Robust",
+    "headword_english": "Strength",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective",
-        "source_tag": "adj."
+        "tag": "noun",
+        "full": "Noun"
       }
     ],
     "headword_sesotho": [
@@ -113879,8 +113932,8 @@
     "headword_english": "To advise / Counsel",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -114007,8 +114060,8 @@
     "headword_english": "To answer",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -114259,8 +114312,8 @@
     "headword_english": "To become poor / Poverty",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -114299,8 +114352,8 @@
     "headword_english": "To beget / Give birth",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -114315,7 +114368,7 @@
     "morphology": {
       "root": "tsoala",
       "derivation": "Primary verb stem",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -114329,8 +114382,7 @@
     ],
     "thesaurus": {
       "synonyms_en": [
-        "to beget / to give birth",
-        "interest / usury"
+        "to beget / to give birth"
       ],
       "antonyms_en": [],
       "synonyms_st": [],
@@ -114342,8 +114394,8 @@
     "headword_english": "To beget / To give birth",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -114358,7 +114410,7 @@
     "morphology": {
       "root": "tsoala",
       "derivation": "Historical Entry",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -114372,8 +114424,7 @@
     ],
     "thesaurus": {
       "synonyms_en": [
-        "to beget / give birth",
-        "interest / usury"
+        "to beget / give birth"
       ],
       "antonyms_en": [],
       "synonyms_st": [],
@@ -114646,8 +114697,8 @@
     "headword_english": "To bow down",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -114806,8 +114857,8 @@
     "headword_english": "To bring / Brought",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -114822,7 +114873,7 @@
     "morphology": {
       "root": "rlisa",
       "derivation": "Historical Entry",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -115228,8 +115279,8 @@
     "headword_english": "To command",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -115405,8 +115456,8 @@
     "headword_english": "To cover",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -115421,7 +115472,7 @@
     "morphology": {
       "root": "koahela",
       "derivation": "Historical Entry",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -115655,8 +115706,8 @@
     "headword_english": "To depart / Departed",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -115671,7 +115722,7 @@
     "morphology": {
       "root": "tloha",
       "derivation": "Historical Entry",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -115950,8 +116001,8 @@
     "headword_english": "To dwell / To stay",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -115966,7 +116017,7 @@
     "morphology": {
       "root": "lula",
       "derivation": "Historical Entry",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -115990,8 +116041,8 @@
     "headword_english": "To eat / Ate / Eaten",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -116027,11 +116078,11 @@
   },
   {
     "entry_id": "st_EX22_02",
-    "headword_english": "To entice / Seduce",
+    "headword_english": "To entice / Betray",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -116049,6 +116100,22 @@
       "noun_class": "unknown"
     },
     "senses": [
+      {
+        "sense_id": "st_EX22_02.reader_1",
+        "definition_en": "to entice",
+        "sesotho_term": [
+          "eka"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
+      {
+        "sense_id": "st_EX22_02.reader_2",
+        "definition_en": "to betray",
+        "sesotho_term": [
+          "eka"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
       {
         "sense_id": "st_EX22_02.soc_01",
         "definition_en": "To attract by arousing hope or desire; to seduce.",
@@ -116167,16 +116234,8 @@
     "headword_english": "To find / Found",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
-      },
-      {
         "tag": "verb",
-        "full": "Verb (transitive)",
-        "features": [
-          "transitive"
-        ],
-        "source_tag": "v. t."
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -116405,8 +116464,8 @@
     "headword_english": "To give / Gave",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -116798,8 +116857,8 @@
     "headword_english": "To lead / Conduct",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -116814,7 +116873,7 @@
     "morphology": {
       "root": "tsamaea",
       "derivation": "Causative form: 'to make walk' or 'to guide'",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -117324,8 +117383,8 @@
     "headword_english": "To perish / To be destroyed",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -117340,7 +117399,7 @@
     "morphology": {
       "root": "tima",
       "derivation": "Historical Entry",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -117414,8 +117473,8 @@
     "headword_english": "To prepare / Ready",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -117747,8 +117806,8 @@
     "headword_english": "To rebuke / Scold",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -117763,7 +117822,7 @@
     "morphology": {
       "root": "khalemela",
       "derivation": "Primary verb",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -117784,11 +117843,11 @@
   },
   {
     "entry_id": "st_G37_EX_04",
-    "headword_english": "To recognize / Identify",
+    "headword_english": "To examine",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -117803,9 +117862,25 @@
     "morphology": {
       "root": "hlahloba",
       "derivation": "To examine or look closely",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
+      {
+        "sense_id": "st_G37_EX_04.reader_1",
+        "definition_en": "to examine",
+        "sesotho_term": [
+          "hlahloba"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
+      {
+        "sense_id": "st_G37_EX_04.reader_2",
+        "definition_en": "to examine with the intent to identify",
+        "sesotho_term": [
+          "hlahloba"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
       {
         "sense_id": "st_G37_EX_04.perc_01",
         "definition_en": "To examine something to determine its identity or condition.",
@@ -118891,8 +118966,8 @@
     "headword_english": "To support / Uphold",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -118907,7 +118982,7 @@
     "morphology": {
       "root": "tšeha",
       "derivation": "Causative/Applied form: 'to cause to be supported'",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -123568,7 +123643,7 @@
         "courage",
         "energy",
         "fortitude",
-        "strong / robust",
+        "strength",
         "force"
       ],
       "antonyms_en": [],
@@ -266387,7 +266462,7 @@
         "energy",
         "essay",
         "fortitude",
-        "strong / robust"
+        "strength"
       ],
       "antonyms_en": [],
       "synonyms_st": [
@@ -333304,7 +333379,7 @@
         "courage",
         "energy",
         "fortitude",
-        "strong / robust",
+        "strength",
         "force"
       ],
       "antonyms_en": [],
@@ -410634,6 +410709,92 @@
         "sesotho_term": [
           "khathatso tabeng tse nyenyane"
         ]
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_RDR_qelo",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "qelo"
+      }
+    ],
+    "syllables": [
+      "qelo"
+    ],
+    "morphology": {
+      "root": "qelo",
+      "derivation": "Given by a Sesotho reader",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_RDR_qelo.reader_1",
+        "definition_en": "request",
+        "sesotho_term": [
+          "qelo"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
+      {
+        "sense_id": "st_RDR_qelo.reader_2",
+        "definition_en": "(plural liqelo) intercession, asking on behalf of someone else",
+        "sesotho_term": [
+          "qelo"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_RDR_qella",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho qella"
+      }
+    ],
+    "syllables": [
+      "ho qella"
+    ],
+    "morphology": {
+      "root": "qella",
+      "derivation": "Given by a Sesotho reader",
+      "noun_class": "15"
+    },
+    "senses": [
+      {
+        "sense_id": "st_RDR_qella.reader_1",
+        "definition_en": "to ask on behalf of someone else, to intercede for",
+        "sesotho_term": [
+          "ho qella"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
       }
     ],
     "thesaurus": {
