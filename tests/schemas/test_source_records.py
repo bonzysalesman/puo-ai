@@ -9,6 +9,7 @@ from build_source_records import (
     attribute,
     build_records,
     corpus_source_id,
+    model_sense_ids,
     read_method,
 )
 
@@ -65,6 +66,12 @@ class CommittedSourceDataTests(unittest.TestCase):
         self.assertEqual(self.records, build_records(self.lexicon),
                          "source_records.json is stale; run `make source-records`")
 
+    def test_no_dictionary_takes_credit_for_model_senses(self):
+        mixed = {e["entry_id"] for e in self.lexicon if model_sense_ids(e)}
+        split = {r["entry_id"] for r in self.records if r["record_id"].endswith("__gemini_conversation")}
+        self.assertEqual(mixed, split)
+        self.assertIn("st_G1_007", mixed)  # Night
+
     def test_model_output_is_never_evidential(self):
         leaky = [s["source_id"] for s in self.sources if s["kind"] == "model_generated" and s["evidential"]]
         self.assertEqual(leaky, [])
@@ -103,6 +110,19 @@ class AttributionRuleTests(unittest.TestCase):
         self.assertTrue(all(r["attribution"] == "explicit" and "flags" not in r for r in recs))
         mab = next(r for r in recs if r["source_id"] == "mabille_sed")
         self.assertEqual(mab["locator"], {"pdf_page": 88})
+
+    def test_model_senses_get_their_own_record(self):
+        # Night: Gemini's own sense, plus the Casalis sense merged into the entry.
+        e = self._e("st_G1_007", "Primary noun", [None, "Casalis, read from the page image, PDF p.164"])
+        recs = {r["source_id"]: r for r in build_records([e])}
+        self.assertEqual(set(recs), {"casalis_esv", "gemini_conversation"})
+        self.assertEqual(recs["casalis_esv"]["attribution"], "explicit")
+        self.assertEqual(recs["gemini_conversation"]["record_id"], "rec_st_G1_007__gemini_conversation")
+        self.assertNotIn("citations", recs["gemini_conversation"])
+        self.assertEqual(model_sense_ids(e), ["st_G1_007.s0"])
+        # Hand-staged Casalis text under an ID of the same shape stays Casalis.
+        staged = self._e("st_A_001", "Historical Entry (Casalis)")
+        self.assertEqual([r["source_id"] for r in build_records([staged])], ["casalis_esv"])
 
     def test_merged_ids_become_records_for_the_surviving_entry(self):
         e = dict(self._e("entry_aaaa"), merged_from=["st_MAB_B8_1", "st_CAS_F_2"])

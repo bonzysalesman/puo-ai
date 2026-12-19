@@ -19,6 +19,11 @@ Rules (decided 19 Dec 2026)
   entries take part as unconfirmed drafts: an entry made only of drafts has
   status ``draft_unconfirmed``; it becomes ``attested`` when a printed source
   joins it.
+* An entry can hold senses from a dictionary and from the Gemini conversation.
+  The conversation's senses form their own draft, so they stay unconfirmed.
+* An equivalent that matches nothing as printed is looked up by the modern
+  spelling a Sesotho reader confirmed for its entry (khueli -> khoeli). The
+  link then says so in ``modern_spelling``.
 * Records group by (folded lemma, part of speech). Folding lowercases and drops
   vowel diacritics (tone and vowel-quality marks differ between sources) but
   keeps the caron on š, which marks a different sound.
@@ -38,6 +43,8 @@ import re
 import unicodedata
 from collections import defaultdict
 from typing import Dict, List, Optional, Tuple
+
+from build_source_records import model_record_id, model_sense_ids
 
 BASE_SOURCES = {"mabille_sed", "jacottet_1906", "paroz_1946", "legacy_unattributed"}
 DRAFT_SOURCES = {"gemini_conversation"}
@@ -88,11 +95,12 @@ def collect_units(lexicon: List[Dict], records: List[Dict]) -> List[Dict]:
     entries = {e["entry_id"]: e for e in lexicon}
     extra = defaultdict(list)  # second-source records for multi-source entries
     for r in records:
-        if r["status"] == "current" and "__" in r["record_id"]:
+        if r["status"] == "current" and "__" in r["record_id"] and r["source_id"] not in DRAFT_SOURCES:
             extra[r["entry_id"]].append(r["record_id"])
     units = []
     for r in records:
-        if r["status"] != "current" or "__" in r["record_id"]:
+        from_model = r["record_id"] == model_record_id(r["entry_id"])
+        if r["status"] != "current" or ("__" in r["record_id"] and not from_model):
             continue
         sid = r["source_id"]
         is_draft = sid in DRAFT_SOURCES
@@ -106,12 +114,14 @@ def collect_units(lexicon: List[Dict], records: List[Dict]) -> List[Dict]:
         lemma, citation = lemma_of(forms[0], pos)
         if not fold(lemma).strip("-"):
             continue
-        modern = {m["printed"]: m["modern"] for m in e.get("modern_spellings", []) or []}
+        model_senses = model_sense_ids(e)
+        # Confirmed modern spellings belong to the dictionary's printed text.
+        modern = {} if from_model else {m["printed"]: m["modern"] for m in e.get("modern_spellings", []) or []}
         written = [{"written": f, "spelling": "printed"} for f in forms]
         for printed, mod in modern.items():
             written.append({"written": mod, "spelling": "pems", "variant_of": printed})
         units.append({
-            "record_ids": [r["record_id"]] + extra.get(e["entry_id"], []),
+            "record_ids": [r["record_id"]] + ([] if from_model else extra.get(e["entry_id"], [])),
             "source_id": sid,
             "draft": is_draft,
             "entry_id": e["entry_id"],
@@ -120,7 +130,8 @@ def collect_units(lexicon: List[Dict], records: List[Dict]) -> List[Dict]:
             "key": fold(lemma),
             "citation": citation,
             "forms": written,
-            "sense_ids": [s["sense_id"] for s in e.get("senses", [])],
+            "sense_ids": model_senses if from_model else
+                         [s["sense_id"] for s in e.get("senses", []) if s["sense_id"] not in model_senses],
         })
     return units
 
@@ -211,7 +222,14 @@ def group_units(units: List[Dict]) -> Tuple[List[Dict], List[Dict]]:
     return entries, queue
 
 
-def link_equivalents(equivalents: List[Dict], entries: List[Dict]) -> List[Dict]:
+def confirmed_spellings(lexicon: List[Dict]) -> Dict[str, Dict[str, str]]:
+    """entry_id -> {printed word: modern spelling}, lowercase."""
+    return {e["entry_id"]: {m["printed"].lower(): m["modern"].lower() for m in e["modern_spellings"]}
+            for e in lexicon if e.get("modern_spellings")}
+
+
+def link_equivalents(equivalents: List[Dict], entries: List[Dict],
+                     modern: Optional[Dict[str, Dict[str, str]]] = None) -> List[Dict]:
     by_key = defaultdict(list)
     for e in entries:
         by_key[e["lemma_key"]].append(e)
@@ -220,13 +238,22 @@ def link_equivalents(equivalents: List[Dict], entries: List[Dict]) -> List[Dict]
         if "looks_english" in q.get("flags", []):
             continue
         if q.get("stem_hint"):
-            cands = [e for e in by_key.get(fold(q["stem_hint"]), []) if e["pos"] == "verb"]
-            how = "stem"
+            how, word = "stem", q["stem_hint"].lstrip("-")
         elif q["st_kind"] == "word":
-            cands = by_key.get(fold(q["st_text"]), []) + by_key.get("-" + fold(q["st_text"]), [])
-            how = "word"
+            how, word = "word", q["st_text"]
         else:
             continue
+
+        def candidates(w: str) -> List[Dict]:
+            stems = by_key.get("-" + fold(w), [])
+            if how == "stem":
+                return [e for e in stems if e["pos"] == "verb"]
+            return by_key.get(fold(w), []) + stems
+
+        cands, spelling = candidates(word), None
+        if not cands:
+            spelling = (modern or {}).get(q["entry_id"], {}).get(word.lower())
+            cands = candidates(spelling) if spelling else []
         if not cands:
             continue
         links.append({
@@ -234,6 +261,7 @@ def link_equivalents(equivalents: List[Dict], entries: List[Dict]) -> List[Dict]
             "lexical_entry_ids": sorted({c["lexical_entry_id"] for c in cands}),
             "match": how,
             "ambiguous": len({c["lexical_entry_id"] for c in cands}) > 1,
+            **({"modern_spelling": spelling} if spelling else {}),
         })
     return links
 
@@ -241,7 +269,7 @@ def link_equivalents(equivalents: List[Dict], entries: List[Dict]) -> List[Dict]
 def build(lexicon, records, equivalents):
     units = collect_units(lexicon, records)
     entries, queue = group_units(units)
-    links = link_equivalents(equivalents, entries)
+    links = link_equivalents(equivalents, entries, confirmed_spellings(lexicon))
     return units, entries, queue, links
 
 
@@ -271,7 +299,8 @@ def main():
     print(f"  homographs        {sum('homograph' in e for e in entries)}")
     print(f"Review queue: {len(queue)} {dict(Counter(q['reason'] for q in queue))}")
     print(f"Equivalents linked: {len(links)} ({sum(l['ambiguous'] for l in links)} ambiguous) "
-          f"by {dict(Counter(l['match'] for l in links))}")
+          f"by {dict(Counter(l['match'] for l in links))}, "
+          f"{sum('modern_spelling' in l for l in links)} through a modern spelling")
     if a.dry_run:
         print("Dry run: nothing written.")
         return

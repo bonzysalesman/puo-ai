@@ -50872,18 +50872,27 @@
     ]
   },
   {
-    "lexical_entry_id": "le_3a93a4807661e2cf",
+    "lexical_entry_id": "le_8a2c451603596ded",
     "lemma": "bolelele",
     "lemma_key": "bolelele",
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_st_G13_014__gemini_conversation",
       "rec_st_PAR_200ea854"
     ],
     "source_ids": [
+      "gemini_conversation",
       "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "bolelele",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G13_014__gemini_conversation"
+        ]
+      },
       {
         "written": "bōlelele",
         "spelling": "printed",
@@ -50893,10 +50902,15 @@
       }
     ],
     "sense_ids": [
+      "st_G13_014.sense_1",
       "st_PAR_200ea854.st_PAR_200ea854_s1"
     ],
     "from_entries": [
+      "st_G13_014",
       "st_PAR_200ea854"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G13_014.sense_1"
     ]
   },
   {
@@ -57798,17 +57812,19 @@
     ]
   },
   {
-    "lexical_entry_id": "le_eb0f964a0aaf31c6",
+    "lexical_entry_id": "le_45d7e5502f4369b5",
     "lemma": "bosiu",
     "lemma_key": "bosiu",
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_st_G1_007__gemini_conversation",
       "rec_st_JAC_9c0e2cbe",
       "rec_st_MAB_B4_9b2f9ecb",
       "rec_st_PAR_af3379ff"
     ],
     "source_ids": [
+      "gemini_conversation",
       "jacottet_1906",
       "mabille_sed",
       "paroz_1946"
@@ -57825,6 +57841,7 @@
         "written": "bosiu",
         "spelling": "printed",
         "record_ids": [
+          "rec_st_G1_007__gemini_conversation",
           "rec_st_JAC_9c0e2cbe"
         ]
       },
@@ -57837,14 +57854,19 @@
       }
     ],
     "sense_ids": [
+      "st_G1_007.sense_1",
       "st_JAC_9c0e2cbe.st_JAC_9c0e2cbe_s1",
       "st_PAR_af3379ff.st_PAR_af3379ff_s1",
       "st_MAB_B4_9b2f9ecb_s1"
     ],
     "from_entries": [
+      "st_G1_007",
       "st_JAC_9c0e2cbe",
       "st_MAB_B4_9b2f9ecb",
       "st_PAR_af3379ff"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G1_007.sense_1"
     ]
   },
   {
@@ -69431,6 +69453,37 @@
     ]
   },
   {
+    "lexical_entry_id": "le_fc92ee8b21ecb72c",
+    "lemma": "fa",
+    "lemma_key": "fa",
+    "pos": "noun",
+    "status": "draft_unconfirmed",
+    "record_ids": [
+      "rec_st_G_01__gemini_conversation"
+    ],
+    "source_ids": [
+      "gemini_conversation"
+    ],
+    "forms": [
+      {
+        "written": "fa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G_01__gemini_conversation"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_G_01.sense_1"
+    ],
+    "from_entries": [
+      "st_G_01"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G_01.sense_1"
+    ]
+  },
+  {
     "lexical_entry_id": "le_ca0ae31f51443108",
     "lemma": "faba",
     "lemma_key": "faba",
@@ -71261,6 +71314,37 @@
     ],
     "from_entries": [
       "st_MAB_B10_cf5a7bfb"
+    ]
+  },
+  {
+    "lexical_entry_id": "le_254002c6edd7ac9a",
+    "lemma": "fumana",
+    "lemma_key": "fumana",
+    "pos": "noun",
+    "status": "draft_unconfirmed",
+    "record_ids": [
+      "rec_st_F_02__gemini_conversation"
+    ],
+    "source_ids": [
+      "gemini_conversation"
+    ],
+    "forms": [
+      {
+        "written": "fumana",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_F_02__gemini_conversation"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_F_02.sense_1"
+    ],
+    "from_entries": [
+      "st_F_02"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_F_02.sense_1"
     ]
   },
   {
@@ -74419,15 +74503,17 @@
     ]
   },
   {
-    "lexical_entry_id": "le_578fc9a46a34c47b",
+    "lexical_entry_id": "le_1558129fe3c77286",
     "lemma": "harepa",
     "lemma_key": "harepa",
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_st_G4_012__gemini_conversation",
       "rec_st_MAB_B12_77240a55"
     ],
     "source_ids": [
+      "gemini_conversation",
       "mabille_sed"
     ],
     "forms": [
@@ -74437,13 +74523,25 @@
         "record_ids": [
           "rec_st_MAB_B12_77240a55"
         ]
+      },
+      {
+        "written": "harepa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G4_012__gemini_conversation"
+        ]
       }
     ],
     "sense_ids": [
+      "st_G4_012.sense_1",
       "st_MAB_B12_77240a55_s1"
     ],
     "from_entries": [
+      "st_G4_012",
       "st_MAB_B12_77240a55"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G4_012.sense_1"
     ]
   },
   {
@@ -79902,6 +80000,37 @@
     ]
   },
   {
+    "lexical_entry_id": "le_deea153c11d48c16",
+    "lemma": "kano",
+    "lemma_key": "kano",
+    "pos": "noun",
+    "status": "draft_unconfirmed",
+    "record_ids": [
+      "rec_st_G21_EX_05__gemini_conversation"
+    ],
+    "source_ids": [
+      "gemini_conversation"
+    ],
+    "forms": [
+      {
+        "written": "kano",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G21_EX_05__gemini_conversation"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_G21_EX_05.legal_02"
+    ],
+    "from_entries": [
+      "st_G21_EX_05"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G21_EX_05.legal_02"
+    ]
+  },
+  {
     "lexical_entry_id": "le_61260efe8ec44451",
     "lemma": "kantle",
     "lemma_key": "kantle",
@@ -82554,18 +82683,27 @@
     ]
   },
   {
-    "lexical_entry_id": "le_02193598830d1497",
+    "lexical_entry_id": "le_a9f1eb42325a74f5",
     "lemma": "kotulo",
     "lemma_key": "kotulo",
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_st_G8_003__gemini_conversation",
       "rec_st_PAR_f99a74d5"
     ],
     "source_ids": [
+      "gemini_conversation",
       "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "kotulo",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G8_003__gemini_conversation"
+        ]
+      },
       {
         "written": "kotulò",
         "spelling": "printed",
@@ -82575,10 +82713,15 @@
       }
     ],
     "sense_ids": [
+      "st_G8_003.harvest_01",
       "st_PAR_f99a74d5.st_PAR_f99a74d5_s1"
     ],
     "from_entries": [
+      "st_G8_003",
       "st_PAR_f99a74d5"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G8_003.harvest_01"
     ]
   },
   {
@@ -83504,12 +83647,13 @@
     ]
   },
   {
-    "lexical_entry_id": "le_46cc40f648fd16c1",
+    "lexical_entry_id": "le_f52485afd0d34e7c",
     "lemma": "lefa",
     "lemma_key": "lefa",
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_st_G48_EX_02__gemini_conversation",
       "rec_st_JAC_9cd647a8",
       "rec_st_PAR_d2b202d5",
       "rec_st_TRIBE_02"
@@ -83524,6 +83668,7 @@
         "written": "lefa",
         "spelling": "printed",
         "record_ids": [
+          "rec_st_G48_EX_02__gemini_conversation",
           "rec_st_TRIBE_02",
           "rec_st_JAC_9cd647a8"
         ]
@@ -83537,16 +83682,19 @@
       }
     ],
     "sense_ids": [
+      "st_G48_EX_02.legal_01",
       "st_TRIBE_02.sense_1",
       "st_JAC_9cd647a8.st_JAC_9cd647a8_s1",
       "st_PAR_d2b202d5.st_PAR_d2b202d5_s1"
     ],
     "from_entries": [
+      "st_G48_EX_02",
       "st_JAC_9cd647a8",
       "st_PAR_d2b202d5",
       "st_TRIBE_02"
     ],
     "unconfirmed_sense_ids": [
+      "st_G48_EX_02.legal_01",
       "st_TRIBE_02.sense_1"
     ]
   },
@@ -86345,6 +86493,37 @@
     ]
   },
   {
+    "lexical_entry_id": "le_500c6695cd6bde9b",
+    "lemma": "lepera",
+    "lemma_key": "lepera",
+    "pos": "noun",
+    "status": "draft_unconfirmed",
+    "record_ids": [
+      "rec_st_LEV13_01__gemini_conversation"
+    ],
+    "source_ids": [
+      "gemini_conversation"
+    ],
+    "forms": [
+      {
+        "written": "lepera",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_LEV13_01__gemini_conversation"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_LEV13_01.med_01"
+    ],
+    "from_entries": [
+      "st_LEV13_01"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_LEV13_01.med_01"
+    ]
+  },
+  {
     "lexical_entry_id": "le_af10867e85ceb1f4",
     "lemma": "lepera le bolaeang",
     "lemma_key": "lepera le bolaeang",
@@ -87462,16 +87641,18 @@
     ]
   },
   {
-    "lexical_entry_id": "le_62909e728ee3f4d1",
+    "lexical_entry_id": "le_af79c7df50b57d68",
     "lemma": "leseli",
     "lemma_key": "leseli",
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_st_G1_005__gemini_conversation",
       "rec_st_JAC_4e7e1885",
       "rec_st_PAR_92a74d94"
     ],
     "source_ids": [
+      "gemini_conversation",
       "jacottet_1906",
       "paroz_1946"
     ],
@@ -87480,6 +87661,7 @@
         "written": "leseli",
         "spelling": "printed",
         "record_ids": [
+          "rec_st_G1_005__gemini_conversation",
           "rec_st_JAC_4e7e1885"
         ]
       },
@@ -87492,12 +87674,17 @@
       }
     ],
     "sense_ids": [
+      "st_G1_005.sense_1",
       "st_JAC_4e7e1885.st_JAC_4e7e1885_s1",
       "st_PAR_92a74d94.st_PAR_92a74d94_s1"
     ],
     "from_entries": [
+      "st_G1_005",
       "st_JAC_4e7e1885",
       "st_PAR_92a74d94"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G1_005.sense_1"
     ]
   },
   {
@@ -93531,15 +93718,17 @@
     ]
   },
   {
-    "lexical_entry_id": "le_ab61c63290dbfc03",
+    "lexical_entry_id": "le_997cfbfb1f1ff189",
     "lemma": "mofuta",
     "lemma_key": "mofuta",
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_st_M_0403__gemini_conversation",
       "rec_st_PAR_efe806f0"
     ],
     "source_ids": [
+      "gemini_conversation",
       "paroz_1946"
     ],
     "forms": [
@@ -93547,15 +93736,21 @@
         "written": "mofuta",
         "spelling": "printed",
         "record_ids": [
+          "rec_st_M_0403__gemini_conversation",
           "rec_st_PAR_efe806f0"
         ]
       }
     ],
     "sense_ids": [
+      "st_M_0403.kind_01",
       "st_PAR_efe806f0.st_PAR_efe806f0_s1"
     ],
     "from_entries": [
+      "st_M_0403",
       "st_PAR_efe806f0"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_M_0403.kind_01"
     ]
   },
   {
@@ -93761,18 +93956,27 @@
     ]
   },
   {
-    "lexical_entry_id": "le_134a4ad8fa352067",
+    "lexical_entry_id": "le_6a93343dc0b31c68",
     "lemma": "mohau",
     "lemma_key": "mohau",
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_def_enrich_04__gemini_conversation",
       "rec_st_PAR_a555c3fc"
     ],
     "source_ids": [
+      "gemini_conversation",
       "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "mohau",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_def_enrich_04__gemini_conversation"
+        ]
+      },
       {
         "written": "mōhau",
         "spelling": "printed",
@@ -93782,10 +93986,17 @@
       }
     ],
     "sense_ids": [
+      "def_enrich_04.rel_02",
+      "def_enrich_04.sense_1",
       "st_PAR_a555c3fc.st_PAR_a555c3fc_s1"
     ],
     "from_entries": [
+      "def_enrich_04",
       "st_PAR_a555c3fc"
+    ],
+    "unconfirmed_sense_ids": [
+      "def_enrich_04.rel_02",
+      "def_enrich_04.sense_1"
     ]
   },
   {
@@ -106334,7 +106545,8 @@
     "pos": "noun",
     "status": "draft_unconfirmed",
     "record_ids": [
-      "rec_st_G22_EX_10"
+      "rec_st_G22_EX_10",
+      "rec_st_G25_EX_03__gemini_conversation"
     ],
     "source_ids": [
       "gemini_conversation"
@@ -106344,20 +106556,24 @@
         "written": "serethe",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_G22_EX_10"
+          "rec_st_G22_EX_10",
+          "rec_st_G25_EX_03__gemini_conversation"
         ]
       }
     ],
     "sense_ids": [
       "st_G22_EX_10.soc_01",
-      "st_G22_EX_10.sense_1"
+      "st_G22_EX_10.sense_1",
+      "st_G25_EX_03.anat_01"
     ],
     "from_entries": [
-      "st_G22_EX_10"
+      "st_G22_EX_10",
+      "st_G25_EX_03"
     ],
     "unconfirmed_sense_ids": [
       "st_G22_EX_10.soc_01",
-      "st_G22_EX_10.sense_1"
+      "st_G22_EX_10.sense_1",
+      "st_G25_EX_03.anat_01"
     ]
   },
   {
@@ -107073,15 +107289,17 @@
     ]
   },
   {
-    "lexical_entry_id": "le_f0ade45974b78ffd",
+    "lexical_entry_id": "le_20b2970a719bbd87",
     "lemma": "setsomi",
     "lemma_key": "setsomi",
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_st_G10_005__gemini_conversation",
       "rec_st_JAC_1003242d"
     ],
     "source_ids": [
+      "gemini_conversation",
       "jacottet_1906"
     ],
     "forms": [
@@ -107089,15 +107307,21 @@
         "written": "setsomi",
         "spelling": "printed",
         "record_ids": [
+          "rec_st_G10_005__gemini_conversation",
           "rec_st_JAC_1003242d"
         ]
       }
     ],
     "sense_ids": [
+      "st_G10_005.sense_1",
       "st_JAC_1003242d.st_JAC_1003242d_s1"
     ],
     "from_entries": [
+      "st_G10_005",
       "st_JAC_1003242d"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G10_005.sense_1"
     ]
   },
   {

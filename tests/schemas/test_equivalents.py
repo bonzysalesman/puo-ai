@@ -4,7 +4,8 @@ import json
 import unittest
 from pathlib import Path
 
-from build_equivalents import build, classify, looks_english, parse_translations
+from build_equivalents import build, classify, looks_english, parse_items, parse_translations, split_label
+from build_source_records import model_sense_ids
 
 try:
     from jsonschema import Draft202012Validator
@@ -59,7 +60,29 @@ class CommittedEquivalentsTests(unittest.TestCase):
         self.assertEqual(missing, [], f"{len(missing)} English-headed senses with no equivalent or review row")
 
 
+    def test_no_label_is_left_in_the_sesotho(self):
+        bad = [(e["en_terms"], e["st_text"]) for e in self.equivalents if split_label(e["st_text"])[0]]
+        self.assertEqual(bad, [], f"{len(bad)} equivalents start with a label, e.g. {bad[:5]}")
+
+    def test_model_senses_are_credited_to_the_model(self):
+        model = {s for e in self.lexicon for s in model_sense_ids(e)}
+        sources = {e["source_id"] for e in self.equivalents if e["sense_id"] in model}
+        self.assertEqual(sources, {"gemini_conversation"})
+
+
 class ParsingTests(unittest.TestCase):
+    def test_labels_are_taken_off(self):
+        self.assertEqual(parse_items("sehato, motsamao; v. ho hata, tsamaéa."),
+                         [(None, None, "sehato"), (None, None, "motsamao"),
+                          (None, "v.", "ho hata"), (None, None, "tsamaéa")])
+        self.assertEqual(parse_items("phahlo; v. (to tie up) ho phutha; khōmō, plur. likhōmō"),
+                         [(None, None, "phahlo"), ("to tie up", "v.", "ho phutha"),
+                          (None, None, "khōmō"), (None, "plur.", "likhōmō")])
+        self.assertEqual(split_label("v ho tea"), ("v.", "ho tea"))
+        self.assertEqual(split_label("V. ho thusa"), ("v.", "ho thusa"))
+        for word in ("ntho", "ntlō ea", "vene", "plata", "na"):
+            self.assertEqual(split_label(word), (None, word))
+
     def test_contexts_and_lists(self):
         self.assertEqual(
             parse_translations("(usual) ea mehla, ea bohle ; (plain) e sa tsotehang."),

@@ -4,7 +4,8 @@ import json
 import unittest
 from pathlib import Path
 
-from build_lexical_entries import build, fold, group_units, lemma_of
+from build_lexical_entries import build, fold, group_units, lemma_of, link_equivalents
+from build_source_records import model_sense_ids
 
 try:
     from jsonschema import Draft202012Validator
@@ -71,6 +72,37 @@ class CommittedLexicalEntriesTests(unittest.TestCase):
                 self.assertEqual(e["status"], "draft_unconfirmed", e["lexical_entry_id"])
             if "gemini_conversation" in e["source_ids"]:
                 self.assertIn("unconfirmed_sense_ids", e)
+
+
+    def test_model_senses_are_unconfirmed(self):
+        # In a mixed entry the model's senses still reach an entry or the queue.
+        unconfirmed = {s for e in self.entries for s in e.get("unconfirmed_sense_ids", [])}
+        queued = {q["entry_id"] for q in self.queue}
+        missing = [s for e in self.lexicon if e["entry_id"] not in queued
+                   for s in model_sense_ids(e) if s not in unconfirmed]
+        self.assertEqual(missing, [])
+
+
+class LinkRuleTests(unittest.TestCase):
+    ENTRIES = [{"lexical_entry_id": "le_moon", "lemma_key": "khoeli", "pos": "noun"},
+               {"lexical_entry_id": "le_hold", "lemma_key": "-tšoara", "pos": "verb"}]
+
+    def _q(self, text, kind, **extra):
+        return {"equivalent_id": "eq_1", "entry_id": "m", "st_text": text, "st_kind": kind, **extra}
+
+    def test_confirmed_modern_spelling_finds_the_entry(self):
+        modern = {"m": {"khueli": "khoeli", "tšuara": "tšoara"}}
+        word = self._q("khueli", "word")
+        self.assertEqual(link_equivalents([word], self.ENTRIES), [])
+        link, = link_equivalents([word], self.ENTRIES, modern)
+        self.assertEqual((link["lexical_entry_ids"], link["modern_spelling"]), (["le_moon"], "khoeli"))
+        verb = self._q("ho tšuara", "infinitive", stem_hint="-tšuara")
+        link, = link_equivalents([verb], self.ENTRIES, modern)
+        self.assertEqual((link["lexical_entry_ids"], link["match"]), (["le_hold"], "stem"))
+
+    def test_printed_spelling_comes_first(self):
+        link, = link_equivalents([self._q("khoeli", "word")], self.ENTRIES, {"m": {"khoeli": "x"}})
+        self.assertNotIn("modern_spelling", link)
 
 
 class LemmaRuleTests(unittest.TestCase):

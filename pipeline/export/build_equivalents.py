@@ -22,6 +22,8 @@ import json
 import re
 from typing import Dict, List, Optional, Tuple
 
+from build_source_records import MODEL_SOURCE, model_record_id, model_sense_ids
+
 # Common English function words: a translation item made mostly of these is
 # English that slipped into the Sesotho slot, not Sesotho.
 _EN_WORDS = set(
@@ -31,6 +33,20 @@ _EN_WORDS = set(
 )
 # Concords that open a Sesotho relative/adjectival construction.
 _RELATIVE_OPENERS = {"e", "ea", "o", "a", "ba", "li", "le", "se", "bo", "lo", "tse", "tsa", "sa", "la", "ha"}
+
+
+# Labels the dictionaries print inside a gloss: "sehato; v. ho hata". The dot is
+# sometimes lost in the scan; no Sesotho word is "n", "v", "adj" or "adv".
+_LABEL = re.compile(
+    r"^(v\.?\s*[tin]\.?|(?:n|v|adj|adv)\.?|(?:prep|conj|interj|pron|plur|pl)\.)(?=\s|\(|$)\s*", re.I)
+
+
+def split_label(text: str) -> Tuple[Optional[str], str]:
+    """Return (label, rest): 'v. ho hata' -> ('v.', 'ho hata')."""
+    m = _LABEL.match(text)
+    if not m:
+        return None, text
+    return re.sub(r"\s+", " ", m.group(1)).rstrip(".").lower() + ".", text[m.end():].strip()
 
 
 def _eid(*parts: str) -> str:
@@ -60,23 +76,34 @@ def classify(st_text: str) -> Tuple[str, Optional[str]]:
 
 def parse_translations(text: str) -> List[Tuple[Optional[str], str]]:
     """Split 'x, y; (context) z' into [(None, x), (None, y), (context, z)]."""
+    return [(ctx, st) for ctx, _, st in parse_items(text)]
+
+
+def parse_items(text: str) -> List[Tuple[Optional[str], Optional[str], str]]:
+    """Like parse_translations, with the printed label: (context, label, Sesotho).
+
+    The label is given only for the item it is printed before.
+    """
     out = []
     for seg in re.split(r"\s*;\s*", text or ""):
         seg = seg.strip().rstrip(".").strip()
         ctx = None
+        seg_label, seg = split_label(seg)  # "v. (to tie up) ho phutha"
         m = re.match(r"^\(([^)]*)\)\s*(.*)$", seg)
         if m:
             ctx, seg = m.group(1).strip() or None, m.group(2)
         for item in _split_outside_brackets(seg):
             item = re.sub(r"\s+", " ", item.strip().rstrip(".").strip(" .")).strip()
+            label, item = split_label(item)
+            label, seg_label = label or seg_label, None
             if not item:
                 continue
             # "to be dissatisfied: ho belaela" -> context "to be dissatisfied"
             m = re.match(r"^([^:]+):\s*(.+)$", item)
             if m and looks_english(m.group(1)) and not looks_english(m.group(2)):
-                out.append((m.group(1).strip(), m.group(2).strip()))
+                out.append((m.group(1).strip(), label, m.group(2).strip()))
                 continue
-            out.append((ctx, item))
+            out.append((ctx, label, item))
     return out
 
 
@@ -117,25 +144,29 @@ def build(lexicon: List[Dict], records: List[Dict]) -> Tuple[List[Dict], List[Di
         if rec["status"] != "current" or rec["direction"] != "en_to_st" or "__" in rec["record_id"]:
             continue
         entry = entries[rec["entry_id"]]
+        model_senses = set(model_sense_ids(entry))
         en_terms = split_english(entry.get("headword_english", ""))
         for sense in entry.get("senses", []):
+            record_id, source_id = rec["record_id"], rec["source_id"]
+            if sense["sense_id"] in model_senses:
+                record_id, source_id = model_record_id(entry["entry_id"]), MODEL_SOURCE
             definition = str(sense.get("definition_en", ""))
             if _definition_holds_sesotho(entry, definition):
-                items = parse_translations(definition)
+                items = parse_items(definition)
                 origin = "definition_en"
             else:
                 # English definition (e.g. Gemini entries): the Sesotho is the term list.
-                items = [(None, t.strip()) for t in sense.get("sesotho_term", []) if t.strip()]
+                items = [(None, *split_label(t.strip())) for t in sense.get("sesotho_term", []) if t.strip()]
                 origin = "sesotho_term"
             kept = 0
-            for pos, (ctx, st) in enumerate(items):
+            for pos, (ctx, label, st) in enumerate(items):
                 kind, stem = classify(st)
                 row = {
-                    "equivalent_id": _eid(rec["record_id"], sense["sense_id"], str(pos), st),
-                    "record_id": rec["record_id"],
+                    "equivalent_id": _eid(record_id, sense["sense_id"], str(pos), st),
+                    "record_id": record_id,
                     "entry_id": entry["entry_id"],
                     "sense_id": sense["sense_id"],
-                    "source_id": rec["source_id"],
+                    "source_id": source_id,
                     "en_terms": en_terms,
                     "st_text": st,
                     "st_kind": kind,
@@ -144,6 +175,8 @@ def build(lexicon: List[Dict], records: List[Dict]) -> Tuple[List[Dict], List[Di
                 }
                 if ctx:
                     row["en_context"] = ctx
+                if label:
+                    row["label"] = label
                 if stem:
                     row["stem_hint"] = stem
                 if looks_english(st):
@@ -153,10 +186,10 @@ def build(lexicon: List[Dict], records: List[Dict]) -> Tuple[List[Dict], List[Di
                 equivalents.append(row)
             if not items:
                 review.append({"entry_id": entry["entry_id"], "sense_id": sense["sense_id"],
-                               "record_id": rec["record_id"], "reason": "no_sesotho_found"})
+                               "record_id": record_id, "reason": "no_sesotho_found"})
             elif not kept:
                 review.append({"entry_id": entry["entry_id"], "sense_id": sense["sense_id"],
-                               "record_id": rec["record_id"], "reason": "only_english_found"})
+                               "record_id": record_id, "reason": "only_english_found"})
     return equivalents, review
 
 

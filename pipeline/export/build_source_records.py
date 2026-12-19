@@ -6,7 +6,8 @@ Writes two files and stamps one field:
                                model conversation and unrecorded channel the
                                data came from, with what is known about it.
 * ``data/source_records.json`` one record per lexicon entry (and one per entry
-                               that was merged into it), saying which source
+                               that was merged into it, and one more per extra
+                               source of its senses), saying which source
                                evidences the entry, how that was established,
                                where in the source, and how it was read.
 * ``source_id`` on every corpus row.
@@ -241,6 +242,32 @@ _NAMED = (
 _CONVERSATION_ID = re.compile(r"^(st_(?!CAS_|MAB_|JAC_|PAR_)[A-Z]+[A-Z0-9_]*|def_enri)")
 
 
+MODEL_SOURCE = "gemini_conversation"
+
+
+def model_record_id(entry_id: str) -> str:
+    return f"rec_{entry_id}__{MODEL_SOURCE}"
+
+
+def model_sense_ids(entry: Dict) -> List[str]:
+    """Senses the Gemini conversation wrote, in an entry a dictionary also evidences.
+
+    A dictionary sense merged into a conversation entry carries its citation;
+    the entry's own senses carry none. They must not be credited to the
+    dictionary. An entry whose derivation names the dictionary (st_A_001, hand-
+    staged from Casalis) is dictionary text throughout, whatever its ID.
+    """
+    if not _CONVERSATION_ID.match(entry["entry_id"]):
+        return []
+    derivation = str(entry.get("morphology", {}).get("derivation", ""))
+    if "historical entry" in derivation.lower() and _named_source(derivation):
+        return []
+    senses = entry.get("senses", [])
+    if not any(_named_source(s.get("gloss_source", "")) for s in senses):
+        return []  # the whole entry is already attributed to the conversation
+    return [s["sense_id"] for s in senses if not s.get("gloss_source")]
+
+
 def _named_source(text: str) -> Optional[str]:
     hits = {sid for rx, sid in _NAMED if rx.search(text or "")}
     return hits.pop() if len(hits) == 1 else None
@@ -402,6 +429,19 @@ def _extra_source_records(entry: Dict, primary: str) -> List[Dict]:
     return out
 
 
+def _model_record(entry: Dict) -> Dict:
+    return {
+        "record_id": model_record_id(entry["entry_id"]),
+        "entry_id": entry["entry_id"],
+        "source_id": MODEL_SOURCE,
+        "attribution": "id_pattern_inferred",
+        "status": "current",
+        "direction": entry_direction(entry),
+        "locator": {},
+        "read_methods": ["unrecorded"],
+    }
+
+
 def build_records(lexicon: List[Dict]) -> List[Dict]:
     records, seen = [], set()
     for e in lexicon:
@@ -421,6 +461,8 @@ def build_records(lexicon: List[Dict]) -> List[Dict]:
             records.extend(_extra_source_records(e, primary["source_id"]))
         else:
             records.append(primary)
+        if model_sense_ids(e):
+            records.append(_model_record(e))
         seen.add(eid)
         for old in e.get("merged_from", []) or []:
             if old in seen or old == eid:
