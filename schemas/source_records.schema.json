@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PUO-AI Source Records",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "record_id",
+      "entry_id",
+      "source_id",
+      "attribution",
+      "status",
+      "locator",
+      "read_methods"
+    ],
+    "properties": {
+      "record_id": {
+        "type": "string",
+        "pattern": "^rec_"
+      },
+      "entry_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "attribution": {
+        "enum": [
+          "explicit",
+          "id_prefix",
+          "id_pattern_inferred",
+          "none"
+        ]
+      },
+      "status": {
+        "enum": [
+          "current",
+          "merged"
+        ]
+      },
+      "locator": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer"
+          },
+          "pdf_page": {
+            "type": "integer"
+          },
+          "batch": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          },
+          "section": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "read_methods": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "enum": [
+            "page_image_reading",
+            "page_scan_reading",
+            "ocr_reviewed",
+            "ocr_recovered",
+            "model_transcription",
+            "unrecorded"
+          ]
+        }
+      },
+      "citations": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "flags": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "enum": [
+            "transcribed_in_model_conversation",
+            "prefix_disagrees_with_citation",
+            "conflicting_named_sources"
+          ]
+        }
+      }
+    },
+    "additionalProperties": false
+  }
+}
