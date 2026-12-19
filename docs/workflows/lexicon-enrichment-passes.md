@@ -63,12 +63,19 @@ corpus match shows another meaning (`e khōlō` "great" under *Much*). P1 and
 P1b skip them. After a batch of re-reads, review the new matches before
 writing them, and add the poor ones to that file.
 
+An example the Sesotho reader supplies instead carries `example_source` (see
+*Overcast*); the passes never replace an existing Sesotho example.
+
 ## P2: Corpus variants
 
 Adds the spellings the corpus actually uses to `headword_sesotho` so that a
 word is discoverable in the form it appears in running text. Rules cover tone
 and diacritic differences, locative `-ng`, `li-/di-/me-` plurals, and final
 `-a/-e` variation.
+
+`pipeline/enrichment/rejected_corpus_variants.tsv` lists forms a reviewer ruled
+out for an entry (`eea` under *On!*, which matches only part of `e-éa pele`).
+P2 skips them.
 
 This pass is what makes P1 applicable to a further set of entries, which is why
 P1 is re-run after P2 rather than only once.

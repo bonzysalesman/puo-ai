@@ -1,0 +1,145 @@
+﻿PDF page,English,POS,Sesotho headword now,Sesotho headword proposed,Full text now,Full text proposed (as printed),Action,Modern spelling suggested (printed = modern),Unclear on the page,Reviewer: OK or correction,entry_id
+165,Nocturnal,adj.,ea bosiu. —,ea bosiu,ea bosiu. —,ea bosiu.,correct,,,OK,st_CAS_N_08f99951
+165,Nod,v.,ho kéba hloho,ho kèba hloho,ho kéba hloho.,ho kèba hloho.,correct,,,OK,st_CAS_N_0a59ffcd
+165,Noise,n.,lerata,lerata,"lerata, molamo; v. (to spread abroad ) ho tumisa, hasa; ( to sound loud ) ho etsa lerata, ho luma, tlerôla.","lerata, molumo; v. (to spread abroad) ho tumisa, hasa; (to sound loud) ho etsa lerata, ho luma, tlerōla.",correct,,,OK,st_CAS_N_1db36287
+165,Noiseless,adj.,e hlokang lera ta,e hlokang lerata,"e hlokang lera ta, khutsitseng. | Noisiness, n. lerata.","e hlokang lerata, khutsitseng.",correct,,"The line breaks after ""lera"" with no hyphen printed; joined as one word",OK,st_CAS_N_2d877945
+165,Noisiness,n.,lerata,lerata,lerata.,lerata.,correct,,,OK,st_CAS_N_2944ef7b
+165,Noisy,adj.,e etsang lerata,e etsang lerata,"e etsang lerata ; to be noisy, ho perdha. Noïisomeness,n. monko o mobe.","e etsang lerata; to be noisy, ho perōha.",correct,,"""perōha"" is clear on the page but is found nowhere else in our data",Not known to the reviewer; keep as printed,st_CAS_N_c8401134
+165,Noisomeness,n.,,monko o mobe,,monko o mobe.,add (missing),,,OK,st_CAS_P165_fd633049
+165,Nomad,n.,moleleri. molele,moleleri,"moleleri. molele, mosôlli.","moleleri, molele, mosōlli.",correct,,"""molele"" is clear on the page, beside ""moleleri"", but is found nowhere else in our data; kept as printed",Reviewer: moleleri,st_CAS_N_315510fe
+165,Nominal,adj.,e leng teng ka lebitso,e leng teng ka lebitso,"e leng teng ka lebitso, e séng ka bo-eona. Nominate, +. ho rèa lebitso, khètha, béa.","e leng teng ka lebitso, e séng ka boeona.",correct,,,OK,st_CAS_N_ed47d79d
+165,Nominate,v.,ho rea lebitso,ho rèa lebitso,"ho rea lebitso, khetha, bea.","ho rèa lebitso, khètha, bèa.",correct,,,OK,st_CAS_N_c2adc642
+165,Nomination,n.,khétho,khètho,"khétho, pèo.","khètho, pèo.",correct,,,OK,st_CAS_N_c02816ba
+165,Non-attendance,n.,ho sé be teng ( phuthehong,ho sé be teng,"ho sé be teng ( phuthehong, kho. tla, ete. ).","ho sé be teng (phuthehong, khōtla, etc.).",correct,,,OK,st_CAS_N_8afcb1b5
+165,Non compliance,n.,,ho sé lumele,,ho sé lumele.,add (missing),,,OK,st_CAS_P165_2b5a06b5
+165,None,adj.,ho se le a mong,ho se le a mong,"ho se le a mong, ha ho e mong, ha a eo.","ho se le a mong, ha ho e mong, ha a éo.",correct,,,OK,st_CAS_N_49f499aa
+165,Nonentity,n.,ho sé be teng,ho sé be teng,"ho sé be teng, ntho e leng sieo ; 7f is a nonentity, ke nthoe leng siéo.","ho sé be teng, ntho e leng sieo; it is a nonentity, ke ntho e leng siéo.",correct,,,OK,st_CAS_N_40967e95
+165,Nonsense,n.,moentsie a sa utluahaleny,mantsue a sa utluahaleng,"moentsie a sa utluahaleny, a sa tsebi-","mantsue a sa utluahaleng, a sa tsebisahaleng; to speak nonsense, ho itlantla.",correct,utluahaleng = utloahaleng,"""mantsue"" is worn and could be ""mantsuo""; no modern spelling given",Not known to the reviewer; keep as printed; modern spelling confirmed,st_CAS_N_b418c439
+165,Nook,n.,kou,kou,"kou, sekhutloana.","kou, sekhutloana.",correct,,,OK,st_CAS_N_adefa282
+165,Noon,n.,motseare o mohôlô,motšeare o mohōlō,motseare o moh6l6.,motšeare o mohōlō.,correct,,,OK,st_CAS_N_7bf686a4
+165,Noose,v.,ho téunsa. Nor,ho tšuasa,"ho téunsa. Nor, con]. leha e le.",ho tšuasa.,correct,tšuasa = tšoasa,,OK; modern spelling confirmed,st_CAS_N_05196755
+165,Nor,conj.,leha e le,leha e le,leha e le.,leha e le.,correct,,,OK,st_CAS_N_9fa8f962
+165,Normal,adj.,e éang ka mo-lao,e éang ka molao,"e éang ka mo-lao, ka mokhoa oa teng.","e éang ka molao, ka mokhoa oa teng.",correct,,,OK,st_CAS_N_ae4d3549
+165,North,n.,lebôéa,lebōéa,lebôéa ; adj. e nga lebüéa.,lebōéa; adj. e nǵa lebōéa.,correct,,,OK,st_CAS_N_adfa2503
+165,Northern,adj.,e nga lebdéa,e nǵa lebōéa,"e nga lebdéa, e tsuang lebôéeng.","e nǵa lebōéa, e tsuang lebōéeng.",correct,tsuang = tsoang,,OK; modern spelling confirmed,st_CAS_N_e8e3885b
+165,Nose,n.,nko,nko,nko.,nko.,correct,,,OK,st_CAS_N_7389eddf
+165,Nosebleed,n.,mokola,mokola,mokola,mokola.,correct,,,OK,st_CAS_N_94e02f9c
+165,Nostalgia,n.,ho yeon ke bo-luta ba hae,ho yeoa ke bolutu ba hae,"ho yeon ke bo-luta ba hae, hlolôhelo.","ho yeoa ke bolutu ba hae, hlōlōhelo.",correct,yeoa = jeoa,,OK; modern spelling confirmed,st_CAS_N_bad24aa6
+165,Nostril,n.,linko,linko,linko.,linko.,correct,,,OK,st_CAS_N_22678c35
+165,Not,adv.,sé,sé,"sé, ha, hasé.","sé, ha, hasé.",correct,,,OK,st_CAS_N_5564cdb8
+165,Notable,adj.,e tumileng,e tumileng,e tumileng.,e tumileng.,correct,,,OK,st_CAS_N_70ee393e
+165,Notch,n.,kueno,kueno,"kueno, sekotjana ; v. ho fura; to make a notch, ho kuena.","kueno, sekotjana; v. ho fura; to make a notch, ho kuena.",correct,,"""kueno"" and ""ho kuena"" are clear on the page; no modern spelling given",Not known to the reviewer; keep as printed,st_CAS_N_fbe1f774
+165,Note,n.,(a sign) letëuav,letšuao,"(a sign) letëuav; (a letter) lengolonyana, hlalôso ; ( of music ) bla-ku e ngue ea pina; v. ( to write) ho ngola ; (to observe ) ho lemühn, Note book, n. buka e ngoloang taba tse téuanelang ho hopôlos.","(a sign) letšuao; (a letter) lengolonyana, hlalōso; (of music) hlaku e ngue ea pina; v. (to write) ho ngola; (to observe) ho lemōha.",correct,letšuao = letšoao; ngue = ngoe,,OK; modern spelling confirmed,st_CAS_N_8c20bd75
+165,Note book,n.,,buka e ngoloang taba tse tšuanelang ho hopōloa,,buka e ngoloang taba tse tšuanelang ho hopōloa.,add (missing),tšuanelang = tšoanelang,,OK; modern spelling confirmed,st_CAS_P165_ad049b69
+165,Noted,adj.,e tumileng,e tumileng,"e tumileng, tse-yoang.","e tumileng, tseyoang.",correct,tseyoang = tsejoang,,OK; modern spelling confirmed,st_CAS_N_5cc72dac
+165,Noteworthy,adj.,e lôketseng,e lōketseng ho tuma,e 16ketseng,"e lōketseng ho tuma, ho tseyoa.",correct,tseyoa = tsejoa,,OK; modern spelling confirmed,st_CAS_N_5d879a91
+166,Nothing,n.,ha ho letho,ha ho letho,"ha ho letho, khui la, lifôtle, lelea ; adv. | henyenyane ; to make n thing of, ho se utiuisis","ha ho letho, khuèla, lifōtle, lelea; adv. le hanyenyane; to make nothing of, ho se utluisise.",correct,utluisise = utloisise,"""khuèla"", ""lifōtle"" and ""lelea"" are clear on the page but are found nowhere else in our data; no modern spelling given",Not known to the reviewer; keep as printed; modern spelling confirmed,st_CAS_N_de2f6c57
+166,Nothingness,n.,lefèèla,lefèèla,"lefèèla, bos: oana, lefèèla-felane, 1 lea, selala.","lefèèla, bosaoana, lefèèla-felane, lelea, selala.",correct,,,"OK: bosaoana, selala",st_CAS_N_b6da946f
+166,Notice,n.,temôüho,temōho,"temôüho, temos tsebiso; v. ho lemüh èla hloko.","temōho, temōso, tsebiso; v. ho lemōha, èla hloko.",correct,,,OK,st_CAS_N_e87a3b73
+166,Notify,v.,ho tsebisa,ho tsebisa,"ho tsebisa, tumis","ho tsebisa, tumisa.",correct,,,OK,st_CAS_N_0c4c025f
+166,Notion,n.,tekanyo,tekanyo,"tekanyo, khüpol","tekanyo, khōpōlo.",correct,,,OK,st_CAS_N_ec51731d
+166,Notoriety,n.,tsebo ea bohl botuwo,tsebo ea bohle,tsebo ea bohl botuwo.,"tsebo ea bohle, botumo.",correct,,,OK,st_CAS_N_11fd81f9
+166,Notwithstanding,conj.,lel ho le yualo,leha ho le yualo,lel ho le yualo.,leha ho le yualo.,correct,yualo = joalo,,OK; modern spelling confirmed,st_CAS_N_db0c9ba9
+166,Nought,n.,lelea,lelea,"lelea, letho.","lelea, letho.",correct,,,OK,st_CAS_N_cbdb721d
+166,Noun,n.,lebitso,lebitso,lebitso,lebitso.,correct,,,OK,st_CAS_N_ca2f4e56
+166,Nourish,v.,ho fèpa,ho fèpa,"ho fèpa, ôtla.","ho fèpa, ōtla.",correct,,,OK,st_CAS_N_541102f1
+166,Nourishment,n.,liyo,liyo,"liyo, kôtlo.","liyo, kōtlo.",correct,liyo = lijo,,OK; modern spelling confirmed,st_CAS_N_0888eb6c
+166,Novel,adj.,e ncha,e ncha,e ncha.,e ncha.,correct,,,OK,st_CAS_N_6d5dd0d5
+166,Novelty,n.,ntho e ncha,ntho e ncha,ntho e ncha.,ntho e ncha.,correct,,,OK,st_CAS_N_5abc607a
+166,November,n.,Pulunguana,Pulunguana,Pulunguana.,Pulunguana.,correct,Pulunguana = Pulungoana,,OK; modern spelling confirmed,st_CAS_N_8ef3ed05
+166,Novice,n.,moqali,moqali,"moqali, ea sa ts beng.","moqali, ea sa tsebeng.",correct,,,OK,st_CAS_N_6a559097
+166,Now,adj.,yuale,yuale,"yuale, hona yuale Now-a days, adv. mehleng « yuale.","yuale, hona yuale.",correct,yuale = joale,"The book prints ""adj."" although the word is an adverb; kept as printed",OK; modern spelling confirmed,st_CAS_N_dd4b28fb
+166,Now-a days,adv.,days,mehleng ea yuale,"days, adv. mehletitr ea yuale.",mehleng ea yuale.,correct,yuale = joale,,OK; modern spelling confirmed,st_CAS_N_5b3fa818
+166,Nowhere,adv.,ha ho kae le k,ha ho kae le kae,ha ho kae le k:,ha ho kae le kae.,correct,,,OK,st_CAS_N_04dffc0b
+166,Nowise,adv.,ha ho ka m khoa ofe le ofe. Noxious,ha ho ka mokhoa ofe le ofe,"ha ho ka m khoa ofe le ofe. Noxious, adj e senyang.",ha ho ka mokhoa ofe le ofe.,correct,,,OK,st_CAS_N_c8d1dd17
+166,Noxious,adj.,,e senyang,,e senyang.,add (missing),,,OK,st_CAS_P166_959cc450
+166,Nude,adj.,e feèla. hlobôtsen,e feèla,"e feèla. hlobôtsen,","e feèla, hlōbōtseng.",correct,,"The book prints ""feèla"" here but ""fèèla"" under Naked; kept as printed",OK,st_CAS_N_2ebce148
+166,Nudity,n.,bofèèla,bofèèla,"bofèèla, pônô. bpono. le Nuzsance, n. khathatso, ntho Oe senyang. e. Null, adj. ea lefèèla. aNullify, v ha etsa lefédl», efelisa. |","bofèèla, pōnō-pōnō.",correct,,,OK,st_CAS_N_5569906f
+166,Nuisance,n.,khathatso,khathatso,"khathatso, ntho e senyang. p6no.","khathatso, ntho e senyang.",correct,,,OK,st_CAS_N_be4a46e4
+166,Null,adj.,ea lefeela. Nullify,ea lefèèla,"ea lefeela. Nullify, V hq etsa lefeela, felisa.",ea lefèèla.,correct,,,OK,st_CAS_N_43810989
+166,Nullify,v.,,ho etsa lefèèla,,"ho etsa lefèèla, felisa.",add (missing),,,OK,st_CAS_P166_0fd504b9
+166,Numb,adj.,e sa utiueng letho. o,e sa utlueng letho,"e sa utiueng letho. o, Number, n. palo, bongata ; v. a, ho bala bongata ba ntho.",e sa utlueng letho.,correct,utlueng = utloeng,,OK; modern spelling confirmed,st_CAS_N_606edc8f
+166,Number,n.,,palo,,"palo, bongata; v. ho bala bongata ba ntho.",add (missing),,,OK,st_CAS_P166_5350382e
+166,Numbness,n.,bohatsu. a. Numerable,bohatsu,"bohatsu. a. Numerable, adj e ka baloang. oNumeral, adj. e bolelang li-e palo: e ngue, peli, tha-ro, etc. la Numerate, v. ho bala ka lipalo.",bohatsu.,correct,,,OK,st_CAS_N_26b626d7
+166,Numerable,adj.,,e ka baloang,,e ka baloang.,add (missing),,,OK,st_CAS_P166_528db2ef
+166,Numeral,adj.,e bolelang li-palo : e ngue,e bōlelang lipalo,"e bolelang li-palo : e ngue, peli, tha-ro, eto.","e bōlelang lipalo: e ngue, peli, tharō, etc.",correct,ngue = ngoe,,OK; modern spelling confirmed,st_CAS_N_52f8e131
+166,Numerate,v.,ho bala ka lipalo,ho bala ka lipalo,ho bala ka lipalo.,ho bala ka lipalo.,correct,,,OK,st_CAS_N_7ab98ae3
+166,Numerically,adv.,ka palo,ka palo,ka palo.,ka palo.,correct,,,OK,st_CAS_N_75989fb3
+166,Numerous,adj.,e ngata,e ngata,"e ngata, kholo.","e ngata, khōlō.",correct,,,OK,st_CAS_N_9f65988e
+166,Nun,n.,mosali ea itlamileng ka likano tsa bosdha ( kerekeng ea Roma ),mosali ea itlamileng ka likano tsa bosōha,mosali ea itlamileng ka likano tsa bosdha ( kerekeng ea Roma ).,mosali ea itlamileng ka likano tsa bosōha (kerekeng ea Roma).,correct,,,OK,st_CAS_N_eb251249
+166,Nuptials,n.,plur. bohali,bohali,"plur. bohali, le-nyalo.","plur. bohali, lenyalo.",correct,,,OK,st_CAS_N_a369dee0
+166,Nurse,n.,mofepi,mofepi,"mofepi, moanyesi. eNurse, v. ho anyesa, ôtla, oka.","mofepi, moanyesi.",correct,,,OK,st_CAS_N_5c591e7f
+166,Nurse,v.,,ho anyesa,,"ho anyesa, ōtla, oka.",add (missing),,,OK,st_CAS_P166_c5f29240
+166,Nursling,n.,lesea,lesea,"lesea, ngnana en . anyesoang. a Nurture, v. and, u. ho lisa, hôlisa. le N'utriment, n. seyo, kétlo. > Nutritious, adj. e fepang, ôtlang.","lesea, nguana ea anyesoang.",correct,nguana = ngoana,,OK; modern spelling confirmed,st_CAS_N_e318fb28
+166,Nurture,v. and n.,and n. ho lisa,ho lisa,"and n. ho lisa, hoiisa.","ho lisa, hōlisa.",correct,,,OK,st_CAS_N_36eed53d
+166,Nutriment,n.,seyo,seyo,"seyo, kotlo.","seyo, kōtlo.",correct,seyo = sejo,,OK; modern spelling confirmed,st_CAS_N_b7b8d8c3
+166,Nutritious,adj.,e fepang,e fepang,"e fepang, otiang.","e fepang, ōtlang.",correct,,,OK,st_CAS_N_497ae67a
+166,Nutritive,adj.,e fepang,e fepang,"e fepang, Pr. ôtlang.","e fepang, ōtlang.",correct,,,OK,st_CAS_N_ebeeb108
+167,O!,excl.,,oho,,oho!,add (missing),,,OK,st_CAS_P167_f08b3888
+167,Oak,n.,eike. (,eike,eike. (,eike.,correct,,,OK,st_CAS_O_8dccc79c
+167,Oar,n.,lesokoana la seképe,lesokoana la sekèpè,lesokoana la seképe.,lesokoana la sekèpè.,correct,,,OK,st_CAS_O_46633c93
+167,Oasis,n.,sekhutlo se setle,sekhutlo se setle,"sekhutlo se setle, se ( nang le liliba le voang se teetsoeng hare ke le| feëla.","sekhutlo se setle, se nang le liliba le yoang se teetsoeng hare ke lefeèla.",correct,yoang = joang,"The book prints ""lefeèla"" here but ""lefèèla"" under Null; kept as printed",OK; modern spelling confirmed,st_CAS_O_77db8afa
+167,Oats,n.,habore. (,habore,habore. (,habore.,correct,,,OK,st_CAS_O_fc779aae
+167,Oath,n.,kano,kano,"kano, hlapanyo, hla-pa; to take an oath, ho ( hlapanya, ana.","kano, hlapanyo, hlapa; to take an oath, ho hlapanya, ana.",correct,,,OK,st_G21_EX_05_s1
+167,Oatmeal,n.,phofo ea garese,phōfō ea garese,phofo ea garese.,phōfō ea garese.,correct,,,OK,st_CAS_O_79c62c41
+167,Obdurate,adj.,e pelô e thata,e pelō e thata,e pelô e thata.,e pelō e thata.,correct,,,OK,st_CAS_O_a96f3283
+167,Obedience,n.,kutluo,kutluo,"kutluo, mamelo. — | Obedient. adj e utiuang.","kutluo, mamelo.",correct,kutluo = kutlo,,OK as printed; modern spelling given by the reviewer,st_CAS_O_0e15af08
+167,Obedient,adj.,,e utluang,,e utluang.,add (missing),utluang = utloang,,OK; modern spelling confirmed,st_CAS_P167_1c4397c0
+167,Obeisance,n.,kinamo,kinamo,"kinamo, kobo— ( telo. r","kinamo, kobotelo.",correct,,,"OK: kinamo, kobotelo",st_CAS_O_801a4a46
+167,Obesity,n.,monyenya,monyenya,"monyenya, boha. | kolo.","monyenya, bohakōlo.",correct,,"""monyenya"" and ""bohakōlo"" are found nowhere else in our data, and the ""b"" of ""bohakōlo"" is worn",Not known to the reviewer; keep as printed,st_CAS_O_07471822
+167,Obey,v.,ho utlua. mamela,ho utlua,"ho utlua. mamela, ( ipèa ho.","ho utlua, mamela, ipèa ho.",correct,utlua = utloa,,OK; modern spelling confirmed,st_CAS_O_4b680891
+167,Object,n.,(a thing) utho e hôpéloang,ntho e hōpōloang,"(a thing) utho e hôpéloang, ¢ beoang pe| l'a mahlo a mothô; (a purpose ) pheelo, phihle-lo, sepheo, maime.","(a thing) ntho e hōpōloang, e beoang pel'a mahlo a mothō; (a purpose) pheelo, phihlelo, sephéo, maime.",correct,,"""maime"" is clear on the page but is found nowhere else in our data",Not known to the reviewer; keep as printed,st_CAS_O_c9756118
+167,Object,v.,,ho hana,,"ho hana, halala, belaela, nyatsa.",add (missing),,"""halala"" is clear on the page; its use for ""to object"" is not confirmed",Not known to the reviewer; keep as printed,st_CAS_P167_e74cd4b5
+167,Objection,n.,khano,khano,"khano, taba eo | ho hanoung ka baka la","khano, taba eo ho hanoang ka baka la eona.",correct,,,OK,st_CAS_O_a35dc516
+167,Objectionable,adj.,e hanehi-,e hanehileng,e hanehi-,"e hanehileng, hanoang.",correct,,,OK,st_CAS_O_5134ae82
+167,Objurgate,v.,ho khalemela,ho khalemela,"ho khalemela, nyatsa.","ho khalemela, nyatsa.",correct,,,OK,st_CAS_O_4c5727ac
+167,Oblation,n.,sehlabelo,sehlabelo,"sehlabelo, sea-se teetsoeng hai'e ke le-feela.","sehlabelo, seabelo.",correct,,,OK,st_CAS_O_639c85a4
+167,Obligatory,adj.,,e tlamang motho,,e tlamang motho.,add (missing),,,OK,st_CAS_P167_40ae430c
+167,Oblige,v.,f'to constrain) ho,ho tlama,f'to constrain) ho,"(to constrain) ho tlama, khōka, nǵophella; (to do a favour) ho thusa.",correct,,,OK,st_CAS_O_cd3aff8a
+167,Obliging,adj.,e thusa ng,e thusang,"e thusa ng, mo-Obedient, adj e utiuang.","e thusang, molemo, mōsa.",correct,,,OK,st_CAS_O_a1028314
+167,Oblique,adj.,,e khopo,,"e khopo, rapameng, khelōhileng.",add (missing),,,OK,st_CAS_P167_13123883
+167,Obliterate,v.,ho blakola,ho hlakōla,"ho blakola, fe-","ho hlakōla, felisa.",correct,,,OK,st_CAS_O_7a8fdf3a
+167,Oblivion,n.,(forfjet fulness),tebalo,(forfjet fulness),"(forgetfulness) tebalo; (remission) tšuarelo, teselo.",correct,tšuarelo = tšoarelo,,OK; modern spelling confirmed,st_CAS_O_34869852
+167,Oblong,adj.,e bolelele bo fe-hopoloang,e bolelele bo fetang bophara,"e bolelele bo fe-hopoloang, e beoang pe-I'a mahlo a motho ; (a tang bophai-a.",e bolelele bo fetang bophara.,correct,,,OK,st_CAS_O_427c1cc8
+167,Obloquy,n.,puo e nyatsa ng,puo e nyatsang,"puo e nyatsa ng, purpoite ) pheelo, phihie-lo, RepbtMj, maimc.","puo e nyatsang, tšèbo, ketselletso.",correct,,,OK,st_CAS_O_f89ec6c1
+167,Obnoxious,adj.,e hlocchang,e hloéehang,"e hlocchang, Obffcenc, adj r hlabisang li-","e hloéehang, iloang.",correct,,,OK,st_CAS_O_df780a97
+167,Obscene,adj.,,e hlabisang lihlong,,"e hlabisang lihlong, siteloang melao ea hloèko.",add (missing),,,OK,st_CAS_P167_5d557d9b
+168,Obscenity,n.,ntho e siteloang melao ea hlodko,ntho e siteloang melao ea hloèko,ntho e siteloang melao ea hlodko.,ntho e siteloang melao ea hloèko.,correct,,,OK,st_CAS_O_424e166b
+168,Obscure,adj.,e hlokang leseli,e hlokang leseli,"e hlokang leseli, e lefifi, e sa èlang ; v. ho fifatsa, pata.","e hlokang leseli, e lefifi, e sa èlang; v. ho fifatsa, pata.",correct,,,OK,st_CAS_O_19c8c6e1
+168,Obsequies,n.,plur. mekhoa ea kèpèlo,mekhoa ea kèpèlo,plur. mekhoa ea kèpèlo.,plur. mekhoa ea kèpèlo.,correct,,,OK,st_CAS_O_712ab113
+168,Obsequious,adj.,e lumelang fèèla,e lumelang fèèla,"e lumelang fèèla, e ikokobetsang hahdlo.","e lumelang fèèla, e ikokobetsang hahōlō.",correct,,,OK,st_CAS_O_ebe489f9
+168,Observation,n.,temodho,temōho,"temodho, te. moso.","temōho, temōso.",correct,,,OK,st_CAS_O_111ff164
+168,Observatory,n.,mohaho on ho talima linaleli,mohaho oa ho talima linaleli,mohaho on ho talima linaleli.,mohaho oa ho talima linaleli.,correct,,,OK,st_CAS_O_922c27a0
+168,Observe,v.,(to take notice of ) ho lemodha,ho lemōha,"(to take notice of ) ho lemodha, èla hloko èla sel; (to behold with attention ) bo quaëla. qamaka ; to observe the stars, ho lepa linaleli.","(to take notice of) ho lemōha, èla hloko, èla seli; (to behold with attention) ho quaèla, qamaka; to observe the stars, ho lepa linaleli.",correct,,"""quaèla"" is clear on the page but is found nowhere else in our data; no modern spelling given",Not known to the reviewer; keep as printed,st_CAS_O_d2118df7
+168,Observer,n.,molemôhi,molemōhi,"molemôhi, mo. hlokomeli, molepi. Obsolete, adj ea khale, eo ho sa sebetsoeng ka eona mehleng ea kayeno.","molemōhi, mohlokomeli, molepi.",correct,,,OK,st_CAS_O_c5d787f1
+168,Obsolete,adj.,,ea khale,,"ea khale, eo ho sa sebetsoeng ka eona mehleng ea kayenō.",add (missing),kayenō = kajeno,,OK; modern spelling confirmed,st_CAS_P168_cdcb8941
+168,Obstacle,n.,thibelo,thibelo,"thibelo, khérele-tso.","thibelo, khōreletso.",correct,,,OK,st_CAS_O_7e5c0157
+168,Obstinacy,n.,bohlohothata,bohlohothata,"bohlohothata, manganga.","bohlohothata, manganga.",correct,,,OK,st_CAS_O_9c6495cf
+168,Obstinate,adj.,e hanang,e hanang,"e hanang, ikha-nelang ; to be obstinate, ho ngangella, ngangisa-na le,","e hanang, ikhanelang; to be obstinate, ho ngangella, ngangisana le.",correct,,"A comma is printed after ""le"" at the foot of the column, but the next column starts a new word",OK,st_CAS_O_e5a7e275
+168,Obstreperous,adj.,e lerata,e lerata,"e lerata, e khathatsang ka ho hlo-liéa. | Obstruct, v. ho thiba, thibèla.","e lerata, e khathatsang ka ho hloliéa.",correct,,,OK,st_CAS_O_fd7e1554
+168,Obstruct,v.,bo ibiba,ho thiba,"bo ibiba, thibt^la.","ho thiba, thibèla.",correct,,,OK,st_CAS_O_dbc6529f
+168,Obstruction,n.,thibèlo,thibèlo,thibèlo.,thibèlo.,correct,,,OK,st_CAS_O_518588c1
+168,Obtain,v.,ho fihléla,ho fihlèla,"ho fihléla, bona, run.","ho fihlèla, bona, rua.",correct,,,OK,st_CAS_O_62954c7b
+168,Obtrude,v.,ho ikenya moo u sé nang taba. | Obtuse,ho ikenya moo u sé nang taba,"ho ikenya moo u sé nang taba. | Obtuse, adj. e thibaneng he tsébé. | Obviate, v. ( to remove difficul-ties) ho suthisa, hléka | lithibélo; (to hinder ) ho sitisa, thibèla. | Obvious, adj. e bonahalang, Ç utlushalang. / Occasion, n. lebaka, sebaka. _ Occasion, v. ho hlahisa. » Ovcasional, adj, ea mohlo: mong. j",ho ikenya moo u sé nang taba.,correct,,,OK,st_CAS_O_896ee3a9
+168,Obtuse,adj.,e tbibaneiig li-tsebe,e thibaneng litsèbè,e tbibaneiig li-tsebe.,e thibaneng litsèbè.,correct,,,OK,st_CAS_O_8a398454
+168,Obviate,v.,( to remove difficul-ties ) bo suthisa,ho suthisa,"( to remove difficul-ties ) bo suthisa, hleka litbibelo; (to hinder) \\o .sitisa, thibela.","(to remove difficulties) ho suthisa, hlèka lithibèlo; (to hinder) ho sitisa, thibèla.",correct,,,OK,st_CAS_O_12bd6d5d
+168,Obvious,adj.,e bonalialang,e bonahalang,"e bonalialang, utluabalang.","e bonahalang, utluahalang.",correct,utluahalang = utloahalang,,OK; modern spelling confirmed,st_CAS_O_eee1582a
+168,Occasion,n.,lebaka,lebaka,"lebaka, sebaka.","lebaka, sebaka.",correct,,,OK,st_CAS_O_0fbef3f5
+168,Occasion,v.,,ho hlahisa,,ho hlahisa.,add (missing),,,OK,st_CAS_P168_98e5f6a7
+168,Occasional,adj.,ea moblo-mong,ea mohlomong,ea moblo-mong.,ea mohlomong.,correct,,,OK,st_CAS_O_dc763493
+168,Occasionally,adv.,ka mohlo-mong. . Occident,ka mohlomong,"ka mohlo-mong. . Occident, n. bophirima-tsatsi, : bophirimela.",ka mohlomong.,correct,,,OK,st_CAS_O_25dd98b1
+168,Occident,n.,bopbirima-tBatsi. bopkiriraela,bophirima-tsatsi,bopbirima-tBatsi. bopkiriraela.,"bophirima-tsatsi, bophirimela.",correct,,,OK,st_CAS_O_612625c3
+168,Occiput,n.,sekotlo,sekotlo,sekotlo. :,sekotlo.,correct,,,OK,st_CAS_O_b326cc7c
+168,Occult,adj.,e patiloeng,e patiloeng,"e patiloeng, e se-phiring. _ Occupant, u. moahi, morui.","e patiloeng, e sephiring.",correct,,,OK,st_CAS_O_2a17bcc9
+168,Occupant,n.,rnoabi,moahi,"rnoabi, moriii.","moahi, morui.",correct,,,OK,st_CAS_O_ed2cda0f
+168,Occupation,n.,mosebetsi,mosebetsi,"mosebetsi, ka-| belo _ Occupy, v. ho aha ho, lula ho, rua; to be occupied, ho téuareha,","mosebetsi, kabelo.",correct,,,OK,st_CAS_O_2ac6d114
+168,Occupy,v.,ho aha ho,ho aha ho,"ho aha ho, lula bo, rua ; to be occupied, ho tauareh^,","ho aha ho, lula ho, rua; to be occupied, ho tšuareha.",correct,tšuareha = tšoareha,"A comma is printed after ""tšuareha"" at the foot of the page, but page 169 starts a new word",OK; modern spelling confirmed,st_CAS_O_57d47de2
+164,Nth,,pene,,pene.,,merge duplicate into Nib,,,,st_CAS_N_0d40c8a1 -> st_CAS_N_c4ef8b23
+165,Noify,,e etsflng Iei*ata,,"e etsflng Iei*ata ; to be nttisy, ho peroha. Noi*omenpss,w. moiiko o mobe.",,merge duplicate into Noisy,,,,st_CAS_N_79123f8a -> st_CAS_N_c8401134
+165,Nnn-attendanre,,ho se be ieng ( phuthehong,,"ho se be ieng ( phuthehong, kho-tia, eUr. ).",,merge duplicate into Non-attendance,,,,st_CAS_N_9a3840f7 -> st_CAS_N_8afcb1b5
+165,Nxmtense,,mantduo a sa utiuahaleng,,"mantduo a sa utiuahaleng, a aa teebi-",,merge duplicate into Nonsense,,,,st_CAS_N_920c8642 -> st_CAS_N_b418c439
+165,Noon,,raotseare o moholo,,raotseare o moholo.,,merge duplicate into Noon,,,,st_CAS_N_4924a6fc -> st_CAS_N_7bf686a4
+167,Oakf,,eike,,eike.,,merge duplicate into Oak,,,,st_CAS_O_90889a39 -> st_CAS_O_8dccc79c
+167,Ohetity,,monyenva,,"monyenva, boha kolo.",,merge duplicate into Obesity,,,,st_CAS_O_45c3f6ad -> st_CAS_O_07471822
+168,Obsei-vation,,fenioho,,"fenioho, te-moso.",,merge duplicate into Observation,,,,st_CAS_O_5fd7200b -> st_CAS_O_111ff164
+168,Obstrnction,,thibelo,,thibelo.,,merge duplicate into Obstruction,,,,st_CAS_O_e26c214a -> st_CAS_O_518588c1
