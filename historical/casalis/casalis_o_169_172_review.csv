@@ -1,128 +1,128 @@
 ﻿PDF page,English,POS,Sesotho headword now,Sesotho headword proposed,Full text now,Full text proposed (as printed),Action,Modern spelling suggested (printed = modern),Unclear on the page,Reviewer: OK or correction,entry_id
-169,Occur,v.,(tv happen) ho etsahala,ho etsahala,"(tv happen) ho etsahala, hlaha; (to be — presented to the mind) ho hlahela khépdlong ; this event occurred yes-terday, taba eo e etsa-hetse maobane ; suddenly it oceurred to me, hang ka hlahelon ke khôpolo eo.","(to happen) ho etsahala, hlaha; (to be presented to the mind) ho hlahela khōpōlong; this event occurred yesterday, taba eo e etsahetse maobane; suddenly it occurred to me, hang ka hlaheloa ke khōpōlo eo.",correct,,,,st_CAS_O_6058ea98
-169,Occurrence,n.,taba e hiahang,taba e hlahang,taba e hiahang.,taba e hlahang.,correct,,,,st_CAS_O_7e38665d
-169,Ocean,n.,leoatle le lehôl,leoatle le lehōlō,leoatle le lehôl.,leoatle le lehōlō.,correct,,,,st_CAS_O_f555a2d8
-169,Ochre,n.,letsokn,letsoku,letsokn.,letsoku.,correct,,,,st_CAS_O_c9fa432c
-169,October,n.,Mphalane,Mphalane,Mphalane.,Mphalane.,correct,,,,st_CAS_O_5de675e3
-169,Octogenarian,n.,mothô ea le-mo tse mashôme à robi. leng meno e le ’meli. Oculist 1. ngaka ea mahlo,mothō ea lemo tse mashōme a robileng meno e le 'meli,mothô ea le-mo tse mashôme à robi. leng meno e le ’meli. Oculist 1. ngaka ea mahlo.,mothō ea lemo tse mashōme a robileng meno e le 'meli.,correct,,,,st_CAS_O_800abc1b
-169,Oculist,n.,,ngaka ea mahlo,,ngaka ea mahlo.,add (missing),,,,st_CAS_P169_4918ca34
-169,Odd,adj.,(strange j e maka-tsang,e makatsang,"(strange j e maka-tsang, tsehisang: ( wn-matched ) e sa éeng ka bobeli. |","(strange) e makatsang, tšehisang: (unmatched) e sa éeng ka bobeli.",correct,,,,st_CAS_O_b7a59398
-169,Odious,adj.,e hloéehang,e hloéehang,"e hloéehang, ilehang.","e hloéehang, ilehang.",correct,,,,st_CAS_O_2edc990b
-169,Odium,n.,hloéo,hloéo,hloéo.,hloéo.,correct,,,,st_CAS_O_e1200c92
-169,Odoriferous,adj.,e nkhang hamonate,e nkhang hamonate,e nkhang hamonate.,e nkhang hamonate.,correct,,,,st_CAS_O_7311df07
-169,Odour,n.,monko. monkho,monko,"monko. monkho, fofonelo.","monko, monkho, fōfōnelo.",correct,,,,st_CAS_O_784f0175
-169,Of,prep.,va,oa,"va, ba, ea, la, sa, a, tsa.","oa, ba, ea, la, sa, a, tsa.",correct,,,,st_CAS_O_0267a505
-169,Off,prep.,,hōle le,,"hōle le; to be off, ho ba tseleng, ho tsamaea; off! be off! tsamaea! tlōha mona!",add (missing),,,,st_CAS_P169_11e7c9a3
-169,Offal,n.,tse lahloang. lithole,tse lahloang,tse lahloang. lithole.,"tse lahloang, lithōle.",correct,,,,st_CAS_O_fdbde89f
-169,Offence,n.,tlôlo,tlōlo,"tlôlo, tsito, mo-lat ; to take offence, ho khôpjoa ke, hlabeha.","tlōlo, tšito, molatō; to take offence, ho khōpjoa ke, hlabeha.",correct,,,,st_CAS_O_05880832
-169,Offend,v.,ho sitelou,ho siteloa,"ho sitelou, tlôla, khôpisa, fahla.","ho siteloa, tlōla, khōpisa, fahla.",correct,,,,st_CAS_O_4235618c
-169,Offender,n.,motlôli,motlōli,"motlôli, mokho-pisi.","motlōli, mokhopisi.",correct,,,,st_CAS_O_80f8db49
-169,Offensive,adj.,e hlôkôfatsang,e hlōkōfatsang,"e hlôkôfatsang; n. fo take the offensive, no qala sera.","e hlōkōfatsang; n. to take the offensive, ho qala sera.",correct,,,,st_CAS_O_7d6f75fd
-169,Offer,v.,ho bèhèla,ho bèhèla,"ho bèhèla, hlahisa.","ho bèhèla, hlahisa.",correct,,,,st_CAS_O_663752d1
-169,Offer,n.,,nèo,,"nèo, mpho.",add (missing),,,,st_CAS_P169_92f7507e
-169,Offering,n.,ryèhèlo,nyèhèlo,"ryèhèlo, seabelo. kabèlo, kananèlo","nyèhèlo, seabelo, kabèlo, kananèlo.",correct,,,,st_CAS_O_b7f70fb6
-169,Offertory,n.,kabèlo,kabèlo,"kabèlo, koleke.","kabèlo, koleke.",correct,,,,st_CAS_O_55ba242f
-169,Offhand,adj.,ea etsang a sa nahane,ea etsang a sa nahane,"ea etsang a sa nahane; he is very off-handed, ke mothô ea sé nang hlonepho","ea etsang a sa nahane; he is very offhanded, ke mothō ea sé nang hlonepho.",correct,,,,st_CAS_O_153ff79d
-169,Office,n.,(an employment ) mo-sebetsi,mosebetsi,"(an employment ) mo-sebetsi; (a kindness } thuso; ( an appartment ) kantoro, lekhôtla.","(an employment) mosebetsi; (a kindness) thuso; (an appartment) kantoro, lekhōtla.",correct,,,,st_CAS_O_68640d6e
-169,Officer,n.,letôna,letōna,"letôna, moladli, khosana, qhooku","letōna, molaōli, khosana, qhooku.",correct,,"CHECK: ""qhooku"" is clear on the page; is it the right word?",,st_CAS_O_ce0d6bce
-169,Official,adj.,ea’muso,ea 'muso,"ea’muso; n mo-thé en kabelong ea ‘mu-so. Officiate, V ho tSusra thuto, mosehetsi. Officious, » dj. e thusang.",ea 'muso; n. mothō ea kabelong ea 'muso.,correct,,,,st_CAS_O_4b4acf77
-169,Officiate,v.,ho tJni«ra thuto,ho tšuara thuto,"ho tJni«ra thuto, moaebetHi. OjjiciouH, ».dj. e thuHang","ho tšuara thuto, mosebetsi.",correct,tšuara = tšoara,,,st_CAS_O_a2906ebb
-169,Officious,adj.,,e thusang,,e thusang.,add (missing),,,,st_CAS_P169_88bcc328
-169,Offsaddle,v.,ho qhanôlla,ho qhanōlla,ho qhanôlla.,ho qhanōlla.,correct,,,,st_CAS_O_a65217ed
-170,Offspring,n.,bana,bana,"bana, litloholo leloko. Oft, often, oftentimes, of ttimes adv. hangata, khafetsa makhétio a mangata ; do u thing often, ho atis: ho etsa. Oh !'interj. yo! yo ‘na ! khele khili !","bana, litlōhōlō, lelōko.",correct,,,,st_CAS_O_476b5a76
-170,"Oft, often, oftentimes, ofttimes",adv.,,hangata,,"hangata, khafetsa, makhètlo a mangata; to do a thing often, ho atisa ho etsa.",add (missing),,,,st_CAS_P170_28d108e9
-170,Oh!,interj.,,yo,,yo! yo 'na! khele! khili!,add (missing),yo = jo,"CHECK: are ""yo!"" and ""yo 'na!"" written ""jo!"" and ""jo 'na!"" today, and is ""khili!"" the right word?",,st_CAS_P170_75f3e07b
-170,Oil,n.,oh,oli,"oh, mafura","oli, mafura.",correct,,,,st_CAS_O_13177092
-170,Oil-cloth,n.,lesela le tlotsi tsoeng ka oli,lesela le tlotsitsoeng ka oli,lesela le tlotsi tsoeng ka oli.,lesela le tlotsitsoeng ka oli.,correct,,,,st_CAS_O_c76cf795
-170,Oint,v.,ho tlotsa,ho tlotsa,ho tlotsa.,ho tlotsa.,correct,,,,st_CAS_O_87a3983c
-170,Ointment,n.,setlolo,setlolo,setlolo.,setlolo.,correct,,,,st_CAS_O_f3ed2a51
-170,Old,adj.,e khoôlô,e khōlō,"e khoôlô, hôlileng | tsôfetseng, putsoa, e: leqheku, ea khale; ¢ grow old, ho héla, tsdfa la. Old age,n. botsôfali, boputsoa bogheku, bokhale.","e khōlō, hōlileng, tsōfetseng, putsoa, ea leqheku, ea khale; to grow old, ho hōla, tsōfala.",correct,,,,st_CAS_O_ce631d2f
-170,Old age,n.,,botsōfali,,"botsōfali, boputsoa, boqheku, bokhale.",add (missing),,,,st_CAS_P170_1736590e
-170,Old-fashioned,adj.,e éang ka mekhoa ea khale,e éang ka mekhoa ea khale,e éang ka mekhoa ea khale.,e éang ka mekhoa ea khale.,correct,,,,st_CAS_O_1d760615
-170,Oldish,adj.,e hôlileng,e hōlileng,"e hôlileng, tsdfe tseng, ea khale.","e hōlileng, tsōfetseng, ea khale.",correct,,,,st_CAS_O_e82cc926
-170,Olive,n.,thôloana ea mohlu are,thōloana ea mohluare,thôloana ea mohlu are.,thōloana ea mohluare.,correct,mohluare = mohloare,,,st_CAS_O_d760f9bb
-170,Olive-tree,n.,mohluare,mohluare,mohluare.,mohluare.,correct,mohluare = mohloare,,,st_CAS_O_ce2905f5
-170,Omelet,n.,mahe a phehi loeng ka mafura,mahe a phehiloeng ka mafura,mahe a phehi loeng ka mafura.,mahe a phehiloeng ka mafura.,correct,,,,st_CAS_O_d52614e7
-170,Omen,n.,sesupo,sesupo,"sesupo, pontso, mo hlakélana; bad omen mohlakôla.","sesupo, pontšo, mohlakōlana; bad omen, mohlakōla.",correct,,"CHECK: ""mohlakōlana"" and ""mohlakōla"" are clear on the page but are found nowhere else in our data; are they right?",,st_CAS_O_0a400de8
-170,Ominous,adj.,e sokelang,e sokelang,e sokelang.,e sokelang.,correct,,,,st_CAS_O_5c87c68e
-170,Omission,n.,ho hakoa,ho hakoa,"ho hakoa, tebalo.","ho hakoa, tebalo.",correct,,"CHECK: ""ho hakoa"" is clear on the page; is it the right word?",,st_CAS_O_22cd9407
-170,Omit,v.,ho tlohela,ho tlōhela,"ho tlohela, lebala, À feta. , Omnipotence, n. matla ‘ohle. > Omnipresence, n ho ba kaho-à hle.","ho tlōhela, lebala, feta.",correct,,,,st_CAS_O_c0358d6e
-170,Omnipotence,n.,matla 'ohle. Omnipresence,matla 'ohle,"matla 'ohle. Omnipresence, u ho ba kalio-hle.",matla 'ohle.,correct,,,,st_CAS_O_97e9e819
-170,Omnipresence,n.,,ho ba kahohle,,ho ba kahohle.,add (missing),,"The word breaks at the line end (""kaho-"" / ""hle""); joined as one word",,st_CAS_P170_081f536d
-170,Omniscience,n.,tsebo eohle. ! On,tsebo eohle,"tsebo eohle. ! On, prep. ho, holim’a; adv. ho éa pele, pele; ow a sudden, hang, ka sehlo-3 ho ; on the way, tseleng ; on high, holimd On ! inter}. go on, e-éa pele.",tsebo eohle.,correct,,,,st_CAS_O_778e4a63
-170,On,prep.,,ho,,"ho, holim'a; adv. ho éa pele, pele; on a sudden, hang, ka sehlōhō; on the way, tseleng; on high, holimō.",add (missing),,,,st_CAS_P170_b647394c
-170,On!,interj.,,e-éa pele,,"go on, e-éa pele.",add (missing),,,,st_CAS_P170_904093b7
-170,Once,adv.,hang,hang,"hang, hong, pele, . khale. 1 One, adj. e ngne,e mong, le jh leng, etc.; one by one, , ka bomong, ka bongne ; one day, ka tsatsi le leng. , One, n. avy one, mang le mang ; every one, motho 1 e mong le e mong; one may say, nka re, re ka rex one’s hat, katiba ea mo-tho; oneself, ""na ka se-bele.","hang, hong, pele, khale.",correct,,,,st_CAS_O_954322e0
-170,One,adj.,,e ngue,,"e ngue, e mong, le leng, etc.; one by one, ka bomong, ka bongue; one day, ka tsatsi le leng.",add (missing),ngue = ngoe; bongue = bongoe,,,st_CAS_P170_ab9fa370
-170,One,n.,any one,mang le mang,"any one, mung le maug ; every one, motho e mong le e mong; one may say, nka re, re ka re; one's hat, katiba ea mo-tho ; oneself, 'na ka se-bele.","any one, mang le mang; every one, motho e mong le e mong; one may say, nka re, re ka re; one's hat, katiba ea motho; oneself, 'na ka sebele.",correct,,,,st_CAS_O_0ac92b38
-170,Oneness,n.,bougue,bongue,"bougue,}bong.","bongue, bong.",correct,bongue = bongoe,,,st_CAS_O_ad59480d
-170,Onerous,adj.,e imelang,e imelang,"e imelang, @ j boima.","e imelang, e boima.",correct,,,,st_CAS_O_8331291e
-170,Onion,n.,eie. Only,eie,"eie. Only, adv. fèèla; adj. e le ; ngue, e 'notsi. |",eie.,correct,,,,st_CAS_O_00827f81
-170,Only,adv.,feela,fèèla,"feela ; adj. e le ngue, e 'notSi.","fèèla; adj. e le ngue, e 'notši.",correct,ngue = ngoe,,,st_CAS_O_300c1c2d
-170,Onset,n.,nèhèlo ntoeng,nèhèlo ntoeng,nèhèlo ntoeng.,nèhèlo ntoeng.,correct,,,,st_CAS_O_b8e7a7ee
-170,Onslaught,n.,nèhèlo e matla |,nèhèlo e matla ntoeng,nèhèlo e matla |,nèhèlo e matla ntoeng.,correct,,,,st_CAS_O_fffe0ff1
-171,Onward,adv.,pele,pele,pele.,pele.,correct,,,,st_CAS_O_bdb52d80
-171,Ooze,v.,ho lutla,ho lutla,"ho lutla, tanehla","ho lutla, tšuehla.",correct,tšuehla = tšoehla,"CHECK: ""tšuehla"" is also printed under Leak; is it ""tšoehla"" today?",,st_CAS_O_cacf4dda
-171,Opaque,adj.,e sa bonaletseng,e sa bonaletseng,e sa bonaletseng.,e sa bonaletseng.,correct,,,,st_CAS_O_3ba68f4a
-171,Open,v.,ho buln,ho bula,"ho buln, thibôlla, phètla, qhéhétsa, ahla-misa; fe be or become open, ho thibdléha, phe-tleha, ahlama, pèpènè-ha; to open the hand, ho faparülla; to open the eyes, ho tutubdlla; to open a bag, ho lokôlla mokotla.","ho bula, thibōlla, phètla, qhèhètsa, ahlamisa; to be or become open, ho thibōlōha, phetleha, ahlama, pèpènèha; to open the hand, ho fuparōlla; to open the eyes, ho tutubōlla; to open a bag, ho lōkōlla mokotla.",correct,,"CHECK: ""thibōlla"", ""qhèhètsa"" and ""tutubōlla"" are clear on the page but are found nowhere else in our data; are they right?",,st_CAS_O_0d782dd0
-171,Open,n.,,pepeneneng,,"in the open, pepeneneng, qekōleng.",add (missing),,"CHECK: ""qekōleng"" is found nowhere else in our data, and the mark over its ""o"" is worn; is it right?",,st_CAS_P171_14896c07
-171,Open,adj.,,e ahlamileng,,"e ahlamileng, bulehileng.",add (missing),,,,st_CAS_P171_87bc36f1
-171,Open-handed,adj.,e fanang,e fanang,e fanang.,e fanang.,correct,,,,st_CAS_O_798c2321
-171,Open-hearted,adj.,e sa pa-teng tsa hae,e sa pateng tsa hae,"e sa pa-teng tsa hae, fanang.","e sa pateng tsa hae, fanang.",correct,,,,st_CAS_O_21e961b5
-171,Opening,n.,boahlamo,boahlamo,boahlamo.,boahlamo.,correct,,,,st_CAS_O_eebb1a3e
-171,Openly,adv.,pontseng,pontšeng,"pontseng, pe-peneneng, phatlalatea pel'a bohle.","pontšeng, pepeneneng, phatlalatsa pel'a bohle.",correct,,,,st_CAS_O_c863eeeb
-171,Operate,v.,ho sebetsa,ho sebetsa,ho sebetsa.,ho sebetsa.,correct,,,,st_CAS_O_eb14d029
-171,Operation,n.,tëebetso,tšebetso,tëebetso ; ( sur-gical) ho stha ‘mele ka bongaka.,tšebetso; (surgical) ho sèha 'mele ka bongaka.,correct,,,,st_CAS_O_b1211b12
-171,Ophthalmy,n.,lefu la mablo. Opine,lefu la mahlo,"lefu la mablo. Opine, Y. ‘ho hlôma, leka-nya, hôpôla.",lefu la mahlo.,correct,,,,st_CAS_O_631e012c
-171,Opine,v.,ho hloma,ho hlōma,"ho hloma, leka-iijR, hopola.","ho hlōma, lekanya, hōpōla.",correct,,,,st_CAS_O_06ddd160
-171,Opinion,n.,khôpôlo,khōpōlo,"khôpôlo, moho-polo, tekanyo.","khōpōlo, mohōpōlo, tekanyo.",correct,,,,st_CAS_O_859f7f37
-171,Opponent,adj.,e hanang,e hanang,"e hanang, e","e hanang, e hanyetsang; n. mohani, mohanyetsi, moloani.",correct,,,,st_CAS_O_235a22ef
-171,Opportune,adj.,e nyafang,e nyafang,"e nyafang, e lékelang nako eo e etsoang ka eona. Opportunity, um. sebaka se loketseng, nako e tiua-nelehang.","e nyafang, e lōkelang nako eo e etsoang ka eona.",correct,,,,st_CAS_O_a608fa7b
-171,Opportunity,n.,seb«ka se loketseug,sebaka se lōketseng,"seb«ka se loketseug, nako e tSuH-iielebaug.","sebaka se lōketseng, nako e tšuanelehang.",correct,tšuanelehang = tšoanelehang,,,st_CAS_O_3a2dabde
-171,Opportunely,adv.,ka tsuane-lo,ka tšuanelo,"ka tsuane-lo, ka tôkelo ; fo arrive opportunely, ho nyafa.","ka tšuanelo, ka tōkelo; to arrive opportunely, ho nyafa.",correct,tšuanelo = tšoanelo,,,st_CAS_O_d30d16c5
-171,Oppose,v.,ho loautëa,ho loantša,"ho loautëa, bana, hanyetsa.","ho loantša, hana, hanyetsa.",correct,,"The ""n"" of ""loantša"" is worn and looks like ""u""; read as ""n"", as elsewhere on these pages",,st_CAS_O_bd6e41b5
-171,Opposite,adj.,e fapaneng ka litulo,e fapaneng ka litulo,"e fapaneng ka litulo, bapileng, leba-neng, maloka le.","e fapaneng ka litulo, bapileng, lebaneng, malōka le.",correct,,"CHECK: ""malōka le"" is clear on the page but is found nowhere else in our data; is it right?",,st_CAS_O_157e85ec
-171,Opposition,n.,khano,khano,"khano, kha-nyetso.","khano, khanyetso.",correct,,,,st_CAS_O_3c7b5008
-171,Oppress,v.,ho tuba,ho tuba,"ho tuba, thôpa, téuenya, imela.","ho tuba, thōpa, tšuenya, imela.",correct,tšuenya = tšoenya,"CHECK: ""thōpa"" is clear on the page but is found nowhere else in our data; is it right for ""to oppress""?",,st_CAS_O_9a4d3ce0
-171,Oppression,n.,cruelty) bo-tubo,botubo,"cruelty) bo-tubo, téuenyo ; (state of being overburdened ) ki-mèlo, mokhathala oa ‘mele, téuenyeho.","(cruelty) botubo, tšuenyo; (state of being overburdened) kimèlo, mokhathala oa 'mele, tšuenyeho.",correct,tšuenyo = tšoenyo; tšuenyeho = tšoenyeho,,,st_CAS_O_0ce177b1
-171,Oppressive,adj.,e tubang,e tubang,"e tubang, i-inelang, khathatKang.","e tubang, imelang, khathatsang.",correct,,,,st_CAS_O_ffcdcb96
-171,Oppressor,n.,motubi. Opprobrious,motubi,"motubi. Opprobrious, adj e uyatse-hang hah6lô, e hlabi-sang liblong.",motubi.,correct,,,,st_CAS_O_df5a0f0a
-171,Opprobrious,adj.,,e nyatsehang hahōlō,,"e nyatsehang hahōlō, e hlabisang lihlong.",add (missing),,,,st_CAS_P171_b5965758
-171,Option,n.,khétho,khètho,khétho,khètho.,correct,,,,st_CAS_O_0b499b42
-171,Opulence,n.,moéno,moèno,"moéno, lefumo.","moèno, lefumo.",correct,,"CHECK: ""moèno"" is clear on the page; is it right for ""wealth""?",,st_CAS_O_7176288c
-171,Or,conj.,leha e le,leha e le,"leha e le, kapa.","leha e le, kapa.",correct,,,,st_CAS_O_d301431d
-172,Oracle,n.,taba en bondhe ea boprofeta,taba ea bonōhe,taba en bondhe ea boprofeta.,"taba ea bonōhe, ea boprofeta.",correct,,,,st_CAS_O_1ba0bb26
-172,Oral,adj.,e buoang ka molo: mo,e buoang ka molomo,e buoang ka molo: mo.,e buoang ka molomo.,correct,,,,st_CAS_O_1689b940
-172,Orange,n.,lamane,lamune,lamane.,lamune.,correct,,,,st_CAS_O_900c8381
-172,Oration,n.,thuto,thuto,thuto.,thuto.,correct,,,,st_CAS_O_7720bd69
-172,Orator,n.,ea buang hantle phetheli-a-phethe,ea buang hantle,ea buang hantle phetheli-a-phethe.,"ea buang hantle, phetheli-a-phethe.",correct,,,,st_CAS_O_683a44ca
-172,Orb,n.,ntho e chitja,ntho e chitja,ntho e chitja.,ntho e chitja.,correct,,,,st_CAS_O_a0a2d1ec
-172,Orchard,n.,serapa sa lifate tse béang lithôlonna,serapa sa lifate tse bèang lithōloana,serapa sa lifate tse béang lithôlonna.,serapa sa lifate tse bèang lithōloana.,correct,,,,st_CAS_O_03b368cc
-172,Orchestra,n.,sehlopha sa libini kapa sa liletsi tsa liphala,sehlopha sa libini kapa sa liletsi tsa liphala,sehlopha sa libini kapa sa liletsi tsa liphala.,sehlopha sa libini kapa sa liletsi tsa liphala.,correct,,,,st_CAS_O_466444b2
-172,Ordain,v.,ho bea mothd bo. ruti ka peo ea matsoho ladla,ho bèa mothō boruti ka pèo ea matsoho,"ho bea mothd bo. ruti ka peo ea matsoho ladla, khètha. Order, ». makhèthè, hlèko molao, taelo, lenaneo; v ( to put in order) hlèka. ho bèa ka makhèthè, ka lenaneo ; ( to command ) tsamaisa, laela.","ho bèa mothō boruti ka pèo ea matsoho, laōla, khètha.",correct,,,,st_CAS_O_f8726a7f
-172,Order,n.,makhetlie,makhèthè,"makhetlie, hleko, molao, tHclo, lenaneo; v. ( to put in order ) hleka, ho bea ka makhethe, ka lenaneo ; ( to command) tsaraaisa, laela.","makhèthè, hlèko, molao, taelo, lenaneo; v. (to put in order) hlèka, ho bèa ka makhèthè, ka lenaneo; (to command) tsamaisa, laela.",correct,,,,st_CAS_O_ba1d40d8
-172,Orderly,adj.,e nang le ma. khèthè,e nang le makhèthè,e nang le ma. khèthè.,e nang le makhèthè.,correct,,,,st_CAS_O_37923ff5
-172,Ordinance,n.,molao,molao,"molao, mokhoa o beiloeng.","molao, mokhoa o beiloeng.",correct,,,,st_CAS_O_d0949b85
-172,Ordinarily,adv.,kamehla,kamehla,kamehla.,kamehla.,correct,,,,st_CAS_O_a2b03235
-172,Ordinary,adj.,(usual) ea mehla,ea mehla,"(usual) ea mehla, ea bohle ; (plain) e sa tsotehang, e se nang taba.","(usual) ea mehla, ea bohle; (plain) e sa tsotehang, e se nang taba.",correct,,,,st_CAS_O_a5d19bd5
-172,Ordination,n.,peo ea ma-tsoho,pèo ea matsoho,peo ea ma-tsoho.,pèo ea matsoho.,correct,,,,st_CAS_O_814db742
-172,Ore,n.,tsepe ha e e-so ho hloekisoe,tšepe ha e e-so ho hloekisoe,"tsepe ha e e-so ho hloekisoe, e sa kopane le moba kapa mayoe.","tšepe ha e e-so ho hloekisoe, e sa kopane le mobu kapa mayoe.",correct,mayoe = majoe,,,st_CAS_O_7f019840
-172,Organ,n.,(of the body) se-tho,setho,"(of the body) se-tho; (an instrument) thomô e khôlo. . Organism, n. ’môpo.",(of the body) setho; (an instrument) thomō e khōlō.,correct,,,,st_CAS_O_df4105aa
-172,Organism,n.,'mopo. Organist,'mōpo,"'mopo. Organist, ii ea letsang tho-mo e kholo.",'mōpo.,correct,,,,st_CAS_O_e95111d1
-172,Organist,n.,en letsang tho-mo e khélo. + Organise,ea letsang thomō e khōlō,"en letsang tho-mo e khélo. + Organise, v. ho lokisa, hlo: phisa. | Orgies, n. plur. mokete oa botahoa le bohlola.",ea letsang thomō e khōlō.,correct,,,,st_CAS_O_08c813c1
-172,Organise,v.,ho lokisa,ho lōkisa,"ho lokisa, hlo-phisa .","ho lōkisa, hlophisa.",correct,,,,st_CAS_O_397eabea
-172,Orgies,n.,plur. mokete oa botahoa le bohlola,mokete oa botahoa le bohlola,plur. mokete oa botahoa le bohlola.,plur. mokete oa botahoa le bohlola.,correct,,,,st_CAS_O_210d2bf5
-172,Orient,n.,bochaba-tsatsi,bochaba-tsatsi,"bochaba-tsatsi, bo-| chabela, bohlabela. _ Orifice, n. molomo oa ntho.","bochaba-tsatsi, bochabela, bohlabela.",correct,,,,st_CAS_O_66fc4e51
-172,Orifice,n.,,molomo oa ntho,,molomo oa ntho.,add (missing),,,,st_CAS_P172_3edb6e37
-172,Origin,n.,tlhaho,tlhaho,"tlhaho, qalo. , Original, adj. ea pele. _ Originally, adv. qalong, tlha-hong. | Originate, v. (to cause to be) | * ho hlahisa; (to begin) ho qala, hlaha, qaleha. _ Orion, n. Makolobe.","tlhaho, qalo.",correct,,,,st_CAS_O_6f9909da
-172,Original,adj.,ea pele,ea pele,ea pele.,ea pele.,correct,,,,st_CAS_O_68b414b7
-172,Originally,adv.,qalong,qalong,"qalong, tlha-hong.","qalong, tlhahong.",correct,,,,st_CAS_O_279b1b0b
-172,Originate,v.,( to cause to be ) ' ho hlahisa,ho hlahisa,"( to cause to be ) ' ho hlahisa ; ( to begin ) ho qala, hlalia, (|aleha.","(to cause to be) ho hlahisa; (to begin) ho qala, hlaha, qaleha.",correct,,,,st_CAS_O_e17e5177
-172,Orion,n.,Makolobe,Makolōbe,Makolobe.,Makolōbe.,correct,,,,st_CAS_O_a8284e6d
-172,Orison,n.,‘thapelo. ' Ornament,thapelo,"‘thapelo. ' Ornament, a. khabiso, mo: khabo, hlopho, hlophiso, hlopheho; v. ho khabi-sa, hlophisa, héma. | Ornate, adj. e khabileng, ) hlophisitsoeng. -",thapelo.,correct,,,,st_CAS_O_9b68dd47
-172,Ornament,n.,khabiso,khabiso,"khabiso, rao-khabo, hlopho, hlophiso, hlopheho ; v. ho kliabi-sa, hlophisa, homa.","khabiso, mokhabo, hlopho, hlophiso, hlopheho; v. ho khabisa, hlophisa, hōma.",correct,,,,st_CAS_O_6487c4bf
-172,Ornate,adj.,e khabileng,e khabileng,"e khabileng, hlophisitsoeiig'.","e khabileng, hlophisitsoeng.",correct,,,,st_CAS_O_780b987a
-172,Ornithology,n.,tsebo en me-futa le mekhon ea lino-nyana,tsebo ea mefuta le mekhoa ea linonyana,tsebo en me-futa le mekhon ea lino-nyana.,tsebo ea mefuta le mekhoa ea linonyana.,correct,,,,st_CAS_O_3a9d77d9
+169,Occur,v.,(tv happen) ho etsahala,ho etsahala,"(tv happen) ho etsahala, hlaha; (to be — presented to the mind) ho hlahela khépdlong ; this event occurred yes-terday, taba eo e etsa-hetse maobane ; suddenly it oceurred to me, hang ka hlahelon ke khôpolo eo.","(to happen) ho etsahala, hlaha; (to be presented to the mind) ho hlahela khōpōlong; this event occurred yesterday, taba eo e etsahetse maobane; suddenly it occurred to me, hang ka hlaheloa ke khōpōlo eo.",correct,,,OK,st_CAS_O_6058ea98
+169,Occurrence,n.,taba e hiahang,taba e hlahang,taba e hiahang.,taba e hlahang.,correct,,,OK,st_CAS_O_7e38665d
+169,Ocean,n.,leoatle le lehôl,leoatle le lehōlō,leoatle le lehôl.,leoatle le lehōlō.,correct,,,OK,st_CAS_O_f555a2d8
+169,Ochre,n.,letsokn,letsoku,letsokn.,letsoku.,correct,,,OK,st_CAS_O_c9fa432c
+169,October,n.,Mphalane,Mphalane,Mphalane.,Mphalane.,correct,,,OK,st_CAS_O_5de675e3
+169,Octogenarian,n.,mothô ea le-mo tse mashôme à robi. leng meno e le ’meli. Oculist 1. ngaka ea mahlo,mothō ea lemo tse mashōme a robileng meno e le 'meli,mothô ea le-mo tse mashôme à robi. leng meno e le ’meli. Oculist 1. ngaka ea mahlo.,mothō ea lemo tse mashōme a robileng meno e le 'meli.,correct,,,OK,st_CAS_O_800abc1b
+169,Oculist,n.,,ngaka ea mahlo,,ngaka ea mahlo.,add (missing),,,OK,st_CAS_P169_4918ca34
+169,Odd,adj.,(strange j e maka-tsang,e makatsang,"(strange j e maka-tsang, tsehisang: ( wn-matched ) e sa éeng ka bobeli. |","(strange) e makatsang, tšehisang: (unmatched) e sa éeng ka bobeli.",correct,,,OK,st_CAS_O_b7a59398
+169,Odious,adj.,e hloéehang,e hloéehang,"e hloéehang, ilehang.","e hloéehang, ilehang.",correct,,,OK,st_CAS_O_2edc990b
+169,Odium,n.,hloéo,hloéo,hloéo.,hloéo.,correct,,,OK,st_CAS_O_e1200c92
+169,Odoriferous,adj.,e nkhang hamonate,e nkhang hamonate,e nkhang hamonate.,e nkhang hamonate.,correct,,,OK,st_CAS_O_7311df07
+169,Odour,n.,monko. monkho,monko,"monko. monkho, fofonelo.","monko, monkho, fōfōnelo.",correct,,,OK,st_CAS_O_784f0175
+169,Of,prep.,va,oa,"va, ba, ea, la, sa, a, tsa.","oa, ba, ea, la, sa, a, tsa.",correct,,,OK,st_CAS_O_0267a505
+169,Off,prep.,,hōle le,,"hōle le; to be off, ho ba tseleng, ho tsamaea; off! be off! tsamaea! tlōha mona!",add (missing),,,OK,st_CAS_P169_11e7c9a3
+169,Offal,n.,tse lahloang. lithole,tse lahloang,tse lahloang. lithole.,"tse lahloang, lithōle.",correct,,,OK,st_CAS_O_fdbde89f
+169,Offence,n.,tlôlo,tlōlo,"tlôlo, tsito, mo-lat ; to take offence, ho khôpjoa ke, hlabeha.","tlōlo, tšito, molatō; to take offence, ho khōpjoa ke, hlabeha.",correct,,,OK,st_CAS_O_05880832
+169,Offend,v.,ho sitelou,ho siteloa,"ho sitelou, tlôla, khôpisa, fahla.","ho siteloa, tlōla, khōpisa, fahla.",correct,,,OK,st_CAS_O_4235618c
+169,Offender,n.,motlôli,motlōli,"motlôli, mokho-pisi.","motlōli, mokhopisi.",correct,,,OK,st_CAS_O_80f8db49
+169,Offensive,adj.,e hlôkôfatsang,e hlōkōfatsang,"e hlôkôfatsang; n. fo take the offensive, no qala sera.","e hlōkōfatsang; n. to take the offensive, ho qala sera.",correct,,,OK,st_CAS_O_7d6f75fd
+169,Offer,v.,ho bèhèla,ho bèhèla,"ho bèhèla, hlahisa.","ho bèhèla, hlahisa.",correct,,,OK,st_CAS_O_663752d1
+169,Offer,n.,,nèo,,"nèo, mpho.",add (missing),,,OK,st_CAS_P169_92f7507e
+169,Offering,n.,ryèhèlo,nyèhèlo,"ryèhèlo, seabelo. kabèlo, kananèlo","nyèhèlo, seabelo, kabèlo, kananèlo.",correct,,,OK,st_CAS_O_b7f70fb6
+169,Offertory,n.,kabèlo,kabèlo,"kabèlo, koleke.","kabèlo, koleke.",correct,,,OK,st_CAS_O_55ba242f
+169,Offhand,adj.,ea etsang a sa nahane,ea etsang a sa nahane,"ea etsang a sa nahane; he is very off-handed, ke mothô ea sé nang hlonepho","ea etsang a sa nahane; he is very offhanded, ke mothō ea sé nang hlonepho.",correct,,,OK,st_CAS_O_153ff79d
+169,Office,n.,(an employment ) mo-sebetsi,mosebetsi,"(an employment ) mo-sebetsi; (a kindness } thuso; ( an appartment ) kantoro, lekhôtla.","(an employment) mosebetsi; (a kindness) thuso; (an appartment) kantoro, lekhōtla.",correct,,,OK,st_CAS_O_68640d6e
+169,Officer,n.,letôna,letōna,"letôna, moladli, khosana, qhooku","letōna, molaōli, khosana, qhooku.",correct,,,OK,st_CAS_O_ce0d6bce
+169,Official,adj.,ea’muso,ea 'muso,"ea’muso; n mo-thé en kabelong ea ‘mu-so. Officiate, V ho tSusra thuto, mosehetsi. Officious, » dj. e thusang.",ea 'muso; n. mothō ea kabelong ea 'muso.,correct,,,OK,st_CAS_O_4b4acf77
+169,Officiate,v.,ho tJni«ra thuto,ho tšuara thuto,"ho tJni«ra thuto, moaebetHi. OjjiciouH, ».dj. e thuHang","ho tšuara thuto, mosebetsi.",correct,tšuara = tšoara,,OK; modern spelling confirmed,st_CAS_O_a2906ebb
+169,Officious,adj.,,e thusang,,e thusang.,add (missing),,,OK,st_CAS_P169_88bcc328
+169,Offsaddle,v.,ho qhanôlla,ho qhanōlla,ho qhanôlla.,ho qhanōlla.,correct,,,OK,st_CAS_O_a65217ed
+170,Offspring,n.,bana,bana,"bana, litloholo leloko. Oft, often, oftentimes, of ttimes adv. hangata, khafetsa makhétio a mangata ; do u thing often, ho atis: ho etsa. Oh !'interj. yo! yo ‘na ! khele khili !","bana, litlōhōlō, lelōko.",correct,,,OK,st_CAS_O_476b5a76
+170,"Oft, often, oftentimes, ofttimes",adv.,,hangata,,"hangata, khafetsa, makhètlo a mangata; to do a thing often, ho atisa ho etsa.",add (missing),,,OK,st_CAS_P170_28d108e9
+170,Oh!,interj.,,yo,,yo! yo 'na! khele! khili!,add (missing),yo = jo,,OK; modern spelling confirmed,st_CAS_P170_75f3e07b
+170,Oil,n.,oh,oli,"oh, mafura","oli, mafura.",correct,,,OK,st_CAS_O_13177092
+170,Oil-cloth,n.,lesela le tlotsi tsoeng ka oli,lesela le tlotsitsoeng ka oli,lesela le tlotsi tsoeng ka oli.,lesela le tlotsitsoeng ka oli.,correct,,,OK,st_CAS_O_c76cf795
+170,Oint,v.,ho tlotsa,ho tlotsa,ho tlotsa.,ho tlotsa.,correct,,,OK,st_CAS_O_87a3983c
+170,Ointment,n.,setlolo,setlolo,setlolo.,setlolo.,correct,,,OK,st_CAS_O_f3ed2a51
+170,Old,adj.,e khoôlô,e khōlō,"e khoôlô, hôlileng | tsôfetseng, putsoa, e: leqheku, ea khale; ¢ grow old, ho héla, tsdfa la. Old age,n. botsôfali, boputsoa bogheku, bokhale.","e khōlō, hōlileng, tsōfetseng, putsoa, ea leqheku, ea khale; to grow old, ho hōla, tsōfala.",correct,,,OK,st_CAS_O_ce631d2f
+170,Old age,n.,,botsōfali,,"botsōfali, boputsoa, boqheku, bokhale.",add (missing),,,OK,st_CAS_P170_1736590e
+170,Old-fashioned,adj.,e éang ka mekhoa ea khale,e éang ka mekhoa ea khale,e éang ka mekhoa ea khale.,e éang ka mekhoa ea khale.,correct,,,OK,st_CAS_O_1d760615
+170,Oldish,adj.,e hôlileng,e hōlileng,"e hôlileng, tsdfe tseng, ea khale.","e hōlileng, tsōfetseng, ea khale.",correct,,,OK,st_CAS_O_e82cc926
+170,Olive,n.,thôloana ea mohlu are,thōloana ea mohluare,thôloana ea mohlu are.,thōloana ea mohluare.,correct,mohluare = mohloare,,OK; modern spelling confirmed,st_CAS_O_d760f9bb
+170,Olive-tree,n.,mohluare,mohluare,mohluare.,mohluare.,correct,mohluare = mohloare,,OK; modern spelling confirmed,st_CAS_O_ce2905f5
+170,Omelet,n.,mahe a phehi loeng ka mafura,mahe a phehiloeng ka mafura,mahe a phehi loeng ka mafura.,mahe a phehiloeng ka mafura.,correct,,,OK,st_CAS_O_d52614e7
+170,Omen,n.,sesupo,sesupo,"sesupo, pontso, mo hlakélana; bad omen mohlakôla.","sesupo, pontšo, mohlakōlana; bad omen, mohlakōla.",correct,,,OK,st_CAS_O_0a400de8
+170,Ominous,adj.,e sokelang,e sokelang,e sokelang.,e sokelang.,correct,,,OK,st_CAS_O_5c87c68e
+170,Omission,n.,ho hakoa,ho hakoa,"ho hakoa, tebalo.","ho hakoa, tebalo.",correct,,,OK,st_CAS_O_22cd9407
+170,Omit,v.,ho tlohela,ho tlōhela,"ho tlohela, lebala, À feta. , Omnipotence, n. matla ‘ohle. > Omnipresence, n ho ba kaho-à hle.","ho tlōhela, lebala, feta.",correct,,,OK,st_CAS_O_c0358d6e
+170,Omnipotence,n.,matla 'ohle. Omnipresence,matla 'ohle,"matla 'ohle. Omnipresence, u ho ba kalio-hle.",matla 'ohle.,correct,,,OK,st_CAS_O_97e9e819
+170,Omnipresence,n.,,ho ba kahohle,,ho ba kahohle.,add (missing),,"The word breaks at the line end (""kaho-"" / ""hle""); joined as one word",OK,st_CAS_P170_081f536d
+170,Omniscience,n.,tsebo eohle. ! On,tsebo eohle,"tsebo eohle. ! On, prep. ho, holim’a; adv. ho éa pele, pele; ow a sudden, hang, ka sehlo-3 ho ; on the way, tseleng ; on high, holimd On ! inter}. go on, e-éa pele.",tsebo eohle.,correct,,,OK,st_CAS_O_778e4a63
+170,On,prep.,,ho,,"ho, holim'a; adv. ho éa pele, pele; on a sudden, hang, ka sehlōhō; on the way, tseleng; on high, holimō.",add (missing),,,OK,st_CAS_P170_b647394c
+170,On!,interj.,,e-éa pele,,"go on, e-éa pele.",add (missing),,,OK,st_CAS_P170_904093b7
+170,Once,adv.,hang,hang,"hang, hong, pele, . khale. 1 One, adj. e ngne,e mong, le jh leng, etc.; one by one, , ka bomong, ka bongne ; one day, ka tsatsi le leng. , One, n. avy one, mang le mang ; every one, motho 1 e mong le e mong; one may say, nka re, re ka rex one’s hat, katiba ea mo-tho; oneself, ""na ka se-bele.","hang, hong, pele, khale.",correct,,,OK,st_CAS_O_954322e0
+170,One,adj.,,e ngue,,"e ngue, e mong, le leng, etc.; one by one, ka bomong, ka bongue; one day, ka tsatsi le leng.",add (missing),ngue = ngoe; bongue = bongoe,,OK; modern spelling confirmed,st_CAS_P170_ab9fa370
+170,One,n.,any one,mang le mang,"any one, mung le maug ; every one, motho e mong le e mong; one may say, nka re, re ka re; one's hat, katiba ea mo-tho ; oneself, 'na ka se-bele.","any one, mang le mang; every one, motho e mong le e mong; one may say, nka re, re ka re; one's hat, katiba ea motho; oneself, 'na ka sebele.",correct,,,OK,st_CAS_O_0ac92b38
+170,Oneness,n.,bougue,bongue,"bougue,}bong.","bongue, bong.",correct,bongue = bongoe,,OK; modern spelling confirmed,st_CAS_O_ad59480d
+170,Onerous,adj.,e imelang,e imelang,"e imelang, @ j boima.","e imelang, e boima.",correct,,,OK,st_CAS_O_8331291e
+170,Onion,n.,eie. Only,eie,"eie. Only, adv. fèèla; adj. e le ; ngue, e 'notsi. |",eie.,correct,,,OK,st_CAS_O_00827f81
+170,Only,adv.,feela,fèèla,"feela ; adj. e le ngue, e 'notSi.","fèèla; adj. e le ngue, e 'notši.",correct,ngue = ngoe,,OK; modern spelling confirmed,st_CAS_O_300c1c2d
+170,Onset,n.,nèhèlo ntoeng,nèhèlo ntoeng,nèhèlo ntoeng.,nèhèlo ntoeng.,correct,,,OK,st_CAS_O_b8e7a7ee
+170,Onslaught,n.,nèhèlo e matla |,nèhèlo e matla ntoeng,nèhèlo e matla |,nèhèlo e matla ntoeng.,correct,,,OK,st_CAS_O_fffe0ff1
+171,Onward,adv.,pele,pele,pele.,pele.,correct,,,OK,st_CAS_O_bdb52d80
+171,Ooze,v.,ho lutla,ho lutla,"ho lutla, tanehla","ho lutla, tšuehla.",correct,tšuehla = tšoehla,,OK; modern spelling confirmed,st_CAS_O_cacf4dda
+171,Opaque,adj.,e sa bonaletseng,e sa bonaletseng,e sa bonaletseng.,e sa bonaletseng.,correct,,,OK,st_CAS_O_3ba68f4a
+171,Open,v.,ho buln,ho bula,"ho buln, thibôlla, phètla, qhéhétsa, ahla-misa; fe be or become open, ho thibdléha, phe-tleha, ahlama, pèpènè-ha; to open the hand, ho faparülla; to open the eyes, ho tutubdlla; to open a bag, ho lokôlla mokotla.","ho bula, thibōlla, phètla, qhèhètsa, ahlamisa; to be or become open, ho thibōlōha, phetleha, ahlama, pèpènèha; to open the hand, ho fuparōlla; to open the eyes, ho tutubōlla; to open a bag, ho lōkōlla mokotla.",correct,,,OK,st_CAS_O_0d782dd0
+171,Open,n.,,pepeneneng,,"in the open, pepeneneng, qekōleng.",add (missing),,,OK,st_CAS_P171_14896c07
+171,Open,adj.,,e ahlamileng,,"e ahlamileng, bulehileng.",add (missing),,,OK,st_CAS_P171_87bc36f1
+171,Open-handed,adj.,e fanang,e fanang,e fanang.,e fanang.,correct,,,OK,st_CAS_O_798c2321
+171,Open-hearted,adj.,e sa pa-teng tsa hae,e sa pateng tsa hae,"e sa pa-teng tsa hae, fanang.","e sa pateng tsa hae, fanang.",correct,,,OK,st_CAS_O_21e961b5
+171,Opening,n.,boahlamo,boahlamo,boahlamo.,boahlamo.,correct,,,OK,st_CAS_O_eebb1a3e
+171,Openly,adv.,pontseng,pontšeng,"pontseng, pe-peneneng, phatlalatea pel'a bohle.","pontšeng, pepeneneng, phatlalatsa pel'a bohle.",correct,,,OK,st_CAS_O_c863eeeb
+171,Operate,v.,ho sebetsa,ho sebetsa,ho sebetsa.,ho sebetsa.,correct,,,OK,st_CAS_O_eb14d029
+171,Operation,n.,tëebetso,tšebetso,tëebetso ; ( sur-gical) ho stha ‘mele ka bongaka.,tšebetso; (surgical) ho sèha 'mele ka bongaka.,correct,,,OK,st_CAS_O_b1211b12
+171,Ophthalmy,n.,lefu la mablo. Opine,lefu la mahlo,"lefu la mablo. Opine, Y. ‘ho hlôma, leka-nya, hôpôla.",lefu la mahlo.,correct,,,OK,st_CAS_O_631e012c
+171,Opine,v.,ho hloma,ho hlōma,"ho hloma, leka-iijR, hopola.","ho hlōma, lekanya, hōpōla.",correct,,,OK,st_CAS_O_06ddd160
+171,Opinion,n.,khôpôlo,khōpōlo,"khôpôlo, moho-polo, tekanyo.","khōpōlo, mohōpōlo, tekanyo.",correct,,,OK,st_CAS_O_859f7f37
+171,Opponent,adj.,e hanang,e hanang,"e hanang, e","e hanang, e hanyetsang; n. mohani, mohanyetsi, moloani.",correct,,,OK,st_CAS_O_235a22ef
+171,Opportune,adj.,e nyafang,e nyafang,"e nyafang, e lékelang nako eo e etsoang ka eona. Opportunity, um. sebaka se loketseng, nako e tiua-nelehang.","e nyafang, e lōkelang nako eo e etsoang ka eona.",correct,,,OK,st_CAS_O_a608fa7b
+171,Opportunity,n.,seb«ka se loketseug,sebaka se lōketseng,"seb«ka se loketseug, nako e tSuH-iielebaug.","sebaka se lōketseng, nako e tšuanelehang.",correct,tšuanelehang = tšoanelehang,,OK; modern spelling confirmed,st_CAS_O_3a2dabde
+171,Opportunely,adv.,ka tsuane-lo,ka tšuanelo,"ka tsuane-lo, ka tôkelo ; fo arrive opportunely, ho nyafa.","ka tšuanelo, ka tōkelo; to arrive opportunely, ho nyafa.",correct,tšuanelo = tšoanelo,,OK; modern spelling confirmed,st_CAS_O_d30d16c5
+171,Oppose,v.,ho loautëa,ho loantša,"ho loautëa, bana, hanyetsa.","ho loantša, hana, hanyetsa.",correct,,"The ""n"" of ""loantša"" is worn and looks like ""u""; read as ""n"", as elsewhere on these pages",OK,st_CAS_O_bd6e41b5
+171,Opposite,adj.,e fapaneng ka litulo,e fapaneng ka litulo,"e fapaneng ka litulo, bapileng, leba-neng, maloka le.","e fapaneng ka litulo, bapileng, lebaneng, malōka le.",correct,,,OK,st_CAS_O_157e85ec
+171,Opposition,n.,khano,khano,"khano, kha-nyetso.","khano, khanyetso.",correct,,,OK,st_CAS_O_3c7b5008
+171,Oppress,v.,ho tuba,ho tuba,"ho tuba, thôpa, téuenya, imela.","ho tuba, thōpa, tšuenya, imela.",correct,tšuenya = tšoenya,,OK; modern spelling confirmed,st_CAS_O_9a4d3ce0
+171,Oppression,n.,cruelty) bo-tubo,botubo,"cruelty) bo-tubo, téuenyo ; (state of being overburdened ) ki-mèlo, mokhathala oa ‘mele, téuenyeho.","(cruelty) botubo, tšuenyo; (state of being overburdened) kimèlo, mokhathala oa 'mele, tšuenyeho.",correct,tšuenyo = tšoenyo; tšuenyeho = tšoenyeho,,OK; modern spelling confirmed,st_CAS_O_0ce177b1
+171,Oppressive,adj.,e tubang,e tubang,"e tubang, i-inelang, khathatKang.","e tubang, imelang, khathatsang.",correct,,,OK,st_CAS_O_ffcdcb96
+171,Oppressor,n.,motubi. Opprobrious,motubi,"motubi. Opprobrious, adj e uyatse-hang hah6lô, e hlabi-sang liblong.",motubi.,correct,,,OK,st_CAS_O_df5a0f0a
+171,Opprobrious,adj.,,e nyatsehang hahōlō,,"e nyatsehang hahōlō, e hlabisang lihlong.",add (missing),,,OK,st_CAS_P171_b5965758
+171,Option,n.,khétho,khètho,khétho,khètho.,correct,,,OK,st_CAS_O_0b499b42
+171,Opulence,n.,moéno,moèno,"moéno, lefumo.","moèno, lefumo.",correct,,,OK,st_CAS_O_7176288c
+171,Or,conj.,leha e le,leha e le,"leha e le, kapa.","leha e le, kapa.",correct,,,OK,st_CAS_O_d301431d
+172,Oracle,n.,taba en bondhe ea boprofeta,taba ea bonōhe,taba en bondhe ea boprofeta.,"taba ea bonōhe, ea boprofeta.",correct,,,OK,st_CAS_O_1ba0bb26
+172,Oral,adj.,e buoang ka molo: mo,e buoang ka molomo,e buoang ka molo: mo.,e buoang ka molomo.,correct,,,OK,st_CAS_O_1689b940
+172,Orange,n.,lamane,lamune,lamane.,lamune.,correct,,,OK,st_CAS_O_900c8381
+172,Oration,n.,thuto,thuto,thuto.,thuto.,correct,,,OK,st_CAS_O_7720bd69
+172,Orator,n.,ea buang hantle phetheli-a-phethe,ea buang hantle,ea buang hantle phetheli-a-phethe.,"ea buang hantle, phetheli-a-phethe.",correct,,,OK,st_CAS_O_683a44ca
+172,Orb,n.,ntho e chitja,ntho e chitja,ntho e chitja.,ntho e chitja.,correct,,,OK,st_CAS_O_a0a2d1ec
+172,Orchard,n.,serapa sa lifate tse béang lithôlonna,serapa sa lifate tse bèang lithōloana,serapa sa lifate tse béang lithôlonna.,serapa sa lifate tse bèang lithōloana.,correct,,,OK,st_CAS_O_03b368cc
+172,Orchestra,n.,sehlopha sa libini kapa sa liletsi tsa liphala,sehlopha sa libini kapa sa liletsi tsa liphala,sehlopha sa libini kapa sa liletsi tsa liphala.,sehlopha sa libini kapa sa liletsi tsa liphala.,correct,,,OK,st_CAS_O_466444b2
+172,Ordain,v.,ho bea mothd bo. ruti ka peo ea matsoho ladla,ho bèa mothō boruti ka pèo ea matsoho,"ho bea mothd bo. ruti ka peo ea matsoho ladla, khètha. Order, ». makhèthè, hlèko molao, taelo, lenaneo; v ( to put in order) hlèka. ho bèa ka makhèthè, ka lenaneo ; ( to command ) tsamaisa, laela.","ho bèa mothō boruti ka pèo ea matsoho, laōla, khètha.",correct,,,OK,st_CAS_O_f8726a7f
+172,Order,n.,makhetlie,makhèthè,"makhetlie, hleko, molao, tHclo, lenaneo; v. ( to put in order ) hleka, ho bea ka makhethe, ka lenaneo ; ( to command) tsaraaisa, laela.","makhèthè, hlèko, molao, taelo, lenaneo; v. (to put in order) hlèka, ho bèa ka makhèthè, ka lenaneo; (to command) tsamaisa, laela.",correct,,,OK,st_CAS_O_ba1d40d8
+172,Orderly,adj.,e nang le ma. khèthè,e nang le makhèthè,e nang le ma. khèthè.,e nang le makhèthè.,correct,,,OK,st_CAS_O_37923ff5
+172,Ordinance,n.,molao,molao,"molao, mokhoa o beiloeng.","molao, mokhoa o beiloeng.",correct,,,OK,st_CAS_O_d0949b85
+172,Ordinarily,adv.,kamehla,kamehla,kamehla.,kamehla.,correct,,,OK,st_CAS_O_a2b03235
+172,Ordinary,adj.,(usual) ea mehla,ea mehla,"(usual) ea mehla, ea bohle ; (plain) e sa tsotehang, e se nang taba.","(usual) ea mehla, ea bohle; (plain) e sa tsotehang, e se nang taba.",correct,,,OK,st_CAS_O_a5d19bd5
+172,Ordination,n.,peo ea ma-tsoho,pèo ea matsoho,peo ea ma-tsoho.,pèo ea matsoho.,correct,,,OK,st_CAS_O_814db742
+172,Ore,n.,tsepe ha e e-so ho hloekisoe,tšepe ha e e-so ho hloekisoe,"tsepe ha e e-so ho hloekisoe, e sa kopane le moba kapa mayoe.","tšepe ha e e-so ho hloekisoe, e sa kopane le mobu kapa mayoe.",correct,mayoe = majoe,,OK; modern spelling confirmed,st_CAS_O_7f019840
+172,Organ,n.,(of the body) se-tho,setho,"(of the body) se-tho; (an instrument) thomô e khôlo. . Organism, n. ’môpo.",(of the body) setho; (an instrument) thomō e khōlō.,correct,,,OK,st_CAS_O_df4105aa
+172,Organism,n.,'mopo. Organist,'mōpo,"'mopo. Organist, ii ea letsang tho-mo e kholo.",'mōpo.,correct,,,OK,st_CAS_O_e95111d1
+172,Organist,n.,en letsang tho-mo e khélo. + Organise,ea letsang thomō e khōlō,"en letsang tho-mo e khélo. + Organise, v. ho lokisa, hlo: phisa. | Orgies, n. plur. mokete oa botahoa le bohlola.",ea letsang thomō e khōlō.,correct,,,OK,st_CAS_O_08c813c1
+172,Organise,v.,ho lokisa,ho lōkisa,"ho lokisa, hlo-phisa .","ho lōkisa, hlophisa.",correct,,,OK,st_CAS_O_397eabea
+172,Orgies,n.,plur. mokete oa botahoa le bohlola,mokete oa botahoa le bohlola,plur. mokete oa botahoa le bohlola.,plur. mokete oa botahoa le bohlola.,correct,,,OK,st_CAS_O_210d2bf5
+172,Orient,n.,bochaba-tsatsi,bochaba-tsatsi,"bochaba-tsatsi, bo-| chabela, bohlabela. _ Orifice, n. molomo oa ntho.","bochaba-tsatsi, bochabela, bohlabela.",correct,,,OK,st_CAS_O_66fc4e51
+172,Orifice,n.,,molomo oa ntho,,molomo oa ntho.,add (missing),,,OK,st_CAS_P172_3edb6e37
+172,Origin,n.,tlhaho,tlhaho,"tlhaho, qalo. , Original, adj. ea pele. _ Originally, adv. qalong, tlha-hong. | Originate, v. (to cause to be) | * ho hlahisa; (to begin) ho qala, hlaha, qaleha. _ Orion, n. Makolobe.","tlhaho, qalo.",correct,,,OK,st_CAS_O_6f9909da
+172,Original,adj.,ea pele,ea pele,ea pele.,ea pele.,correct,,,OK,st_CAS_O_68b414b7
+172,Originally,adv.,qalong,qalong,"qalong, tlha-hong.","qalong, tlhahong.",correct,,,OK,st_CAS_O_279b1b0b
+172,Originate,v.,( to cause to be ) ' ho hlahisa,ho hlahisa,"( to cause to be ) ' ho hlahisa ; ( to begin ) ho qala, hlalia, (|aleha.","(to cause to be) ho hlahisa; (to begin) ho qala, hlaha, qaleha.",correct,,,OK,st_CAS_O_e17e5177
+172,Orion,n.,Makolobe,Makolōbe,Makolobe.,Makolōbe.,correct,,,OK,st_CAS_O_a8284e6d
+172,Orison,n.,‘thapelo. ' Ornament,thapelo,"‘thapelo. ' Ornament, a. khabiso, mo: khabo, hlopho, hlophiso, hlopheho; v. ho khabi-sa, hlophisa, héma. | Ornate, adj. e khabileng, ) hlophisitsoeng. -",thapelo.,correct,,,OK,st_CAS_O_9b68dd47
+172,Ornament,n.,khabiso,khabiso,"khabiso, rao-khabo, hlopho, hlophiso, hlopheho ; v. ho kliabi-sa, hlophisa, homa.","khabiso, mokhabo, hlopho, hlophiso, hlopheho; v. ho khabisa, hlophisa, hōma.",correct,,,OK,st_CAS_O_6487c4bf
+172,Ornate,adj.,e khabileng,e khabileng,"e khabileng, hlophisitsoeiig'.","e khabileng, hlophisitsoeng.",correct,,,OK,st_CAS_O_780b987a
+172,Ornithology,n.,tsebo en me-futa le mekhon ea lino-nyana,tsebo ea mefuta le mekhoa ea linonyana,tsebo en me-futa le mekhon ea lino-nyana.,tsebo ea mefuta le mekhoa ea linonyana.,correct,,,OK,st_CAS_O_3a9d77d9
 169,Oceurrence,,taba e hlahang,,taba e hlahang.,,merge duplicate into Occurrence,,,,st_CAS_O_21edddfa -> st_CAS_O_7e38665d
 169,Odonr,,monko,,"monko, inonkho, fofonelo. Of, prep, oa, ba, ea, la, Ha, a, t.sa. Off, pi*ep. hole le ; to be off^ ho ba t Helen jf, ho tsa-maea: off! hi' off! tsa-",,merge duplicate into Odour,,,,st_CAS_O_9113bbab -> st_CAS_O_784f0175
 169,Off'ertory,,kabelo,,"kabelo, koleke.",,merge duplicate into Offertory,,,,st_CAS_O_88348bef -> st_CAS_O_55ba242f

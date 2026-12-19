@@ -629401,5 +629401,535 @@
       "antonyms_st": []
     },
     "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_21edddfa",
+    "headword_english": "Oceurrence",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "taba e hlahang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "taba e hlahang"
+    ],
+    "morphology": {
+      "root": "taba e hlahang",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_21edddfa.sense_1",
+        "definition_en": "taba e hlahang.",
+        "sesotho_term": [
+          "taba e hlahang"
+        ],
+        "example": "Oceurrence: taba e hlahang."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_9113bbab",
+    "headword_english": "Odonr",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "monko",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "monko"
+    ],
+    "morphology": {
+      "root": "monko",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_9113bbab.sense_1",
+        "definition_en": "monko, inonkho, fofonelo. Of, prep, oa, ba, ea, la, Ha, a, t.sa. Off, pi*ep. hole le ; to be off^ ho ba t Helen jf, ho tsa-maea: off! hi' off! tsa-",
+        "sesotho_term": [
+          "monko"
+        ],
+        "example": "Odonr: monko, inonkho, fofonelo. Of, prep, oa, ba, ea, la, Ha, a, t.sa. Off, pi*ep. hole le ; to be off^ ho ba t Helen jf, ho tsa-maea: off! hi' off! tsa-"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_88348bef",
+    "headword_english": "Off'ertory",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "kabelo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "kabelo"
+    ],
+    "morphology": {
+      "root": "kabelo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_88348bef.sense_1",
+        "definition_en": "kabelo, koleke.",
+        "sesotho_term": [
+          "kabelo"
+        ],
+        "example": "Off'ertory: kabelo, koleke."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "offering",
+        "function",
+        "calling",
+        "lot",
+        "communication"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_32e63868",
+    "headword_english": "Offsaddie",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho ((hanolla",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho ((hanolla"
+    ],
+    "morphology": {
+      "root": "ho ((hanolla",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_32e63868.sense_1",
+        "definition_en": "ho ((hanolla.",
+        "sesotho_term": [
+          "ho ((hanolla"
+        ],
+        "example": "Offsaddie: ho ((hanolla."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_d6f09838",
+    "headword_english": "Oil-doth",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lesela le tlotsi-tsneng ka oli",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "lesela le tlotsi-tsneng ka oli"
+    ],
+    "morphology": {
+      "root": "lesela le tlotsi-tsneng ka oli",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_d6f09838.sense_1",
+        "definition_en": "lesela le tlotsi-tsneng ka oli.",
+        "sesotho_term": [
+          "lesela le tlotsi-tsneng ka oli"
+        ],
+        "example": "Oil-doth: lesela le tlotsi-tsneng ka oli."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_1c64bd6f",
+    "headword_english": "Ome",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "XI. .sesupo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "XI. .sesupo"
+    ],
+    "morphology": {
+      "root": "XI. .sesupo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_1c64bd6f.sense_1",
+        "definition_en": "XI. .sesupo, pontso, uio-hlakolana ; had omen, mohlakola.",
+        "sesotho_term": [
+          "XI. .sesupo"
+        ],
+        "example": "Ome: XI. .sesupo, pontso, uio-hlakolana ; had omen, mohlakola."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_3a3e228d",
+    "headword_english": "Onmisciencc",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tsebo eohie. On",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tsebo eohie. On"
+    ],
+    "morphology": {
+      "root": "tsebo eohie. On",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_3a3e228d.sense_1",
+        "definition_en": "tsebo eohie. On, prep, ho, holim'a ; adv. ho ea pele, pele ; on a sudden, hang, ka sehlo-ho ; on the way, tseleng ; on high, holimo On ! interj. </o on, e-ea pele.",
+        "sesotho_term": [
+          "tsebo eohie. On"
+        ],
+        "example": "Onmisciencc: tsebo eohie. On, prep, ho, holim'a ; adv. ho ea pele, pele ; on a sudden, hang, ka sehlo-ho ; on the way, tseleng ; on high, holimo On ! interj. </o on, e-ea pele."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_a6652c99",
+    "headword_english": "Oppreasive",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e tubang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e tubang"
+    ],
+    "morphology": {
+      "root": "e tubang",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_a6652c99.sense_1",
+        "definition_en": "e tubang, i-melang, khathatsang.",
+        "sesotho_term": [
+          "e tubang"
+        ],
+        "example": "Oppreasive: e tubang, i-melang, khathatsang."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "oppressive"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_1da96a1c",
+    "headword_english": "Opjtressor",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "motubi. Opprobrimis",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "motubi. Opprobrimis"
+    ],
+    "morphology": {
+      "root": "motubi. Opprobrimis",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_1da96a1c.sense_1",
+        "definition_en": "motubi. Opprobrimis, adj e uyatse-hang haholo, e hlabi-KangIDiloiig.",
+        "sesotho_term": [
+          "motubi. Opprobrimis"
+        ],
+        "example": "Opjtressor: motubi. Opprobrimis, adj e uyatse-hang haholo, e hlabi-KangIDiloiig."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_adc7dbfb",
+    "headword_english": "Ordinatio",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "peo ea ma: tsoho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "peo ea ma: tsoho"
+    ],
+    "morphology": {
+      "root": "peo ea ma: tsoho",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_adc7dbfb.sense_1",
+        "definition_en": "1 peo ea ma: tsoho.",
+        "sesotho_term": [
+          "peo ea ma: tsoho"
+        ],
+        "example": "Ordinatio: 1 peo ea ma: tsoho."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_ddc76a70",
+    "headword_english": "Oratiwi",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "thuto",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "thuto"
+    ],
+    "morphology": {
+      "root": "thuto",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_ddc76a70.sense_1",
+        "definition_en": "thuto.",
+        "sesotho_term": [
+          "thuto"
+        ],
+        "example": "Oratiwi: thuto."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "education",
+        "oration",
+        "instruction"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_3616bdba",
+    "headword_english": "Ortlmn",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho bea motho bo-ruti ka peo ea matsoho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho bea motho bo-ruti ka peo ea matsoho"
+    ],
+    "morphology": {
+      "root": "ho bea motho bo-ruti ka peo ea matsoho",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_3616bdba.sense_1",
+        "definition_en": "ho bea motho bo-ruti ka peo ea matsoho, laola, khetha.",
+        "sesotho_term": [
+          "ho bea motho bo-ruti ka peo ea matsoho",
+          "matsohong"
+        ],
+        "example": "Ortlmn: ho bea motho bo-ruti ka peo ea matsoho, laola, khetha."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
   }
 ]

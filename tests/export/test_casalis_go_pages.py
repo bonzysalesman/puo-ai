@@ -113,6 +113,18 @@ class CasalisGoPagesTests(unittest.TestCase):
         self.assertNotIn("st_CAS_O_45c3f6ad", self.lex)  # "Ohetity"
         self.assertIn("st_CAS_O_45c3f6ad", self.lex["st_CAS_O_07471822"]["merged_from"])
 
+    def test_o_pages_169_172(self):
+        odour = self.lex["st_CAS_O_784f0175"]
+        self.assertEqual(odour["headword_english"], "Odour")  # was "Odowr"
+        self.assertEqual(odour["senses"][0]["definition_en"], "monko, monkho, fōfōnelo.")
+        self.assertIn("st_CAS_O_9113bbab", odour["merged_from"])  # "Odonr"
+        self.assertNotIn("st_CAS_O_9113bbab", self.lex)
+        self.assertEqual(self.lex["st_CAS_O_00827f81"]["senses"][0]["definition_en"], "eie.")  # Only split off
+        self.assertEqual(self.lex["st_CAS_O_ad59480d"]["modern_spellings"], [{"printed": "bongue", "modern": "bongoe"}])
+        by_en = {e["headword_english"] for i, e in self.lex.items() if i.startswith(("st_CAS_P169", "st_CAS_P17"))}
+        for en in ("Oculist", "Off", "Oh!", "Old age", "On", "Opprobrious", "Orifice"):  # were missing
+            self.assertIn(en, by_en)
+
     def test_no_scan_text_examples(self):
         # an example without a Sesotho sentence only repeats the replaced OCR text
         left = [s["sense_id"] for e in self.lex.values() for s in e["senses"]

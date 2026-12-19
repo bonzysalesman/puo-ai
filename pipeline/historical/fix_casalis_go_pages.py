@@ -197,6 +197,18 @@ LEX_DUPLICATES = {
     "st_CAS_O_45c3f6ad": "st_CAS_O_07471822",  # "Ohetity" = Obesity
     "st_CAS_O_5fd7200b": "st_CAS_O_111ff164",  # "Obsei-vation" = Observation
     "st_CAS_O_e26c214a": "st_CAS_O_518588c1",  # "Obstrnction" = Obstruction
+    "st_CAS_O_21edddfa": "st_CAS_O_7e38665d",  # "Oceurrence" = Occurrence
+    "st_CAS_O_9113bbab": "st_CAS_O_784f0175",  # "Odonr" = Odour
+    "st_CAS_O_88348bef": "st_CAS_O_55ba242f",  # "Off'ertory" = Offertory
+    "st_CAS_O_32e63868": "st_CAS_O_a65217ed",  # "Offsaddie" = Offsaddle
+    "st_CAS_O_d6f09838": "st_CAS_O_c76cf795",  # "Oil-doth" = Oil-cloth
+    "st_CAS_O_1c64bd6f": "st_CAS_O_0a400de8",  # "Ome" = Omen
+    "st_CAS_O_3a3e228d": "st_CAS_O_778e4a63",  # "Onmisciencc" = Omniscience
+    "st_CAS_O_a6652c99": "st_CAS_O_ffcdcb96",  # "Oppreasive" = Oppressive
+    "st_CAS_O_1da96a1c": "st_CAS_O_df5a0f0a",  # "Opjtressor" = Oppressor
+    "st_CAS_O_ddc76a70": "st_CAS_O_7720bd69",  # "Oratiwi" = Oration
+    "st_CAS_O_3616bdba": "st_CAS_O_f8726a7f",  # "Ortlmn" = Ordain
+    "st_CAS_O_adc7dbfb": "st_CAS_O_814db742",  # "Ordinatio" = Ordination
 }
 # entry: a sense that only repeats its first one ("machini." under Machine).
 DROP_SENSES = {
