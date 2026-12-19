@@ -302,7 +302,7 @@ def _drop_scan_example(sense):
 def _fill(e, r):
     e["headword_english"] = r["english"]
     e["pos"] = pos_items(r["pos"])
-    e["headword_sesotho"] = [{"orthographic": r["sesotho"], "tone_marked": "", "ipa": "", "tone_pattern": ""}]
+    e["headword_sesotho"] = [{"orthographic": r["sesotho"]}]
     e["syllables"] = [r["sesotho"]]
     if e["pos"][0]["tag"] != "noun":
         e["morphology"]["noun_class"] = "unknown"

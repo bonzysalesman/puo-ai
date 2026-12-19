@@ -83,23 +83,24 @@
         "items": {
           "type": "object",
           "required": [
-            "orthographic",
-            "tone_marked",
-            "ipa",
-            "tone_pattern"
+            "orthographic"
           ],
           "properties": {
             "orthographic": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             },
             "tone_marked": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             },
             "ipa": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             },
             "tone_pattern": {
-              "type": "string"
+              "type": "string",
+              "minLength": 1
             }
           },
           "additionalProperties": true

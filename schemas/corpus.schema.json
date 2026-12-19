@@ -29,6 +29,10 @@
       "english_text": {
         "type": "string",
         "minLength": 1
+      },
+      "source_id": {
+        "type": "string",
+        "minLength": 1
       }
     },
     "additionalProperties": true
