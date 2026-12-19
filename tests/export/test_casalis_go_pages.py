@@ -98,7 +98,9 @@ class CasalisGoPagesTests(unittest.TestCase):
     def test_n_pages_161_164(self):
         naked = self.lex["st_CAS_N_7356baa4"]
         self.assertEqual(naked["headword_english"], "Nakedness")  # was "Nakednesx"
-        self.assertEqual(naked["senses"][0]["definition_en"], "phollatsi, bofèèla, pōnō-pōnō.")
+        self.assertEqual(naked["senses"][0]["definition_en"], "phollatsi, bofèèla. pōnō-pōnō.")
+        self.assertEqual(self.lex["st_CAS_N_b418c439"]["senses"][0]["definition_en"],
+                         "mantsue a sa utluahaleng, a sa tsebisahaleng; to speak nonsense, ho itlantla.")  # confirmed spelling
         nineteen = self.lex["st_CAS_N_13a35928"]["senses"][0]["definition_en"]
         self.assertEqual(nineteen, "leshōme le metso e robileng mono o le mong.")  # Ninety to Nobility split off
         by_en = {e["headword_english"]: e for i, e in self.lex.items() if i.startswith("st_CAS_P16")}
@@ -162,6 +164,7 @@ class CasalisGoPagesTests(unittest.TestCase):
             by_en.setdefault(e["headword_english"], []).append(e)
         self.assertEqual(sorted(k for k, v in by_en.items() if len(v) > 1), ["Pale", "Pass"])
         self.assertEqual(by_en["Pastoral"][0]["senses"][0]["definition_en"], "seo e leng sa bolisa.")  # ends on p. 180
+        self.assertEqual(by_en["Palate"][0]["senses"][0]["definition_en"], "lehalapa. lebaleba.")
         self.assertEqual(by_en["Particularly"][0]["pos"][0]["tag"], "adverb")  # printed "adj."
         modern = {m["printed"]: m["modern"] for m in by_en["Pain"][0]["modern_spellings"]}
         self.assertEqual(modern["hlōmōho"], "thlomoho")  # the reader's spelling
