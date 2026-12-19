@@ -629931,5 +629931,576 @@
       "antonyms_st": []
     },
     "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_a65661d9",
+    "headword_english": "Ostentatio",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "nn. ponahalo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "nn. ponahalo"
+    ],
+    "morphology": {
+      "root": "nn. ponahalo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_a65661d9.sense_1",
+        "definition_en": "nn. ponahalo, quele.",
+        "sesotho_term": [
+          "nn. ponahalo"
+        ],
+        "example": "Ostentatio: nn. ponahalo, quele."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_93019dbf",
+    "headword_english": "Orthoilnxy",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "tnmelo le thuto tše lokileng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "tnmelo le thuto tše lokileng"
+    ],
+    "morphology": {
+      "root": "tnmelo le thuto tše lokileng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_93019dbf.sense_1",
+        "definition_en": "tnmelo le thuto t8e lokileng, tse sa klie-lohang.",
+        "sesotho_term": [
+          "tnmelo le thuto tše lokileng",
+          "tsē"
+        ],
+        "example": "Orthoilnxy: tnmelo le thuto t8e lokileng, tse sa klie-lohang."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_d325301b",
+    "headword_english": "Otciliate",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "bo tsokotsebn. ea knaiia le kaana",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "bo tsokotsebn. ea knaiia le kaana"
+    ],
+    "morphology": {
+      "root": "bo tsokotsebn. ea knaiia le kaana",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_d325301b.sense_1",
+        "definition_en": "bo tsokotsebn. ea knaiia le kaana.",
+        "sesotho_term": [
+          "bo tsokotsebn. ea knaiia le kaana"
+        ],
+        "example": "Otciliate: bo tsokotsebn. ea knaiia le kaana."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_bfe93e0f",
+    "headword_english": "Overheud",
+    "pos": [
+      {
+        "tag": "adverb",
+        "full": "Adverb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "holimÿ",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "holimÿ"
+    ],
+    "morphology": {
+      "root": "holimÿ",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_bfe93e0f.sense_1",
+        "definition_en": "holimÿ, ka: holiméd.",
+        "sesotho_term": [
+          "holimÿ"
+        ],
+        "example": "Overheud: holimÿ, ka: holiméd."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_b46b65e0",
+    "headword_english": "OiUlive",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho siea motho ka ko phela",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho siea motho ka ko phela"
+    ],
+    "morphology": {
+      "root": "ho siea motho ka ko phela",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_b46b65e0.sense_1",
+        "definition_en": "ho siea motho ka ko phela.",
+        "sesotho_term": [
+          "ho siea motho ka ko phela"
+        ],
+        "example": "OiUlive: ho siea motho ka ko phela."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_27130d9e",
+    "headword_english": "Outmosf",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e pheletsong\"",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e pheletsong\""
+    ],
+    "morphology": {
+      "root": "e pheletsong\"",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_27130d9e.sense_1",
+        "definition_en": "e pheletsong\", e kantle. Outnumber ^ v ho feta ka palo Outpour, V ho t sol la.",
+        "sesotho_term": [
+          "e pheletsong\""
+        ],
+        "example": "Outmosf: e pheletsong\", e kantle. Outnumber ^ v ho feta ka palo Outpour, V ho t sol la."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_a915455a",
+    "headword_english": "Ovei'bearing",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ea ikhoho-raosang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ea ikhoho-raosang"
+    ],
+    "morphology": {
+      "root": "ea ikhoho-raosang",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_a915455a.sense_1",
+        "definition_en": "ea ikhoho-raosang, ea ratang ho busa ba bang.",
+        "sesotho_term": [
+          "ea ikhoho-raosang"
+        ],
+        "example": "Ovei'bearing: ea ikhoho-raosang, ea ratang ho busa ba bang."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_651ead69",
+    "headword_english": "Ovei'do",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho sebetsa ho tlo-la tekanyo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho sebetsa ho tlo-la tekanyo"
+    ],
+    "morphology": {
+      "root": "ho sebetsa ho tlo-la tekanyo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_651ead69.sense_1",
+        "definition_en": "ho sebetsa ho tlo-la tekanyo.",
+        "sesotho_term": [
+          "ho sebetsa ho tlo-la tekanyo",
+          "litekanyo"
+        ],
+        "example": "Ovei'do: ho sebetsa ho tlo-la tekanyo."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "overdo"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_2e8d1749",
+    "headword_english": "Overjimcing",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e khapha-Tsehang",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e khapha-Tsehang"
+    ],
+    "morphology": {
+      "root": "e khapha-Tsehang",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_2e8d1749.sense_1",
+        "definition_en": "e khapha-Tsehang, kholo, ngata.",
+        "sesotho_term": [
+          "e khapha-Tsehang"
+        ],
+        "example": "Overjimcing: e khapha-Tsehang, kholo, ngata."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "overflowing"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_fda35af0",
+    "headword_english": "Overwhflin",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho sithabela",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho sithabela"
+    ],
+    "morphology": {
+      "root": "ho sithabela",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_fda35af0.sense_1",
+        "definition_en": "ho sithabela, hlola, kokobetsa, pho-thoma.",
+        "sesotho_term": [
+          "ho sithabela"
+        ],
+        "example": "Overwhflin: ho sithabela, hlola, kokobetsa, pho-thoma."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "overwhelm"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_d0f78209",
+    "headword_english": "Oioe",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho ba le molato oa ntho",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "ho ba le molato oa ntho"
+    ],
+    "morphology": {
+      "root": "ho ba le molato oa ntho",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_d0f78209.sense_1",
+        "definition_en": "ho ba le molato oa ntho ; I owe you a shil-ling, ke na le molato on bhilliog ho nena.",
+        "sesotho_term": [
+          "ho ba le molato oa ntho"
+        ],
+        "example": "Oioe: ho ba le molato oa ntho ; I owe you a shil-ling, ke na le molato on bhilliog ho nena."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_0943cfd8",
+    "headword_english": "Oivn",
+    "pos": [
+      {
+        "tag": "adjective",
+        "full": "Adjective"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "e railoeng",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "e railoeng"
+    ],
+    "morphology": {
+      "root": "e railoeng",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_0943cfd8.sense_1",
+        "definition_en": "e railoeng, e nang le mong a eona ; my own, oa ka ka sebele ; my own son, raor'a ka ka se-bele ; your men so7i, mo-r*a hao ka sebele, etc.",
+        "sesotho_term": [
+          "e railoeng"
+        ],
+        "example": "Oivn: e railoeng, e nang le mong a eona ; my own, oa ka ka sebele ; my own son, raor'a ka ka se-bele ; your men so7i, mo-r*a hao ka sebele, etc."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
+  },
+  {
+    "entry_id": "st_CAS_O_8fa913d7",
+    "headword_english": "Oa-",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "khomo",
+        "tone_marked": "",
+        "ipa": "",
+        "tone_pattern": ""
+      }
+    ],
+    "syllables": [
+      "khomo"
+    ],
+    "morphology": {
+      "root": "khomo",
+      "derivation": "Historical Entry",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_O_8fa913d7.sense_1",
+        "definition_en": "khomo, pholo ; a young ox, khonguana, lerole, lesole ; a very large ox, kekete ; a pack-ox, pe-Icsa.",
+        "sesotho_term": [
+          "khomo"
+        ],
+        "example": "Oa-: khomo, pholo ; a young ox, khonguana, lerole, lesole ; a very large ox, kekete ; a pack-ox, pe-Icsa."
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [
+        "cow"
+      ],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    },
+    "removed_reason": "casalis_duplicate"
   }
 ]

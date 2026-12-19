@@ -75,6 +75,7 @@ _POS = {
     "pron. poss.": ("pronoun", ["possessive"]),
     "poss. pron.": ("pronoun", ["possessive"]),
     "pers. pron.": ("pronoun", []),
+    "recip. pron.": ("pronoun", []),  # Ourselves
     "pron. pers. sing.": ("pronoun", []),  # the lexicon keeps no person or number
 }
 
@@ -209,6 +210,19 @@ LEX_DUPLICATES = {
     "st_CAS_O_ddc76a70": "st_CAS_O_7720bd69",  # "Oratiwi" = Oration
     "st_CAS_O_3616bdba": "st_CAS_O_f8726a7f",  # "Ortlmn" = Ordain
     "st_CAS_O_adc7dbfb": "st_CAS_O_814db742",  # "Ordinatio" = Ordination
+    "st_CAS_O_93019dbf": "st_CAS_O_8ebb7a5b",  # "Orthoilnxy" = Orthodoxy
+    "st_CAS_O_d325301b": "st_CAS_O_ed0d2d01",  # "Otciliate" = Oscillate
+    "st_CAS_O_a65661d9": "st_CAS_O_73da0887",  # "Ostentatio" = Ostentation
+    "st_CAS_O_b46b65e0": "st_CAS_O_b60dc6d4",  # "OiUlive" = Outlive
+    "st_CAS_O_27130d9e": "st_CAS_O_94252b91",  # "Outmosf" = Outmost
+    "st_CAS_O_a915455a": "st_CAS_O_0996a439",  # "Ovei'bearing" = Overbearing
+    "st_CAS_O_651ead69": "st_CAS_O_99f05aea",  # "Ovei'do" = Overdo
+    "st_CAS_O_2e8d1749": "st_CAS_O_757e9054",  # "Overjimcing" = Overflowing
+    "st_CAS_O_bfe93e0f": "st_CAS_O_922c3551",  # "Overheud" = Overhead
+    "st_CAS_O_fda35af0": "st_CAS_O_80805226",  # "Overwhflin" = Overwhelm
+    "st_CAS_O_d0f78209": "st_CAS_O_52db9d30",  # "Oioe" = Owe
+    "st_CAS_O_0943cfd8": "st_CAS_O_71c2bb9a",  # "Oivn" = Own
+    "st_CAS_O_8fa913d7": "st_CAS_O_6a1b95d3",  # "Oa-" = Ox
 }
 # entry: a sense that only repeats its first one ("machini." under Machine).
 DROP_SENSES = {

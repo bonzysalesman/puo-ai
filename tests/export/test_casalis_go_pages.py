@@ -125,6 +125,18 @@ class CasalisGoPagesTests(unittest.TestCase):
         for en in ("Oculist", "Off", "Oh!", "Old age", "On", "Opprobrious", "Orifice"):  # were missing
             self.assertIn(en, by_en)
 
+    def test_o_pages_173_175(self):
+        orthography = self.lex["st_CAS_O_010e3854"]["senses"][0]["definition_en"]
+        self.assertEqual(orthography, "mokhoa o lōkileng oa ho ngola mantsue ho se phoso: mongolo.")
+        self.assertEqual(self.lex["st_CAS_O_9bb11772"]["headword_english"], "Outlet")  # was "Outlt't"
+        self.assertNotIn("modern_spellings", self.lex["st_CAS_O_64134b8f"])  # Overhear: not confirmed
+        self.assertNotIn("st_CAS_O_8fa913d7", self.lex)  # "Oa-"
+        self.assertIn("st_CAS_O_8fa913d7", self.lex["st_CAS_O_6a1b95d3"]["merged_from"])  # Ox
+        by_en = {e["headword_english"]: e for i, e in self.lex.items() if i.startswith("st_CAS_P17")}
+        for en in ("Otter", "Ought", "Our", "Outcast", "Outfit", "Overpower", "Own"):  # were missing
+            self.assertIn(en, by_en)
+        self.assertEqual(by_en["Ourselves"]["pos"][0]["tag"], "pronoun")
+
     def test_no_scan_text_examples(self):
         # an example without a Sesotho sentence only repeats the replaced OCR text
         left = [s["sense_id"] for e in self.lex.values() for s in e["senses"]
