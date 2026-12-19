@@ -1,0 +1,93 @@
+"""Phase 2: English-headed entries are read out as English-Sesotho equivalents."""
+
+import json
+import unittest
+from pathlib import Path
+
+from build_equivalents import build, classify, looks_english, parse_translations
+
+try:
+    from jsonschema import Draft202012Validator
+except ImportError:  # pragma: no cover
+    Draft202012Validator = None
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def _load(rel):
+    return json.loads((ROOT / rel).read_text(encoding="utf-8"))
+
+
+class CommittedEquivalentsTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.lexicon = _load("data/lexicon.json")
+        cls.records = _load("data/source_records.json")
+        cls.equivalents = _load("data/equivalents.json")
+        cls.review = _load("data/equivalents.review.json")
+
+    @unittest.skipIf(Draft202012Validator is None, "jsonschema is not installed")
+    def test_schema(self):
+        errors = list(Draft202012Validator(_load("schemas/equivalents.schema.json")).iter_errors(self.equivalents))
+        self.assertEqual(errors, [], [e.message for e in errors[:5]])
+
+    def test_committed_files_are_current(self):
+        eq, rv = build(self.lexicon, self.records)
+        self.assertEqual(self.equivalents, eq, "equivalents.json is stale; run `make source-records`")
+        self.assertEqual(self.review, rv, "equivalents.review.json is stale; run `make source-records`")
+
+    def test_ids_unique_and_references_resolve(self):
+        ids = [e["equivalent_id"] for e in self.equivalents]
+        self.assertEqual(len(ids), len(set(ids)))
+        senses = {s["sense_id"] for e in self.lexicon for s in e["senses"]}
+        recs = {r["record_id"] for r in self.records}
+        bad = [e["equivalent_id"] for e in self.equivalents
+               if e["sense_id"] not in senses or e["record_id"] not in recs]
+        self.assertEqual(bad, [])
+
+    def test_every_english_headed_sense_is_accounted_for(self):
+        covered = {e["sense_id"] for e in self.equivalents if "flags" not in e}
+        covered |= {r["sense_id"] for r in self.review}
+        entries = {e["entry_id"]: e for e in self.lexicon}
+        missing = [
+            s["sense_id"]
+            for r in self.records
+            if r["status"] == "current" and r["direction"] == "en_to_st" and "__" not in r["record_id"]
+            for s in entries[r["entry_id"]]["senses"]
+            if s["sense_id"] not in covered
+        ]
+        self.assertEqual(missing, [], f"{len(missing)} English-headed senses with no equivalent or review row")
+
+
+class ParsingTests(unittest.TestCase):
+    def test_contexts_and_lists(self):
+        self.assertEqual(
+            parse_translations("(usual) ea mehla, ea bohle ; (plain) e sa tsotehang."),
+            [("usual", "ea mehla"), ("usual", "ea bohle"), ("plain", "e sa tsotehang")],
+        )
+
+    def test_commas_inside_brackets_stay_together(self):
+        self.assertEqual(parse_translations("bolaoli (bo loketseng, bo hlokahalang)"),
+                         [(None, "bolaoli (bo loketseng, bo hlokahalang)")])
+
+    def test_colon_context(self):
+        self.assertEqual(parse_translations("to be dissatisfied: ho belaela"),
+                         [("to be dissatisfied", "ho belaela")])
+
+    def test_kinds_and_stem_hint(self):
+        self.assertEqual(classify("ho rata"), ("infinitive", "-rata"))
+        self.assertEqual(classify("ho etsa hampe"), ("infinitive_phrase", None))
+        self.assertEqual(classify("e utloang"), ("relative", None))
+        self.assertEqual(classify("lelimo"), ("word", None))
+        self.assertEqual(classify("likoloi tsa ntoa"), ("phrase", None))
+
+    def test_english_detection(self):
+        self.assertTrue(looks_english("to lay aside"))
+        self.assertTrue(looks_english("the full moon"))
+        self.assertFalse(looks_english("phatša"))
+        self.assertFalse(looks_english("mahareng a"))
+        self.assertFalse(looks_english("mali a bona a holim 'a bona"))
+
+
+if __name__ == "__main__":
+    unittest.main()

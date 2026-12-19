@@ -69,7 +69,7 @@ def new_entry(row):
         "entry_id": eid,
         "headword_english": "",
         "pos": pos_items(row["pos"]),
-        "headword_sesotho": [{"orthographic": hw, "tone_marked": "", "ipa": "", "tone_pattern": ""}],
+        "headword_sesotho": [{"orthographic": hw}],
         "syllables": [hw],
         "morphology": {"root": hw, "noun_class": "unknown", "derivation": DERIVATION},
         "senses": [{"sense_id": f"{eid}_s1", "definition_en": row["gloss"], "sesotho_term": [hw],

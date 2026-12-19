@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PUO-AI Lexical Entries",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "lexical_entry_id",
+      "lemma",
+      "lemma_key",
+      "pos",
+      "status",
+      "record_ids",
+      "source_ids",
+      "forms",
+      "sense_ids",
+      "from_entries"
+    ],
+    "properties": {
+      "lexical_entry_id": {
+        "type": "string",
+        "pattern": "^le_[0-9a-f]{16}$"
+      },
+      "lemma": {
+        "type": "string",
+        "minLength": 1
+      },
+      "lemma_key": {
+        "type": "string",
+        "minLength": 1
+      },
+      "pos": {
+        "type": "string",
+        "minLength": 1
+      },
+      "status": {
+        "enum": [
+          "attested",
+          "draft_unconfirmed"
+        ]
+      },
+      "record_ids": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "pattern": "^rec_"
+        }
+      },
+      "source_ids": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string"
+        }
+      },
+      "forms": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": [
+            "written",
+            "spelling",
+            "record_ids"
+          ],
+          "properties": {
+            "written": {
+              "type": "string",
+              "minLength": 1
+            },
+            "spelling": {
+              "enum": [
+                "printed",
+                "pems",
+                "citation"
+              ]
+            },
+            "variant_of": {
+              "type": "string"
+            },
+            "record_ids": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^rec_"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "sense_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "unconfirmed_sense_ids": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string"
+        }
+      },
+      "from_entries": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string"
+        }
+      },
+      "homograph": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "additionalProperties": false
+  }
+}

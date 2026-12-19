@@ -1,6 +1,6 @@
 PYTHON ?= $(shell [ -x .venv/bin/python3 ] && echo .venv/bin/python3 || echo python3)
 
-.PHONY: install install-ocr test validate-schema validate-all check-lexicon record-lexicon-ids normalize-lexicon prune-backups ci enrich-dry enrich-write review-stage wordlist split-datasets join-view inject-historical enrich-historical init-db warden-check agreement-check architect-check red-dog-test
+.PHONY: source-records install install-ocr test validate-schema validate-all check-lexicon record-lexicon-ids normalize-lexicon prune-backups ci enrich-dry enrich-write review-stage wordlist split-datasets join-view inject-historical enrich-historical init-db warden-check agreement-check architect-check red-dog-test
 
 install:
 	$(PYTHON) -m pip install -r requirements.txt
@@ -15,9 +15,14 @@ validate-schema:
 	$(PYTHON) -m unittest tests.schemas.test_dictionary_schema -v
 
 validate-all:
-	PYTHONPATH=. $(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.schemas.test_data_integrity tests.schemas.test_lexicon_quality tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
+	PYTHONPATH=. $(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.schemas.test_data_integrity tests.schemas.test_lexicon_quality tests.schemas.test_split_schemas tests.schemas.test_source_records tests.schemas.test_equivalents tests.schemas.test_lexical_entries tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
 	@echo "Checking for lexicon normalization..."
 	@grep -q "usage_example" data/lexicon.json && (echo "Error: lexicon.json contains usage_example fields. Run 'make normalize-lexicon'." && exit 1) || echo "Lexicon is normalized."
+
+source-records:
+	$(PYTHON) pipeline/export/build_source_records.py
+	$(PYTHON) pipeline/export/build_equivalents.py
+	$(PYTHON) pipeline/export/build_lexical_entries.py
 
 check-lexicon:
 	$(PYTHON) pipeline/export/lexicon_quality.py
@@ -54,6 +59,9 @@ join-view:
 
 inject-historical:
 	$(PYTHON) pipeline/export/inject_historical_entries.py --lexicon data/lexicon.json --corpus data/corpus.json --attestations data/attestations.json --staged-files "historical/staged/staged_casalis_a.json,historical/staged/staged_mabille_a.json"
+	$(PYTHON) pipeline/export/build_source_records.py
+	$(PYTHON) pipeline/export/build_equivalents.py
+	$(PYTHON) pipeline/export/build_lexical_entries.py
 
 enrich-historical:
 	$(PYTHON) pipeline/enrichment/enrich_historical.py

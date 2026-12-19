@@ -59,6 +59,12 @@ def join_view(lexicon: List[Dict], corpus: List[Dict], attestations: List[Dict])
 
     out = deepcopy(lexicon)
     for entry in out:
+        # The joined view is a compatibility layer: older tools expect every
+        # headword form to carry these keys, so restore them as empty strings.
+        for form in entry.get("headword_sesotho", []) or []:
+            if isinstance(form, dict):
+                for key in ("tone_marked", "ipa", "tone_pattern"):
+                    form.setdefault(key, "")
         senses = entry.get("senses", [])
         if not isinstance(senses, list):
             continue

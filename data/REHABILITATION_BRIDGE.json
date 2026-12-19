@@ -1,6 +1,6 @@
 {
     "version": "1.0.0",
-    "description": "Mapping for Casalis 1841 historical Sesotho orthography to modern Lesotho PEMS standards.",
+    "description": "Mapping from the historical Sesotho orthography of the source dictionaries (Casalis English-Sesuto Vocabulary, source_id casalis_esv; see data/sources.json) to modern Lesotho PEMS standards.",
     "historical_vowel_shifts": [
         {
             "original": "\u00e9a",

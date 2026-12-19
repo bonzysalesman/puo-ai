@@ -5,6 +5,7 @@ import os
 from delete_junk_entries import classify as classify_junk
 from headword_check import DEFAULT_WORDLISTS, HeadwordChecker, load_wordlist
 from integrity import make_unique_sense_id
+from phase0_backfill import drop_empty_form_fields
 from pos import canonicalize_pos
 from split_datasets import split_datasets
 
@@ -247,6 +248,9 @@ def inject_staged_entries_split(
             attestations.append(row)
             existing_attestation_ids.add(aid)
             injected_attestations += 1
+
+    # Blank tone/IPA values are absence, not data (schema requires non-empty when present).
+    drop_empty_form_fields(lexicon)
 
     for obj, path in ((lexicon, lexicon_file), (corpus, corpus_file), (attestations, attestations_file)):
         with open(path, "w", encoding="utf-8") as f:
