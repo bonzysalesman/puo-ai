@@ -10,6 +10,7 @@
       "source_id",
       "attribution",
       "status",
+      "direction",
       "locator",
       "read_methods"
     ],
@@ -90,9 +91,17 @@
           "enum": [
             "transcribed_in_model_conversation",
             "prefix_disagrees_with_citation",
-            "conflicting_named_sources"
+            "conflicting_named_sources",
+            "direction_differs_from_source"
           ]
         }
+      },
+      "direction": {
+        "enum": [
+          "en_to_st",
+          "st_to_en",
+          "unknown"
+        ]
       }
     },
     "additionalProperties": false

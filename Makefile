@@ -15,12 +15,13 @@ validate-schema:
 	$(PYTHON) -m unittest tests.schemas.test_dictionary_schema -v
 
 validate-all:
-	PYTHONPATH=. $(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.schemas.test_data_integrity tests.schemas.test_lexicon_quality tests.schemas.test_split_schemas tests.schemas.test_source_records tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
+	PYTHONPATH=. $(PYTHON) -m unittest tests.schemas.test_dictionary_schema tests.schemas.test_data_integrity tests.schemas.test_lexicon_quality tests.schemas.test_split_schemas tests.schemas.test_source_records tests.schemas.test_equivalents tests.export.test_split_datasets tests.export.test_split_native_pipeline -v
 	@echo "Checking for lexicon normalization..."
 	@grep -q "usage_example" data/lexicon.json && (echo "Error: lexicon.json contains usage_example fields. Run 'make normalize-lexicon'." && exit 1) || echo "Lexicon is normalized."
 
 source-records:
 	$(PYTHON) pipeline/export/build_source_records.py
+	$(PYTHON) pipeline/export/build_equivalents.py
 
 check-lexicon:
 	$(PYTHON) pipeline/export/lexicon_quality.py
@@ -58,6 +59,7 @@ join-view:
 inject-historical:
 	$(PYTHON) pipeline/export/inject_historical_entries.py --lexicon data/lexicon.json --corpus data/corpus.json --attestations data/attestations.json --staged-files "historical/staged/staged_casalis_a.json,historical/staged/staged_mabille_a.json"
 	$(PYTHON) pipeline/export/build_source_records.py
+	$(PYTHON) pipeline/export/build_equivalents.py
 
 enrich-historical:
 	$(PYTHON) pipeline/enrichment/enrich_historical.py

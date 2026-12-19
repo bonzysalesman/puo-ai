@@ -207,6 +207,21 @@ SOURCES: List[Dict] = [
 
 SOURCE_IDS = {s["source_id"] for s in SOURCES}
 
+# Which way each source's entries run when the entry itself gives no signal.
+SOURCE_DIRECTION = {
+    "casalis_esv": "en_to_st",
+    "mabille_sed": "st_to_en",
+    "jacottet_1906": "st_to_en",
+    "paroz_1946": "st_to_en",
+    "gemini_conversation": "en_to_st",
+    "legacy_unattributed": "en_to_st",
+}
+
+
+def entry_direction(entry: Dict) -> str:
+    """An entry with an English headword is organised from English to Sesotho."""
+    return "en_to_st" if str(entry.get("headword_english", "")).strip() else "st_to_en"
+
 _PREFIX_SOURCE = (
     ("st_CAS_", "casalis_esv"),
     ("st_MAB_", "mabille_sed"),
@@ -319,12 +334,20 @@ def build_record(entry: Dict, record_entry_id: str, evidences: str, status: str)
     methods = sorted({read_method(c) for c in citations}) or ["unrecorded"]
     if "transcribed_in_model_conversation" in flags:
         methods = ["model_transcription"]
+    if status == "current":
+        direction = entry_direction(entry)
+        expected = SOURCE_DIRECTION.get(sid)
+        if expected and expected != direction:
+            flags = flags + ["direction_differs_from_source"]
+    else:
+        direction = SOURCE_DIRECTION.get(sid, "unknown")
     rec = {
         "record_id": f"rec_{record_entry_id}",
         "entry_id": evidences,
         "source_id": sid,
         "attribution": how,
         "status": status,
+        "direction": direction,
         "locator": locator,
         "read_methods": methods,
     }
@@ -371,6 +394,7 @@ def _extra_source_records(entry: Dict, primary: str) -> List[Dict]:
             "source_id": sid,
             "attribution": "explicit",
             "status": "current",
+            "direction": SOURCE_DIRECTION.get(sid, "unknown"),
             "locator": locator,
             "read_methods": sorted({read_method(c) for c in cites}),
             "citations": cites,
