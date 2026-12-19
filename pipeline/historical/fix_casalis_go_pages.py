@@ -6,6 +6,7 @@ lexicon are garbled too ("kamore o khololiali" for "kamore e khōlōhali",
 "(to stop ) ho enia," for "(to stop) ho èma, ho re futla; ..."), and a wrapped
 line often swallowed the next entry (Hack inside Habituate, Hair inside
 Hailstone). casalis_go_held.py lists the 192 entries that never got in.
+The import stopped at O, so every entry from P on (PDF p.176) is added as new.
 
 historical/casalis/casalis_go_read.tsv holds every entry printed on the pages
 read so far, one row each:
