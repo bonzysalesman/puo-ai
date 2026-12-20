@@ -214,6 +214,17 @@ class ReviewDecisionTests(unittest.TestCase):
         self.assertEqual(m1["status"], "attested")
         self.assertEqual(m1["unconfirmed_sense_ids"], ["g1.s1"])
 
+    def test_reader_can_move_an_unqueued_entry(self):
+        units = [self._u("m1", "mabille_sed", key="hobane"), self._u("m2", "mabille_sed", key="hoba, hobane")]
+        entries, queue = group_units(units)
+        dec = {"entry_id": "m2", "decision": "assign", "target_entry_ids": ["m1"]}
+        _, _, problems = apply_decisions([dict(e) for e in entries], queue, units, [dec])
+        self.assertEqual(problems, [{"entry_id": "m2", "problem": "not_in_queue"}])
+        out, _, problems = apply_decisions([dict(e) for e in entries], queue, units,
+                                           [dict(dec, queue_reason="reader_request")])
+        self.assertEqual(problems, [])
+        self.assertEqual([(e["lemma"], e["from_entries"]) for e in out], [("hobane", ["m1", "m2"])])
+
     def test_both_units_of_one_entry_move_together(self):
         # An entry with a reader's meaning and the model's gives two units.
         units = [self._u("m1", "mabille_sed"), self._u("m2", "mabille_sed"),

@@ -410974,5 +410974,44 @@
       "synonyms_st": [],
       "antonyms_st": []
     }
+  },
+  {
+    "entry_id": "st_RDR_hobane",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "conjunction",
+        "full": "Conjunction"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "hobane"
+      }
+    ],
+    "syllables": [
+      "hobane"
+    ],
+    "morphology": {
+      "root": "hobane",
+      "derivation": "Given by a Sesotho reader",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_RDR_hobane.reader_1",
+        "definition_en": "because, due to",
+        "sesotho_term": [
+          "hobane"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
   }
 ]

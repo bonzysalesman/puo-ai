@@ -582,10 +582,10 @@
       "decision": "merge_duplicates",
       "target_entry_ids": [
         "st_JAC_4273fe63",
-        "st_JAC_4c21ff73",
-        "st_JAC_c5e6429f"
+        "st_JAC_4c21ff73"
       ],
-      "reason": "one word with three meanings (that; because, for; after), as Paroz prints it; Jacottet lists each meaning separately"
+      "reason": "'that' and 'after' are one word; 'because' is another, hobane",
+      "note": "Paroz also prints 'because, for' in this entry (hōba, hōbanē). A Sesotho reader treats that meaning as a separate word, hobane."
     },
     {
       "entry_id": "st_PAR_5a8db5ea",
@@ -715,6 +715,28 @@
       "queue_reason": "homograph_assignment",
       "decision": "separate",
       "reason": "'to simmer, to bring to a boil' matches none of Mabille's four verbs"
+    },
+    {
+      "entry_id": "st_JAC_c5e6429f",
+      "lemma": "hoba",
+      "queue_reason": "reader_request",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B12_bfd4bbb5"
+      ],
+      "reason": "'because, for' is its own word",
+      "note": "Paroz prints this meaning too, inside his entry hōba, hōbanē (st_PAR_c408bf1e)."
+    },
+    {
+      "entry_id": "st_MAB_B12_f12c1876",
+      "lemma": "hoba, hobane",
+      "queue_reason": "reader_request",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B12_bfd4bbb5"
+      ],
+      "reason": "a Sesotho reader reads it as 'because, due to', not related to hōba",
+      "note": "Mabille's entry 'Hoba, hobane' also prints 'that' and 'after', the meanings of hoba."
     }
   ]
 }

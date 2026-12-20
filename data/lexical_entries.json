@@ -77195,7 +77195,6 @@
     "record_ids": [
       "rec_st_JAC_4273fe63",
       "rec_st_JAC_4c21ff73",
-      "rec_st_JAC_c5e6429f",
       "rec_st_PAR_c408bf1e"
     ],
     "source_ids": [
@@ -77208,8 +77207,7 @@
         "spelling": "printed",
         "record_ids": [
           "rec_st_JAC_4273fe63",
-          "rec_st_JAC_4c21ff73",
-          "rec_st_JAC_c5e6429f"
+          "rec_st_JAC_4c21ff73"
         ]
       },
       {
@@ -77223,42 +77221,15 @@
     "sense_ids": [
       "st_JAC_4273fe63.st_JAC_4273fe63_s1",
       "st_JAC_4c21ff73_s1",
-      "st_JAC_c5e6429f_s1",
       "st_PAR_c408bf1e.st_PAR_c408bf1e_s1"
     ],
     "from_entries": [
       "st_JAC_4273fe63",
       "st_JAC_4c21ff73",
-      "st_JAC_c5e6429f",
       "st_PAR_c408bf1e"
-    ]
-  },
-  {
-    "lexical_entry_id": "le_15a52496bbb6369e",
-    "lemma": "hoba, hobane",
-    "lemma_key": "hoba, hobane",
-    "pos": "conjunction",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_MAB_B12_f12c1876"
     ],
-    "source_ids": [
-      "mabille_sed"
-    ],
-    "forms": [
-      {
-        "written": "Hoba, hobane",
-        "spelling": "printed",
-        "record_ids": [
-          "rec_st_MAB_B12_f12c1876"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_MAB_B12_f12c1876_s1"
-    ],
-    "from_entries": [
-      "st_MAB_B12_f12c1876"
+    "review_notes": [
+      "Paroz also prints 'because, for' in this entry (hōba, hōbanē). A Sesotho reader treats that meaning as a separate word, hobane."
     ]
   },
   {
@@ -77268,25 +77239,61 @@
     "pos": "conjunction",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_B12_bfd4bbb5"
+      "rec_st_JAC_c5e6429f",
+      "rec_st_MAB_B12_bfd4bbb5",
+      "rec_st_MAB_B12_f12c1876",
+      "rec_st_RDR_hobane"
     ],
     "source_ids": [
-      "mabille_sed"
+      "jacottet_1906",
+      "mabille_sed",
+      "sesotho_reader"
     ],
     "forms": [
+      {
+        "written": "Hoba, hobane",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_MAB_B12_f12c1876"
+        ]
+      },
       {
         "written": "Hobane",
         "spelling": "printed",
         "record_ids": [
           "rec_st_MAB_B12_bfd4bbb5"
         ]
+      },
+      {
+        "written": "hoba",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_c5e6429f"
+        ]
+      },
+      {
+        "written": "hobane",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_RDR_hobane"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_B12_bfd4bbb5_s1"
+      "st_MAB_B12_bfd4bbb5_s1",
+      "st_RDR_hobane.reader_1",
+      "st_JAC_c5e6429f_s1",
+      "st_MAB_B12_f12c1876_s1"
     ],
     "from_entries": [
-      "st_MAB_B12_bfd4bbb5"
+      "st_JAC_c5e6429f",
+      "st_MAB_B12_bfd4bbb5",
+      "st_MAB_B12_f12c1876",
+      "st_RDR_hobane"
+    ],
+    "review_notes": [
+      "Paroz prints this meaning too, inside his entry hōba, hōbanē (st_PAR_c408bf1e).",
+      "Mabille's entry 'Hoba, hobane' also prints 'that' and 'after', the meanings of hoba."
     ]
   },
   {

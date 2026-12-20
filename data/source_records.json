@@ -154866,5 +154866,20 @@
     "citations": [
       "Sesotho reader, 20 Dec 2026"
     ]
+  },
+  {
+    "record_id": "rec_st_RDR_hobane",
+    "entry_id": "st_RDR_hobane",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "st_to_en",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
   }
 ]

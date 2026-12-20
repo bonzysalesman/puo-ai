@@ -36,7 +36,8 @@
           "queue_reason": {
             "enum": [
               "homograph_assignment",
-              "draft_pos_differs"
+              "draft_pos_differs",
+              "reader_request"
             ]
           },
           "decision": {

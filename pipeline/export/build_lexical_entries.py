@@ -264,7 +264,11 @@ def apply_decisions(entries: List[Dict], queue: List[Dict], units: List[Dict],
         eid = d["entry_id"]
         if d["decision"] == "undecided":
             continue
-        if eid not in queued or eid not in by_entry:
+        # A reader can also move a record that was never queued, if it is an
+        # entry of its own: that entry then goes.
+        alone = (d.get("queue_reason") == "reader_request" and d["decision"] == "assign"
+                 and eid in owner and entries[owner[eid]]["from_entries"] == [eid])
+        if eid not in by_entry or (eid not in queued and not alone):
             problems.append({"entry_id": eid, "problem": "not_in_queue"})
             continue
         own = by_entry[eid]
@@ -278,6 +282,11 @@ def apply_decisions(entries: List[Dict], queue: List[Dict], units: List[Dict],
                 problems.append({"entry_id": eid, "problem": "target_missing"})
                 continue
             targets = sorted({owner[t] for t in wanted})
+            if alone:
+                if owner[eid] in targets:
+                    problems.append({"entry_id": eid, "problem": "target_is_itself"})
+                    continue
+                removed.add(owner[eid])
             base, rest = targets[0], targets[1:]
             extra = [u for i in rest for u in entries[i]["_units"]]
             entries[base] = _absorb(entries[base], extra + own)
@@ -292,7 +301,7 @@ def apply_decisions(entries: List[Dict], queue: List[Dict], units: List[Dict],
         else:
             problems.append({"entry_id": eid, "problem": "unknown_decision"})
             continue
-        del queued[eid]
+        queued.pop(eid, None)
     out = [e for i, e in enumerate(entries) if i not in removed]
     for (_, _), us in sorted(separate.items(), key=lambda kv: kv[0]):
         out.append(_merge(us))
