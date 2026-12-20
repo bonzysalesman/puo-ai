@@ -207,5 +207,15 @@ class CasalisGoPagesTests(unittest.TestCase):
                 add(eid, page, held)
 
 
+class BoilTests(unittest.TestCase):
+    def test_boil_follows_the_printed_page(self):
+        # The old letter B import had "sethupha" and "ho pheha", which p. 27 does not print.
+        lex = {e["entry_id"]: e for e in json.loads((ROOT / "data/lexicon.json").read_text(encoding="utf-8"))}
+        noun, verb = lex["st_CAS_P27_6ea38d04"], lex["st_CAS_B_4b995f718c"]
+        self.assertEqual((noun["pos"][0]["tag"], noun["senses"][0]["definition_en"]), ("noun", "lethōpa, thōpane."))
+        self.assertEqual((verb["pos"][0]["tag"], verb["senses"][0]["definition_en"]),
+                         ("verb", "ho bela, loèa; to cause to boil, ho belisa, loisa."))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -86940,14 +86940,18 @@
     "record_id": "rec_st_CAS_B_4b995f718c",
     "entry_id": "st_CAS_B_4b995f718c",
     "source_id": "casalis_esv",
-    "attribution": "id_prefix",
+    "attribution": "explicit",
     "status": "current",
     "direction": "en_to_st",
     "locator": {
-      "section": "B"
+      "section": "B",
+      "pdf_page": 27
     },
     "read_methods": [
-      "unrecorded"
+      "page_image_reading"
+    ],
+    "citations": [
+      "Casalis, read from the page image, PDF p.27"
     ]
   },
   {
@@ -137960,6 +137964,24 @@
     ],
     "citations": [
       "Casalis, read from the page image, PDF p.179"
+    ]
+  },
+  {
+    "record_id": "rec_st_CAS_P27_6ea38d04",
+    "entry_id": "st_CAS_P27_6ea38d04",
+    "source_id": "casalis_esv",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {
+      "page": 27,
+      "pdf_page": 27
+    },
+    "read_methods": [
+      "page_image_reading"
+    ],
+    "citations": [
+      "Casalis, read from the page image, PDF p.27"
     ]
   },
   {

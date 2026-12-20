@@ -67,13 +67,6 @@ class ReaderDecisionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             rd.apply([_draft("tsaba")], [dict(ROW, word="tšaba")])
 
-    def test_boil_the_sore(self):
-        # Casalis prints "Boil, n. lethōpa"; the old import had "sethupha".
-        lex = json.loads((ROOT / "data/lexicon.json").read_text(encoding="utf-8"))
-        boil, = [e for e in lex if e["entry_id"] == "st_CAS_B_4b995f718c"]
-        self.assertIn("(a sore) lethōpa", boil["senses"][0]["definition_en"])
-        self.assertNotIn("sethupha", json.dumps(lex, ensure_ascii=False))
-
 
 if __name__ == "__main__":
     unittest.main()

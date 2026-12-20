@@ -86821,11 +86821,10 @@
     "st_kind": "infinitive",
     "position": 0,
     "origin": "definition_en",
-    "en_context": "as water",
     "stem_hint": "-bela"
   },
   {
-    "equivalent_id": "eq_d78187ec29b24bc0",
+    "equivalent_id": "eq_59ba2680e480c00d",
     "record_id": "rec_st_CAS_B_4b995f718c",
     "entry_id": "st_CAS_B_4b995f718c",
     "sense_id": "st_CAS_B_4b995f718c.sense_1",
@@ -86833,15 +86832,13 @@
     "en_terms": [
       "Boil"
     ],
-    "st_text": "ho pheha",
-    "st_kind": "infinitive",
+    "st_text": "loèa",
+    "st_kind": "word",
     "position": 1,
-    "origin": "definition_en",
-    "en_context": "to cook",
-    "stem_hint": "-pheha"
+    "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_58c542ea88193578",
+    "equivalent_id": "eq_ec79ea564568460d",
     "record_id": "rec_st_CAS_B_4b995f718c",
     "entry_id": "st_CAS_B_4b995f718c",
     "sense_id": "st_CAS_B_4b995f718c.sense_1",
@@ -86849,12 +86846,42 @@
     "en_terms": [
       "Boil"
     ],
-    "st_text": "lethōpa",
-    "st_kind": "word",
+    "st_text": "to cause to boil",
+    "st_kind": "phrase",
     "position": 2,
     "origin": "definition_en",
-    "en_context": "a sore",
-    "label": "n."
+    "flags": [
+      "looks_english"
+    ]
+  },
+  {
+    "equivalent_id": "eq_ce1cdc2e2cb1d631",
+    "record_id": "rec_st_CAS_B_4b995f718c",
+    "entry_id": "st_CAS_B_4b995f718c",
+    "sense_id": "st_CAS_B_4b995f718c.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Boil"
+    ],
+    "st_text": "ho belisa",
+    "st_kind": "infinitive",
+    "position": 3,
+    "origin": "definition_en",
+    "stem_hint": "-belisa"
+  },
+  {
+    "equivalent_id": "eq_2c1b629f999232b9",
+    "record_id": "rec_st_CAS_B_4b995f718c",
+    "entry_id": "st_CAS_B_4b995f718c",
+    "sense_id": "st_CAS_B_4b995f718c.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Boil"
+    ],
+    "st_text": "loisa",
+    "st_kind": "word",
+    "position": 4,
+    "origin": "definition_en"
   },
   {
     "equivalent_id": "eq_eda86c979193700a",
@@ -181622,6 +181649,34 @@
     "st_text": "seo e leng sa bolisa",
     "st_kind": "phrase",
     "position": 0,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_bff52b397cf9bb2f",
+    "record_id": "rec_st_CAS_P27_6ea38d04",
+    "entry_id": "st_CAS_P27_6ea38d04",
+    "sense_id": "st_CAS_P27_6ea38d04.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Boil"
+    ],
+    "st_text": "lethōpa",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "definition_en"
+  },
+  {
+    "equivalent_id": "eq_827ec90f3b2586ab",
+    "record_id": "rec_st_CAS_P27_6ea38d04",
+    "entry_id": "st_CAS_P27_6ea38d04",
+    "sense_id": "st_CAS_P27_6ea38d04.sense_1",
+    "source_id": "casalis_esv",
+    "en_terms": [
+      "Boil"
+    ],
+    "st_text": "thōpane",
+    "st_kind": "word",
+    "position": 1,
     "origin": "definition_en"
   },
   {

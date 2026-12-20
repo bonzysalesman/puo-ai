@@ -249947,7 +249947,8 @@
     "pos": [
       {
         "tag": "verb",
-        "full": "Verb"
+        "full": "Verb",
+        "source_tag": "v."
       }
     ],
     "headword_sesotho": [
@@ -249966,11 +249967,11 @@
     "senses": [
       {
         "sense_id": "st_CAS_B_4b995f718c.sense_1",
-        "definition_en": "(as water) ho bela; (to cook) ho pheha; n. (a sore) lethōpa.",
+        "definition_en": "ho bela, loèa; to cause to boil, ho belisa, loisa.",
         "sesotho_term": [
           "ho bela"
         ],
-        "example": "Boil: (as water) ho bela; (to cook) ho pheha; n. (a sore) lethōpa."
+        "gloss_source": "Casalis, read from the page image, PDF p.27"
       }
     ],
     "thesaurus": {
@@ -369052,6 +369053,46 @@
           "seo e leng sa bolisa"
         ],
         "gloss_source": "Casalis, read from the page image, PDF p.179"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_CAS_P27_6ea38d04",
+    "headword_english": "Boil",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun",
+        "source_tag": "n."
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "lethōpa"
+      }
+    ],
+    "syllables": [
+      "lethōpa"
+    ],
+    "morphology": {
+      "root": "",
+      "derivation": "Historical Entry (Casalis, re-read)",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_CAS_P27_6ea38d04.sense_1",
+        "definition_en": "lethōpa, thōpane.",
+        "sesotho_term": [
+          "lethōpa"
+        ],
+        "gloss_source": "Casalis, read from the page image, PDF p.27"
       }
     ],
     "thesaurus": {
