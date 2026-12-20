@@ -411063,5 +411063,44 @@
       "synonyms_st": [],
       "antonyms_st": []
     }
+  },
+  {
+    "entry_id": "st_RDR_pheha",
+    "headword_english": "Boil",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho pheha"
+      }
+    ],
+    "syllables": [
+      "ho pheha"
+    ],
+    "morphology": {
+      "root": "pheha",
+      "derivation": "Given by a Sesotho reader",
+      "noun_class": "15"
+    },
+    "senses": [
+      {
+        "sense_id": "st_RDR_pheha.reader_1",
+        "definition_en": "to boil (food), as a way of cooking",
+        "sesotho_term": [
+          "ho pheha"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
   }
 ]

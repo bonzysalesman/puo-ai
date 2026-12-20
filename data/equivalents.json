@@ -181833,5 +181833,20 @@
     "position": 1,
     "origin": "definition_en",
     "stem_hint": "-tlaka"
+  },
+  {
+    "equivalent_id": "eq_503b4e3b79cfec4d",
+    "record_id": "rec_st_RDR_pheha",
+    "entry_id": "st_RDR_pheha",
+    "sense_id": "st_RDR_pheha.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "Boil"
+    ],
+    "st_text": "ho pheha",
+    "st_kind": "infinitive",
+    "position": 0,
+    "origin": "sesotho_term",
+    "stem_hint": "-pheha"
   }
 ]

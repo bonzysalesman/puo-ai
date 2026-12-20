@@ -27247,5 +27247,13 @@
     ],
     "match": "word",
     "ambiguous": false
+  },
+  {
+    "equivalent_id": "eq_503b4e3b79cfec4d",
+    "lexical_entry_ids": [
+      "le_97db2820ea3ff764"
+    ],
+    "match": "stem",
+    "ambiguous": false
   }
 ]

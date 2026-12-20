@@ -33573,18 +33573,21 @@
     "status": "attested",
     "record_ids": [
       "rec_st_JAC_29bc49e0",
-      "rec_st_PAR_7fdf0241"
+      "rec_st_PAR_7fdf0241",
+      "rec_st_RDR_pheha"
     ],
     "source_ids": [
       "jacottet_1906",
-      "paroz_1946"
+      "paroz_1946",
+      "sesotho_reader"
     ],
     "forms": [
       {
         "written": "ho pheha",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_JAC_29bc49e0"
+          "rec_st_JAC_29bc49e0",
+          "rec_st_RDR_pheha"
         ]
       },
       {
@@ -33597,11 +33600,13 @@
     ],
     "sense_ids": [
       "st_JAC_29bc49e0.st_JAC_29bc49e0_s1",
-      "st_PAR_7fdf0241.st_PAR_7fdf0241_s1"
+      "st_PAR_7fdf0241.st_PAR_7fdf0241_s1",
+      "st_RDR_pheha.reader_1"
     ],
     "from_entries": [
       "st_JAC_29bc49e0",
-      "st_PAR_7fdf0241"
+      "st_PAR_7fdf0241",
+      "st_RDR_pheha"
     ]
   },
   {

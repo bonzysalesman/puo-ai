@@ -154903,5 +154903,20 @@
     "citations": [
       "Sesotho reader, 20 Dec 2026"
     ]
+  },
+  {
+    "record_id": "rec_st_RDR_pheha",
+    "entry_id": "st_RDR_pheha",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
   }
 ]
