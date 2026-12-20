@@ -117,6 +117,19 @@
     "notes": "Book and chapter are known; translation is not."
   },
   {
+    "source_id": "sesotho_reader",
+    "kind": "reader",
+    "evidential": true,
+    "author": null,
+    "title": "Decisions of a Sesotho reader",
+    "publisher": null,
+    "year": 2026,
+    "edition": null,
+    "file": "historical/reader/reader_decisions.tsv",
+    "url": null,
+    "notes": "Meanings and parts of speech given by a Sesotho reader, not read from a printed source."
+  },
+  {
     "source_id": "manual_unrecorded",
     "kind": "manual",
     "evidential": true,

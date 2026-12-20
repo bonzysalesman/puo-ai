@@ -163,6 +163,19 @@ SOURCES: List[Dict] = [
         "notes": "Book and chapter are known; translation is not.",
     },
     {
+        "source_id": "sesotho_reader",
+        "kind": "reader",
+        "evidential": True,
+        "author": None,
+        "title": "Decisions of a Sesotho reader",
+        "publisher": None,
+        "year": 2026,
+        "edition": None,
+        "file": "historical/reader/reader_decisions.tsv",
+        "url": None,
+        "notes": "Meanings and parts of speech given by a Sesotho reader, not read from a printed source.",
+    },
+    {
         "source_id": "manual_unrecorded",
         "kind": "manual",
         "evidential": True,
@@ -228,6 +241,7 @@ _PREFIX_SOURCE = (
     ("st_MAB_", "mabille_sed"),
     ("st_JAC_", "jacottet_1906"),
     ("st_PAR_", "paroz_1946"),
+    ("st_RDR_", "sesotho_reader"),
 )
 
 _NAMED = (
@@ -235,11 +249,12 @@ _NAMED = (
     (re.compile(r"\bmabille\b", re.I), "mabille_sed"),
     (re.compile(r"\bjacottet\b", re.I), "jacottet_1906"),
     (re.compile(r"\bparoz\b", re.I), "paroz_1946"),
+    (re.compile(r"^sesotho reader\b", re.I), "sesotho_reader"),
 )
 
 # Shapes produced by extract_from_conversation.py (FORMAT A): st_G1_01,
 # st_EX21_03, st_LEV07_03, st_A_02, st_C_0088, st_ENG_MED_01, def_enrich...
-_CONVERSATION_ID = re.compile(r"^(st_(?!CAS_|MAB_|JAC_|PAR_)[A-Z]+[A-Z0-9_]*|def_enri)")
+_CONVERSATION_ID = re.compile(r"^(st_(?!CAS_|MAB_|JAC_|PAR_|RDR_)[A-Z]+[A-Z0-9_]*|def_enri)")
 
 
 MODEL_SOURCE = "gemini_conversation"
@@ -282,6 +297,8 @@ def _prefix_source(entry_id: str) -> Optional[str]:
 
 def read_method(citation: str) -> str:
     c = (citation or "").lower()
+    if c.startswith("sesotho reader"):
+        return "reader_judgement"
     if "page image" in c:
         return "page_image_reading"
     if "page scan" in c or "from the scan" in c or "scan " in c:

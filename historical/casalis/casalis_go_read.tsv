@@ -2264,3 +2264,6 @@ st_CAS_P179_4bb3a765	179	Pastern	n.	tlhakō ea pèrè	tlhakō ea pèrè.
 st_CAS_P179_ca7bc2b9	179	Pastime	n.	se fetisang linako hamonate	se fetisang linako hamonate (yualeka papali).
 st_CAS_P179_c0a1a7ad	179	Pastor	n.	molisa	molisa (oa linku, kapa oa kereke).
 st_CAS_P179_77985bc9	179	Pastoral	adj.	seo e leng sa bolisa	seo e leng sa bolisa.
+# "Boil" re-read on its own: the old letter B import had words the page does not print
+st_CAS_P27_6ea38d04	27	Boil	n.	lethōpa	lethōpa, thōpane.
+st_CAS_B_4b995f718c	27	Boil	v.	ho bela	ho bela, loèa; to cause to boil, ho belisa, loisa.

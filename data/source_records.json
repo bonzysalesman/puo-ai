@@ -2667,6 +2667,21 @@
   {
     "record_id": "rec_st_G43_EX_04",
     "entry_id": "st_G43_EX_04",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_G43_EX_04__gemini_conversation",
+    "entry_id": "st_G43_EX_04",
     "source_id": "gemini_conversation",
     "attribution": "id_pattern_inferred",
     "status": "current",
@@ -3146,6 +3161,21 @@
   },
   {
     "record_id": "rec_st_G28_EX_05",
+    "entry_id": "st_G28_EX_05",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_G28_EX_05__gemini_conversation",
     "entry_id": "st_G28_EX_05",
     "source_id": "gemini_conversation",
     "attribution": "id_pattern_inferred",
@@ -30985,6 +31015,21 @@
   {
     "record_id": "rec_st_LEV20_02",
     "entry_id": "st_LEV20_02",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_LEV20_02__gemini_conversation",
+    "entry_id": "st_LEV20_02",
     "source_id": "gemini_conversation",
     "attribution": "id_pattern_inferred",
     "status": "current",
@@ -31076,6 +31121,21 @@
   {
     "record_id": "rec_st_NUM14_02",
     "entry_id": "st_NUM14_02",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_NUM14_02__gemini_conversation",
+    "entry_id": "st_NUM14_02",
     "source_id": "gemini_conversation",
     "attribution": "id_pattern_inferred",
     "status": "current",
@@ -31099,6 +31159,21 @@
   },
   {
     "record_id": "rec_st_EX22_03",
+    "entry_id": "st_EX22_03",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_EX22_03__gemini_conversation",
     "entry_id": "st_EX22_03",
     "source_id": "gemini_conversation",
     "attribution": "id_pattern_inferred",
@@ -33296,6 +33371,21 @@
   {
     "record_id": "rec_st_G2_014",
     "entry_id": "st_G2_014",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_G2_014__gemini_conversation",
+    "entry_id": "st_G2_014",
     "source_id": "gemini_conversation",
     "attribution": "id_pattern_inferred",
     "status": "current",
@@ -35372,6 +35462,21 @@
   {
     "record_id": "rec_st_EX22_02",
     "entry_id": "st_EX22_02",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_EX22_02__gemini_conversation",
+    "entry_id": "st_EX22_02",
     "source_id": "gemini_conversation",
     "attribution": "id_pattern_inferred",
     "status": "current",
@@ -35945,6 +36050,21 @@
   },
   {
     "record_id": "rec_st_G37_EX_04",
+    "entry_id": "st_G37_EX_04",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_G37_EX_04__gemini_conversation",
     "entry_id": "st_G37_EX_04",
     "source_id": "gemini_conversation",
     "attribution": "id_pattern_inferred",
@@ -86820,14 +86940,18 @@
     "record_id": "rec_st_CAS_B_4b995f718c",
     "entry_id": "st_CAS_B_4b995f718c",
     "source_id": "casalis_esv",
-    "attribution": "id_prefix",
+    "attribution": "explicit",
     "status": "current",
     "direction": "en_to_st",
     "locator": {
-      "section": "B"
+      "section": "B",
+      "pdf_page": 27
     },
     "read_methods": [
-      "unrecorded"
+      "page_image_reading"
+    ],
+    "citations": [
+      "Casalis, read from the page image, PDF p.27"
     ]
   },
   {
@@ -137843,6 +137967,24 @@
     ]
   },
   {
+    "record_id": "rec_st_CAS_P27_6ea38d04",
+    "entry_id": "st_CAS_P27_6ea38d04",
+    "source_id": "casalis_esv",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {
+      "page": 27,
+      "pdf_page": 27
+    },
+    "read_methods": [
+      "page_image_reading"
+    ],
+    "citations": [
+      "Casalis, read from the page image, PDF p.27"
+    ]
+  },
+  {
     "record_id": "rec_st_PAR_7e8cda32",
     "entry_id": "st_PAR_7e8cda32",
     "source_id": "paroz_1946",
@@ -154700,6 +154842,111 @@
     },
     "read_methods": [
       "unrecorded"
+    ]
+  },
+  {
+    "record_id": "rec_st_RDR_qelo",
+    "entry_id": "st_RDR_qelo",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "st_to_en",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_RDR_qella",
+    "entry_id": "st_RDR_qella",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "st_to_en",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_RDR_hoba",
+    "entry_id": "st_RDR_hoba",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "st_to_en",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_RDR_hobane",
+    "entry_id": "st_RDR_hobane",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "st_to_en",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_RDR_pheha",
+    "entry_id": "st_RDR_pheha",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_RDR_phehela",
+    "entry_id": "st_RDR_phehela",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
+    ]
+  },
+  {
+    "record_id": "rec_st_RDR_belisa",
+    "entry_id": "st_RDR_belisa",
+    "source_id": "sesotho_reader",
+    "attribution": "explicit",
+    "status": "current",
+    "direction": "en_to_st",
+    "locator": {},
+    "read_methods": [
+      "reader_judgement"
+    ],
+    "citations": [
+      "Sesotho reader, 20 Dec 2026"
     ]
   }
 ]

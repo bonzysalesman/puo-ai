@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PUO-AI Review Decisions",
+  "type": "object",
+  "required": [
+    "reviewed_on",
+    "decided_by",
+    "decisions"
+  ],
+  "properties": {
+    "reviewed_on": {
+      "type": "string"
+    },
+    "decided_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "entry_id",
+          "lemma",
+          "queue_reason",
+          "decision",
+          "reason"
+        ],
+        "properties": {
+          "entry_id": {
+            "type": "string"
+          },
+          "lemma": {
+            "type": "string"
+          },
+          "queue_reason": {
+            "enum": [
+              "homograph_assignment",
+              "draft_pos_differs",
+              "reader_request"
+            ]
+          },
+          "decision": {
+            "enum": [
+              "assign",
+              "merge_duplicates",
+              "separate",
+              "remove",
+              "undecided"
+            ]
+          },
+          "target_entry_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
