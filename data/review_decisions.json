@@ -708,6 +708,13 @@
         "st_JAC_e718e732"
       ],
       "reason": "'to bring'; candidate 1 is only a cross-reference"
+    },
+    {
+      "entry_id": "st_RDR_hoba",
+      "lemma": "-hoba",
+      "queue_reason": "homograph_assignment",
+      "decision": "separate",
+      "reason": "'to simmer, to bring to a boil' matches none of Mabille's four verbs"
     }
   ]
 }

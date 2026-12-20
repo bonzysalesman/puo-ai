@@ -410935,5 +410935,44 @@
       "synonyms_st": [],
       "antonyms_st": []
     }
+  },
+  {
+    "entry_id": "st_RDR_hoba",
+    "headword_english": "",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho hoba"
+      }
+    ],
+    "syllables": [
+      "ho hoba"
+    ],
+    "morphology": {
+      "root": "hoba",
+      "derivation": "Given by a Sesotho reader",
+      "noun_class": "15"
+    },
+    "senses": [
+      {
+        "sense_id": "st_RDR_hoba.reader_1",
+        "definition_en": "to simmer, to bring to a boil",
+        "sesotho_term": [
+          "ho hoba"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
   }
 ]

@@ -111642,5 +111642,34 @@
       "st_PAR_c65130e6"
     ],
     "homograph": 3
+  },
+  {
+    "lexical_entry_id": "le_1452c0a10c39abe9",
+    "lemma": "-hoba",
+    "lemma_key": "-hoba",
+    "pos": "verb",
+    "status": "attested",
+    "record_ids": [
+      "rec_st_RDR_hoba"
+    ],
+    "source_ids": [
+      "sesotho_reader"
+    ],
+    "forms": [
+      {
+        "written": "ho hoba",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_RDR_hoba"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_RDR_hoba.reader_1"
+    ],
+    "from_entries": [
+      "st_RDR_hoba"
+    ],
+    "homograph": 5
   }
 ]
