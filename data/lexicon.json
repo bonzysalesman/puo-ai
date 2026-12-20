@@ -5999,8 +5999,8 @@
     "headword_english": "Approbation",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -6033,7 +6033,8 @@
         "ho chaela"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "7887842e-90d8-486e-baf9-699b2e0ba76d",
@@ -16763,8 +16764,8 @@
     "headword_english": "Benighted",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -16795,7 +16796,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adjective"
   },
   {
     "entry_id": "entry_f17f08fbfadd8a50",
@@ -16853,8 +16855,8 @@
     "headword_english": "Benumbed",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -16885,7 +16887,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adjective"
   },
   {
     "entry_id": "entry_45c957a69cb17d6e",
@@ -16972,8 +16975,8 @@
     "headword_english": "Bereft",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -17004,7 +17007,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adjective"
   },
   {
     "entry_id": "entry_2721a3007cd966f7",
@@ -21537,11 +21541,8 @@
     "headword_english": "Bowshot / Distance",
     "pos": [
       {
-        "tag": "adverb",
-        "full": "Adverb (phrase)",
-        "features": [
-          "phrase"
-        ],
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "adv. phrase"
       }
     ],
@@ -21577,7 +21578,8 @@
       "synonyms_st": [],
       "antonyms_st": []
     },
-    "related_words": []
+    "related_words": [],
+    "english_pos": "adverb"
   },
   {
     "entry_id": "entry_469420e90155257a",
@@ -26249,8 +26251,8 @@
     "headword_english": "Cackle",
     "pos": [
       {
-        "tag": "unknown",
-        "full": "Unknown"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -26636,8 +26638,8 @@
     "headword_english": "Call",
     "pos": [
       {
-        "tag": "unknown",
-        "full": "Unknown"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -30582,8 +30584,8 @@
     "headword_english": "Challenge",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -30622,7 +30624,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_23fd2b80a45d3de6",
@@ -33837,8 +33840,8 @@
     "headword_english": "Civilization",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -33871,7 +33874,8 @@
         "ho hlalefa ha sechaba se tsoang tlase"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_2ba4525ca080f210",
@@ -39222,8 +39226,8 @@
     "headword_english": "Complicity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -39258,7 +39262,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_4255a0e016ea4a29",
@@ -41028,8 +41033,8 @@
     "headword_english": "Conformity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -41062,7 +41067,8 @@
         "ho bapa le"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_485b7bbf08f758ea",
@@ -43621,8 +43627,8 @@
     "headword_english": "Continuity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -43661,7 +43667,8 @@
         "ho se khaotse"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_591f4cf16d4d84d6",
@@ -44246,8 +44253,8 @@
     "headword_english": "Convenience",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -44280,7 +44287,8 @@
         "ho lokelang e mong"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_26b3b4546b9230ac",
@@ -49931,8 +49939,8 @@
     "headword_english": "Deafness",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -49967,7 +49975,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_dd72ad41069341c7",
@@ -51896,8 +51905,8 @@
     "headword_english": "Deficiency",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -51936,7 +51945,8 @@
         "ho se phethehe"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_d873bc83a291f0e0",
@@ -52696,8 +52706,8 @@
     "headword_english": "Delirious",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -52728,7 +52738,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adjective"
   },
   {
     "entry_id": "entry_bd928b93b75a84bf",
@@ -53525,8 +53536,8 @@
     "headword_english": "Dentition",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -53562,7 +53573,8 @@
         "ho tsoa meno"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_319673b15e71fd08",
@@ -54158,8 +54170,8 @@
     "headword_english": "Depression",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -54192,7 +54204,8 @@
         "ho tepella maikutlo"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_84bad6ea4602d768",
@@ -57495,8 +57508,8 @@
     "headword_english": "Diffidence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -57535,7 +57548,8 @@
         "ho se tšepe"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_56eb5a2e4a0b173b",
@@ -59850,8 +59864,8 @@
     "headword_english": "Disproportion",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -59890,7 +59904,8 @@
         "ho se lekane"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_83569e048328b4eb",
@@ -61491,8 +61506,8 @@
     "headword_english": "Diversity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -61531,7 +61546,8 @@
         "ho se tšoaneng"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_5cd9608a7cd90138",
@@ -63370,8 +63386,8 @@
     "headword_english": "Doubtless",
     "pos": [
       {
-        "tag": "adverb",
-        "full": "Adverb"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -63410,7 +63426,8 @@
         "ho se pelaelo"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adverb"
   },
   {
     "entry_id": "entry_e73449bb381a8557",
@@ -66479,8 +66496,8 @@
     "headword_english": "Duration",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -66511,7 +66528,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_6e2497afe5979900",
@@ -68396,8 +68414,8 @@
     "headword_english": "Ebullition",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -68430,7 +68448,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_54240817ef26ae9c",
@@ -71487,8 +71506,8 @@
     "headword_english": "Emotion",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -71523,7 +71542,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_0f0945bc274e128b",
@@ -73950,8 +73970,8 @@
     "headword_english": "Enough",
     "pos": [
       {
-        "tag": "adverb",
-        "full": "Adverb"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -73982,7 +74002,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adverb"
   },
   {
     "entry_id": "entry_03dd357c2fd55f60",
@@ -75425,8 +75446,8 @@
     "headword_english": "Equanimity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -75457,7 +75478,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_73f37f5616bd4912",
@@ -83724,8 +83746,8 @@
     "headword_english": "Fatness",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -83756,7 +83778,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_7c14dd6551068255",
@@ -84813,8 +84836,8 @@
     "headword_english": "Feeundity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -84845,7 +84868,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_208629fb95963492",
@@ -90037,8 +90061,8 @@
     "headword_english": "Fluency",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -90072,7 +90096,8 @@
     },
     "merged_from": [
       "st_CAS_F_2f4c056f4f"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_22169cdddce77f58",
@@ -92526,8 +92551,8 @@
     "headword_english": "Foretaste",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -92558,7 +92583,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_1d9c882fb504d35c",
@@ -95258,8 +95284,8 @@
     "headword_english": "Freeze",
     "pos": [
       {
-        "tag": "unknown",
-        "full": "Unknown"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -95336,8 +95362,8 @@
     "headword_english": "Frenzy",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -95368,7 +95394,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_8fd3b75800262f35",
@@ -96056,8 +96083,8 @@
     "headword_english": "Frolic",
     "pos": [
       {
-        "tag": "unknown",
-        "full": "Unknown"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -96257,8 +96284,8 @@
     "headword_english": "Frostbitten",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -96289,7 +96316,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adjective"
   },
   {
     "entry_id": "entry_cc8fe322e7c3abe8",
@@ -123063,8 +123091,8 @@
     "headword_english": "Approbation",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -123097,7 +123125,8 @@
         "ho chaela boka"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "entry_611c3c1e08a6a363",
@@ -126247,8 +126276,8 @@
     "headword_english": "Adoration",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -126302,7 +126331,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_A_011",
@@ -128248,8 +128278,8 @@
     "headword_english": "Against",
     "pos": [
       {
-        "tag": "preposition",
-        "full": "Preposition",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "prep."
       }
     ],
@@ -128309,7 +128339,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "preposition"
   },
   {
     "entry_id": "st_A_041",
@@ -246938,8 +246969,8 @@
     "headword_english": "Assault",
     "pos": [
       {
-        "tag": "unknown",
-        "full": "Unknown"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -247159,8 +247190,8 @@
     "headword_english": "Attack",
     "pos": [
       {
-        "tag": "unknown",
-        "full": "Unknown"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -249139,8 +249170,8 @@
     "headword_english": "Bark",
     "pos": [
       {
-        "tag": "unknown",
-        "full": "Unknown"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -253767,8 +253798,8 @@
     "headword_english": "Civilization",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -253801,7 +253832,8 @@
         "ho hlalefa"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_C_0b61bafb31",
@@ -254918,8 +254950,8 @@
     "headword_english": "Complicity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -254954,7 +254986,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_C_3aa3d49e1c",
@@ -255440,8 +255473,8 @@
     "headword_english": "Conformity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -255474,7 +255507,8 @@
         "ho bapa"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_C_76cf8a1d16",
@@ -256333,8 +256367,8 @@
     "headword_english": "Continuity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -256373,7 +256407,8 @@
         "ho se"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_C_b9e8887356",
@@ -256638,8 +256673,8 @@
     "headword_english": "Convenience",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -256672,7 +256707,8 @@
         "ho lokelang"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_C_c1f5722494",
@@ -259016,8 +259052,8 @@
     "headword_english": "Deafness",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -259052,7 +259088,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_D_b13cf6cf65",
@@ -259625,8 +259662,8 @@
     "headword_english": "Deficiency",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -259665,7 +259702,8 @@
         "ho se"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_D_57a615c0d0",
@@ -260117,8 +260155,8 @@
     "headword_english": "Dentition",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -260154,7 +260192,8 @@
         "ho tsoa"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_D_621488cf06",
@@ -261449,8 +261488,8 @@
     "headword_english": "Diffidence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -261489,7 +261528,8 @@
         "ho se"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_D_06196245a8",
@@ -262205,8 +262245,8 @@
     "headword_english": "Disproportion",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -262245,7 +262285,8 @@
         "ho se"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_D_87ac288705",
@@ -263181,8 +263222,8 @@
     "headword_english": "Diversity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -263221,7 +263262,8 @@
         "ho se"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_D_4af7aec4e2",
@@ -263808,8 +263850,8 @@
     "headword_english": "Doubtless",
     "pos": [
       {
-        "tag": "adverb",
-        "full": "Adverb"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -263848,7 +263890,8 @@
         "ho se"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adverb"
   },
   {
     "entry_id": "st_CAS_D_93a1a1234a",
@@ -265818,8 +265861,8 @@
     "headword_english": "Depression",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -265852,7 +265895,8 @@
         "ho tepella"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_D_c8f1ddb324",
@@ -268174,8 +268218,8 @@
     "headword_english": "Fit",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -268208,15 +268252,16 @@
         "e lokelang"
       ],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_F_1102c2f694",
     "headword_english": "Flexible",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -268247,7 +268292,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adjective"
   },
   {
     "entry_id": "st_CAS_F_9c209f08c7",
@@ -268740,8 +268786,8 @@
     "headword_english": "Gambol",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -268772,7 +268818,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_G_346c38af",
@@ -271676,8 +271723,8 @@
     "headword_english": "Gloss",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -271709,7 +271756,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_G_526b41be",
@@ -276418,8 +276466,8 @@
     "headword_english": "Hallucination",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -276451,7 +276499,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_H_c982d29d",
@@ -279998,8 +280047,8 @@
     "headword_english": "Headache",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -280031,7 +280080,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_H_7b66e782",
@@ -282232,8 +282282,8 @@
     "headword_english": "Helpless",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "adj."
       }
     ],
@@ -282265,15 +282315,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adjective"
   },
   {
     "entry_id": "st_CAS_H_368c7ffc",
     "headword_english": "Helplessness",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -282305,7 +282356,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_H_74e5c577",
@@ -282635,8 +282687,8 @@
     "headword_english": "Hence",
     "pos": [
       {
-        "tag": "adverb",
-        "full": "Adverb",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "adv."
       }
     ],
@@ -282668,15 +282720,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adverb"
   },
   {
     "entry_id": "st_CAS_P107_17990f78",
     "headword_english": "Henceforth",
     "pos": [
       {
-        "tag": "adverb",
-        "full": "Adverb",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "adv."
       }
     ],
@@ -282708,7 +282761,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adverb"
   },
   {
     "entry_id": "st_CAS_H_44b249da",
@@ -283285,8 +283339,8 @@
     "headword_english": "Hereto",
     "pos": [
       {
-        "tag": "adverb",
-        "full": "Adverb",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "adv."
       }
     ],
@@ -283320,15 +283374,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adverb"
   },
   {
     "entry_id": "st_CAS_H_9729d781",
     "headword_english": "Heretofore",
     "pos": [
       {
-        "tag": "adverb",
-        "full": "Adverb",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "adv."
       }
     ],
@@ -283360,7 +283415,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adverb"
   },
   {
     "entry_id": "st_CAS_H_a06c85d5",
@@ -284922,8 +284978,8 @@
     "headword_english": "Hitherto",
     "pos": [
       {
-        "tag": "adverb",
-        "full": "Adverb",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "adv."
       }
     ],
@@ -284955,7 +285011,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adverb"
   },
   {
     "entry_id": "st_CAS_P109_67c06a2f",
@@ -286938,8 +286995,8 @@
     "headword_english": "Horseback",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -286971,7 +287028,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_H_cb2a65f2",
@@ -289102,8 +289160,8 @@
     "headword_english": "Hunger",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -289135,7 +289193,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_H_50ba7958",
@@ -290520,8 +290579,8 @@
     "headword_english": "Ignorance",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -290553,7 +290612,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_0c13f32c",
@@ -291952,8 +292012,8 @@
     "headword_english": "Immobility",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -291985,7 +292045,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P115_48c24ce6",
@@ -292112,8 +292173,8 @@
     "headword_english": "Immortality",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -292145,7 +292206,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_cb081acc",
@@ -292192,8 +292254,8 @@
     "headword_english": "Immutability",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -292225,7 +292287,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_acb9a3e6",
@@ -292272,8 +292335,8 @@
     "headword_english": "Impartiality",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -292305,7 +292368,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_95234642",
@@ -292560,8 +292624,8 @@
     "headword_english": "Impatience",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -292593,7 +292657,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_3ae986e7",
@@ -292846,8 +292911,8 @@
     "headword_english": "Impenitence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -292879,7 +292944,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_1ca6a389",
@@ -293376,8 +293442,8 @@
     "headword_english": "Impertinence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -293409,7 +293475,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_c5f67fd9",
@@ -293836,8 +293903,8 @@
     "headword_english": "Impotency",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -293872,7 +293939,8 @@
     },
     "merged_from": [
       "st_CAS_I_3bb6bc1d"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_4ca69a6e",
@@ -294444,8 +294512,8 @@
     "headword_english": "Imprudence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -294477,7 +294545,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P117_dabb910c",
@@ -294524,8 +294593,8 @@
     "headword_english": "Impudence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -294557,7 +294626,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_e0ac228b",
@@ -294604,8 +294674,8 @@
     "headword_english": "Impunity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -294637,7 +294707,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_467efcca",
@@ -294724,8 +294795,8 @@
     "headword_english": "Inability",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -294757,15 +294828,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_8f4925f3",
     "headword_english": "Inaccuracy",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -294800,15 +294872,16 @@
     },
     "merged_from": [
       "st_CAS_I_91ce86c3"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_9ce4d272",
     "headword_english": "Inaction",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -294840,7 +294913,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P117_2d6d2d5a",
@@ -294887,8 +294961,8 @@
     "headword_english": "Inadvertence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -294920,15 +294994,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_59b1e4d6",
     "headword_english": "Inanition",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -294963,7 +295038,8 @@
     },
     "merged_from": [
       "st_CAS_I_43f140c2"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_a1e35f62",
@@ -295254,8 +295330,8 @@
     "headword_english": "Incertitude",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -295293,7 +295369,8 @@
     },
     "merged_from": [
       "st_CAS_I_b2eec219"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_ab8fc838",
@@ -295719,8 +295796,8 @@
     "headword_english": "Incompatibility",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -295752,7 +295829,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_175a2e5e",
@@ -297107,8 +297185,8 @@
     "headword_english": "Indestructibility",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -297140,7 +297218,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_31e4413c",
@@ -297229,8 +297308,8 @@
     "headword_english": "Indifference",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -297262,7 +297341,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_6fc7dc59",
@@ -297349,8 +297429,8 @@
     "headword_english": "Indigestion",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -297385,7 +297465,8 @@
     },
     "merged_from": [
       "st_CAS_I_677d2e3d"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P119_fc8c5fe7",
@@ -298487,8 +298568,8 @@
     "headword_english": "Inequality",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -298520,7 +298601,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_add4a34d",
@@ -298970,8 +299052,8 @@
     "headword_english": "Inexperience",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -299006,7 +299088,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_f9e1ba7e",
@@ -299377,8 +299460,8 @@
     "headword_english": "Infection",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -299413,7 +299496,8 @@
     },
     "merged_from": [
       "st_CAS_I_ada71bbf"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P121_9211770b",
@@ -300267,8 +300351,8 @@
     "headword_english": "Ingratitude",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -300300,15 +300384,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P121_bafbb75c",
     "headword_english": "Ingress",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -300340,15 +300425,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_5ec6c9c8",
     "headword_english": "Infidelity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -300380,7 +300466,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P121_5d699e59",
@@ -301007,8 +301094,8 @@
     "headword_english": "Injustice",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -301040,7 +301127,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_a1519061",
@@ -301453,8 +301541,8 @@
     "headword_english": "Innocence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -301486,7 +301574,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P122_b75e0934",
@@ -302505,8 +302594,8 @@
     "headword_english": "Insolence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -302538,7 +302627,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_3aa01686",
@@ -304600,8 +304690,8 @@
     "headword_english": "Interview",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -304633,7 +304723,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_0d5f8c49",
@@ -304888,8 +304979,8 @@
     "headword_english": "Intolerance",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -304926,7 +305017,8 @@
     },
     "merged_from": [
       "st_CAS_I_f9a7a06f"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_I_9e14bd44",
@@ -306957,8 +307049,8 @@
     "headword_english": "Irruption",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -306990,7 +307082,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P127_c702ed86",
@@ -310526,8 +310619,8 @@
     "headword_english": "Justice",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -310561,7 +310654,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_J_ee800ac3",
@@ -310891,8 +310985,8 @@
     "headword_english": "Keep",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -310926,7 +311020,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_K_ef8368fc",
@@ -314299,8 +314394,8 @@
     "headword_english": "Lap",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -314332,7 +314427,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P134_55ad6916",
@@ -314459,8 +314555,8 @@
     "headword_english": "Larceny",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -314494,7 +314590,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_L_89d69aca",
@@ -315721,8 +315818,8 @@
     "headword_english": "Laxity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -315757,7 +315854,8 @@
     },
     "merged_from": [
       "st_CAS_L_c8721f0b"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_L_ce6da98e",
@@ -316506,8 +316604,8 @@
     "headword_english": "Leanness",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -316539,7 +316637,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_L_d6f08093",
@@ -319448,8 +319547,8 @@
     "headword_english": "Ligature",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -319484,7 +319583,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_L_b1bf7d09",
@@ -322126,8 +322226,8 @@
     "headword_english": "Locomotion",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -322159,7 +322259,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_L_7ae7be62",
@@ -322775,8 +322876,8 @@
     "headword_english": "Longsightedness",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -322808,7 +322909,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_L_5d97afa7",
@@ -323879,8 +323981,8 @@
     "headword_english": "Lovingness",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -323912,7 +324014,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_L_2271c170",
@@ -334901,8 +335004,8 @@
     "headword_english": "Misanthropy",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -334934,7 +335037,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_M_b61e7e41",
@@ -335319,8 +335423,8 @@
     "headword_english": "Miserly",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "adj."
       }
     ],
@@ -335352,7 +335456,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adjective"
   },
   {
     "entry_id": "st_CAS_P154_ce71acfe",
@@ -336201,8 +336306,8 @@
     "headword_english": "Misstatement",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -336235,7 +336340,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_M_c2cbe8aa",
@@ -336416,8 +336522,8 @@
     "headword_english": "Mistrust",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -336449,7 +336555,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_M_b65d7d79",
@@ -338134,8 +338241,8 @@
     "headword_english": "Monotony",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -338167,7 +338274,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_M_0ec8e895",
@@ -338593,8 +338701,8 @@
     "headword_english": "Monogamy",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -338626,7 +338734,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_M_04a645fc",
@@ -340807,8 +340916,8 @@
     "headword_english": "Movement",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -340841,7 +340950,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_M_e588f046",
@@ -341697,8 +341807,8 @@
     "headword_english": "Munificence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -341730,7 +341840,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_M_96a7562f",
@@ -346334,8 +346445,8 @@
     "headword_english": "Nausea",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -346367,7 +346478,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_N_f4c4c881",
@@ -349784,8 +349896,8 @@
     "headword_english": "Nightmare",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -349817,7 +349929,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_N_945d230a",
@@ -350596,8 +350709,8 @@
     "headword_english": "Non-attendance",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -350632,15 +350745,16 @@
     },
     "merged_from": [
       "st_CAS_N_9a3840f7"
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P165_2b5a06b5",
     "headword_english": "Non compliance",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -350672,15 +350786,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_N_49f499aa",
     "headword_english": "None",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "adj."
       }
     ],
@@ -350712,15 +350827,16 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "adjective"
   },
   {
     "entry_id": "st_CAS_N_40967e95",
     "headword_english": "Nonentity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -350752,7 +350868,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_N_b418c439",
@@ -351145,8 +351262,8 @@
     "headword_english": "Nostalgia",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -351184,7 +351301,8 @@
         "printed": "yeoa",
         "modern": "jeoa"
       }
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_N_22678c35",
@@ -358231,8 +358349,8 @@
     "headword_english": "Omission",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -358264,7 +358382,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_O_97e9e819",
@@ -358313,8 +358432,8 @@
     "headword_english": "Omnipresence",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -358346,7 +358465,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_O_0ac92b38",
@@ -364179,8 +364299,8 @@
     "headword_english": "Pacification",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -364212,7 +364332,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P176_1c9a807c",
@@ -365737,8 +365858,8 @@
     "headword_english": "Palpitation",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -365770,7 +365891,8 @@
       "antonyms_en": [],
       "synonyms_st": [],
       "antonyms_st": []
-    }
+    },
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P177_e8f516ac",
@@ -366936,8 +367058,8 @@
     "headword_english": "Parity",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -366975,7 +367097,8 @@
         "printed": "tšuana",
         "modern": "tšoana"
       }
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P178_aec1448b",
@@ -367102,8 +367225,8 @@
     "headword_english": "Parole",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -367141,7 +367264,8 @@
         "printed": "ua",
         "modern": "oa"
       }
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P178_bede67d9",
@@ -368354,8 +368478,8 @@
     "headword_english": "Passion",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],
@@ -368393,7 +368517,8 @@
         "printed": "Yesu",
         "modern": "Jesu"
       }
-    ]
+    ],
+    "english_pos": "noun"
   },
   {
     "entry_id": "st_CAS_P179_0e42668b",
@@ -387705,8 +387830,8 @@
     "headword_english": "",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun",
+        "tag": "verb",
+        "full": "Verb",
         "source_tag": "n."
       }
     ],

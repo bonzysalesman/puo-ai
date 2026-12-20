@@ -35,6 +35,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from fix_jacottet_headwords import _set_headword  # noqa: E402
 from fix_paroz_pos import _item  # noqa: E402
+from mark_ho_verbs import mark  # noqa: E402
 
 DATA = "historical/mabille/mabille_batch_12_reread.tsv"
 PREFIX = "st_MAB_B12_"
@@ -108,6 +109,7 @@ def apply(lexicon, removed, rows):
         e["morphology"]["root"] = r["headword"]
         e["morphology"]["noun_class"] = "unknown"
         e["pos"] = pos_items(r["pos"])
+        mark(e)  # "Ho ja, n., food": "ho ..." is a verb
         s = e["senses"][0]
         s["definition_en"] = r["gloss"]
         terms = s.get("sesotho_term") or []

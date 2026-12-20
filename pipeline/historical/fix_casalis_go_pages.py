@@ -53,6 +53,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from fix_paroz_pos import _item  # noqa: E402
+from mark_ho_verbs import mark  # noqa: E402
 
 DATA = "historical/casalis/casalis_go_read.tsv"
 HELD = "historical/casalis/casalis_go_held.json"
@@ -303,6 +304,7 @@ def _fill(e, r):
     e["headword_english"] = r["english"]
     e["pos"] = pos_items(r["pos"])
     e["headword_sesotho"] = [{"orthographic": r["sesotho"]}]
+    mark(e)  # "ho ..." is a verb, whatever the English word is
     e["syllables"] = [r["sesotho"]]
     if e["pos"][0]["tag"] != "noun":
         e["morphology"]["noun_class"] = "unknown"

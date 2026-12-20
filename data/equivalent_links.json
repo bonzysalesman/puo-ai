@@ -105,6 +105,14 @@
     "ambiguous": false
   },
   {
+    "equivalent_id": "eq_8d96ebd027d0cdfe",
+    "lexical_entry_ids": [
+      "le_14fab1c3133d6cd2"
+    ],
+    "match": "stem",
+    "ambiguous": false
+  },
+  {
     "equivalent_id": "eq_8dbf167148556353",
     "lexical_entry_ids": [
       "le_64b032a019829729"
@@ -1406,6 +1414,14 @@
     "ambiguous": false
   },
   {
+    "equivalent_id": "eq_000ad2ef40e98131",
+    "lexical_entry_ids": [
+      "le_14fab1c3133d6cd2"
+    ],
+    "match": "stem",
+    "ambiguous": false
+  },
+  {
     "equivalent_id": "eq_67e72c3e1f7c4af3",
     "lexical_entry_ids": [
       "le_ab0429d47a81a49a"
@@ -1417,6 +1433,14 @@
     "equivalent_id": "eq_0e90aaad8f0c6d3e",
     "lexical_entry_ids": [
       "le_0f0ea1763809780e"
+    ],
+    "match": "stem",
+    "ambiguous": false
+  },
+  {
+    "equivalent_id": "eq_f2ca90996668909b",
+    "lexical_entry_ids": [
+      "le_14fab1c3133d6cd2"
     ],
     "match": "stem",
     "ambiguous": false
@@ -1697,6 +1721,14 @@
     "equivalent_id": "eq_370a1a31ebcbfcf6",
     "lexical_entry_ids": [
       "le_0f0ea1763809780e"
+    ],
+    "match": "word",
+    "ambiguous": false
+  },
+  {
+    "equivalent_id": "eq_bbb5d4e797a28b0f",
+    "lexical_entry_ids": [
+      "le_14fab1c3133d6cd2"
     ],
     "match": "word",
     "ambiguous": false
@@ -15489,6 +15521,38 @@
       "le_97b633572638b12c"
     ],
     "match": "word",
+    "ambiguous": false
+  },
+  {
+    "equivalent_id": "eq_c58c3d4bd608b7a7",
+    "lexical_entry_ids": [
+      "le_14fab1c3133d6cd2"
+    ],
+    "match": "stem",
+    "ambiguous": false
+  },
+  {
+    "equivalent_id": "eq_47afde25e6c2e35a",
+    "lexical_entry_ids": [
+      "le_14fab1c3133d6cd2"
+    ],
+    "match": "stem",
+    "ambiguous": false
+  },
+  {
+    "equivalent_id": "eq_55e0173ffd79f5aa",
+    "lexical_entry_ids": [
+      "le_14fab1c3133d6cd2"
+    ],
+    "match": "stem",
+    "ambiguous": false
+  },
+  {
+    "equivalent_id": "eq_a0676fdf1456dc3f",
+    "lexical_entry_ids": [
+      "le_14fab1c3133d6cd2"
+    ],
+    "match": "stem",
     "ambiguous": false
   },
   {

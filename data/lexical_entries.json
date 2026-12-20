@@ -26850,14 +26850,23 @@
     "record_ids": [
       "rec_st_E_03",
       "rec_st_JAC_99b01cfc",
+      "rec_st_MAB_B12_b2387cb3",
       "rec_st_PAR_0a926fc4"
     ],
     "source_ids": [
       "gemini_conversation",
       "jacottet_1906",
+      "mabille_sed",
       "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "Ho ja",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_MAB_B12_b2387cb3"
+        ]
+      },
       {
         "written": "ho ja",
         "spelling": "printed",
@@ -26877,11 +26886,13 @@
     "sense_ids": [
       "st_E_03.sense_1",
       "st_PAR_0a926fc4.st_PAR_0a926fc4_s1",
+      "st_MAB_B12_b2387cb3_s1",
       "st_JAC_99b01cfc_s1"
     ],
     "from_entries": [
       "st_E_03",
       "st_JAC_99b01cfc",
+      "st_MAB_B12_b2387cb3",
       "st_PAR_0a926fc4"
     ],
     "unconfirmed_sense_ids": [
@@ -30605,6 +30616,43 @@
     "from_entries": [
       "st_JAC_94a4690c",
       "st_PAR_c5431bcc"
+    ]
+  },
+  {
+    "lexical_entry_id": "le_14fab1c3133d6cd2",
+    "lemma": "-loantsa",
+    "lemma_key": "-loantsa",
+    "pos": "verb",
+    "status": "draft_unconfirmed",
+    "record_ids": [
+      "rec_st_A_040"
+    ],
+    "source_ids": [
+      "gemini_conversation"
+    ],
+    "forms": [
+      {
+        "written": "ho loantsa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_A_040"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_A_040.sense_1",
+      "st_A_040.sense_2",
+      "st_A_040.sense_3",
+      "st_A_040.sense_1_2"
+    ],
+    "from_entries": [
+      "st_A_040"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_A_040.sense_1",
+      "st_A_040.sense_2",
+      "st_A_040.sense_3",
+      "st_A_040.sense_1_2"
     ]
   },
   {
@@ -71438,7 +71486,8 @@
     "pos": "verb",
     "status": "draft_unconfirmed",
     "record_ids": [
-      "rec_st_G21_EX_04"
+      "rec_st_G21_EX_04",
+      "rec_st_G21_EX_06"
     ],
     "source_ids": [
       "gemini_conversation"
@@ -71448,17 +71497,21 @@
         "written": "ho fula ka seqha",
         "spelling": "printed",
         "record_ids": [
+          "rec_st_G21_EX_06",
           "rec_st_G21_EX_04"
         ]
       }
     ],
     "sense_ids": [
+      "st_G21_EX_06.measure_01",
       "st_G21_EX_04.measure_01"
     ],
     "from_entries": [
-      "st_G21_EX_04"
+      "st_G21_EX_04",
+      "st_G21_EX_06"
     ],
     "unconfirmed_sense_ids": [
+      "st_G21_EX_06.measure_01",
       "st_G21_EX_04.measure_01"
     ]
   },
@@ -76604,102 +76657,6 @@
     ],
     "from_entries": [
       "st_MAB_B12_ac9d8496"
-    ]
-  },
-  {
-    "lexical_entry_id": "le_21672d88f72caf64",
-    "lemma": "ho fula ka seqha",
-    "lemma_key": "ho fula ka seqha",
-    "pos": "adverb",
-    "status": "draft_unconfirmed",
-    "record_ids": [
-      "rec_st_G21_EX_06"
-    ],
-    "source_ids": [
-      "gemini_conversation"
-    ],
-    "forms": [
-      {
-        "written": "ho fula ka seqha",
-        "spelling": "printed",
-        "record_ids": [
-          "rec_st_G21_EX_06"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_G21_EX_06.measure_01"
-    ],
-    "from_entries": [
-      "st_G21_EX_06"
-    ],
-    "unconfirmed_sense_ids": [
-      "st_G21_EX_06.measure_01"
-    ]
-  },
-  {
-    "lexical_entry_id": "le_659d5f277bdd407a",
-    "lemma": "ho ja",
-    "lemma_key": "ho ja",
-    "pos": "noun",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_MAB_B12_b2387cb3"
-    ],
-    "source_ids": [
-      "mabille_sed"
-    ],
-    "forms": [
-      {
-        "written": "Ho ja",
-        "spelling": "printed",
-        "record_ids": [
-          "rec_st_MAB_B12_b2387cb3"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_MAB_B12_b2387cb3_s1"
-    ],
-    "from_entries": [
-      "st_MAB_B12_b2387cb3"
-    ]
-  },
-  {
-    "lexical_entry_id": "le_8564aac57eb1cee2",
-    "lemma": "ho loantsa",
-    "lemma_key": "ho loantsa",
-    "pos": "preposition",
-    "status": "draft_unconfirmed",
-    "record_ids": [
-      "rec_st_A_040"
-    ],
-    "source_ids": [
-      "gemini_conversation"
-    ],
-    "forms": [
-      {
-        "written": "ho loantsa",
-        "spelling": "printed",
-        "record_ids": [
-          "rec_st_A_040"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_A_040.sense_1",
-      "st_A_040.sense_2",
-      "st_A_040.sense_3",
-      "st_A_040.sense_1_2"
-    ],
-    "from_entries": [
-      "st_A_040"
-    ],
-    "unconfirmed_sense_ids": [
-      "st_A_040.sense_1",
-      "st_A_040.sense_2",
-      "st_A_040.sense_3",
-      "st_A_040.sense_1_2"
     ]
   },
   {
