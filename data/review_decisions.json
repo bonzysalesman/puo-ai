@@ -579,8 +579,13 @@
       "entry_id": "st_PAR_c408bf1e",
       "lemma": "hōba",
       "queue_reason": "homograph_assignment",
-      "decision": "undecided",
-      "reason": "Paroz's entry covers all three senses: that, because, after"
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_JAC_4273fe63",
+        "st_JAC_4c21ff73",
+        "st_JAC_c5e6429f"
+      ],
+      "reason": "one word with three meanings (that; because, for; after), as Paroz prints it; Jacottet lists each meaning separately"
     },
     {
       "entry_id": "st_PAR_5a8db5ea",

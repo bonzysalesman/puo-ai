@@ -77193,85 +77193,45 @@
     "pos": "conjunction",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_4273fe63"
+      "rec_st_JAC_4273fe63",
+      "rec_st_JAC_4c21ff73",
+      "rec_st_JAC_c5e6429f",
+      "rec_st_PAR_c408bf1e"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
         "written": "hoba",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_JAC_4273fe63"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_JAC_4273fe63.st_JAC_4273fe63_s1"
-    ],
-    "from_entries": [
-      "st_JAC_4273fe63"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_53eee084436f976b",
-    "lemma": "hoba",
-    "lemma_key": "hoba",
-    "pos": "conjunction",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_JAC_4c21ff73"
-    ],
-    "source_ids": [
-      "jacottet_1906"
-    ],
-    "forms": [
-      {
-        "written": "hoba",
-        "spelling": "printed",
-        "record_ids": [
-          "rec_st_JAC_4c21ff73"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_JAC_4c21ff73_s1"
-    ],
-    "from_entries": [
-      "st_JAC_4c21ff73"
-    ],
-    "homograph": 2
-  },
-  {
-    "lexical_entry_id": "le_409435d89785d12c",
-    "lemma": "hoba",
-    "lemma_key": "hoba",
-    "pos": "conjunction",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_JAC_c5e6429f"
-    ],
-    "source_ids": [
-      "jacottet_1906"
-    ],
-    "forms": [
-      {
-        "written": "hoba",
-        "spelling": "printed",
-        "record_ids": [
+          "rec_st_JAC_4273fe63",
+          "rec_st_JAC_4c21ff73",
           "rec_st_JAC_c5e6429f"
         ]
+      },
+      {
+        "written": "hōba",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_c408bf1e"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_c5e6429f_s1"
+      "st_JAC_4273fe63.st_JAC_4273fe63_s1",
+      "st_JAC_4c21ff73_s1",
+      "st_JAC_c5e6429f_s1",
+      "st_PAR_c408bf1e.st_PAR_c408bf1e_s1"
     ],
     "from_entries": [
-      "st_JAC_c5e6429f"
-    ],
-    "homograph": 3
+      "st_JAC_4273fe63",
+      "st_JAC_4c21ff73",
+      "st_JAC_c5e6429f",
+      "st_PAR_c408bf1e"
+    ]
   },
   {
     "lexical_entry_id": "le_15a52496bbb6369e",
