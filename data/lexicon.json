@@ -102005,7 +102005,7 @@
           "rua"
         ],
         "gloss_source": "Sesotho reader, 20 Dec 2026",
-        "example": "ho rua tsebo"
+        "example_sesotho": "ho rua tsebo"
       },
       {
         "sense_id": "st_LEV20_02.reader_3",
@@ -102014,7 +102014,7 @@
           "rua"
         ],
         "gloss_source": "Sesotho reader, 20 Dec 2026",
-        "example": "ho rua liphoofolo"
+        "example_sesotho": "ho rua liphoofolo"
       },
       {
         "sense_id": "st_LEV20_02.prop_01",
@@ -411054,7 +411054,8 @@
           "hobane"
         ],
         "gloss_source": "Sesotho reader, 20 Dec 2026",
-        "example": "ke tseba hobane"
+        "example": "I know that",
+        "example_sesotho": "ke tseba hobane"
       }
     ],
     "thesaurus": {
@@ -411089,11 +411090,91 @@
     "senses": [
       {
         "sense_id": "st_RDR_pheha.reader_1",
-        "definition_en": "to boil (food), as a way of cooking",
+        "definition_en": "to cook (boiling is one way of cooking)",
         "sesotho_term": [
           "ho pheha"
         ],
         "gloss_source": "Sesotho reader, 20 Dec 2026"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_RDR_phehela",
+    "headword_english": "Kitchen",
+    "pos": [
+      {
+        "tag": "noun",
+        "full": "Noun"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ntlo ea ho phehela"
+      }
+    ],
+    "syllables": [
+      "ntlo ea ho phehela"
+    ],
+    "morphology": {
+      "root": "ntlo ea ho phehela",
+      "derivation": "Given by a Sesotho reader",
+      "noun_class": "unknown"
+    },
+    "senses": [
+      {
+        "sense_id": "st_RDR_phehela.reader_1",
+        "definition_en": "kitchen; a house for cooking in",
+        "sesotho_term": [
+          "ntlo ea ho phehela"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      }
+    ],
+    "thesaurus": {
+      "synonyms_en": [],
+      "antonyms_en": [],
+      "synonyms_st": [],
+      "antonyms_st": []
+    }
+  },
+  {
+    "entry_id": "st_RDR_belisa",
+    "headword_english": "Boil",
+    "pos": [
+      {
+        "tag": "verb",
+        "full": "Verb"
+      }
+    ],
+    "headword_sesotho": [
+      {
+        "orthographic": "ho belisa"
+      }
+    ],
+    "syllables": [
+      "ho belisa"
+    ],
+    "morphology": {
+      "root": "belisa",
+      "derivation": "Given by a Sesotho reader",
+      "noun_class": "15"
+    },
+    "senses": [
+      {
+        "sense_id": "st_RDR_belisa.reader_1",
+        "definition_en": "to boil (something), to put to boil",
+        "sesotho_term": [
+          "ho belisa"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026",
+        "example": "Boil the potatoes so that we can eat.",
+        "example_sesotho": "Belisa litapole re je."
       }
     ],
     "thesaurus": {

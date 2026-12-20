@@ -34,7 +34,7 @@ def load_decisions(path=DECISIONS):
         if line and not line.startswith("#"):
             eid, word, pos, english, meanings = line.split("\t")
             rows.append({"entry_id": eid, "word": word, "pos": pos, "english": english,
-                         "meanings": [m.partition(" = ")[::2] for m in meanings.split("|") if m]})
+                         "meanings": [(m.split(" = ") + ["", ""])[:3] for m in meanings.split("|") if m]})
     return rows
 
 
@@ -45,11 +45,13 @@ def _plain(word):
 
 def _senses(row):
     out = []
-    for i, (meaning, example) in enumerate(row["meanings"], start=1):
+    for i, (meaning, sesotho, english) in enumerate(row["meanings"], start=1):
         sense = {"sense_id": f"{row['entry_id']}.reader_{i}", "definition_en": meaning,
                  "sesotho_term": [row["word"]], "gloss_source": CITATION}
-        if example:
-            sense["example"] = example
+        if english:
+            sense["example"] = english
+        if sesotho:
+            sense["example_sesotho"] = sesotho
         out.append(sense)
     return out
 

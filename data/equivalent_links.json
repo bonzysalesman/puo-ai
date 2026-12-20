@@ -16323,6 +16323,14 @@
     "ambiguous": false
   },
   {
+    "equivalent_id": "eq_ce1cdc2e2cb1d631",
+    "lexical_entry_ids": [
+      "le_58c483061dd306b7"
+    ],
+    "match": "stem",
+    "ambiguous": false
+  },
+  {
     "equivalent_id": "eq_49e7e3b7c35fa134",
     "lexical_entry_ids": [
       "le_02cb2b3209a3e8f5"
@@ -27252,6 +27260,14 @@
     "equivalent_id": "eq_503b4e3b79cfec4d",
     "lexical_entry_ids": [
       "le_97db2820ea3ff764"
+    ],
+    "match": "stem",
+    "ambiguous": false
+  },
+  {
+    "equivalent_id": "eq_9fb55d4b48d67748",
+    "lexical_entry_ids": [
+      "le_58c483061dd306b7"
     ],
     "match": "stem",
     "ambiguous": false

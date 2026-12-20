@@ -1,4 +1,4 @@
-# entry_id	word	part of speech	English heading (blank: keep)	meanings given by the Sesotho reader (| between, = before an example)
+# entry_id	word	part of speech	English heading (blank: keep)	meanings given by the Sesotho reader (| between, = before a Sesotho example, and = again before its English)
 st_MED_03	araba	verb		
 st_G35_EX_03	beleha	verb		
 st_G3_002	bohlale	noun	Wisdom / Cunning	
@@ -41,5 +41,7 @@ st_RDR_qella	ho qella	verb		to ask on behalf of someone else, to intercede for
 st_G28_EX_05	tšabeha	verb		to inspire fear, to be fearsome
 st_G28_EX_04	tšabeha	verb		
 st_RDR_hoba	ho hoba	verb		to simmer, to bring to a boil
-st_RDR_hobane	hobane	conjunction		because, due to|that = ke tseba hobane
-st_RDR_pheha	ho pheha	verb	Boil	to boil (food), as a way of cooking
+st_RDR_hobane	hobane	conjunction		because, due to|that = ke tseba hobane = I know that
+st_RDR_pheha	ho pheha	verb	Boil	to cook (boiling is one way of cooking)
+st_RDR_phehela	ntlo ea ho phehela	noun	Kitchen	kitchen; a house for cooking in
+st_RDR_belisa	ho belisa	verb	Boil	to boil (something), to put to boil = Belisa litapole re je. = Boil the potatoes so that we can eat.

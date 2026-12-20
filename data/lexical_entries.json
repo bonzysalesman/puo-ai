@@ -4301,6 +4301,34 @@
     ]
   },
   {
+    "lexical_entry_id": "le_58c483061dd306b7",
+    "lemma": "-belisa",
+    "lemma_key": "-belisa",
+    "pos": "verb",
+    "status": "attested",
+    "record_ids": [
+      "rec_st_RDR_belisa"
+    ],
+    "source_ids": [
+      "sesotho_reader"
+    ],
+    "forms": [
+      {
+        "written": "ho belisa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_RDR_belisa"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_RDR_belisa.reader_1"
+    ],
+    "from_entries": [
+      "st_RDR_belisa"
+    ]
+  },
+  {
     "lexical_entry_id": "le_cf288d6b96803225",
     "lemma": "-bentša",
     "lemma_key": "-bentša",
@@ -100427,6 +100455,34 @@
     "from_entries": [
       "st_JAC_01e48dbd",
       "st_PAR_0c3ff5fc"
+    ]
+  },
+  {
+    "lexical_entry_id": "le_fac06b777037d90c",
+    "lemma": "ntlo ea ho phehela",
+    "lemma_key": "ntlo ea ho phehela",
+    "pos": "noun",
+    "status": "attested",
+    "record_ids": [
+      "rec_st_RDR_phehela"
+    ],
+    "source_ids": [
+      "sesotho_reader"
+    ],
+    "forms": [
+      {
+        "written": "ntlo ea ho phehela",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_RDR_phehela"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_RDR_phehela.reader_1"
+    ],
+    "from_entries": [
+      "st_RDR_phehela"
     ]
   },
   {

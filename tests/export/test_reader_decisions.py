@@ -19,7 +19,7 @@ def _draft(word="rua"):
 
 
 ROW = {"entry_id": "st_LEV20_02", "word": "rua", "pos": "verb", "english": "",
-       "meanings": [("to inherit", ""), ("to raise animals", "ho rua liphoofolo")]}
+       "meanings": [("to inherit", "", ""), ("to raise animals", "ho rua liphoofolo", "")]}
 
 
 class ReaderDecisionTests(unittest.TestCase):
@@ -30,7 +30,8 @@ class ReaderDecisionTests(unittest.TestCase):
         self.assertEqual((e["pos"][0]["tag"], e["morphology"]["noun_class"]), ("verb", "unknown"))
         self.assertEqual([s["definition_en"] for s in e["senses"]],
                          ["to inherit", "to raise animals", "To take ownership."])
-        self.assertEqual(e["senses"][1]["example"], "ho rua liphoofolo")
+        self.assertEqual(e["senses"][1]["example_sesotho"], "ho rua liphoofolo")
+        self.assertNotIn("example", e["senses"][1])
         self.assertEqual(rd.apply(lex, [ROW]), [])
 
     def test_reader_and_model_meanings_have_separate_records(self):

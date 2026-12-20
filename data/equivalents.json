@@ -181848,5 +181848,34 @@
     "position": 0,
     "origin": "sesotho_term",
     "stem_hint": "-pheha"
+  },
+  {
+    "equivalent_id": "eq_8a044c0048f0651f",
+    "record_id": "rec_st_RDR_phehela",
+    "entry_id": "st_RDR_phehela",
+    "sense_id": "st_RDR_phehela.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "Kitchen"
+    ],
+    "st_text": "ntlo ea ho phehela",
+    "st_kind": "phrase",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_9fb55d4b48d67748",
+    "record_id": "rec_st_RDR_belisa",
+    "entry_id": "st_RDR_belisa",
+    "sense_id": "st_RDR_belisa.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "Boil"
+    ],
+    "st_text": "ho belisa",
+    "st_kind": "infinitive",
+    "position": 0,
+    "origin": "sesotho_term",
+    "stem_hint": "-belisa"
   }
 ]
