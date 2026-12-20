@@ -2436,12 +2436,21 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_b070ab4a"
+      "rec_st_JAC_b070ab4a",
+      "rec_st_PAR_97c3f496"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "ba",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_97c3f496"
+        ]
+      },
       {
         "written": "ho ba",
         "spelling": "printed",
@@ -2451,10 +2460,12 @@
       }
     ],
     "sense_ids": [
-      "st_JAC_b070ab4a.st_JAC_b070ab4a_s1"
+      "st_JAC_b070ab4a.st_JAC_b070ab4a_s1",
+      "st_PAR_97c3f496.st_PAR_97c3f496_s1"
     ],
     "from_entries": [
-      "st_JAC_b070ab4a"
+      "st_JAC_b070ab4a",
+      "st_PAR_97c3f496"
     ],
     "homograph": 1
   },
@@ -2465,12 +2476,21 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_d5e5772c"
+      "rec_st_JAC_d5e5772c",
+      "rec_st_PAR_3fc9b9e3"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "ba",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_3fc9b9e3"
+        ]
+      },
       {
         "written": "ho ba",
         "spelling": "printed",
@@ -2480,10 +2500,12 @@
       }
     ],
     "sense_ids": [
-      "st_JAC_d5e5772c_s1"
+      "st_JAC_d5e5772c_s1",
+      "st_PAR_3fc9b9e3.st_PAR_3fc9b9e3_s1"
     ],
     "from_entries": [
-      "st_JAC_d5e5772c"
+      "st_JAC_d5e5772c",
+      "st_PAR_3fc9b9e3"
     ],
     "homograph": 2
   },
@@ -4016,56 +4038,52 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_DEMO_f76c8270"
+      "rec_st_JAC_71694ca2",
+      "rec_st_MAB_DEMO_f76c8270",
+      "rec_st_MAB_OCR_B69_31588b60",
+      "rec_st_PAR_d221bdba"
     ],
     "source_ids": [
-      "mabille_sed"
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
         "written": "Bela",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_MAB_DEMO_f76c8270"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_MAB_DEMO_f76c8270.st_MAB_DEMO_f76c8270_s1"
-    ],
-    "from_entries": [
-      "st_MAB_DEMO_f76c8270"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_5bd4e0fe44b2d9da",
-    "lemma": "-bela",
-    "lemma_key": "-bela",
-    "pos": "verb",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_MAB_OCR_B69_31588b60"
-    ],
-    "source_ids": [
-      "mabille_sed"
-    ],
-    "forms": [
-      {
-        "written": "Bela",
-        "spelling": "printed",
-        "record_ids": [
+          "rec_st_MAB_DEMO_f76c8270",
           "rec_st_MAB_OCR_B69_31588b60"
         ]
+      },
+      {
+        "written": "bēla",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_d221bdba"
+        ]
+      },
+      {
+        "written": "ho bela",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_71694ca2"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_OCR_B69_31588b60.st_MAB_OCR_B69_31588b60_s1"
+      "st_MAB_DEMO_f76c8270.st_MAB_DEMO_f76c8270_s1",
+      "st_MAB_OCR_B69_31588b60.st_MAB_OCR_B69_31588b60_s1",
+      "st_JAC_71694ca2_s1",
+      "st_PAR_d221bdba.st_PAR_d221bdba_s1"
     ],
     "from_entries": [
-      "st_MAB_OCR_B69_31588b60"
-    ],
-    "homograph": 2
+      "st_JAC_71694ca2",
+      "st_MAB_DEMO_f76c8270",
+      "st_MAB_OCR_B69_31588b60",
+      "st_PAR_d221bdba"
+    ]
   },
   {
     "lexical_entry_id": "le_9b2a03c855914cba",
@@ -4657,10 +4675,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_DEMO_23c506a5"
+      "rec_st_MAB_DEMO_23c506a5",
+      "rec_st_PAR_3e18233a"
     ],
     "source_ids": [
-      "mabille_sed"
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -4669,13 +4689,22 @@
         "record_ids": [
           "rec_st_MAB_DEMO_23c506a5"
         ]
+      },
+      {
+        "written": "bēta",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_3e18233a"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_DEMO_23c506a5.st_MAB_DEMO_23c506a5_s1"
+      "st_MAB_DEMO_23c506a5.st_MAB_DEMO_23c506a5_s1",
+      "st_PAR_3e18233a.st_PAR_3e18233a_s1"
     ],
     "from_entries": [
-      "st_MAB_DEMO_23c506a5"
+      "st_MAB_DEMO_23c506a5",
+      "st_PAR_3e18233a"
     ],
     "homograph": 1
   },
@@ -4744,10 +4773,17 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_DEMO_24aefb98"
+      "rec_st_EX34_01",
+      "rec_st_JAC_bac1cb69",
+      "rec_st_MAB_DEMO_24aefb98",
+      "rec_st_MAB_OCR_B69_4c924e67",
+      "rec_st_PAR_74db82d7"
     ],
     "source_ids": [
-      "mabille_sed"
+      "gemini_conversation",
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -4756,44 +4792,47 @@
         "record_ids": [
           "rec_st_MAB_DEMO_24aefb98"
         ]
-      }
-    ],
-    "sense_ids": [
-      "st_MAB_DEMO_24aefb98.st_MAB_DEMO_24aefb98_s1"
-    ],
-    "from_entries": [
-      "st_MAB_DEMO_24aefb98"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_bb28f7f365b1fd21",
-    "lemma": "-betla",
-    "lemma_key": "-betla",
-    "pos": "verb",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_MAB_OCR_B69_4c924e67"
-    ],
-    "source_ids": [
-      "mabille_sed"
-    ],
-    "forms": [
+      },
       {
         "written": "Bétla",
         "spelling": "printed",
         "record_ids": [
           "rec_st_MAB_OCR_B69_4c924e67"
         ]
+      },
+      {
+        "written": "bètla",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_74db82d7"
+        ]
+      },
+      {
+        "written": "ho betla",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_EX34_01",
+          "rec_st_JAC_bac1cb69"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_OCR_B69_4c924e67.st_MAB_OCR_B69_4c924e67_s1"
+      "st_MAB_DEMO_24aefb98.st_MAB_DEMO_24aefb98_s1",
+      "st_MAB_OCR_B69_4c924e67.st_MAB_OCR_B69_4c924e67_s1",
+      "st_EX34_01.proc_01",
+      "st_JAC_bac1cb69.st_JAC_bac1cb69_s1",
+      "st_PAR_74db82d7.st_PAR_74db82d7_s1"
     ],
     "from_entries": [
-      "st_MAB_OCR_B69_4c924e67"
+      "st_EX34_01",
+      "st_JAC_bac1cb69",
+      "st_MAB_DEMO_24aefb98",
+      "st_MAB_OCR_B69_4c924e67",
+      "st_PAR_74db82d7"
     ],
-    "homograph": 2
+    "unconfirmed_sense_ids": [
+      "st_EX34_01.proc_01"
+    ]
   },
   {
     "lexical_entry_id": "le_33f5ba9aa868019f",
@@ -7474,12 +7513,30 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_635d5061"
+      "rec_st_JAC_635d5061",
+      "rec_st_MAB_B6_cf412509",
+      "rec_st_PAR_47493290"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "Bua",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_MAB_B6_cf412509"
+        ]
+      },
+      {
+        "written": "bua",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_47493290"
+        ]
+      },
       {
         "written": "ho bua",
         "spelling": "printed",
@@ -7489,10 +7546,14 @@
       }
     ],
     "sense_ids": [
-      "st_JAC_635d5061_s1"
+      "st_JAC_635d5061_s1",
+      "st_MAB_B6_cf412509_s1",
+      "st_PAR_47493290.st_PAR_47493290_s1"
     ],
     "from_entries": [
-      "st_JAC_635d5061"
+      "st_JAC_635d5061",
+      "st_MAB_B6_cf412509",
+      "st_PAR_47493290"
     ],
     "homograph": 1
   },
@@ -7503,12 +7564,30 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_b329f889"
+      "rec_st_JAC_b329f889",
+      "rec_st_MAB_B6_d7641326",
+      "rec_st_PAR_5cdb9b48"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "Bua",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_MAB_B6_d7641326"
+        ]
+      },
+      {
+        "written": "bua",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_5cdb9b48"
+        ]
+      },
       {
         "written": "ho bua",
         "spelling": "printed",
@@ -7518,10 +7597,14 @@
       }
     ],
     "sense_ids": [
-      "st_JAC_b329f889.st_JAC_b329f889_s1"
+      "st_JAC_b329f889.st_JAC_b329f889_s1",
+      "st_MAB_B6_d7641326_s1",
+      "st_PAR_5cdb9b48.st_PAR_5cdb9b48_s1"
     ],
     "from_entries": [
-      "st_JAC_b329f889"
+      "st_JAC_b329f889",
+      "st_MAB_B6_d7641326",
+      "st_PAR_5cdb9b48"
     ],
     "homograph": 2
   },
@@ -7655,10 +7738,16 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_B6_294c16f5"
+      "rec_st_G3_003",
+      "rec_st_JAC_f9f0bb0e",
+      "rec_st_MAB_B6_294c16f5",
+      "rec_st_PAR_8d309a60"
     ],
     "source_ids": [
-      "mabille_sed"
+      "gemini_conversation",
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -7667,13 +7756,37 @@
         "record_ids": [
           "rec_st_MAB_B6_294c16f5"
         ]
+      },
+      {
+        "written": "bula",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G3_003",
+          "rec_st_PAR_8d309a60"
+        ]
+      },
+      {
+        "written": "ho bula",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_f9f0bb0e"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_B6_294c16f5_s1"
+      "st_MAB_B6_294c16f5_s1",
+      "st_G3_003.sense_1",
+      "st_JAC_f9f0bb0e.st_JAC_f9f0bb0e_s1",
+      "st_PAR_8d309a60.st_PAR_8d309a60_s1"
     ],
     "from_entries": [
-      "st_MAB_B6_294c16f5"
+      "st_G3_003",
+      "st_JAC_f9f0bb0e",
+      "st_MAB_B6_294c16f5",
+      "st_PAR_8d309a60"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G3_003.sense_1"
     ],
     "homograph": 1
   },
@@ -7860,12 +7973,35 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_8d25d683"
+      "rec_st_G10_006",
+      "rec_st_G1_014",
+      "rec_st_JAC_8d25d683",
+      "rec_st_MAB_B6_2c8575d6",
+      "rec_st_PAR_2ed3f1bd"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "gemini_conversation",
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "Busa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_MAB_B6_2c8575d6"
+        ]
+      },
+      {
+        "written": "busa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G10_006",
+          "rec_st_G1_014",
+          "rec_st_PAR_2ed3f1bd"
+        ]
+      },
       {
         "written": "ho busa",
         "spelling": "printed",
@@ -7875,10 +8011,22 @@
       }
     ],
     "sense_ids": [
-      "st_JAC_8d25d683.st_JAC_8d25d683_s1"
+      "st_JAC_8d25d683.st_JAC_8d25d683_s1",
+      "st_G10_006.sense_1",
+      "st_G1_014.sense_1",
+      "st_MAB_B6_2c8575d6_s1",
+      "st_PAR_2ed3f1bd.st_PAR_2ed3f1bd_s1"
     ],
     "from_entries": [
-      "st_JAC_8d25d683"
+      "st_G10_006",
+      "st_G1_014",
+      "st_JAC_8d25d683",
+      "st_MAB_B6_2c8575d6",
+      "st_PAR_2ed3f1bd"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G10_006.sense_1",
+      "st_G1_014.sense_1"
     ],
     "homograph": 1
   },
@@ -7889,12 +8037,30 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_96ce416a"
+      "rec_st_JAC_96ce416a",
+      "rec_st_MAB_B6_eaa8b010",
+      "rec_st_PAR_a33b8b32"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "Busa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_MAB_B6_eaa8b010"
+        ]
+      },
+      {
+        "written": "busa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_a33b8b32"
+        ]
+      },
       {
         "written": "ho busa",
         "spelling": "printed",
@@ -7904,10 +8070,14 @@
       }
     ],
     "sense_ids": [
-      "st_JAC_96ce416a_s1"
+      "st_JAC_96ce416a_s1",
+      "st_MAB_B6_eaa8b010_s1",
+      "st_PAR_a33b8b32.st_PAR_a33b8b32_s1"
     ],
     "from_entries": [
-      "st_JAC_96ce416a"
+      "st_JAC_96ce416a",
+      "st_MAB_B6_eaa8b010",
+      "st_PAR_a33b8b32"
     ],
     "homograph": 2
   },
@@ -8099,10 +8269,14 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_P66_bd935aa1"
+      "rec_st_JAC_ede3a7a8",
+      "rec_st_MAB_P66_bd935aa1",
+      "rec_st_PAR_5b1823d9"
     ],
     "source_ids": [
-      "mabille_sed"
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -8111,13 +8285,31 @@
         "record_ids": [
           "rec_st_MAB_P66_bd935aa1"
         ]
+      },
+      {
+        "written": "cha",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_5b1823d9"
+        ]
+      },
+      {
+        "written": "ho cha",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_ede3a7a8"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_P66_bd935aa1_s1"
+      "st_MAB_P66_bd935aa1_s1",
+      "st_JAC_ede3a7a8.st_JAC_ede3a7a8_s1",
+      "st_PAR_5b1823d9.st_PAR_5b1823d9_s1"
     ],
     "from_entries": [
-      "st_MAB_P66_bd935aa1"
+      "st_JAC_ede3a7a8",
+      "st_MAB_P66_bd935aa1",
+      "st_PAR_5b1823d9"
     ],
     "homograph": 1
   },
@@ -15406,10 +15598,14 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_B10_98d4d8c2"
+      "rec_st_JAC_cf49bdf2",
+      "rec_st_MAB_B10_98d4d8c2",
+      "rec_st_PAR_86e45c37"
     ],
     "source_ids": [
-      "mabille_sed"
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -15418,13 +15614,31 @@
         "record_ids": [
           "rec_st_MAB_B10_98d4d8c2"
         ]
+      },
+      {
+        "written": "fōfa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_86e45c37"
+        ]
+      },
+      {
+        "written": "ho fofa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_cf49bdf2"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_B10_98d4d8c2_s1"
+      "st_MAB_B10_98d4d8c2_s1",
+      "st_JAC_cf49bdf2.st_JAC_cf49bdf2_s1",
+      "st_PAR_86e45c37.st_PAR_86e45c37_s1"
     ],
     "from_entries": [
-      "st_MAB_B10_98d4d8c2"
+      "st_JAC_cf49bdf2",
+      "st_MAB_B10_98d4d8c2",
+      "st_PAR_86e45c37"
     ],
     "homograph": 1
   },
@@ -22596,12 +22810,21 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_0f0f7ab1"
+      "rec_st_JAC_0f0f7ab1",
+      "rec_st_PAR_e70f0a12"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "hlòla",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_e70f0a12"
+        ]
+      },
       {
         "written": "ho hlola",
         "spelling": "printed",
@@ -22611,10 +22834,12 @@
       }
     ],
     "sense_ids": [
-      "st_JAC_0f0f7ab1.st_JAC_0f0f7ab1_s1"
+      "st_JAC_0f0f7ab1.st_JAC_0f0f7ab1_s1",
+      "st_PAR_e70f0a12.st_PAR_e70f0a12_s1"
     ],
     "from_entries": [
-      "st_JAC_0f0f7ab1"
+      "st_JAC_0f0f7ab1",
+      "st_PAR_e70f0a12"
     ],
     "homograph": 1
   },
@@ -22625,12 +22850,24 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_9d1d70a2"
+      "rec_st_G32_EX_05",
+      "rec_st_JAC_9d1d70a2",
+      "rec_st_PAR_a603bfad"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "gemini_conversation",
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "hlōla",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G32_EX_05",
+          "rec_st_PAR_a603bfad"
+        ]
+      },
       {
         "written": "ho hlôla",
         "spelling": "printed",
@@ -22640,10 +22877,17 @@
       }
     ],
     "sense_ids": [
-      "st_JAC_9d1d70a2_s1"
+      "st_JAC_9d1d70a2_s1",
+      "st_G32_EX_05.act_02",
+      "st_PAR_a603bfad.st_PAR_a603bfad_s1"
     ],
     "from_entries": [
-      "st_JAC_9d1d70a2"
+      "st_G32_EX_05",
+      "st_JAC_9d1d70a2",
+      "st_PAR_a603bfad"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G32_EX_05.act_02"
     ],
     "homograph": 2
   },
@@ -24314,10 +24558,14 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_B12_875442d7"
+      "rec_st_JAC_d0c9e74c",
+      "rec_st_MAB_B12_875442d7",
+      "rec_st_PAR_12efbbb8"
     ],
     "source_ids": [
-      "mabille_sed"
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -24326,13 +24574,31 @@
         "record_ids": [
           "rec_st_MAB_B12_875442d7"
         ]
+      },
+      {
+        "written": "ho hoeba",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_d0c9e74c"
+        ]
+      },
+      {
+        "written": "hŏèba",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_12efbbb8"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_B12_875442d7_s1"
+      "st_MAB_B12_875442d7_s1",
+      "st_JAC_d0c9e74c.st_JAC_d0c9e74c_s1",
+      "st_PAR_12efbbb8.st_PAR_12efbbb8_s1"
     ],
     "from_entries": [
-      "st_MAB_B12_875442d7"
+      "st_JAC_d0c9e74c",
+      "st_MAB_B12_875442d7",
+      "st_PAR_12efbbb8"
     ],
     "homograph": 1
   },
@@ -26564,56 +26830,41 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_163c4d16"
+      "rec_st_JAC_163c4d16",
+      "rec_st_JAC_87d53e4d",
+      "rec_st_PAR_27c9062c"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
         "written": "ho isa",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_JAC_163c4d16"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_JAC_163c4d16.st_JAC_163c4d16_s1"
-    ],
-    "from_entries": [
-      "st_JAC_163c4d16"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_9cbc17badf192e73",
-    "lemma": "-isa",
-    "lemma_key": "-isa",
-    "pos": "verb",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_JAC_87d53e4d"
-    ],
-    "source_ids": [
-      "jacottet_1906"
-    ],
-    "forms": [
-      {
-        "written": "ho isa",
-        "spelling": "printed",
-        "record_ids": [
+          "rec_st_JAC_163c4d16",
           "rec_st_JAC_87d53e4d"
         ]
+      },
+      {
+        "written": "isa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_27c9062c"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_87d53e4d_s1"
+      "st_JAC_163c4d16.st_JAC_163c4d16_s1",
+      "st_JAC_87d53e4d_s1",
+      "st_PAR_27c9062c.st_PAR_27c9062c_s1"
     ],
     "from_entries": [
-      "st_JAC_87d53e4d"
-    ],
-    "homograph": 2
+      "st_JAC_163c4d16",
+      "st_JAC_87d53e4d",
+      "st_PAR_27c9062c"
+    ]
   },
   {
     "lexical_entry_id": "le_20436477f5a9fdd8",
@@ -26650,56 +26901,41 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_23643b55"
+      "rec_st_JAC_23643b55",
+      "rec_st_JAC_fe084f23",
+      "rec_st_PAR_02d58952"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
         "written": "ho ithuta",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_JAC_23643b55"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_JAC_23643b55_s1"
-    ],
-    "from_entries": [
-      "st_JAC_23643b55"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_fd3ca52ce1fa7e71",
-    "lemma": "-ithuta",
-    "lemma_key": "-ithuta",
-    "pos": "verb",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_JAC_fe084f23"
-    ],
-    "source_ids": [
-      "jacottet_1906"
-    ],
-    "forms": [
-      {
-        "written": "ho ithuta",
-        "spelling": "printed",
-        "record_ids": [
+          "rec_st_JAC_23643b55",
           "rec_st_JAC_fe084f23"
         ]
+      },
+      {
+        "written": "ithuta",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_02d58952"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_fe084f23.st_JAC_fe084f23_s1"
+      "st_JAC_23643b55_s1",
+      "st_JAC_fe084f23.st_JAC_fe084f23_s1",
+      "st_PAR_02d58952.st_PAR_02d58952_s1"
     ],
     "from_entries": [
-      "st_JAC_fe084f23"
-    ],
-    "homograph": 2
+      "st_JAC_23643b55",
+      "st_JAC_fe084f23",
+      "st_PAR_02d58952"
+    ]
   },
   {
     "lexical_entry_id": "le_b6d60664a1d70d2e",
@@ -30317,10 +30553,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_ab5433f7"
+      "rec_st_JAC_ab5433f7",
+      "rec_st_PAR_882c1328"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -30329,13 +30567,22 @@
         "record_ids": [
           "rec_st_JAC_ab5433f7"
         ]
+      },
+      {
+        "written": "lētsa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_882c1328"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_ab5433f7.st_JAC_ab5433f7_s1"
+      "st_JAC_ab5433f7.st_JAC_ab5433f7_s1",
+      "st_PAR_882c1328.st_PAR_882c1328_s1"
     ],
     "from_entries": [
-      "st_JAC_ab5433f7"
+      "st_JAC_ab5433f7",
+      "st_PAR_882c1328"
     ],
     "homograph": 2
   },
@@ -36016,10 +36263,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_a22c4bdb"
+      "rec_st_JAC_a22c4bdb",
+      "rec_st_PAR_7120f1c7"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -36028,13 +36277,22 @@
         "record_ids": [
           "rec_st_JAC_a22c4bdb"
         ]
+      },
+      {
+        "written": "sa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_7120f1c7"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_a22c4bdb.st_JAC_a22c4bdb_s1"
+      "st_JAC_a22c4bdb.st_JAC_a22c4bdb_s1",
+      "st_PAR_7120f1c7.st_PAR_7120f1c7_s1"
     ],
     "from_entries": [
-      "st_JAC_a22c4bdb"
+      "st_JAC_a22c4bdb",
+      "st_PAR_7120f1c7"
     ],
     "homograph": 1
   },
@@ -36181,12 +36439,21 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
+      "rec_st_JAC_c4cec9b8",
       "rec_st_PAR_517c95be"
     ],
     "source_ids": [
+      "jacottet_1906",
       "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "ho se",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_c4cec9b8"
+        ]
+      },
       {
         "written": "se",
         "spelling": "printed",
@@ -36196,9 +36463,11 @@
       }
     ],
     "sense_ids": [
-      "st_PAR_517c95be.st_PAR_517c95be_s1"
+      "st_PAR_517c95be.st_PAR_517c95be_s1",
+      "st_JAC_c4cec9b8.st_JAC_c4cec9b8_s1"
     ],
     "from_entries": [
+      "st_JAC_c4cec9b8",
       "st_PAR_517c95be"
     ],
     "homograph": 2
@@ -36548,10 +36817,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_171d8df4"
+      "rec_st_JAC_171d8df4",
+      "rec_st_PAR_577086e8"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -36560,13 +36831,22 @@
         "record_ids": [
           "rec_st_JAC_171d8df4"
         ]
+      },
+      {
+        "written": "sèsa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_577086e8"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_171d8df4_s1"
+      "st_JAC_171d8df4_s1",
+      "st_PAR_577086e8.st_PAR_577086e8_s1"
     ],
     "from_entries": [
-      "st_JAC_171d8df4"
+      "st_JAC_171d8df4",
+      "st_PAR_577086e8"
     ],
     "homograph": 1
   },
@@ -37546,25 +37826,30 @@
     "pos": "adjective",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_973329f4"
+      "rec_st_JAC_973329f4",
+      "rec_st_PAR_69d7e0c9"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
         "written": "-tala",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_JAC_973329f4"
+          "rec_st_JAC_973329f4",
+          "rec_st_PAR_69d7e0c9"
         ]
       }
     ],
     "sense_ids": [
-      "st_JAC_973329f4.st_JAC_973329f4_s1"
+      "st_JAC_973329f4.st_JAC_973329f4_s1",
+      "st_PAR_69d7e0c9.st_PAR_69d7e0c9_s1"
     ],
     "from_entries": [
-      "st_JAC_973329f4"
+      "st_JAC_973329f4",
+      "st_PAR_69d7e0c9"
     ],
     "homograph": 2
   },
@@ -38488,12 +38773,21 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
+      "rec_st_JAC_8ac468da",
       "rec_st_PAR_02ef69a2"
     ],
     "source_ids": [
+      "jacottet_1906",
       "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "ho tima",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_8ac468da"
+        ]
+      },
       {
         "written": "tima",
         "spelling": "printed",
@@ -38503,9 +38797,11 @@
       }
     ],
     "sense_ids": [
-      "st_PAR_02ef69a2.st_PAR_02ef69a2_s1"
+      "st_PAR_02ef69a2.st_PAR_02ef69a2_s1",
+      "st_JAC_8ac468da.st_JAC_8ac468da_s1"
     ],
     "from_entries": [
+      "st_JAC_8ac468da",
       "st_PAR_02ef69a2"
     ],
     "homograph": 1
@@ -38762,10 +39058,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_acb2fb33"
+      "rec_st_JAC_acb2fb33",
+      "rec_st_PAR_45d5088f"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -38774,13 +39072,22 @@
         "record_ids": [
           "rec_st_JAC_acb2fb33"
         ]
+      },
+      {
+        "written": "tlala",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_45d5088f"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_acb2fb33.st_JAC_acb2fb33_s1"
+      "st_JAC_acb2fb33.st_JAC_acb2fb33_s1",
+      "st_PAR_45d5088f.st_PAR_45d5088f_s1"
     ],
     "from_entries": [
-      "st_JAC_acb2fb33"
+      "st_JAC_acb2fb33",
+      "st_PAR_45d5088f"
     ],
     "homograph": 2
   },
@@ -39018,10 +39325,14 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_e718e732"
+      "rec_st_B_02",
+      "rec_st_JAC_e718e732",
+      "rec_st_PAR_942294e5"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "gemini_conversation",
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -39030,13 +39341,28 @@
         "record_ids": [
           "rec_st_JAC_e718e732"
         ]
+      },
+      {
+        "written": "tlisa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_942294e5",
+          "rec_st_B_02"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_e718e732.st_JAC_e718e732_s1"
+      "st_JAC_e718e732.st_JAC_e718e732_s1",
+      "st_PAR_942294e5.st_PAR_942294e5_s1",
+      "st_B_02.sense_1"
     ],
     "from_entries": [
-      "st_JAC_e718e732"
+      "st_B_02",
+      "st_JAC_e718e732",
+      "st_PAR_942294e5"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_B_02.sense_1"
     ],
     "homograph": 2
   },
@@ -39200,10 +39526,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_4c5bb698"
+      "rec_st_JAC_4c5bb698",
+      "rec_st_PAR_897cbc17"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -39212,13 +39540,22 @@
         "record_ids": [
           "rec_st_JAC_4c5bb698"
         ]
+      },
+      {
+        "written": "tlola",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_897cbc17"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_4c5bb698.st_JAC_4c5bb698_s1"
+      "st_JAC_4c5bb698.st_JAC_4c5bb698_s1",
+      "st_PAR_897cbc17.st_PAR_897cbc17_s1"
     ],
     "from_entries": [
-      "st_JAC_4c5bb698"
+      "st_JAC_4c5bb698",
+      "st_PAR_897cbc17"
     ],
     "homograph": 1
   },
@@ -39229,10 +39566,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_6c3cfd11"
+      "rec_st_JAC_6c3cfd11",
+      "rec_st_PAR_e07189ed"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -39241,13 +39580,22 @@
         "record_ids": [
           "rec_st_JAC_6c3cfd11"
         ]
+      },
+      {
+        "written": "tlōla",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_e07189ed"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_6c3cfd11_s1"
+      "st_JAC_6c3cfd11_s1",
+      "st_PAR_e07189ed.st_PAR_e07189ed_s1"
     ],
     "from_entries": [
-      "st_JAC_6c3cfd11"
+      "st_JAC_6c3cfd11",
+      "st_PAR_e07189ed"
     ],
     "homograph": 2
   },
@@ -39748,10 +40096,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_a1a7e5bc"
+      "rec_st_JAC_a1a7e5bc",
+      "rec_st_PAR_15889b59"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -39760,13 +40110,22 @@
         "record_ids": [
           "rec_st_JAC_a1a7e5bc"
         ]
+      },
+      {
+        "written": "tsŏa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_15889b59"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_a1a7e5bc_s1"
+      "st_JAC_a1a7e5bc_s1",
+      "st_PAR_15889b59.st_PAR_15889b59_s1"
     ],
     "from_entries": [
-      "st_JAC_a1a7e5bc"
+      "st_JAC_a1a7e5bc",
+      "st_PAR_15889b59"
     ],
     "homograph": 2
   },
@@ -40359,18 +40718,23 @@
     ]
   },
   {
-    "lexical_entry_id": "le_0a039d70b4fa7f27",
+    "lexical_entry_id": "le_90ff85b4e3114d9c",
     "lemma": "-tšabeha",
     "lemma_key": "-tšabeha",
     "pos": "verb",
     "status": "attested",
     "record_ids": [
+      "rec_st_G28_EX_04",
+      "rec_st_G28_EX_05",
+      "rec_st_G28_EX_05__gemini_conversation",
       "rec_st_JAC_3aefd4bb",
       "rec_st_PAR_e83b40ce"
     ],
     "source_ids": [
+      "gemini_conversation",
       "jacottet_1906",
-      "paroz_1946"
+      "paroz_1946",
+      "sesotho_reader"
     ],
     "forms": [
       {
@@ -40378,6 +40742,15 @@
         "spelling": "printed",
         "record_ids": [
           "rec_st_JAC_3aefd4bb"
+        ]
+      },
+      {
+        "written": "tšabeha",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G28_EX_05",
+          "rec_st_G28_EX_05__gemini_conversation",
+          "rec_st_G28_EX_04"
         ]
       },
       {
@@ -40389,12 +40762,21 @@
       }
     ],
     "sense_ids": [
+      "st_G28_EX_05.reader_1",
+      "st_G28_EX_05.emo_01",
+      "st_G28_EX_04.emo_01",
       "st_JAC_3aefd4bb.st_JAC_3aefd4bb_s1",
       "st_PAR_e83b40ce.st_PAR_e83b40ce_s1"
     ],
     "from_entries": [
+      "st_G28_EX_04",
+      "st_G28_EX_05",
       "st_JAC_3aefd4bb",
       "st_PAR_e83b40ce"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G28_EX_05.emo_01",
+      "st_G28_EX_04.emo_01"
     ]
   },
   {
@@ -40524,10 +40906,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_35c40ab6"
+      "rec_st_JAC_35c40ab6",
+      "rec_st_PAR_f0a67aad"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -40536,13 +40920,22 @@
         "record_ids": [
           "rec_st_JAC_35c40ab6"
         ]
+      },
+      {
+        "written": "tšèla",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_f0a67aad"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_35c40ab6.st_JAC_35c40ab6_s1"
+      "st_JAC_35c40ab6.st_JAC_35c40ab6_s1",
+      "st_PAR_f0a67aad.st_PAR_f0a67aad_s1"
     ],
     "from_entries": [
-      "st_JAC_35c40ab6"
+      "st_JAC_35c40ab6",
+      "st_PAR_f0a67aad"
     ],
     "homograph": 1
   },
@@ -40553,10 +40946,12 @@
     "pos": "verb",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_548654e0"
+      "rec_st_JAC_548654e0",
+      "rec_st_PAR_29ba3952"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -40565,13 +40960,22 @@
         "record_ids": [
           "rec_st_JAC_548654e0"
         ]
+      },
+      {
+        "written": "tšēla",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_29ba3952"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_548654e0_s1"
+      "st_JAC_548654e0_s1",
+      "st_PAR_29ba3952.st_PAR_29ba3952_s1"
     ],
     "from_entries": [
-      "st_JAC_548654e0"
+      "st_JAC_548654e0",
+      "st_PAR_29ba3952"
     ],
     "homograph": 2
   },
@@ -45294,10 +45698,17 @@
     "pos": "noun",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_DEMO_e523e1dc"
+      "rec_st_A_043",
+      "rec_st_JAC_6cf62d8b",
+      "rec_st_MAB_DEMO_e523e1dc",
+      "rec_st_MAB_OCR_B69_32d003dc",
+      "rec_st_PAR_fec5106e"
     ],
     "source_ids": [
-      "mabille_sed"
+      "gemini_conversation",
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -45306,44 +45717,58 @@
         "record_ids": [
           "rec_st_MAB_DEMO_e523e1dc"
         ]
-      }
-    ],
-    "sense_ids": [
-      "st_MAB_DEMO_e523e1dc.st_MAB_DEMO_e523e1dc_s1"
-    ],
-    "from_entries": [
-      "st_MAB_DEMO_e523e1dc"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_092ce945531e7cb0",
-    "lemma": "bobebe",
-    "lemma_key": "bobebe",
-    "pos": "noun",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_MAB_OCR_B69_32d003dc"
-    ],
-    "source_ids": [
-      "mabille_sed"
-    ],
-    "forms": [
+      },
       {
         "written": "Bobébé",
         "spelling": "printed",
         "record_ids": [
           "rec_st_MAB_OCR_B69_32d003dc"
         ]
+      },
+      {
+        "written": "bobebe",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_A_043",
+          "rec_st_JAC_6cf62d8b"
+        ]
+      },
+      {
+        "written": "bōbèbè",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_fec5106e"
+        ]
+      },
+      {
+        "written": "l",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_A_043"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_OCR_B69_32d003dc.st_MAB_OCR_B69_32d003dc_s1"
+      "st_MAB_DEMO_e523e1dc.st_MAB_DEMO_e523e1dc_s1",
+      "st_MAB_OCR_B69_32d003dc.st_MAB_OCR_B69_32d003dc_s1",
+      "st_A_043.sense_1",
+      "st_A_043.sense_2",
+      "st_A_043.sense_1_2",
+      "st_JAC_6cf62d8b.st_JAC_6cf62d8b_s1",
+      "st_PAR_fec5106e.st_PAR_fec5106e_s1"
     ],
     "from_entries": [
-      "st_MAB_OCR_B69_32d003dc"
+      "st_A_043",
+      "st_JAC_6cf62d8b",
+      "st_MAB_DEMO_e523e1dc",
+      "st_MAB_OCR_B69_32d003dc",
+      "st_PAR_fec5106e"
     ],
-    "homograph": 2
+    "unconfirmed_sense_ids": [
+      "st_A_043.sense_1",
+      "st_A_043.sense_2",
+      "st_A_043.sense_1_2"
+    ]
   },
   {
     "lexical_entry_id": "le_b5ca835c45c9d686",
@@ -46596,39 +47021,15 @@
     "pos": "noun",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_DEMO_2d8c3db6"
+      "rec_st_JAC_815448f4",
+      "rec_st_MAB_DEMO_2d8c3db6",
+      "rec_st_MAB_OCR_B69_d91a8656",
+      "rec_st_PAR_f93d6526"
     ],
     "source_ids": [
-      "mabille_sed"
-    ],
-    "forms": [
-      {
-        "written": "Bōea",
-        "spelling": "printed",
-        "record_ids": [
-          "rec_st_MAB_DEMO_2d8c3db6"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_MAB_DEMO_2d8c3db6_s1"
-    ],
-    "from_entries": [
-      "st_MAB_DEMO_2d8c3db6"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_f0c596d8e76ce96a",
-    "lemma": "boea",
-    "lemma_key": "boea",
-    "pos": "noun",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_MAB_OCR_B69_d91a8656"
-    ],
-    "source_ids": [
-      "mabille_sed"
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -46637,15 +47038,41 @@
         "record_ids": [
           "rec_st_MAB_OCR_B69_d91a8656"
         ]
+      },
+      {
+        "written": "Bōea",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_MAB_DEMO_2d8c3db6"
+        ]
+      },
+      {
+        "written": "boea",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_815448f4"
+        ]
+      },
+      {
+        "written": "bòĕa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_f93d6526"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_OCR_B69_d91a8656.st_MAB_OCR_B69_d91a8656_s1"
+      "st_MAB_DEMO_2d8c3db6_s1",
+      "st_MAB_OCR_B69_d91a8656.st_MAB_OCR_B69_d91a8656_s1",
+      "st_JAC_815448f4.st_JAC_815448f4_s1",
+      "st_PAR_f93d6526.st_PAR_f93d6526_s1"
     ],
     "from_entries": [
-      "st_MAB_OCR_B69_d91a8656"
-    ],
-    "homograph": 2
+      "st_JAC_815448f4",
+      "st_MAB_DEMO_2d8c3db6",
+      "st_MAB_OCR_B69_d91a8656",
+      "st_PAR_f93d6526"
+    ]
   },
   {
     "lexical_entry_id": "le_607100eadb132aa4",
@@ -53753,9 +54180,11 @@
     "pos": "noun",
     "status": "attested",
     "record_ids": [
+      "rec_st_G3_007",
       "rec_st_MAB_B3_6086aa8b"
     ],
     "source_ids": [
+      "gemini_conversation",
       "mabille_sed"
     ],
     "forms": [
@@ -53765,13 +54194,25 @@
         "record_ids": [
           "rec_st_MAB_B3_6086aa8b"
         ]
+      },
+      {
+        "written": "bora",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G3_007"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_B3_6086aa8b.st_MAB_B3_6086aa8b_s1"
+      "st_MAB_B3_6086aa8b.st_MAB_B3_6086aa8b_s1",
+      "st_G3_007.sense_1"
     ],
     "from_entries": [
+      "st_G3_007",
       "st_MAB_B3_6086aa8b"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G3_007.sense_1"
     ],
     "homograph": 1
   },
@@ -55101,10 +55542,16 @@
     "pos": "noun",
     "status": "attested",
     "record_ids": [
-      "rec_st_MAB_B4_93231db5"
+      "rec_st_G13_010",
+      "rec_st_JAC_5cca2966",
+      "rec_st_MAB_B4_93231db5",
+      "rec_st_PAR_0fe57875"
     ],
     "source_ids": [
-      "mabille_sed"
+      "gemini_conversation",
+      "jacottet_1906",
+      "mabille_sed",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -55113,13 +55560,37 @@
         "record_ids": [
           "rec_st_MAB_B4_93231db5"
         ]
+      },
+      {
+        "written": "boroa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G13_010",
+          "rec_st_JAC_5cca2966"
+        ]
+      },
+      {
+        "written": "bōrŏa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_0fe57875"
+        ]
       }
     ],
     "sense_ids": [
-      "st_MAB_B4_93231db5_s1"
+      "st_MAB_B4_93231db5_s1",
+      "st_G13_010.sense_1",
+      "st_JAC_5cca2966.st_JAC_5cca2966_s1",
+      "st_PAR_0fe57875.st_PAR_0fe57875_s1"
     ],
     "from_entries": [
-      "st_MAB_B4_93231db5"
+      "st_G13_010",
+      "st_JAC_5cca2966",
+      "st_MAB_B4_93231db5",
+      "st_PAR_0fe57875"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G13_010.sense_1"
     ],
     "homograph": 1
   },
@@ -77906,10 +78377,12 @@
     "pos": "conjunction",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_871e1454"
+      "rec_st_JAC_871e1454",
+      "rec_st_PAR_5a8db5ea"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -77918,13 +78391,22 @@
         "record_ids": [
           "rec_st_JAC_871e1454"
         ]
+      },
+      {
+        "written": "hōrē",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_5a8db5ea"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_871e1454_s1"
+      "st_JAC_871e1454_s1",
+      "st_PAR_5a8db5ea.st_PAR_5a8db5ea_s1"
     ],
     "from_entries": [
-      "st_JAC_871e1454"
+      "st_JAC_871e1454",
+      "st_PAR_5a8db5ea"
     ],
     "homograph": 1
   },
@@ -79040,9 +79522,11 @@
     "pos": "preposition",
     "status": "attested",
     "record_ids": [
+      "rec_st_JAC_b7dd93d5",
       "rec_st_PAR_14a98a09"
     ],
     "source_ids": [
+      "jacottet_1906",
       "paroz_1946"
     ],
     "forms": [
@@ -79050,14 +79534,17 @@
         "written": "ka",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_PAR_14a98a09"
+          "rec_st_PAR_14a98a09",
+          "rec_st_JAC_b7dd93d5"
         ]
       }
     ],
     "sense_ids": [
-      "st_PAR_14a98a09.st_PAR_14a98a09_s1"
+      "st_PAR_14a98a09.st_PAR_14a98a09_s1",
+      "st_JAC_b7dd93d5.st_JAC_b7dd93d5_s1"
     ],
     "from_entries": [
+      "st_JAC_b7dd93d5",
       "st_PAR_14a98a09"
     ],
     "homograph": 1
@@ -81699,7 +82186,7 @@
     ],
     "forms": [
       {
-        "written": "khopo",
+        "written": "khōpō",
         "spelling": "printed",
         "record_ids": [
           "rec_st_G2_014",
@@ -86150,56 +86637,54 @@
     "pos": "noun",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_9bae1896"
+      "rec_st_G15_C01",
+      "rec_st_G15_EX_001",
+      "rec_st_JAC_9bae1896",
+      "rec_st_JAC_bed37609",
+      "rec_st_PAR_e68e0b68"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "gemini_conversation",
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
         "written": "lentsoe",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_JAC_9bae1896"
+          "rec_st_JAC_9bae1896",
+          "rec_st_JAC_bed37609",
+          "rec_st_G15_C01",
+          "rec_st_G15_EX_001"
         ]
-      }
-    ],
-    "sense_ids": [
-      "st_JAC_9bae1896.st_JAC_9bae1896_s1"
-    ],
-    "from_entries": [
-      "st_JAC_9bae1896"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_d7edaf51560936d7",
-    "lemma": "lentsoe",
-    "lemma_key": "lentsoe",
-    "pos": "noun",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_JAC_bed37609"
-    ],
-    "source_ids": [
-      "jacottet_1906"
-    ],
-    "forms": [
+      },
       {
-        "written": "lentsoe",
+        "written": "lēntsŏē",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_JAC_bed37609"
+          "rec_st_PAR_e68e0b68"
         ]
       }
     ],
     "sense_ids": [
-      "st_JAC_bed37609.st_JAC_bed37609_s1"
+      "st_JAC_9bae1896.st_JAC_9bae1896_s1",
+      "st_JAC_bed37609.st_JAC_bed37609_s1",
+      "st_G15_C01.comm_01",
+      "st_G15_EX_001.sense_1",
+      "st_PAR_e68e0b68.st_PAR_e68e0b68_s1"
     ],
     "from_entries": [
-      "st_JAC_bed37609"
+      "st_G15_C01",
+      "st_G15_EX_001",
+      "st_JAC_9bae1896",
+      "st_JAC_bed37609",
+      "st_PAR_e68e0b68"
     ],
-    "homograph": 2
+    "unconfirmed_sense_ids": [
+      "st_G15_C01.comm_01",
+      "st_G15_EX_001.sense_1"
+    ]
   },
   {
     "lexical_entry_id": "le_43ad2f9aad436dda",
@@ -86753,56 +87238,41 @@
     "pos": "noun",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_2868f71b"
+      "rec_st_JAC_2868f71b",
+      "rec_st_JAC_3c186f48",
+      "rec_st_PAR_bfacd9bd"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
         "written": "lerapo",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_JAC_2868f71b"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_JAC_2868f71b.st_JAC_2868f71b_s1"
-    ],
-    "from_entries": [
-      "st_JAC_2868f71b"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_45c6d375ebc0ad46",
-    "lemma": "lerapo",
-    "lemma_key": "lerapo",
-    "pos": "noun",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_JAC_3c186f48"
-    ],
-    "source_ids": [
-      "jacottet_1906"
-    ],
-    "forms": [
-      {
-        "written": "lerapo",
-        "spelling": "printed",
-        "record_ids": [
+          "rec_st_JAC_2868f71b",
           "rec_st_JAC_3c186f48"
         ]
+      },
+      {
+        "written": "lērapò",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_bfacd9bd"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_3c186f48.st_JAC_3c186f48_s1"
+      "st_JAC_2868f71b.st_JAC_2868f71b_s1",
+      "st_JAC_3c186f48.st_JAC_3c186f48_s1",
+      "st_PAR_bfacd9bd.st_PAR_bfacd9bd_s1"
     ],
     "from_entries": [
-      "st_JAC_3c186f48"
-    ],
-    "homograph": 2
+      "st_JAC_2868f71b",
+      "st_JAC_3c186f48",
+      "st_PAR_bfacd9bd"
+    ]
   },
   {
     "lexical_entry_id": "le_1fddf6f7ffd4ba06",
@@ -87017,25 +87487,50 @@
     "pos": "noun",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_c56d66a7"
+      "rec_st_G13_013",
+      "rec_st_JAC_c56d66a7",
+      "rec_st_PAR_01970340"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "gemini_conversation",
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
+      {
+        "written": "lerole",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_G13_013"
+        ]
+      },
       {
         "written": "lerôle",
         "spelling": "printed",
         "record_ids": [
           "rec_st_JAC_c56d66a7"
         ]
+      },
+      {
+        "written": "lērōlē",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_01970340"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_c56d66a7.st_JAC_c56d66a7_s1"
+      "st_JAC_c56d66a7.st_JAC_c56d66a7_s1",
+      "st_G13_013.sense_1",
+      "st_PAR_01970340.st_PAR_01970340_s1"
     ],
     "from_entries": [
-      "st_JAC_c56d66a7"
+      "st_G13_013",
+      "st_JAC_c56d66a7",
+      "st_PAR_01970340"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_G13_013.sense_1"
     ],
     "homograph": 1
   },
@@ -87046,10 +87541,12 @@
     "pos": "noun",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_e7f49c81"
+      "rec_st_JAC_e7f49c81",
+      "rec_st_PAR_d333d49f"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
@@ -87058,13 +87555,22 @@
         "record_ids": [
           "rec_st_JAC_e7f49c81"
         ]
+      },
+      {
+        "written": "lēròlè",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_d333d49f"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_e7f49c81.st_JAC_e7f49c81_s1"
+      "st_JAC_e7f49c81.st_JAC_e7f49c81_s1",
+      "st_PAR_d333d49f.st_PAR_d333d49f_s1"
     ],
     "from_entries": [
-      "st_JAC_e7f49c81"
+      "st_JAC_e7f49c81",
+      "st_PAR_d333d49f"
     ],
     "homograph": 2
   },
@@ -88457,56 +88963,41 @@
     "pos": "noun",
     "status": "attested",
     "record_ids": [
-      "rec_st_JAC_005605db"
+      "rec_st_JAC_005605db",
+      "rec_st_JAC_07f3aff2",
+      "rec_st_PAR_2f8746fb"
     ],
     "source_ids": [
-      "jacottet_1906"
+      "jacottet_1906",
+      "paroz_1946"
     ],
     "forms": [
       {
         "written": "letsoho",
         "spelling": "printed",
         "record_ids": [
-          "rec_st_JAC_005605db"
-        ]
-      }
-    ],
-    "sense_ids": [
-      "st_JAC_005605db.st_JAC_005605db_s1"
-    ],
-    "from_entries": [
-      "st_JAC_005605db"
-    ],
-    "homograph": 1
-  },
-  {
-    "lexical_entry_id": "le_6a716503d745ea96",
-    "lemma": "letsoho",
-    "lemma_key": "letsoho",
-    "pos": "noun",
-    "status": "attested",
-    "record_ids": [
-      "rec_st_JAC_07f3aff2"
-    ],
-    "source_ids": [
-      "jacottet_1906"
-    ],
-    "forms": [
-      {
-        "written": "letsoho",
-        "spelling": "printed",
-        "record_ids": [
+          "rec_st_JAC_005605db",
           "rec_st_JAC_07f3aff2"
         ]
+      },
+      {
+        "written": "lētsòhò",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_2f8746fb"
+        ]
       }
     ],
     "sense_ids": [
-      "st_JAC_07f3aff2.st_JAC_07f3aff2_s1"
+      "st_JAC_005605db.st_JAC_005605db_s1",
+      "st_JAC_07f3aff2.st_JAC_07f3aff2_s1",
+      "st_PAR_2f8746fb.st_PAR_2f8746fb_s1"
     ],
     "from_entries": [
-      "st_JAC_07f3aff2"
-    ],
-    "homograph": 2
+      "st_JAC_005605db",
+      "st_JAC_07f3aff2",
+      "st_PAR_2f8746fb"
+    ]
   },
   {
     "lexical_entry_id": "le_764081b790f53d5d",
@@ -111080,5 +111571,116 @@
     "from_entries": [
       "st_MAB_OCR_B69_7c53363c"
     ]
+  },
+  {
+    "lexical_entry_id": "le_300e21ad24a01a7e",
+    "lemma": "-busa",
+    "lemma_key": "-busa",
+    "pos": "verb",
+    "status": "attested",
+    "record_ids": [
+      "rec_st_MAB_B6_bf7b8d93"
+    ],
+    "source_ids": [
+      "mabille_sed"
+    ],
+    "forms": [
+      {
+        "written": "Busa",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_MAB_B6_bf7b8d93"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_MAB_B6_bf7b8d93_s1"
+    ],
+    "from_entries": [
+      "st_MAB_B6_bf7b8d93"
+    ],
+    "homograph": 3
+  },
+  {
+    "lexical_entry_id": "le_98901ed247ab279c",
+    "lemma": "-eka",
+    "lemma_key": "-eka",
+    "pos": "verb",
+    "status": "attested",
+    "record_ids": [
+      "rec_st_EX22_02",
+      "rec_st_EX22_02__gemini_conversation"
+    ],
+    "source_ids": [
+      "gemini_conversation",
+      "sesotho_reader"
+    ],
+    "forms": [
+      {
+        "written": "eka",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_EX22_02",
+          "rec_st_EX22_02__gemini_conversation"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_EX22_02.reader_1",
+      "st_EX22_02.reader_2",
+      "st_EX22_02.soc_01",
+      "st_EX22_02.st_MAB_B9_5ba6670d_s1"
+    ],
+    "from_entries": [
+      "st_EX22_02"
+    ],
+    "unconfirmed_sense_ids": [
+      "st_EX22_02.soc_01",
+      "st_EX22_02.st_MAB_B9_5ba6670d_s1"
+    ],
+    "homograph": 3
+  },
+  {
+    "lexical_entry_id": "le_0fdbb8d76d7d295b",
+    "lemma": "-fola",
+    "lemma_key": "-fola",
+    "pos": "verb",
+    "status": "attested",
+    "record_ids": [
+      "rec_st_JAC_07e939b6",
+      "rec_st_PAR_c65130e6",
+      "rec_st_PAR_c65130e6__mabille_sed"
+    ],
+    "source_ids": [
+      "jacottet_1906",
+      "paroz_1946"
+    ],
+    "forms": [
+      {
+        "written": "fola",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_PAR_c65130e6"
+        ]
+      },
+      {
+        "written": "ho fola",
+        "spelling": "printed",
+        "record_ids": [
+          "rec_st_JAC_07e939b6"
+        ]
+      }
+    ],
+    "sense_ids": [
+      "st_JAC_07e939b6_s1",
+      "st_PAR_c65130e6.st_PAR_c65130e6_s1",
+      "st_MAB_B10_df433dbc_s1",
+      "st_PAR_c65130e6.st_MAB_B10_8f79f497_s1"
+    ],
+    "from_entries": [
+      "st_JAC_07e939b6",
+      "st_PAR_c65130e6"
+    ],
+    "homograph": 3
   }
 ]

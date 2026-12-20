@@ -1,0 +1,708 @@
+{
+  "reviewed_on": "2026-12-20",
+  "decided_by": "Sesotho reader, accepting suggested answers except where noted",
+  "decisions": [
+    {
+      "entry_id": "st_PAR_3fc9b9e3",
+      "lemma": "-ba",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_d5e5772c"
+      ],
+      "reason": "Paroz's 'even, moreover' is the auxiliary"
+    },
+    {
+      "entry_id": "st_PAR_97c3f496",
+      "lemma": "-ba",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_b070ab4a"
+      ],
+      "reason": "'to be, to become'"
+    },
+    {
+      "entry_id": "st_JAC_71694ca2",
+      "lemma": "-bela",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_f76c8270",
+        "st_MAB_OCR_B69_31588b60"
+      ],
+      "reason": "both candidates are the same Mabille 'to boil', one OCR-garbled"
+    },
+    {
+      "entry_id": "st_EX34_01",
+      "lemma": "-betla",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_24aefb98",
+        "st_MAB_OCR_B69_4c924e67"
+      ],
+      "reason": "both candidates are the same Mabille 'to chisel'"
+    },
+    {
+      "entry_id": "st_JAC_bac1cb69",
+      "lemma": "-betla",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_24aefb98",
+        "st_MAB_OCR_B69_4c924e67"
+      ],
+      "reason": "same Mabille 'to chisel' printed twice"
+    },
+    {
+      "entry_id": "st_MAB_B6_cf412509",
+      "lemma": "-bua",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_635d5061"
+      ],
+      "reason": "'to skin'"
+    },
+    {
+      "entry_id": "st_MAB_B6_d7641326",
+      "lemma": "-bua",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_b329f889"
+      ],
+      "reason": "'to speak'"
+    },
+    {
+      "entry_id": "st_PAR_47493290",
+      "lemma": "-bua",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_635d5061"
+      ],
+      "reason": "'to skin'"
+    },
+    {
+      "entry_id": "st_PAR_5cdb9b48",
+      "lemma": "-bua",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_b329f889"
+      ],
+      "reason": "'to speak'"
+    },
+    {
+      "entry_id": "st_G3_003",
+      "lemma": "-bula",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B6_294c16f5"
+      ],
+      "reason": "'to open'"
+    },
+    {
+      "entry_id": "st_JAC_f9f0bb0e",
+      "lemma": "-bula",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B6_294c16f5"
+      ],
+      "reason": "'to open'"
+    },
+    {
+      "entry_id": "st_PAR_8d309a60",
+      "lemma": "-bula",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B6_294c16f5"
+      ],
+      "reason": "'to open'"
+    },
+    {
+      "entry_id": "st_G10_006",
+      "lemma": "-busa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_8d25d683"
+      ],
+      "reason": "'to govern'"
+    },
+    {
+      "entry_id": "st_G1_014",
+      "lemma": "-busa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_8d25d683"
+      ],
+      "reason": "'to govern'"
+    },
+    {
+      "entry_id": "st_MAB_B6_2c8575d6",
+      "lemma": "-busa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_8d25d683"
+      ],
+      "reason": "'to govern'"
+    },
+    {
+      "entry_id": "st_MAB_B6_bf7b8d93",
+      "lemma": "-busa",
+      "queue_reason": "homograph_assignment",
+      "decision": "separate",
+      "reason": "'to speak (old Sesuto)' matches neither candidate"
+    },
+    {
+      "entry_id": "st_MAB_B6_eaa8b010",
+      "lemma": "-busa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_96ce416a"
+      ],
+      "reason": "'to send back'"
+    },
+    {
+      "entry_id": "st_PAR_2ed3f1bd",
+      "lemma": "-busa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_8d25d683"
+      ],
+      "reason": "'to govern'"
+    },
+    {
+      "entry_id": "st_PAR_a33b8b32",
+      "lemma": "-busa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_96ce416a"
+      ],
+      "reason": "'to send back'"
+    },
+    {
+      "entry_id": "st_PAR_74db82d7",
+      "lemma": "-bètla",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_24aefb98",
+        "st_MAB_OCR_B69_4c924e67"
+      ],
+      "reason": "same Mabille 'to chisel' printed twice"
+    },
+    {
+      "entry_id": "st_PAR_d221bdba",
+      "lemma": "-bēla",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_f76c8270",
+        "st_MAB_OCR_B69_31588b60"
+      ],
+      "reason": "same Mabille 'to boil' printed twice"
+    },
+    {
+      "entry_id": "st_PAR_3e18233a",
+      "lemma": "-bēta",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_DEMO_23c506a5"
+      ],
+      "reason": "'to throw on the ground'; candidates 2 and 3 are one 'to cry' entry printed twice"
+    },
+    {
+      "entry_id": "st_JAC_ede3a7a8",
+      "lemma": "-cha",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_P66_bd935aa1"
+      ],
+      "reason": "'to burn'"
+    },
+    {
+      "entry_id": "st_PAR_5b1823d9",
+      "lemma": "-cha",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_P66_bd935aa1"
+      ],
+      "reason": "'to burn'"
+    },
+    {
+      "entry_id": "st_JAC_cf49bdf2",
+      "lemma": "-fofa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B10_98d4d8c2"
+      ],
+      "reason": "'to fly'; candidate 2 mixes 'to become weak' with 'to fly'"
+    },
+    {
+      "entry_id": "st_JAC_07e939b6",
+      "lemma": "-fola",
+      "queue_reason": "homograph_assignment",
+      "decision": "separate",
+      "reason": "'to recover' matches neither 'to taste' nor 'to hide'"
+    },
+    {
+      "entry_id": "st_PAR_c65130e6",
+      "lemma": "-fola",
+      "queue_reason": "homograph_assignment",
+      "decision": "separate",
+      "reason": "'to recover'; same word as Jacottet's -fola"
+    },
+    {
+      "entry_id": "st_PAR_86e45c37",
+      "lemma": "-fōfa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B10_98d4d8c2"
+      ],
+      "reason": "'to fly'"
+    },
+    {
+      "entry_id": "st_PAR_e70f0a12",
+      "lemma": "-hlòla",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_0f0f7ab1"
+      ],
+      "reason": "'to remain'"
+    },
+    {
+      "entry_id": "st_G32_EX_05",
+      "lemma": "-hlōla",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_9d1d70a2"
+      ],
+      "reason": "'to win'"
+    },
+    {
+      "entry_id": "st_PAR_a603bfad",
+      "lemma": "-hlōla",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_9d1d70a2"
+      ],
+      "reason": "'to conquer'"
+    },
+    {
+      "entry_id": "st_JAC_d0c9e74c",
+      "lemma": "-hoeba",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B12_875442d7"
+      ],
+      "reason": "'to trade'"
+    },
+    {
+      "entry_id": "st_PAR_12efbbb8",
+      "lemma": "-hŏèba",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B12_875442d7"
+      ],
+      "reason": "'to trade'"
+    },
+    {
+      "entry_id": "st_PAR_27c9062c",
+      "lemma": "-isa",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_JAC_163c4d16",
+        "st_JAC_87d53e4d"
+      ],
+      "reason": "both candidates are Jacottet's 'to take to'"
+    },
+    {
+      "entry_id": "st_PAR_02d58952",
+      "lemma": "-ithuta",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_JAC_23643b55",
+        "st_JAC_fe084f23"
+      ],
+      "reason": "both candidates are Jacottet's 'to learn'"
+    },
+    {
+      "entry_id": "st_PAR_882c1328",
+      "lemma": "-lētsa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_ab5433f7"
+      ],
+      "reason": "'to ring'; candidate 1 is only a cross-reference"
+    },
+    {
+      "entry_id": "st_PAR_7120f1c7",
+      "lemma": "-sa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_a22c4bdb"
+      ],
+      "reason": "auxiliary 'still'"
+    },
+    {
+      "entry_id": "st_JAC_c4cec9b8",
+      "lemma": "-se",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_PAR_517c95be"
+      ],
+      "reason": "auxiliary 'yet, already'"
+    },
+    {
+      "entry_id": "st_PAR_577086e8",
+      "lemma": "-sèsa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_171d8df4"
+      ],
+      "reason": "'to swim'"
+    },
+    {
+      "entry_id": "st_PAR_69d7e0c9",
+      "lemma": "-tala",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_973329f4"
+      ],
+      "reason": "'green'"
+    },
+    {
+      "entry_id": "st_JAC_8ac468da",
+      "lemma": "-tima",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_PAR_02ef69a2"
+      ],
+      "reason": "'to extinguish'"
+    },
+    {
+      "entry_id": "st_PAR_45d5088f",
+      "lemma": "-tlala",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_acb2fb33"
+      ],
+      "reason": "'to get full'"
+    },
+    {
+      "entry_id": "st_PAR_942294e5",
+      "lemma": "-tlisa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_e718e732"
+      ],
+      "reason": "'to bring'; candidate 1 is only a cross-reference"
+    },
+    {
+      "entry_id": "st_PAR_897cbc17",
+      "lemma": "-tlola",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_4c5bb698"
+      ],
+      "reason": "'to anoint oneself'"
+    },
+    {
+      "entry_id": "st_PAR_e07189ed",
+      "lemma": "-tlōla",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_6c3cfd11"
+      ],
+      "reason": "'to jump'"
+    },
+    {
+      "entry_id": "st_PAR_15889b59",
+      "lemma": "-tsŏa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_a1a7e5bc"
+      ],
+      "reason": "'to go out'"
+    },
+    {
+      "entry_id": "st_PAR_f0a67aad",
+      "lemma": "-tšèla",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_35c40ab6"
+      ],
+      "reason": "'to pour'"
+    },
+    {
+      "entry_id": "st_PAR_29ba3952",
+      "lemma": "-tšēla",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_548654e0"
+      ],
+      "reason": "'to cross a river'"
+    },
+    {
+      "entry_id": "st_A_043",
+      "lemma": "bobebe",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_e523e1dc",
+        "st_MAB_OCR_B69_32d003dc"
+      ],
+      "reason": "both candidates are Mabille's 'lightness' printed twice"
+    },
+    {
+      "entry_id": "st_JAC_6cf62d8b",
+      "lemma": "bobebe",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_e523e1dc",
+        "st_MAB_OCR_B69_32d003dc"
+      ],
+      "reason": "same Mabille 'lightness' twice"
+    },
+    {
+      "entry_id": "st_JAC_815448f4",
+      "lemma": "boea",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_2d8c3db6",
+        "st_MAB_OCR_B69_d91a8656"
+      ],
+      "reason": "same Mabille 'wool' printed twice"
+    },
+    {
+      "entry_id": "st_G3_007",
+      "lemma": "bora",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B3_6086aa8b"
+      ],
+      "reason": "'enmity'"
+    },
+    {
+      "entry_id": "st_G13_010",
+      "lemma": "boroa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B4_93231db5"
+      ],
+      "reason": "'South'"
+    },
+    {
+      "entry_id": "st_JAC_5cca2966",
+      "lemma": "boroa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B4_93231db5"
+      ],
+      "reason": "'South'"
+    },
+    {
+      "entry_id": "st_PAR_f93d6526",
+      "lemma": "bòĕa",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_2d8c3db6",
+        "st_MAB_OCR_B69_d91a8656"
+      ],
+      "reason": "same Mabille 'wool' printed twice"
+    },
+    {
+      "entry_id": "st_PAR_fec5106e",
+      "lemma": "bōbèbè",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_MAB_DEMO_e523e1dc",
+        "st_MAB_OCR_B69_32d003dc"
+      ],
+      "reason": "same Mabille 'lightness' twice"
+    },
+    {
+      "entry_id": "st_PAR_0fe57875",
+      "lemma": "bōrŏa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_MAB_B4_93231db5"
+      ],
+      "reason": "'south'"
+    },
+    {
+      "entry_id": "st_PAR_c408bf1e",
+      "lemma": "hōba",
+      "queue_reason": "homograph_assignment",
+      "decision": "undecided",
+      "reason": "Paroz's entry covers all three senses: that, because, after"
+    },
+    {
+      "entry_id": "st_PAR_5a8db5ea",
+      "lemma": "hōrē",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_871e1454"
+      ],
+      "reason": "'in order that'"
+    },
+    {
+      "entry_id": "st_JAC_b7dd93d5",
+      "lemma": "ka",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_PAR_14a98a09"
+      ],
+      "reason": "'by, with'"
+    },
+    {
+      "entry_id": "st_G15_C01",
+      "lemma": "lentsoe",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_JAC_9bae1896",
+        "st_JAC_bed37609"
+      ],
+      "reason": "both candidates are Jacottet's 'word'"
+    },
+    {
+      "entry_id": "st_G15_EX_001",
+      "lemma": "lentsoe",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_JAC_9bae1896",
+        "st_JAC_bed37609"
+      ],
+      "reason": "both candidates are Jacottet's 'word'"
+    },
+    {
+      "entry_id": "st_G13_013",
+      "lemma": "lerole",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_c56d66a7"
+      ],
+      "reason": "'dust'"
+    },
+    {
+      "entry_id": "st_PAR_e68e0b68",
+      "lemma": "lēntsŏē",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_JAC_9bae1896",
+        "st_JAC_bed37609"
+      ],
+      "reason": "both candidates are Jacottet's 'word'"
+    },
+    {
+      "entry_id": "st_PAR_bfacd9bd",
+      "lemma": "lērapò",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_JAC_2868f71b",
+        "st_JAC_3c186f48"
+      ],
+      "reason": "both candidates are Jacottet's 'thong'"
+    },
+    {
+      "entry_id": "st_PAR_d333d49f",
+      "lemma": "lēròlè",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_e7f49c81"
+      ],
+      "reason": "'last year's calf'"
+    },
+    {
+      "entry_id": "st_PAR_01970340",
+      "lemma": "lērōlē",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_c56d66a7"
+      ],
+      "reason": "'dust'"
+    },
+    {
+      "entry_id": "st_PAR_2f8746fb",
+      "lemma": "lētsòhò",
+      "queue_reason": "homograph_assignment",
+      "decision": "merge_duplicates",
+      "target_entry_ids": [
+        "st_JAC_005605db",
+        "st_JAC_07f3aff2"
+      ],
+      "reason": "both candidates are Jacottet's 'hand'"
+    },
+    {
+      "entry_id": "st_EX22_02",
+      "lemma": "-eka",
+      "queue_reason": "homograph_assignment",
+      "decision": "separate",
+      "reason": "'to entice, to betray' matches neither of Mabille's verbs"
+    },
+    {
+      "entry_id": "st_B_02",
+      "lemma": "-tlisa",
+      "queue_reason": "homograph_assignment",
+      "decision": "assign",
+      "target_entry_ids": [
+        "st_JAC_e718e732"
+      ],
+      "reason": "'to bring'; candidate 1 is only a cross-reference"
+    }
+  ]
+}

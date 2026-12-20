@@ -6,6 +6,7 @@ on 20 Dec 2026. Their answers are in historical/reader/reader_decisions.tsv:
 
 * the part of speech replaces the draft's tag;
 * an English heading replaces the draft's, where the draft's meaning was wrong;
+* tone marks the reader gave replace the headword (khopo -> khōpō, "rib");
 * each meaning the reader gave becomes a sense cited to the reader, placed
   before the draft's own senses, which stay and remain unconfirmed;
 * an ID the lexicon does not have (st_RDR_...) is added as a new entry.
@@ -17,6 +18,7 @@ Usage:
 """
 import argparse
 import json
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -34,6 +36,11 @@ def load_decisions(path=DECISIONS):
             rows.append({"entry_id": eid, "word": word, "pos": pos, "english": english,
                          "meanings": [m.partition(" = ")[::2] for m in meanings.split("|") if m]})
     return rows
+
+
+def _plain(word):
+    """Vowels without tone marks; the caron of š stays."""
+    return "".join(c for c in unicodedata.normalize("NFD", word) if c == "\u030c" or not unicodedata.combining(c))
 
 
 def _senses(row):
@@ -72,8 +79,10 @@ def apply(lexicon, rows):
                 raise KeyError(f"{row['entry_id']} is not in the lexicon")
             lexicon.append(_new_entry(row))
             continue
-        if e["headword_sesotho"][0]["orthographic"] != row["word"]:
+        head = e["headword_sesotho"][0]
+        if _plain(head["orthographic"]) != _plain(row["word"]):
             raise ValueError(f"{row['entry_id']} is not {row['word']}")
+        head["orthographic"] = row["word"]
         if e["pos"][0]["tag"] != row["pos"]:
             e["pos"] = [{"tag": row["pos"], "full": row["pos"].capitalize()}]
             if row["pos"] == "verb":

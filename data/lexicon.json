@@ -11619,9 +11619,8 @@
     "headword_english": "Awesome / Fearful",
     "pos": [
       {
-        "tag": "adjective",
-        "full": "Adjective",
-        "source_tag": "adj."
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -11639,6 +11638,14 @@
       "noun_class": "unknown"
     },
     "senses": [
+      {
+        "sense_id": "st_G28_EX_05.reader_1",
+        "definition_en": "to inspire fear, to be fearsome",
+        "sesotho_term": [
+          "tšabeha"
+        ],
+        "gloss_source": "Sesotho reader, 20 Dec 2026"
+      },
       {
         "sense_id": "st_G28_EX_05.emo_01",
         "definition_en": "Not causing terror, but inspiring holy awe, deep reverence, or a sense of the divine presence.",
@@ -11663,8 +11670,8 @@
     "headword_english": "Awesome / Tense",
     "pos": [
       {
-        "tag": "noun",
-        "full": "Noun"
+        "tag": "verb",
+        "full": "Verb"
       }
     ],
     "headword_sesotho": [
@@ -11679,7 +11686,7 @@
     "morphology": {
       "root": "tšaba",
       "derivation": "Extensive form of 'tšaba' (to fear)",
-      "noun_class": "9"
+      "noun_class": "unknown"
     },
     "senses": [
       {
@@ -109193,7 +109200,7 @@
     ],
     "headword_sesotho": [
       {
-        "orthographic": "khopo",
+        "orthographic": "khōpō",
         "tone_marked": "khōpō"
       }
     ],
@@ -109210,7 +109217,7 @@
         "sense_id": "st_G2_014.reader_1",
         "definition_en": "rib",
         "sesotho_term": [
-          "khopo"
+          "khōpō"
         ],
         "gloss_source": "Sesotho reader, 20 Dec 2026"
       },

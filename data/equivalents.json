@@ -12725,8 +12725,23 @@
     "origin": "definition_en"
   },
   {
-    "equivalent_id": "eq_8c8359a8d02ddedd",
+    "equivalent_id": "eq_cd4c8877c098a359",
     "record_id": "rec_st_G28_EX_05",
+    "entry_id": "st_G28_EX_05",
+    "sense_id": "st_G28_EX_05.reader_1",
+    "source_id": "sesotho_reader",
+    "en_terms": [
+      "Awesome",
+      "Fearful"
+    ],
+    "st_text": "tšabeha",
+    "st_kind": "word",
+    "position": 0,
+    "origin": "sesotho_term"
+  },
+  {
+    "equivalent_id": "eq_da2dfdc57f6da067",
+    "record_id": "rec_st_G28_EX_05__gemini_conversation",
     "entry_id": "st_G28_EX_05",
     "sense_id": "st_G28_EX_05.emo_01",
     "source_id": "gemini_conversation",
@@ -72237,7 +72252,7 @@
     "origin": "sesotho_term"
   },
   {
-    "equivalent_id": "eq_23a1bb6e9d0d459a",
+    "equivalent_id": "eq_4f0d5f72954b77ba",
     "record_id": "rec_st_G2_014",
     "entry_id": "st_G2_014",
     "sense_id": "st_G2_014.reader_1",
@@ -72245,7 +72260,7 @@
     "en_terms": [
       "Rib"
     ],
-    "st_text": "khopo",
+    "st_text": "khōpō",
     "st_kind": "word",
     "position": 0,
     "origin": "sesotho_term"

@@ -236,6 +236,7 @@
     "equivalent_id": "eq_48fb946ccc29c711",
     "lexical_entry_ids": [
       "le_87eab804c026d96e",
+      "le_98901ed247ab279c",
       "le_af2dfb1f8ac42cd2",
       "le_fddc919cc6955d61"
     ],
@@ -293,11 +294,10 @@
   {
     "equivalent_id": "eq_2d88057d90fcbbc8",
     "lexical_entry_ids": [
-      "le_8f7c54da3babd9d5",
-      "le_9cbc17badf192e73"
+      "le_8f7c54da3babd9d5"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_9dd7946bd24e5441",
@@ -1237,29 +1237,26 @@
   {
     "equivalent_id": "eq_cb2174214f40b7b2",
     "lexical_entry_ids": [
-      "le_6a716503d745ea96",
       "le_71ecab1bbe187a70"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_382c1ad45ca98976",
     "lexical_entry_ids": [
-      "le_6a716503d745ea96",
       "le_71ecab1bbe187a70"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_7b70992768f209c1",
     "lexical_entry_ids": [
-      "le_6a716503d745ea96",
       "le_71ecab1bbe187a70"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_1dcad2a596a6eca4",
@@ -1902,9 +1899,17 @@
     "ambiguous": false
   },
   {
-    "equivalent_id": "eq_8c8359a8d02ddedd",
+    "equivalent_id": "eq_cd4c8877c098a359",
     "lexical_entry_ids": [
-      "le_0a039d70b4fa7f27"
+      "le_90ff85b4e3114d9c"
+    ],
+    "match": "word",
+    "ambiguous": false
+  },
+  {
+    "equivalent_id": "eq_da2dfdc57f6da067",
+    "lexical_entry_ids": [
+      "le_90ff85b4e3114d9c"
     ],
     "match": "word",
     "ambiguous": false
@@ -1912,7 +1917,7 @@
   {
     "equivalent_id": "eq_4bf59d9898db575c",
     "lexical_entry_ids": [
-      "le_0a039d70b4fa7f27"
+      "le_90ff85b4e3114d9c"
     ],
     "match": "word",
     "ambiguous": false
@@ -2519,6 +2524,7 @@
     "equivalent_id": "eq_96751ec6812ce0e0",
     "lexical_entry_ids": [
       "le_87eab804c026d96e",
+      "le_98901ed247ab279c",
       "le_fddc919cc6955d61"
     ],
     "match": "stem",
@@ -2528,6 +2534,7 @@
     "equivalent_id": "eq_9a9e1ed97c632193",
     "lexical_entry_ids": [
       "le_87eab804c026d96e",
+      "le_98901ed247ab279c",
       "le_fddc919cc6955d61"
     ],
     "match": "stem",
@@ -3916,11 +3923,10 @@
   {
     "equivalent_id": "eq_af216126537158d7",
     "lexical_entry_ids": [
-      "le_543664305202e0ae",
-      "le_bb28f7f365b1fd21"
+      "le_543664305202e0ae"
     ],
     "match": "stem",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_4f11b42c2b7e202d",
@@ -5796,11 +5802,10 @@
   {
     "equivalent_id": "eq_51923346018a2dd6",
     "lexical_entry_ids": [
-      "le_8f7c54da3babd9d5",
-      "le_9cbc17badf192e73"
+      "le_8f7c54da3babd9d5"
     ],
     "match": "stem",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_e9d74adb30afa670",
@@ -7362,11 +7367,10 @@
   {
     "equivalent_id": "eq_50e56f5e597071cd",
     "lexical_entry_ids": [
-      "le_8f7c54da3babd9d5",
-      "le_9cbc17badf192e73"
+      "le_8f7c54da3babd9d5"
     ],
     "match": "stem",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_554ce1795071e32f",
@@ -7822,6 +7826,7 @@
   {
     "equivalent_id": "eq_925fdb06bd4b61bf",
     "lexical_entry_ids": [
+      "le_300e21ad24a01a7e",
       "le_a866c8986d82c41a",
       "le_bd69ad3c9c7ce531"
     ],
@@ -7847,6 +7852,7 @@
   {
     "equivalent_id": "eq_6965ea7a0f2a3503",
     "lexical_entry_ids": [
+      "le_300e21ad24a01a7e",
       "le_a866c8986d82c41a",
       "le_bd69ad3c9c7ce531"
     ],
@@ -8032,11 +8038,10 @@
   {
     "equivalent_id": "eq_5cc92b0ec6d14d41",
     "lexical_entry_ids": [
-      "le_8f7c54da3babd9d5",
-      "le_9cbc17badf192e73"
+      "le_8f7c54da3babd9d5"
     ],
     "match": "stem",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_169cf0e39e0872e3",
@@ -8400,11 +8405,10 @@
   {
     "equivalent_id": "eq_c7f9f2b9c8f2a9ff",
     "lexical_entry_ids": [
-      "le_5bd4e0fe44b2d9da",
       "le_d8b8a1920232802e"
     ],
     "match": "stem",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_63d30be59b90c2bf",
@@ -8845,6 +8849,7 @@
     "equivalent_id": "eq_d0ce5d2143e2fe06",
     "lexical_entry_ids": [
       "le_87eab804c026d96e",
+      "le_98901ed247ab279c",
       "le_fddc919cc6955d61"
     ],
     "match": "stem",
@@ -9583,11 +9588,10 @@
   {
     "equivalent_id": "eq_3d8df7427886d368",
     "lexical_entry_ids": [
-      "le_092ce945531e7cb0",
       "le_5f6ecd5a61a4170d"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_bc1d3c5fbc878bad",
@@ -11586,6 +11590,7 @@
   {
     "equivalent_id": "eq_f9da50e269fd53ce",
     "lexical_entry_ids": [
+      "le_300e21ad24a01a7e",
       "le_a866c8986d82c41a",
       "le_bd69ad3c9c7ce531"
     ],
@@ -12583,7 +12588,7 @@
     "ambiguous": false
   },
   {
-    "equivalent_id": "eq_23a1bb6e9d0d459a",
+    "equivalent_id": "eq_4f0d5f72954b77ba",
     "lexical_entry_ids": [
       "le_40720621157fced1",
       "le_c550c06b3121e9d8"
@@ -13451,11 +13456,10 @@
   {
     "equivalent_id": "eq_1719508002bdd6d7",
     "lexical_entry_ids": [
-      "le_543664305202e0ae",
-      "le_bb28f7f365b1fd21"
+      "le_543664305202e0ae"
     ],
     "match": "stem",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_3965f18344b37af8",
@@ -13637,6 +13641,7 @@
     "equivalent_id": "eq_39d8f42db511e689",
     "lexical_entry_ids": [
       "le_87eab804c026d96e",
+      "le_98901ed247ab279c",
       "le_af2dfb1f8ac42cd2",
       "le_fddc919cc6955d61"
     ],
@@ -13647,6 +13652,7 @@
     "equivalent_id": "eq_6e8629d6c413a3bd",
     "lexical_entry_ids": [
       "le_87eab804c026d96e",
+      "le_98901ed247ab279c",
       "le_af2dfb1f8ac42cd2",
       "le_fddc919cc6955d61"
     ],
@@ -13657,6 +13663,7 @@
     "equivalent_id": "eq_28d829909cabbb44",
     "lexical_entry_ids": [
       "le_87eab804c026d96e",
+      "le_98901ed247ab279c",
       "le_af2dfb1f8ac42cd2",
       "le_fddc919cc6955d61"
     ],
@@ -13667,6 +13674,7 @@
     "equivalent_id": "eq_1d023ae2a4a98dd6",
     "lexical_entry_ids": [
       "le_87eab804c026d96e",
+      "le_98901ed247ab279c",
       "le_af2dfb1f8ac42cd2",
       "le_fddc919cc6955d61"
     ],
@@ -14644,20 +14652,18 @@
   {
     "equivalent_id": "eq_e88bba99bb883574",
     "lexical_entry_ids": [
-      "le_60dfa33edb339da6",
-      "le_d7edaf51560936d7"
+      "le_60dfa33edb339da6"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_cfdd0835d960669e",
     "lexical_entry_ids": [
-      "le_60dfa33edb339da6",
-      "le_d7edaf51560936d7"
+      "le_60dfa33edb339da6"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_18e3624b95880378",
@@ -15614,29 +15620,26 @@
   {
     "equivalent_id": "eq_716de16c8d30aab8",
     "lexical_entry_ids": [
-      "le_092ce945531e7cb0",
       "le_5f6ecd5a61a4170d"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_d208b9b2f3ccd49e",
     "lexical_entry_ids": [
-      "le_092ce945531e7cb0",
       "le_5f6ecd5a61a4170d"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_c606a5c17c1c8f70",
     "lexical_entry_ids": [
-      "le_092ce945531e7cb0",
       "le_5f6ecd5a61a4170d"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_3d41a8ea143a6682",
@@ -16313,11 +16316,10 @@
   {
     "equivalent_id": "eq_ef4fcb7590263888",
     "lexical_entry_ids": [
-      "le_5bd4e0fe44b2d9da",
       "le_d8b8a1920232802e"
     ],
     "match": "stem",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_d78187ec29b24bc0",
@@ -17221,6 +17223,7 @@
   {
     "equivalent_id": "eq_69265ce0fdc5a6a5",
     "lexical_entry_ids": [
+      "le_300e21ad24a01a7e",
       "le_a866c8986d82c41a",
       "le_bd69ad3c9c7ce531"
     ],
@@ -17496,11 +17499,10 @@
   {
     "equivalent_id": "eq_a08df77d5d1b1d58",
     "lexical_entry_ids": [
-      "le_8f7c54da3babd9d5",
-      "le_9cbc17badf192e73"
+      "le_8f7c54da3babd9d5"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_43b5f1837fb95aec",
@@ -17562,8 +17564,7 @@
     "equivalent_id": "eq_ebb1b34ed52081a6",
     "lexical_entry_ids": [
       "le_07a2ce61f9287a5d",
-      "le_c3656db0de019fe6",
-      "le_f0c596d8e76ce96a"
+      "le_c3656db0de019fe6"
     ],
     "match": "word",
     "ambiguous": true
@@ -17628,11 +17629,10 @@
   {
     "equivalent_id": "eq_d7493349ce4c06b7",
     "lexical_entry_ids": [
-      "le_6a716503d745ea96",
       "le_71ecab1bbe187a70"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_15ac310cdbf31a99",
@@ -18017,6 +18017,7 @@
   {
     "equivalent_id": "eq_2a20f0eadfcc2f66",
     "lexical_entry_ids": [
+      "le_0fdbb8d76d7d295b",
       "le_59b874fde4b41dc6",
       "le_5c89e92021ab3f83"
     ],
@@ -19891,11 +19892,10 @@
   {
     "equivalent_id": "eq_6944e9ede9f41599",
     "lexical_entry_ids": [
-      "le_8f7c54da3babd9d5",
-      "le_9cbc17badf192e73"
+      "le_8f7c54da3babd9d5"
     ],
     "match": "stem",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_af27088bb6a7554c",
@@ -21602,11 +21602,10 @@
   {
     "equivalent_id": "eq_71ec4352f0598eaf",
     "lexical_entry_ids": [
-      "le_8f7c54da3babd9d5",
-      "le_9cbc17badf192e73"
+      "le_8f7c54da3babd9d5"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_be0fdd4aa1ace000",
@@ -21660,11 +21659,10 @@
   {
     "equivalent_id": "eq_d02e8baefc4a6a6f",
     "lexical_entry_ids": [
-      "le_b750b43ea0df57d0",
-      "le_fd3ca52ce1fa7e71"
+      "le_b750b43ea0df57d0"
     ],
     "match": "stem",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_f6c5760ea37ff0f9",
@@ -21838,6 +21836,7 @@
     "equivalent_id": "eq_9d989e5c326b4bef",
     "lexical_entry_ids": [
       "le_87eab804c026d96e",
+      "le_98901ed247ab279c",
       "le_af2dfb1f8ac42cd2",
       "le_fddc919cc6955d61"
     ],
@@ -22041,11 +22040,10 @@
   {
     "equivalent_id": "eq_d95d53d21d402532",
     "lexical_entry_ids": [
-      "le_092ce945531e7cb0",
       "le_5f6ecd5a61a4170d"
     ],
     "match": "word",
-    "ambiguous": true
+    "ambiguous": false
   },
   {
     "equivalent_id": "eq_c7fbbc9dd8b4f2b3",
@@ -22606,6 +22604,7 @@
   {
     "equivalent_id": "eq_81f4f17975d9e096",
     "lexical_entry_ids": [
+      "le_300e21ad24a01a7e",
       "le_a866c8986d82c41a",
       "le_bd69ad3c9c7ce531"
     ],
@@ -26706,6 +26705,7 @@
   {
     "equivalent_id": "eq_15a31decf02fd555",
     "lexical_entry_ids": [
+      "le_300e21ad24a01a7e",
       "le_a866c8986d82c41a",
       "le_bd69ad3c9c7ce531"
     ],

@@ -13,7 +13,8 @@ st_G37_EX_04	hlahloba	verb	To examine	to examine|to examine with the intent to i
 st_G42_EX_01	inama	verb		
 st_E_03	ja	verb		
 st_G37_EX_02	khalemela	verb		
-st_G2_014	khopo	noun		rib
+# khōpō "rib" is a different word from khopo "crooked, bad" (tone marks given by the reader)
+st_G2_014	khōpō	noun		rib
 st_MED_02	koahela	verb		
 st_C_02	laela	verb		
 st_G2_009	lema	verb		
@@ -37,3 +38,5 @@ st_NUM14_02	tšoarela	verb	To forgive / Pardon	to forgive, to pardon
 st_H_01	utloa	verb		
 st_RDR_qelo	qelo	noun		request|(plural liqelo) intercession, asking on behalf of someone else
 st_RDR_qella	ho qella	verb		to ask on behalf of someone else, to intercede for
+st_G28_EX_05	tšabeha	verb		to inspire fear, to be fearsome
+st_G28_EX_04	tšabeha	verb		

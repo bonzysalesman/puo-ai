@@ -56,10 +56,16 @@ class ReaderDecisionTests(unittest.TestCase):
             self.assertEqual(e["status"], "attested")
             self.assertIn("sesotho_reader", e["source_ids"])
 
-    def test_only_undecided_words_still_differ(self):
+    def test_no_part_of_speech_conflict_is_left(self):
         queue = json.loads((ROOT / "data/review_queue.json").read_text(encoding="utf-8"))
-        self.assertEqual({q["entry_id"] for q in queue if q["reason"] == "draft_pos_differs"},
-                         {"st_G28_EX_04", "st_G28_EX_05"})
+        self.assertEqual([q["entry_id"] for q in queue if q["reason"] == "draft_pos_differs"], [])
+
+    def test_tone_marks_from_the_reader(self):
+        lex = [_draft("khopo")]
+        rd.apply(lex, [dict(ROW, word="khōpō")])
+        self.assertEqual(lex[0]["headword_sesotho"][0]["orthographic"], "khōpō")
+        with self.assertRaises(ValueError):
+            rd.apply([_draft("tsaba")], [dict(ROW, word="tšaba")])
 
 
 if __name__ == "__main__":
